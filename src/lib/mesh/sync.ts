@@ -18,12 +18,13 @@ export function batches(list: Msg[], maxBytes = 12000): Msg[][] {
 export class MeshNode {
   sessions = new Set<Session>();
   stats = { accepted: 0, duplicates: 0, rejected: 0 };
-  constructor(public store: StoreLike, public now: () => number = Date.now, public onNew: (m: Msg) => void = () => {}) {}
+  constructor(public store: StoreLike, public now: () => number = Date.now, public onNew: (m: Msg) => void = () => {}, public blocked?: (m: Msg) => boolean) {}
   /** Stores a received message after verification; relays it to every other peer. Returns true if it was new and valid. */
   async receive(raw: unknown, from?: Session): Promise<boolean> {
     const v = await verifyMessage(raw, this.now());
     if (!v.ok) { this.stats.rejected++; return false; }
     if (await this.store.has(v.msg.id)) { this.stats.duplicates++; return false; }
+    if (this.blocked?.(v.msg)) { this.stats.rejected++; return false; }
     await this.store.put(v.msg); this.stats.accepted++; this.onNew(v.msg);
     for (const s of this.sessions) if (s !== from) s.push(v.msg);
     return true;

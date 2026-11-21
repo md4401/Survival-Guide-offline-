@@ -218,3 +218,12 @@ describe('assistant chats and installer', () => {
   });
   it('retry waits grow and are capped', () => { expect([1, 2, 3, 4, 5, 9].map(backoffMs)).toEqual([2000, 4000, 8000, 16000, 32000, 60000]); });
 });
+import { RateLimiter } from '../src/lib/mesh/moderation';
+describe('mesh moderation', () => {
+  it('limits floods per sender and kind, and recovers after the window', () => {
+    const r = new RateLimiter(3, 1000, 2); const t0 = 1000;
+    expect([1, 2, 3, 4].map(() => r.allow({ from: 'a', kind: 'text' }, t0))).toEqual([true, true, true, false]);
+    expect(r.allow({ from: 'b', kind: 'text' }, t0)).toBe(true); expect([1, 2, 3].map(() => r.allow({ from: 'a', kind: 'loc' }, t0))).toEqual([true, true, false]);
+    expect(r.allow({ from: 'a', kind: 'text' }, t0 + 1500)).toBe(true);
+  });
+});

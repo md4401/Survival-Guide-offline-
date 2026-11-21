@@ -11,6 +11,7 @@ import { packText, unpackText } from '../../lib/mesh/bundle';
 import { limit } from '../../data/plans';
 import { MultiQr } from '../../components/Qr';
 import type { Identity } from '../../lib/mesh/crypto';
+import { loadLists, setMuted, setVerified, type Lists } from '../../lib/mesh/moderation';
 
 const JOIN = { raw: 'SGMJ0.', zip: 'SGMJ1.' };
 function useMesh() {
@@ -75,7 +76,8 @@ export function Thread({ id }: { id: string }) {
   const s = useSettings();
   const { me, channels, tick } = useMesh();
   const [rows, setRows] = useState<Array<{ m: Msg; text: string | null }>>([]);
-  const [text, setText] = useState(''); const [note, setNote] = useState('');
+  const [text, setText] = useState(''); const [note, setNote] = useState(''); const [lists, setLists] = useState<Lists>({ muted: [], verified: [] });
+  useEffect(() => { void loadLists().then(setLists); }, []);
   const [, force] = useState(0); useEffect(() => onLink(() => force((n) => n + 1)), []);
   const ch = channels.find((c) => c.id === id); const isPublic = id === PUBLIC;
   useEffect(() => {
@@ -102,11 +104,14 @@ export function Thread({ id }: { id: string }) {
       <h1>{isPublic ? t('msg.public') : ch!.name}</h1>
       {link.phase === 'connected' && <p role="status" class="badge badge-warn">{t('msg.link.connected', { name: link.peer || '…' })}</p>}
       {isPublic && <p class="danger-box">{t('msg.public.hint')}</p>}
+      <p class="muted">{t('msg.verifyhint')}</p>
       <ul class="list">{rows.length === 0 && <li class="muted">{t('msg.empty')}</li>}
         {rows.map(({ m, text: tx }) => (
           <li class={`card ${m.kind === 'sos' ? 'danger-box' : ''}`}>
-            <div class="muted">{m.name} · <code dir="ltr">{fingerprint(m.from).slice(0, 9)}</code> · {fmtTime(m.ts)} · {m.hops === 0 ? t('msg.direct') : t('msg.hops', { n: m.hops })} ✓</div>
-            <div style="white-space:pre-wrap;font-size:1.1em">{tx ?? t('msg.locked')}</div>
+            <div class="muted">{lists.verified.includes(m.from) ? '✔ ' : ''}{m.name} · <code dir="ltr">{fingerprint(m.from).slice(0, 9)}</code> · {fmtTime(m.ts)} · {m.hops === 0 ? t('msg.direct') : t('msg.hops', { n: m.hops })} ✓</div>
+            <div style="white-space:pre-wrap;font-size:1.1em">{lists.muted.includes(m.from) ? t('msg.mutedtext') : tx ?? t('msg.locked')}</div>
+            {me && m.from !== me.pub && <div class="row"><button class="btn" aria-pressed={lists.verified.includes(m.from)} onClick={async () => { await setVerified(m.from, !lists.verified.includes(m.from)); setLists(await loadLists()); }}>{lists.verified.includes(m.from) ? `✔ ${t('msg.verified')}` : t('msg.verify')}</button>
+              <button class="btn" onClick={async () => { await setMuted(m.from, !lists.muted.includes(m.from)); setLists(await loadLists()); }}>{lists.muted.includes(m.from) ? t('msg.unmute') : t('msg.mute')}</button></div>}
           </li>))}
       </ul>
       {note && <p class="muted" role="status">{note}</p>}

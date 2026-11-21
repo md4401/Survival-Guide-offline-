@@ -1411,5 +1411,11 @@
   "geo.tor.starting": "Iniciando o Tor… pode levar um ou dois minutos.",
   "geo.tor.fail": "Não foi possível iniciar o Tor. Os canais de localização ficam desligados para não expor seu IP.",
   "geo.tor.web": "O Tor só está disponível no app Android.",
-  "geo.tor.slow": "O Tor deixa as conexões mais lentas."
+  "geo.tor.slow": "O Tor deixa as conexões mais lentas.",
+  "msg.verify": "Marcar como verificado",
+  "msg.verified": "Verificado",
+  "msg.mute": "Silenciar esta pessoa",
+  "msg.unmute": "Reativar",
+  "msg.mutedtext": "Silenciado. As mensagens desta pessoa ficam ocultas e deixam de ser guardadas e repassadas.",
+  "msg.verifyhint": "Verifique uma pessoa comparando o código curto com ela, pessoalmente ou por telefone, e depois marque como verificada."
 }

@@ -1,6 +1,6 @@
 // Model manager: opt-in download, progress, cancel/resume (file-level), delete. Everything runs on the device; the only network use is the download itself.
 import { getKV, setKV } from '../db/dexie';
-import { HF_API, RUNTIME_URLS, type ModelInfo } from './models';
+import { HF_API, LOCAL_RUNTIME, RUNTIME_URLS, WASM_DIR, type ModelInfo } from './models';
 
 export interface AiState { installed: Record<string, { repo: string; label: string; at: number; dtype: string }>; active: string | null; enabledInCrisis: boolean }
 const DEFAULT: AiState = { installed: {}, active: null, enabledInCrisis: false };
@@ -40,13 +40,13 @@ async function importModule(url: string): Promise<any> {
 export async function runtime(): Promise<any> {
   if (!tf) {
     const errors: string[] = [];
-    for (const url of RUNTIME_URLS) {
+    for (const url of [...(LOCAL_RUNTIME ? [LOCAL_RUNTIME] : []), ...RUNTIME_URLS]) {
       try {
         const lib = await importModule(url);
         lib.env.allowLocalModels = false; lib.env.useBrowserCache = true; lib.env.useWasmCache = true;
-        try { lib.env.backends.onnx.wasm.wasmPaths = url.replace(/[^/]*$/, ''); } catch { /* keep the library default */ }
+        try { lib.env.backends.onnx.wasm.wasmPaths = url === LOCAL_RUNTIME ? WASM_DIR : url.replace(/[^/]*$/, ''); } catch { /* keep the library default */ }
         tf = lib; break;
-      } catch (e) { errors.push(`${new URL(url).host}: ${errText(e)}`); }
+      } catch (e) { errors.push(`${new URL(url, 'https://x.invalid').host}: ${errText(e)}`); }
     }
     if (!tf) throw new Error(`runtime: ${errors.join(' || ')}`);
   }
