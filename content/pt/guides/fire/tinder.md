@@ -22,6 +22,13 @@ related: [fire.fire-lay, fire.wet-weather-fire]
 mistakes:
   - "Usar isca úmida."
   - "Começar com troncos grandes."
+details:
+  - "Isca é o material muito fino e seco que pega faísca ou chama pequena. Sem boa isca, o fogo costuma falhar. Junte mais do que acha necessário antes de começar."
+  - "Boa isca inclui capim seco, penugem de casca, casca de bétula, folhas secas, penugem de sementes e lascas finas de madeira. Seque no bolso ou sob a roupa se estiver úmida e guarde-a protegida."
+help:
+  - "Nunca use gasolina ou outros combustíveis para acender fogo. Podem explodir em chama e queimar você."
+tips:
+  - "Faça um ninho de isca, acenda e acrescente gravetos finos devagar. Não sufoque."
 review:
   date: 2026-11-19
   level: draft

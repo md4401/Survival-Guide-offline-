@@ -24,6 +24,13 @@ related: [firstaid.fracture, firstaid.wounds]
 mistakes:
   - "Pulling or twisting the joint."
   - "Applying ice directly on the skin."
+details:
+  - "A sprain is a stretched or torn ligament. The usual first steps are rest, cold, a firm wrap and raising the limb. They reduce swelling and pain in the first days."
+  - "Stop and take weight off the limb. Apply a cold pack wrapped in cloth for 15 to 20 minutes at a time, wrap firmly without cutting off circulation and raise the limb above the heart."
+signs:
+  - "If you cannot take any weight, the joint looks out of shape, or there is numbness, treat it as a possible fracture."
+help:
+  - "Get medical advice if pain and swelling are severe or do not improve in a few days."
 review:
   date: 2026-11-19
   level: draft

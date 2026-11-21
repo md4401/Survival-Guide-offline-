@@ -25,6 +25,13 @@ mistakes:
   - "Cortar a picada ou chupar o veneno."
   - "Amarrar uma faixa apertada acima da picada."
   - "Perseguir o animal."
+details:
+  - "A maioria das cobras não é perigosa para pessoas e a maior parte das picadas não é fatal, mas qualquer picada de cobra desconhecida exige atendimento. Mantenha a pessoa calma e quieta para retardar a difusão do veneno."
+  - "Afaste-se da cobra, retire anéis e itens apertados antes de inchar, mantenha o membro picado parado na altura do coração e vá ao atendimento ou peça ajuda. Anote a hora e o aspecto da cobra, se for seguro."
+help:
+  - "Chame a emergência para toda picada de cobra desconhecida ou venenosa. Nunca tente pegar ou matar a cobra."
+tips:
+  - "Não corte a picada, não sugue o veneno, não use gelo, torniquete apertado nem álcool. Isso piora a situação."
 review:
   date: 2026-11-19
   level: draft

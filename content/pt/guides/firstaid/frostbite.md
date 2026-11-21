@@ -22,6 +22,13 @@ related: [firstaid.hypothermia, shelter.snow]
 mistakes:
   - "Esfregar neve na pele."
   - "Andar sobre pés congelados quando evitável."
+details:
+  - "O congelamento é a formação de gelo na pele e nos tecidos, geralmente dedos, nariz e orelhas. A pele fica pálida, cerosa ou acinzentada e dormente."
+  - "Saia do frio e retire itens molhados ou apertados. Aqueça a área com delicadeza com calor do corpo ou água morna (não quente), só se não for congelar de novo. Não esfregue nem ande sobre pés congelados se evitar."
+signs:
+  - "Ardência, formigamento e depois dormência, pele dura e fria, bolhas após reaquecer."
+help:
+  - "Procure atendimento para qualquer congelamento além do leve. Nunca reaqueça se houver chance de congelar de novo."
 review:
   date: 2026-11-19
   level: draft

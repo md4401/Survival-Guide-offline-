@@ -39,6 +39,13 @@ timeline:
     - "Continue sinalizando."
   "30d":
     - "Mantenha abrigo, sinais e rotina em ordem."
+details:
+  - "A maioria das pessoas perdidas é achada em um ou dois dias se alguém sabe onde estão. O maior perigo é o pânico e continuar andando sem plano."
+  - "Pare, sente, beba e pense. Se sabem seu plano e há sinal, chame ajuda e fique parado. Se precisar se mover, marque a rota e mantenha simples. Prepare abrigo, água e sinal antes de escurecer."
+help:
+  - "Chame a emergência assim que houver sinal, mesmo sem certeza da posição. Informe seu último local conhecido e o que enxerga."
+tips:
+  - "Torne-se fácil de achar: roupas vivas num local aberto, três toques de apito, três fogos ou um espelho ao sol."
 review:
   date: 2026-11-19
   level: draft

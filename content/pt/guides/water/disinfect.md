@@ -22,6 +22,13 @@ mistakes:
   - "Pular a desinfecção depois de filtrar."
   - "Usar água sanitária perfumada ou com aditivos."
   - "Não esperar o tempo de contato completo."
+details:
+  - "A água pode parecer clara e ainda carregar bactérias, vírus e parasitas. Desinfete a água de qualquer fonte natural ou incerta antes de beber."
+  - "Ferver é o método mais confiável. Filtros e tratamento químico também funcionam, e combinar métodos é o mais seguro. Coe antes a água turva, pois a sujeira reduz a eficácia de produtos e do sol."
+help:
+  - "Se você ou outros tiverem diarreia ou vômito após beber, descanse, beba água tratada e busque ajuda médica se durar ou for intenso."
+tips:
+  - "Guarde a água tratada em recipiente limpo e tampado e não toque o interior com as mãos."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,13 @@ related: [firstaid.hypothermia, shelter.snow]
 mistakes:
   - "Rubbing snow on the skin."
   - "Walking on frozen feet when avoidable."
+details:
+  - "Frostbite is freezing of the skin and tissue, usually fingers, toes, nose and ears. The skin turns pale, waxy or grey and feels numb."
+  - "Get out of the cold and remove wet or tight items. Warm the area gently with body heat or warm (not hot) water only if it will not freeze again. Do not rub or walk on frozen feet if you can avoid it."
+signs:
+  - "Burning, tingling then numbness, hard cold skin, blisters after rewarming."
+help:
+  - "Seek medical care for any frostbite beyond mild. Never rewarm if there is a chance of freezing again."
 review:
   date: 2026-11-19
   level: draft

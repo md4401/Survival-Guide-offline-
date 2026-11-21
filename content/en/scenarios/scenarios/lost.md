@@ -39,6 +39,13 @@ timeline:
     - "Keep signaling."
   "30d":
     - "Keep your shelter, signals and routine in order."
+details:
+  - "Most people who get lost are found within a day or two if someone knows where they are. The biggest danger is panic and walking on without a plan."
+  - "Stop, sit, drink, and think. If people know your plan and you have signal, call for help and stay put. If you must move, mark your route and keep it simple. Prepare shelter, water and a signal before dark."
+help:
+  - "Call emergency services as soon as you have signal, even if you are not sure of your position. Give your last known place and what you can see."
+tips:
+  - "Make yourself easy to find: bright clothes in an open place, three whistle blasts, three fires or a mirror in the sun."
 review:
   date: 2026-11-19
   level: draft

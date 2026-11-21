@@ -22,6 +22,11 @@ related: [fire.tinder, fire.fire-lay]
 mistakes:
   - "Moving the rod instead of the striker."
   - "Using damp tinder."
+details:
+  - "A ferrocerium rod throws very hot sparks when scraped hard with a steel edge. It works in wet weather and at altitude, but only if the sparks land on dry, fine tinder."
+  - "Hold the rod close to the tinder, press the striker against the rod and pull the rod back, not the striker forward, so the sparks stay on the nest. Use long, firm, fast strokes."
+tips:
+  - "Practise at home. Scrape off the dull coating on a new rod first."
 review:
   date: 2026-11-19
   level: draft

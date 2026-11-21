@@ -22,6 +22,13 @@ mistakes:
   - "Giving drinks to someone not fully awake."
   - "Leaving the person in the heat."
   - "Using ice-cold baths without guidance."
+details:
+  - "Heat illness ranges from cramps and exhaustion to heat stroke, which is a life-threatening emergency. Hot weather, hard effort, dehydration and humidity all raise the risk."
+  - "Move the person to shade or a cool place, loosen clothing, cool the skin with water and fan the body, and give small sips of water if they are fully awake. Stop all activity."
+signs:
+  - "Heavy sweating, headache, dizziness and nausea suggest exhaustion. Hot dry skin, confusion, fainting or seizures suggest heat stroke."
+help:
+  - "Call emergency services for confusion, collapse or hot dry skin. Keep cooling until help arrives."
 review:
   date: 2026-11-19
   level: draft

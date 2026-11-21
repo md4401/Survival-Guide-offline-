@@ -22,6 +22,11 @@ related: [comms.signals, nav.lost-with-kids]
 mistakes:
   - "Apitar por diversão."
   - "Gritar até ficar rouco."
+details:
+  - "O apito alcança muito mais que um grito e gasta bem menos energia. Três toques, repetidos em intervalos, são um sinal de socorro conhecido."
+  - "Dê três toques curtos e fortes, pause e escute uma resposta, e repita. Os resgatistas podem responder com dois toques. Poupe a voz e o fôlego."
+tips:
+  - "Deixe um apito num cordão no pescoço, não na mochila. Ensine as crianças a usar só para pedir ajuda."
 review:
   date: 2026-11-19
   level: draft

@@ -24,6 +24,13 @@ related: [scenario.house-fire, shelter.fire]
 mistakes:
   - "Trying to outrun fire uphill."
   - "Waiting to see if the fire arrives."
+details:
+  - "Wildfires move fast, especially uphill and with the wind, and smoke can reach you long before flames. Leave early when told to, and never wait for the fire to be in sight."
+  - "If you are out in the open, move away from the fire across or downwind toward a road, river, lake or bare ground. Cover your mouth and nose with a wet cloth. Never run uphill into the fire."
+signs:
+  - "Smell of smoke, ash falling, an orange sky or animals fleeing."
+help:
+  - "Call emergency services and follow official evacuation orders. If trapped, find bare ground, lie low and cover yourself."
 review:
   date: 2026-11-19
   level: draft

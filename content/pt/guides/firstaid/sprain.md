@@ -24,6 +24,13 @@ related: [firstaid.fracture, firstaid.wounds]
 mistakes:
   - "Puxar ou torcer a articulação."
   - "Aplicar gelo direto na pele."
+details:
+  - "A torção é um ligamento esticado ou rompido. Os primeiros passos usuais são repouso, frio, atadura firme e elevação. Reduzem o inchaço e a dor nos primeiros dias."
+  - "Pare e tire o peso do membro. Aplique compressa fria envolta em pano por 15 a 20 minutos por vez, enfaixe com firmeza sem cortar a circulação e eleve o membro acima do coração."
+signs:
+  - "Se não consegue apoiar o peso, a articulação parece deformada ou há dormência, trate como possível fratura."
+help:
+  - "Procure orientação médica se dor e inchaço forem intensos ou não melhorarem em poucos dias."
 review:
   date: 2026-11-19
   level: draft

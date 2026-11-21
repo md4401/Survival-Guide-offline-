@@ -22,6 +22,15 @@ related: [firstaid.cpr, firstaid.stroke-signs]
 mistakes:
   - "Achar que é só indigestão."
   - "Deixar a pessoa andar."
+details:
+  - "O infarto ocorre quando o fluxo de sangue para parte do coração é bloqueado. O tratamento rápido salva músculo cardíaco, então não espere para ver se os sintomas passam."
+  - "O sinal clássico é pressão, aperto ou dor no centro do peito por mais de alguns minutos, ou que vai e volta. Pode irradiar para o braço, ombro, pescoço, mandíbula ou costas."
+signs:
+  - "Falta de ar, suor frio, enjoo, tontura ou cansaço incomum, às vezes sem dor no peito, mais comum em mulheres e idosos."
+help:
+  - "Chame a emergência na hora. Não dirija você mesmo. Se a pessoa ficar inconsciente e não respirar normalmente, comece a RCP."
+tips:
+  - "Deixe a pessoa sentada ou deitada numa posição confortável e calma. Afrouxe roupas apertadas."
 review:
   date: 2026-11-19
   level: draft

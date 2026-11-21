@@ -24,6 +24,13 @@ related: [firstaid.triage, firstaid.cpr, firstaid.bleeding]
 mistakes:
   - "Moving the neck without need."
   - "Letting the person drive or sleep unwatched."
+details:
+  - "Most bumps to the head are minor, but some cause bleeding or swelling around the brain, and the signs can appear hours later. Watch the person closely for the next day."
+  - "Keep the person still and calm, apply a cold pack to a bump and press gently on a bleeding scalp wound with a clean cloth. If a neck injury is possible, keep the head, neck and back in line and do not move them."
+signs:
+  - "Loss of consciousness, repeated vomiting, a severe headache, confusion, drowsiness, a seizure, unequal pupils or clear fluid from the nose or ears."
+help:
+  - "Call emergency services for any of the signs above. Do not leave the person alone and do not give alcohol."
 review:
   date: 2026-11-19
   level: draft

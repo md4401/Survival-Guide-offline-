@@ -22,6 +22,15 @@ related: [firstaid.heart-attack-signs, firstaid.fainting]
 mistakes:
   - "Esperar para ver se passa."
   - "Levar a pessoa de carro se a ajuda puder vir."
+details:
+  - "O AVC é a perda súbita do fluxo de sangue para parte do cérebro. Cada minuto conta, então aja aos primeiros sinais mesmo que pareçam melhorar."
+  - "Um teste rápido: peça que a pessoa sorria (um lado do rosto cai?), levante os dois braços (um braço desce?) e diga uma frase simples (a fala está enrolada ou estranha?). Se algo estiver anormal, trate como AVC."
+signs:
+  - "Dormência ou fraqueza súbita de um lado, confusão, dificuldade de enxergar, tontura, perda de equilíbrio ou dor de cabeça súbita e intensa."
+help:
+  - "Chame a emergência imediatamente. Mantenha a pessoa segura, deitada com a cabeça um pouco elevada, e esteja pronto para RCP."
+tips:
+  - "Anote a hora em que os sinais começaram e informe ao atendente. Não dê comida, bebida nem remédio."
 review:
   date: 2026-11-19
   level: draft

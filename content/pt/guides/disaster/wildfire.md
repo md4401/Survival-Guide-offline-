@@ -24,6 +24,13 @@ related: [scenario.house-fire, shelter.fire]
 mistakes:
   - "Tentar fugir do fogo subindo o morro."
   - "Esperar para ver se o fogo chega."
+details:
+  - "Incêndios florestais se movem rápido, sobretudo morro acima e com o vento, e a fumaça chega antes das chamas. Saia cedo quando mandarem e nunca espere ver o fogo."
+  - "Se estiver ao ar livre, afaste-se do fogo de lado ou a favor do vento rumo a estrada, rio, lago ou solo nu. Cubra boca e nariz com pano molhado. Nunca corra morro acima em direção ao fogo."
+signs:
+  - "Cheiro de fumaça, cinzas caindo, céu alaranjado ou animais fugindo."
+help:
+  - "Chame a emergência e siga as ordens oficiais de evacuação. Se encurralado, procure solo nu, deite-se e cubra-se."
 review:
   date: 2026-11-19
   level: draft

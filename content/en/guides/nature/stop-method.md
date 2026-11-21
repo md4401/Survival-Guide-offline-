@@ -21,6 +21,11 @@ related: [nature.stay-or-move, scenario.lost, mental.panic-attack]
 mistakes:
   - "Running to find the path."
   - "Skipping the observe step."
+details:
+  - "STOP stands for Stop, Think, Observe, Plan. It breaks the first, dangerous urge to rush and gives you a few calm minutes to decide well."
+  - "Sit down and drink some water. Think about where you were and who knows your plan. Look at the weather, the light, your supplies and any injuries. Then plan: shelter, water and signals first, and only then movement."
+tips:
+  - "Say your plan out loud or write it down. It keeps your mind steady."
 review:
   date: 2026-11-19
   level: draft

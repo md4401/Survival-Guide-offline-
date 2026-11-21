@@ -22,6 +22,13 @@ related: [fire.fire-lay, fire.wet-weather-fire]
 mistakes:
   - "Using damp tinder."
   - "Starting with large logs."
+details:
+  - "Tinder is the very fine, dry material that catches a spark or small flame. Without good tinder, a fire often fails. Collect more than you think you need before you start."
+  - "Good tinder includes dry grass, bark fluff, birch bark, dry leaves, seed fluff and fine wood shavings. Dry it in a pocket or under your clothes if it is damp, and keep it under cover."
+help:
+  - "Never use petrol or other fuels to start a fire. They can flare up and burn you."
+tips:
+  - "Make a nest of tinder, light it, then add thin kindling slowly. Do not smother it."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,13 @@ related: [nav.follow-trail, scenario.lost]
 mistakes:
   - "Voltar no escuro."
   - "Adivinhar nas bifurcações."
+details:
+  - "Se você está perdido e ainda tem trilha ou referências atrás, voltar pelo caminho de ida costuma ser a escolha mais segura. Pare antes e pense no último lugar em que tinha certeza da posição."
+  - "Refaça o caminho devagar, olhe para trás com frequência e use suas pegadas, galhos quebrados e marcas que deixou. Se não achar a trilha em tempo razoável, pare, faça abrigo e sinalize."
+help:
+  - "Não volte pelo caminho com luz fraca, mau tempo ou ferimentos. Fique parado e sinalize."
+tips:
+  - "Marque a rota enquanto avança para poder sempre voltar ao último ponto conhecido."
 review:
   date: 2026-11-19
   level: draft
