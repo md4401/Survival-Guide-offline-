@@ -257,3 +257,14 @@ describe('guide illustrations', () => {
     for (const id of FIGURE_IDS) { expect((en as any)[`fig.${id}`], id).toBeTruthy(); expect((ptj as any)[`fig.${id}`], id).toBeTruthy(); }
   });
 });
+
+import { pictoFor } from '../src/lib/picto';
+import { PICTO_IDS } from '../src/components/figures/Picto';
+describe('step pictograms', () => {
+  it('maps en/pt steps to known pictos', () => {
+    expect(pictoFor('Call emergency services now')).toBe('phone');
+    expect(pictoFor('Ligue para a emergência')).toBe('phone');
+    expect(pictoFor('Boil water for one minute')).toBe('drop');
+    for (const s of ['Wash hands', 'Cubra a ferida', 'Walk away', 'zzz']) expect(PICTO_IDS).toContain(pictoFor(s));
+  });
+});

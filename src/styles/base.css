@@ -116,3 +116,6 @@ select, input, textarea { max-inline-size: 100%; }
 .fig svg { inline-size: 100%; block-size: auto; border-radius: 12px; border: 1px solid var(--glass-border); background: var(--surface-2); }
 .fig figcaption { font-size: .92em; }
 .detail p { margin: 0 0 .7rem; line-height: 1.55; }
+
+.picto { flex: none; color: var(--neon); opacity: .9; margin-block-start: .15rem; }
+ol.steps li > span { flex: 1; }

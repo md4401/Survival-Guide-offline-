@@ -1,3 +1,5 @@
+import { Picto } from '../../components/figures/Picto';
+import { pictoFor } from '../../lib/picto';
 import { useEffect, useState } from 'preact/hooks';
 import type { Guide } from '../../content/types';
 import { getGuide, loadGuides } from '../../content/loader';
@@ -105,7 +107,7 @@ export function GuideView({ id }: { id: string }) {
       <section class="card">
         <h2>{t('guide.now')}</h2>
         {(FLAGS.voice || getSettingsDev()) && g.now.length > 0 && <div class="row"><button onClick={() => voiceReader.readSteps(g.now, getLocale())}>🔊 {t('voice.read')}</button><button onClick={() => voiceReader.stop()}>{t('whistle.stop')}</button></div>}
-        {g.now.length ? <ol class="steps">{g.now.map((s) => <li>{s}</li>)}</ol> : <p class="muted">{t('guide.empty')}</p>}
+        {g.now.length ? <ol class="steps">{g.now.map((s) => <li><Picto id={pictoFor(s)} /><span>{s}</span></li>)}</ol> : <p class="muted">{t('guide.empty')}</p>}
       </section>
       {g.vital && <CategoryArt category={g.category} kind={g.kind} />}
       {hasFigure(g.figure) && <Figure id={g.figure} />}
