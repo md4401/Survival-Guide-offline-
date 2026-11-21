@@ -104,16 +104,18 @@ try {
   await go('legal/terms', 'main'); check('terms cover premium and messages', (await page.textContent('main')).includes('Free and Premium') && (await page.textContent('main')).includes('best effort'));
   await go('messages', 'main'); await page.waitForSelector('text=Everyone nearby'); check('messages hub offline', true);
   // AI assistant (no model installed): vital → direct guide path, blocked topics, guide fallback, offline download refused
-  await go('assistant', 'input');
-  await page.fill('input[aria-label]', 'how many mg of ibuprofen can I take'); await page.click('button.btn-danger');
+  await go('assistant', '.composer input');
+  await page.fill('.composer input', 'how many mg of ibuprofen can I take'); await page.click('.composer button.primary');
   await page.waitForSelector('.danger-box:has-text("cannot give medicine doses")');
   check('assistant blocks dose questions', true);
-  await page.fill('input[aria-label]', 'someone is not breathing'); await page.click('button.btn-danger');
+  await page.fill('.composer input', 'someone is not breathing'); await page.click('.composer button.primary');
   await page.waitForSelector('a[href="#/emergency"].btn-danger');
   check('assistant sends life-risk questions to the vital guide/emergency (no AI)', true);
-  await page.fill('input[aria-label]', 'water filter'); await page.click('button.btn-danger');
+  await page.fill('.composer input', 'water filter'); await page.click('.composer button.primary');
   await page.waitForSelector('a[href="#/guide/water.diy-filter"]');
   check('assistant without a model lists matching guides', true);
+  check('assistant shows the conversation as bubbles', (await page.$$eval('.bubble.me', (e) => e.length)) === 3);
+  await page.reload(); await page.waitForSelector('.composer input'); await page.click('button:has-text("Chats")'); await page.waitForSelector('text=how many mg of ibuprofen'); check('assistant saves the chat and lists it', true);
   await go('assistant/models', 'section.card');
   await page.click('section.card button:has-text("Download")');
   await page.waitForSelector('[role=alert]:has-text("offline")');
@@ -182,11 +184,16 @@ try {
     check('explore hub has 4 cards and topic tiles', cards === 4 && tiles >= 10, `(${cards}, ${tiles})`);
     check('explore keeps its own tab highlighted', (await page.$eval('.tabbar a[aria-current=page]', (e) => e.getAttribute('href'))) === '#/explore');
     await go('guides/nature', 'h2'); check('a topic tile opens that topic', (await page.$$eval('button.primary', (e) => e.length)) >= 1);
-    await go('more', '.row-link'); check('more hub lists 7 entries', (await page.$$eval('.row-link', (e) => e.length)) === 7);
+    await go('more', '.row-link'); check('more hub lists 8 entries', (await page.$$eval('.row-link', (e) => e.length)) === 8);
+    await go('circles', 'button.primary'); await page.fill('input[aria-label="Circle name (for example: Family)"]', 'Casa'); await page.click('button.primary:has-text("Create circle")'); await page.waitForSelector('text=Passphrase');
+    check('a family circle can be created offline', true);
+    await go('circles', '.row-link'); await page.click('.row-link'); await page.waitForSelector('h1:has-text("Casa")');
+    check('a circle shows sharing controls, radar area and invite', (await page.$('text=Share my position')) !== null && (await page.$('button:has-text("I am OK")')) !== null && (await page.$('text=Invite someone')) !== null);
+    check('sharing is off by default', !(await page.$eval('input[type=checkbox]', (e) => e.checked)));
     await go('scenarios', 'ul.grid2'); check('scenarios are grouped with filter chips', (await page.$$eval('.chips button', (e) => e.length)) >= 6);
   }
   // Accessibility: touch targets >= 48 px on key screens
-  for (const h of ['', 'explore', 'more', 'guides/nature', 'triage', 'emergency', 'guide/water.diy-filter', 'prepare', 'world', 'settings', 'messages', 'messages/sync', 'plans', 'world/climate', 'tools', 'tools/calculator', 'tools/agenda', 'tools/recorder', 'scenarios', 'guides', 'learn', 'library', 'library/phrases', 'system', 'signal', 'prepare/stock']) {
+  for (const h of ['', 'explore', 'more', 'circles', 'guides/nature', 'triage', 'emergency', 'guide/water.diy-filter', 'prepare', 'world', 'settings', 'messages', 'messages/sync', 'plans', 'world/climate', 'tools', 'tools/calculator', 'tools/agenda', 'tools/recorder', 'scenarios', 'guides', 'learn', 'library', 'library/phrases', 'system', 'signal', 'prepare/stock']) {
     await go(h, 'main');
     const small = await page.$$eval('a, button, select, input:not([type=checkbox]):not([type=range]):not([type=file])', (els) =>
       els.filter((e) => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && (r.height < 47.5 || r.width < 47.5); })

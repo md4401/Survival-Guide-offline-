@@ -199,3 +199,22 @@ describe('location messages over the mesh', () => {
     const other = await dc('another passphrase entirely'); expect(await rt(m, new Map([[key.id, other]])).catch(() => null)).toBeNull();
   });
 });
+import { autoTitle, historyMessages, chatToText } from '../src/ai/chats';
+import { retrievalQuery, buildMessages } from '../src/ai/rag';
+import { backoffMs } from '../src/ai/installer';
+describe('assistant chats and installer', () => {
+  it('titles, history and export', () => {
+    expect(autoTitle('How do I purify water from a river when I have no filter at all today')).toMatch(/…$/); expect(autoTitle('  short   one ')).toBe('short one');
+    const turns = Array.from({ length: 8 }, (_, i) => ({ role: (i % 2 ? 'ai' : 'user') as 'user' | 'ai', text: 'x'.repeat(500) + i, at: i }));
+    const h = historyMessages(turns); expect(h.length).toBe(4); expect(h[0].role).toBe('user'); expect(h.every((m) => m.content.length <= 360)).toBe(true); expect(historyMessages([{ role: 'user', text: '  ', at: 1 }])).toEqual([]);
+    expect(chatToText({ title: 'T', turns: [{ role: 'user', text: 'q', at: 1 }, { role: 'ai', text: 'a', at: 2, ids: ['g.x'] }] }, { user: 'Me', ai: 'AI' })).toBe('T\n\nMe: q\nAI: a  [g.x]');
+  });
+  it('short follow-ups reuse the previous question, long ones do not', () => {
+    expect(retrievalQuery('and for children?', 'how to treat a burn')).toBe('how to treat a burn and for children?'); expect(retrievalQuery('how do I light a fire in the rain', 'burn')).toBe('how do I light a fire in the rain'); expect(retrievalQuery('x')).toBe('x');
+  });
+  it('history goes between the guide excerpts and the new question; drafts are flagged', () => {
+    const m = buildMessages('en', 'and children?', [{ id: 'a', title: 'A', text: 't' }], false, [{ role: 'user', content: 'burn' }, { role: 'assistant', content: 'cool it' }], true);
+    expect(m.map((x) => x.role)).toEqual(['system', 'user', 'assistant', 'user']); expect(m[0].content).toContain('unreviewed drafts'); expect(buildMessages('en', 'q', [], false)[0].content).not.toContain('unreviewed');
+  });
+  it('retry waits grow and are capped', () => { expect([1, 2, 3, 4, 5, 9].map(backoffMs)).toEqual([2000, 4000, 8000, 16000, 32000, 60000]); });
+});

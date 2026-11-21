@@ -67,10 +67,13 @@ import { Library, Myths, Facts, Cases, Diy, Glossary, Phrases, Find, Scales } fr
 import { Learn, Quiz, Trees, KnowledgeMap, Drill } from './features/learn/Learn';
 import { ExploreHub, MoreHub } from './features/home/Hubs';
 import { CirclesHub, CircleView } from './features/circles/Circles';
+import { useEffect } from 'preact/hooks';
+import { resumePending } from './ai/installer';
 import { t } from './i18n';
 
 export function App() {
   useSettings();
+  useEffect(() => { const id = setTimeout(() => { void resumePending(); }, 4000); return () => clearTimeout(id); }, []);
   const [r, arg, arg2] = usePath();
   let view;
   switch (r) {

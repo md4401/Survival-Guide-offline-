@@ -4,6 +4,9 @@ export interface Fav { id: string; at: number }
 export interface Hist { id: string; at: number }
 export interface Counter { id?: number; name: string; start: number; type: 'up' | 'down' }
 export interface Check { key: string; done: boolean }
+/** One assistant conversation. Turns hold the question or the saved answer (text plus the guide ids it used). */
+export interface ChatTurn { role: 'user' | 'ai'; text: string; at: number; kind?: string; ids?: string[]; draft?: boolean }
+export interface ChatRow { id?: number; title: string; at: number; turns: ChatTurn[] }
 export interface Note { id?: number; text: string; at: number; title?: string; sketches?: string[]; images?: string[] }
 export interface PackRow { id: string; lang: string; version: string; sha256: string; bytes: number; json: string }
 export interface MeshRow { id: string; ch: string; from: string; ts: number; json: string; mine: number }
@@ -26,6 +29,7 @@ class AppDB extends Dexie {
   highlights!: Table<Highlight, number>;
   recordings!: Table<Recording, number>;
   events!: Table<EventRow, number>;
+  chats!: Table<ChatRow, number>;
   constructor() {
     super('survival-guide');
     this.version(1).stores({
@@ -36,6 +40,7 @@ class AppDB extends Dexie {
     this.version(3).stores({ meshMsgs: 'id, ch, ts, from' });
     this.version(4).stores({ inventory: '++id, expires, name', highlights: '++id, guide, at' });
     this.version(5).stores({ recordings: '++id, at', events: '++id, at' });
+    this.version(6).stores({ chats: '++id, at' });
   }
 }
 /** All user data lives only here, on the device. Nothing is ever sent anywhere. */
