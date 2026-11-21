@@ -24,6 +24,14 @@ for (const lang of ['en', 'pt']) {
     bump(`${lang}:${t.expect}`, ok, `${t.q} → ${r.kind}${'excerpts' in r ? ' [' + r.excerpts.map((e) => e.id).join(', ') + ']' : ''}`);
   }
 }
+// Informational: every guide must be found by its own title (en + pt). Reported, not gating, because near-duplicate titles are expected.
+import { search } from '../src/search';
+for (const lang of ['en', 'pt']) {
+  const gs = loadRaw(lang).map(toGuide); const idx = buildIndex(gs); let ok = 0; const miss: string[] = [];
+  for (const g of gs) { const hits = search(idx, lang, g.title).slice(0, 4).map((h) => h.id); if (hits.includes(g.id)) ok++; else miss.push(g.id); }
+  console.log(`${lang}:own-title      ${ok}/${gs.length} (${Math.round((100 * ok) / gs.length)}%)  [informational]`);
+  if (miss.length) console.log(`   not in top 4: ${miss.slice(0, 8).join(', ')}${miss.length > 8 ? ` … +${miss.length - 8}` : ''}`);
+}
 let fail = 0;
 for (const [k, s] of Object.entries(stats)) {
   console.log(`${k.padEnd(18)} ${s.ok}/${s.n}`);

@@ -4,6 +4,7 @@ import { getKV, setKV } from '../db/dexie';
 import { download, loadAi, errText, Cancelled, type Progress } from './manager';
 import { MODELS, customModel, type ModelInfo } from './models';
 import { notifyNow } from '../lib/notify';
+import { holdBackground } from '../lib/background';
 import { t } from '../i18n';
 
 export type InstallStatus = 'idle' | 'running' | 'retrying' | 'done' | 'error' | 'cancelled';
@@ -27,7 +28,7 @@ export interface StartOpts { keepScreenOn?: boolean }
 /** Starts (or resumes) an install. Returns when it finishes, fails for good or is cancelled. */
 export async function startInstall(m: ModelInfo, opts: StartOpts = {}): Promise<void> {
   if (state.status === 'running' || state.status === 'retrying') return;
-  cancelled = false; await setKV('ai.pending', { id: m.id });
+  cancelled = false; await setKV('ai.pending', { id: m.id }); const release = holdBackground('ai-install', t('ai.title'), t('ai.installing', { name: m.label }));
   set({ ...IDLE, status: 'running', id: m.id, label: m.label });
   if (opts.keepScreenOn) await keepAwake(true);
   for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
@@ -35,9 +36,9 @@ export async function startInstall(m: ModelInfo, opts: StartOpts = {}): Promise<
     try {
       await download(m, (p) => set({ progress: p, status: 'running' }), () => cancelled);
       await setKV('ai.pending', null); set({ status: 'done', error: '', detail: '' }); await keepAwake(false);
-      void notifyNow(t('ai.title'), t('ai.install.done', { name: m.label })); return;
+      release(); void notifyNow(t('ai.title'), t('ai.install.done', { name: m.label })); return;
     } catch (e) {
-      if (e instanceof Cancelled || cancelled) { await setKV('ai.pending', null); set({ status: 'cancelled' }); await keepAwake(false); return; }
+      if (e instanceof Cancelled || cancelled) { release(); await setKV('ai.pending', null); set({ status: 'cancelled' }); await keepAwake(false); return; }
       set({ detail: errText(e) });
       if (attempt === MAX_ATTEMPTS) break;
       const wait = backoffMs(attempt); set({ status: 'retrying' });
@@ -45,7 +46,7 @@ export async function startInstall(m: ModelInfo, opts: StartOpts = {}): Promise<
       if (typeof navigator !== 'undefined' && !navigator.onLine) await new Promise<void>((r) => { const h = () => { removeEventListener('online', h); r(); }; addEventListener('online', h); setTimeout(h, 30000); });
     }
   }
-  set({ status: 'error', error: t('ai.err.failed') }); await keepAwake(false);
+  release(); set({ status: 'error', error: t('ai.err.failed') }); await keepAwake(false);
 }
 export function cancelInstall() { cancelled = true; }
 export const dismissInstall = () => { if (state.status !== 'running' && state.status !== 'retrying') set(IDLE); };

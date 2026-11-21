@@ -10,6 +10,7 @@ export function Emergency() {
       <NumbersList />
       <h2>{t('emergency.tools')}</h2>
       <div class="grid2">
+        <a class="btn tool" href={href('tools', 'cpr')}><span class="ico" aria-hidden="true">❤️</span><span>{t('cpr.title')}</span></a>
         <a class="btn tool" href={href('torch')}><span class="ico" aria-hidden="true">🔦</span><span>{t('home.torch')}</span></a>
         <a class="btn tool" href={href('whistle')}><span class="ico" aria-hidden="true">📣</span><span>{t('home.whistle')}</span></a>
         <a class="btn tool" href={href('gps')}><span class="ico" aria-hidden="true">📍</span><span>{t('home.gps')}</span></a>

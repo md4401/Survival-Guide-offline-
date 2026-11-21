@@ -4,11 +4,15 @@ import { getKV, setKV } from '../../db/dexie';
 import { channelsFor, isGeohash } from '../../lib/geohash';
 import { DEFAULT_RELAYS, makeGeoEvent, randomSecret, channelKey, nickOf, shortId, type NEvent } from '../../lib/nostr';
 import { RelayPool } from '../../lib/relay';
+import { torSupported, startTor, stopTor } from '../../lib/tor';
 
 /** Location channels over public Nostr relays. Off until the user agrees; only a coarse geohash is ever shared. */
 export function GeoChannels() {
   const [on, setOn] = useState<boolean | null>(null); const [pos, setPos] = useState<{ lat: number; lon: number } | null>(null); const [err, setErr] = useState('');
   const [chan, setChan] = useState(''); const [manual, setManual] = useState(''); const [nick, setNick] = useState('');
+  const [torOk, setTorOk] = useState(false); const [tor, setTor] = useState(false); const [torSt, setTorSt] = useState<'idle' | 'starting' | 'on' | 'fail'>('idle');
+  useEffect(() => { void torSupported().then(setTorOk); void getKV('geoTor', false).then(setTor); }, []);
+  const join = async (hash: string) => { if (tor && torOk) { setTorSt('starting'); try { await startTor(); setTorSt('on'); } catch { setTorSt('fail'); return; } } setChan(hash); };
   useEffect(() => { void getKV('geoOn', false).then(setOn); void getKV('geoNick', '').then(setNick); }, []);
   const locate = () => { setErr(''); if (!navigator.geolocation) return setErr(t('geo.nogps')); navigator.geolocation.getCurrentPosition((p) => setPos({ lat: p.coords.latitude, lon: p.coords.longitude }), () => setErr(t('geo.nogps')), { timeout: 15000, maximumAge: 600000 }); };
   useEffect(() => { if (on) locate(); }, [on]);
@@ -18,14 +22,16 @@ export function GeoChannels() {
       <div class="card stack"><p>{t('geo.consent')}</p><ul class="list"><li>{t('geo.c1')}</li><li>{t('geo.c2')}</li><li>{t('geo.c3')}</li></ul>
         <button class="btn primary" onClick={async () => { await setKV('geoOn', true); setOn(true); }}>{t('geo.enable')}</button></div></main>
   );
-  if (chan) return <Room hash={chan} nick={nick} onLeave={() => setChan('')} />;
+  if (chan) return <Room hash={chan} nick={nick} onLeave={() => { setChan(''); if (tor && torOk) { void stopTor(); setTorSt('idle'); } }} />;
   const list = pos ? channelsFor(pos.lat, pos.lon) : [];
   return (
     <main class="stack"><h1>{t('geo.title')}</h1>
       <label class="stack">{t('geo.nick')}<input value={nick} maxLength={32} onInput={(e) => { const v = (e.target as HTMLInputElement).value; setNick(v); void setKV('geoNick', v); }} /></label>
+      <section class="card stack"><label class="row"><input type="checkbox" checked={tor} disabled={!torOk} onChange={async (e) => { const v = (e.target as HTMLInputElement).checked; setTor(v); await setKV('geoTor', v); }} /><span>{t('geo.tor')}</span></label>
+        <p class="muted">{torOk ? t('geo.tor.slow') : t('geo.tor.web')}</p>{torSt === 'starting' && <p role="status">{t('geo.tor.starting')}</p>}{torSt === 'fail' && <p class="danger-box" role="alert">{t('geo.tor.fail')}</p>}</section>
       {err && <p class="danger-box" role="alert">{err}</p>}{!pos && !err && <p class="muted">{t('geo.locating')}</p>}
-      <ul class="list">{list.map((c) => <li><button class="btn card" style="inline-size:100%;text-align:start" onClick={() => setChan(c.hash)}><b>{t(`geo.lvl.${c.id}`)}</b><br /><span class="muted">#{c.hash} · ~{c.km} km</span></button></li>)}</ul>
-      <div class="row"><input value={manual} placeholder="# geohash" aria-label="geohash" onInput={(e) => setManual((e.target as HTMLInputElement).value.toLowerCase().replace('#', ''))} /><button class="btn" disabled={!isGeohash(manual)} onClick={() => setChan(manual)}>{t('geo.teleport')}</button></div>
+      <ul class="list">{list.map((c) => <li><button class="btn card" style="inline-size:100%;text-align:start" onClick={() => void join(c.hash)}><b>{t(`geo.lvl.${c.id}`)}</b><br /><span class="muted">#{c.hash} · ~{c.km} km</span></button></li>)}</ul>
+      <div class="row"><input value={manual} placeholder="# geohash" aria-label="geohash" onInput={(e) => setManual((e.target as HTMLInputElement).value.toLowerCase().replace('#', ''))} /><button class="btn" disabled={!isGeohash(manual)} onClick={() => void join(manual)}>{t('geo.teleport')}</button></div>
       <button class="btn btn-danger" onClick={async () => { await setKV('geoOn', false); setOn(false); setPos(null); }}>{t('geo.disable')}</button></main>
   );
 }

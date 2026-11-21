@@ -4,12 +4,13 @@ import { dbStore, ensureIdentity } from './store';
 import { acceptOffer, applyAnswer, attachSession, createOffer } from './rtc';
 import { limit } from '../../data/plans';
 import type { Msg } from './protocol';
+import { blocked, loadPolicy } from './moderation';
 
 const subs = new Set<(m?: Msg) => void>();
 export const onMeshChange = (f: (m?: Msg) => void) => { subs.add(f); return () => { subs.delete(f); }; };
 export const notifyMesh = (m?: Msg) => subs.forEach((f) => f(m));
 let node: MeshNode | null = null;
-export function getNode(): MeshNode { return (node ??= new MeshNode(dbStore, Date.now, (m) => notifyMesh(m))); }
+export function getNode(): MeshNode { return (node ??= (void loadPolicy(), new MeshNode(dbStore, Date.now, (m) => notifyMesh(m), (m) => blocked(m)))); }
 
 export type Phase = 'idle' | 'host' | 'guest' | 'connected' | 'failed';
 export const link: { phase: Phase; code: string; peer: string } = { phase: 'idle', code: '', peer: '' };

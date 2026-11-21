@@ -9,6 +9,7 @@ export function CalcApp({ tab: first = 'calc' }: { tab?: 'calc' | 'conv' }) {
   const [tab, setTab] = useState(first);
   return (
     <main class="stack">
+      <h1 class="sr-only">{t(tab === 'calc' ? 'calc.title' : 'converter.title')}</h1>
       <div class="row" role="tablist" style="flex-wrap:nowrap">
         <button role="tab" aria-selected={tab === 'calc'} class={`btn${tab === 'calc' ? ' primary' : ''}`} style="flex:1" onClick={() => setTab('calc')}>{t('calc.title')}</button>
         <button role="tab" aria-selected={tab === 'conv'} class={`btn${tab === 'conv' ? ' primary' : ''}`} style="flex:1" onClick={() => setTab('conv')}>{t('converter.title')}</button>

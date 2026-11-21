@@ -69,11 +69,18 @@ import { ExploreHub, MoreHub } from './features/home/Hubs';
 import { CirclesHub, CircleView } from './features/circles/Circles';
 import { useEffect } from 'preact/hooks';
 import { resumePending } from './ai/installer';
+import { syncSharing } from './lib/circleShare';
+import { processQueue } from './lib/sms';
+import { resumeBle } from './lib/mesh/bleRuntime';
+import { CprMetronome, Lightning, Daylight, Incident, Ration, FoodSafe } from './features/tools/Field1';
+import { Chlorine, EvacTimer, HikePlan, Headcount, Shifts, Inclinometer, CoordConv, Autonomy, Vitals, Hydration, Meds, HouseMap, Daily, SosSms } from './features/tools/Field2';
 import { t } from './i18n';
+
+const TOOL: Record<string, any> = { cpr: CprMetronome, lightning: Lightning, daylight: Daylight, incident: Incident, ration: Ration, foodsafe: FoodSafe, chlorine: Chlorine, evac: EvacTimer, hike: HikePlan, headcount: Headcount, shifts: Shifts, inclinometer: Inclinometer, coords: CoordConv, autonomy: Autonomy, vitals: Vitals, hydration: Hydration, meds: Meds, housemap: HouseMap, daily: Daily, sms: SosSms };
 
 export function App() {
   useSettings();
-  useEffect(() => { const id = setTimeout(() => { void resumePending(); }, 4000); return () => clearTimeout(id); }, []);
+  useEffect(() => { const id = setTimeout(() => { void resumePending(); void syncSharing(); void resumeBle(); }, 4000); const sms = setInterval(() => void processQueue(), 30000); return () => { clearTimeout(id); clearInterval(sms); }; }, []);
   const [r, arg, arg2] = usePath();
   let view;
   switch (r) {
@@ -104,7 +111,7 @@ export function App() {
     case 'explore': view = <ExploreHub />; break;
     case 'more': view = <MoreHub />; break;
     case 'prepare': view = arg === 'kit' ? <Kit kit={arg2 ?? '72h'} /> : arg === 'family' ? <Family /> : arg === 'water' ? <Water /> : arg === 'stock' ? <Stock /> : arg === 'energy' ? <Energy /> : arg === 'docs' ? <Documents /> : arg === 'plan72' ? <Plan72 /> : arg === 'score' ? <Readiness /> : <Prepare />; break;
-    case 'tools': view = arg === 'converter' ? <CalcApp tab="conv" /> : arg === 'distance' ? <Distance /> : arg === 'level' ? <Level /> : arg === 'morse' ? <Morse /> : arg === 'notes' ? <Notes /> : arg === 'calculator' ? <CalcApp tab="calc" /> : arg === 'recorder' ? <Recorder /> : arg === 'qrscan' ? <QrScan /> : arg === 'agenda' ? <Agenda /> : arg === 'decibel' ? <Decibel /> : arg === 'metal' ? <MetalDetector /> : arg === 'timer' ? <Timer /> : <ToolsHub />; break;
+    case 'tools': view = TOOL[arg ?? ''] ? (() => { const V = TOOL[arg!]; return <V />; })() : arg === 'converter' ? <CalcApp tab="conv" /> : arg === 'distance' ? <Distance /> : arg === 'level' ? <Level /> : arg === 'morse' ? <Morse /> : arg === 'notes' ? <Notes /> : arg === 'calculator' ? <CalcApp tab="calc" /> : arg === 'recorder' ? <Recorder /> : arg === 'qrscan' ? <QrScan /> : arg === 'agenda' ? <Agenda /> : arg === 'decibel' ? <Decibel /> : arg === 'metal' ? <MetalDetector /> : arg === 'timer' ? <Timer /> : <ToolsHub />; break;
     case 'assistant': view = arg === 'models' ? <Models /> : <Assistant />; break;
     case 'learn': view = arg === 'quiz' ? <Quiz /> : arg === 'trees' ? <Trees id={arg2} /> : arg === 'map' ? <KnowledgeMap /> : arg === 'drill' ? <Drill /> : <Learn />; break;
     case 'library': { const V: Record<string, any> = { myths: Myths, facts: Facts, cases: Cases, diy: Diy, glossary: Glossary, phrases: Phrases, find: Find, scales: Scales }; const C = arg ? V[arg] : Library; view = C ? <C /> : <Library />; break; }

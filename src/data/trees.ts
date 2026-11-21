@@ -1,4 +1,5 @@
 import type { Tree } from '../lib/tree';
+import { KEYS } from './keys';
 // DRAFT decision trees: they only route to the reviewed guides; they need professional review before release.
 export const TREES: Tree[] = [
  {
@@ -315,3 +316,4 @@ export const TREES: Tree[] = [
   ]
  }
 ];
+TREES.push(...KEYS);
