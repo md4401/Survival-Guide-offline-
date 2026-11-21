@@ -22,6 +22,7 @@ related: [shelter.tent, shelter.lean-to]
 mistakes:
   - "Pitching flat so water pools."
   - "Tying to weak branches."
+figure: aframe
 review:
   date: 2026-11-19
   level: draft

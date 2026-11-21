@@ -21,6 +21,7 @@ related: [water.diy-filter, water.boil-how]
 mistakes:
   - "Confiar só no filtro."
   - "Usar cinza de plástico queimado."
+figure: sandfilter
 review:
   date: 2026-11-19
   level: draft

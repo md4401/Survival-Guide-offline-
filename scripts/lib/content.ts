@@ -39,6 +39,7 @@ export function toGuide(l: Loaded): Guide {
     title: r.title, summary: r.summary ?? '', minutes: r.minutes ?? 0, difficulty: r.difficulty,
     warning: r.warning, now: r.now ?? [], materials: r.materials ?? [], related: r.related ?? [],
     mistakes: r.mistakes ?? [], understand: bullets(l.body), ...(r.timeline ? { timeline: r.timeline } : {}),
+    ...(r.figure ? { figure: String(r.figure) } : {}), ...(r.details?.length ? { details: r.details } : {}), ...(r.signs?.length ? { signs: r.signs } : {}), ...(r.help?.length ? { help: r.help } : {}), ...(r.tips?.length ? { tips: r.tips } : {}),
     review: { date: String(review.date ?? ''), level: review.level ?? 'draft', source: String(review.source ?? '') },
     tags: r.tags ?? [],
   };

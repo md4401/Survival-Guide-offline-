@@ -110,3 +110,9 @@ details summary { min-block-size: var(--tap); display: flex; align-items: center
 select, input, textarea { max-inline-size: 100%; }
 .topbar > * { flex-shrink: 0; }
 .topbar > .brand { flex-shrink: 1; }
+/* Guide illustrations */
+.cat-art { inline-size: 100%; block-size: 6.5rem; border-radius: 12px; display: block; border: 1px solid var(--glass-border); }
+.fig { margin: 0; display: grid; gap: .4rem; }
+.fig svg { inline-size: 100%; block-size: auto; border-radius: 12px; border: 1px solid var(--glass-border); background: var(--surface-2); }
+.fig figcaption { font-size: .92em; }
+.detail p { margin: 0 0 .7rem; line-height: 1.55; }

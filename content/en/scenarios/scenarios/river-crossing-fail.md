@@ -27,6 +27,7 @@ timeline:
     - "Escape, warm and call."
   "24h":
     - "Dry gear and check injuries."
+figure: rivercross
 review:
   date: 2026-11-19
   level: draft

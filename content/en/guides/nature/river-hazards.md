@@ -21,6 +21,7 @@ related: [nav.river-crossing, weather.flash-flood-signs, firstaid.drowning]
 mistakes:
   - "Crossing after heavy rain."
   - "Wading barefoot."
+figure: rivercross
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,14 @@ related: [water.find, water.diy-filter]
 mistakes:
   - "Usar plantas venenosas dentro."
   - "Esperar muita água."
+figure: solarstill
+details:
+  - "O destilador solar colhe pequenas quantidades de água do solo ou de plantas com o calor do sol. Dá pouca água, então é último recurso quando não há outra fonte."
+  - "Cave um buraco de cerca de um metro, ponha um recipiente no meio, cubra com plástico transparente vedado nas bordas com terra e ponha uma pedrinha no centro para o plástico afundar sobre o recipiente. A água condensa e pinga dentro."
+help:
+  - "Cavar no calor custa suor. Se não vai coletar mais água do que perde cavando, não monte."
+tips:
+  - "Acrescente folhas verdes ao buraco para aumentar a água, mas nunca use plantas venenosas."
 review:
   date: 2026-11-19
   level: draft

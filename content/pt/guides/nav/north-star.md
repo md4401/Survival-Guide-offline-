@@ -21,6 +21,14 @@ related: [nav.sun-stars, nav.night-navigation]
 mistakes:
   - "Confundir com outra estrela brilhante."
   - "Usar no hemisfério sul."
+figure: polaris
+details:
+  - "No hemisfério norte a Estrela Polar fica quase parada ao norte enquanto as outras estrelas giram ao redor. Achá-la dá o norte à noite."
+  - "Ache a Ursa Maior, siga as duas estrelas da ponta da concha para cima, cerca de cinco vezes a distância entre elas, e a próxima estrela razoavelmente brilhante é a Estrela Polar."
+help:
+  - "Isso só funciona no hemisfério norte e com céu limpo. No hemisfério sul use o guia do Cruzeiro do Sul."
+tips:
+  - "Trace uma linha imaginária da Estrela Polar ao horizonte para escolher uma referência ao norte."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,12 @@ related: [water.rain-collect, shelter.a-frame-tarp]
 mistakes:
   - "Coletar o primeiro fluxo sujo."
   - "Usar tecido tratado quimicamente."
+figure: raintarp
+details:
+  - "A chuva costuma ser a água mais limpa da natureza, mas a superfície por onde escorre pode trazer sujeira e germes. Enxágue a lona, colete a água em recipiente limpo e trate antes de beber."
+  - "Incline uma lona limpa para a água escorrer a um canto baixo e conduza para uma garrafa com folha ou gargalo cortado. Colete separadamente os primeiros minutos de chuva para lavar a poeira."
+tips:
+  - "Cubra os recipientes enquanto enchem para evitar insetos e sujeira."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,14 @@ related: [water.find, water.diy-filter]
 mistakes:
   - "Using poisonous plants inside."
   - "Expecting a lot of water."
+figure: solarstill
+details:
+  - "A solar still collects small amounts of water from the ground or from plants using the sun's heat. It gives little water, so it is a last resort when no other source exists."
+  - "Dig a pit about a metre wide, place a container in the middle, cover with clear plastic sealed at the edges with soil and put a small stone in the centre so the plastic dips over the container. Water condenses and drips in."
+help:
+  - "Digging in the heat costs sweat. If you will not collect more water than you lose digging, do not build it."
+tips:
+  - "Add green leaves or cut cactus-free plants to the pit to increase water, but never use poisonous plants."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,7 @@ related: [fire.fire-lay, fire.cooking-coals]
 mistakes:
   - "Stacking too high."
   - "Leaving no gaps for air."
+figure: firelays
 review:
   date: 2026-11-19
   level: draft

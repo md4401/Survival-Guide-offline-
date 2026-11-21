@@ -21,6 +21,7 @@ related: [fire.fire-lay, fire.cooking-coals]
 mistakes:
   - "Empilhar alto demais."
   - "Não deixar frestas para o ar."
+figure: firelays
 review:
   date: 2026-11-19
   level: draft

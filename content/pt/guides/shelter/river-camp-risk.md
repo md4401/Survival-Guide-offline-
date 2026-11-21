@@ -21,6 +21,7 @@ related: [weather.flash-flood-signs, nature.river-hazards]
 mistakes:
   - "Acampar num banco de cascalho."
   - "Ignorar mudança súbita de cor ou ruído."
+figure: campsite
 review:
   date: 2026-11-19
   level: draft

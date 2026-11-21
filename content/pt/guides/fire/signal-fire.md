@@ -21,6 +21,14 @@ related: [comms.smoke-signals, comms.signals, fire.safe-site]
 mistakes:
   - "Acender cedo e ficar sem lenha."
   - "Fazer fogo em capim seco."
+figure: signalfires
+details:
+  - "Três fogos em triângulo, ou três colunas de fumaça, são um pedido de socorro conhecido. Prepare-os em local aberto e acenda só ao ouvir ou ver aeronave ou resgatistas."
+  - "De dia acrescente folhas verdes ou musgo úmido para fumaça branca. À noite conte com chamas vivas. Mantenha a pilha seca sob cobertura para acender na hora."
+help:
+  - "Nunca deixe os fogos sem vigilância e mantenha água ou terra prontas para impedir que se espalhem."
+tips:
+  - "Escolha um local visível do alto, longe da copa das árvores e do capim seco."
 review:
   date: 2026-11-19
   level: draft

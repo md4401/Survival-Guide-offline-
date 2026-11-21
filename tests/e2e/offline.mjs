@@ -190,6 +190,13 @@ try {
     await go('tools/headcount', 'input'); await page.fill('input', 'Ana'); await page.click('button.primary'); await page.click('li input[type=checkbox]'); await page.waitForSelector('text=1 / 1'); check('headcount counts who is present', true);
     await go('learn/trees/clouds', 'button'); check('cloud key opens as a question list', (await page.$$eval('button', (e) => e.length)) >= 2);
   }
+  // Illustrated, detailed guides
+  {
+    await go('guide/firstaid.cpr', 'figure.fig'); const t = await page.textContent('main');
+    check('a guide shows its illustration with caption, details, signs, tips and when to get help', t.includes('In more detail') && t.includes('Signs to watch') && t.includes('Practical tips') && t.includes('When to get professional help') && (await page.$('figure.fig svg[role=img]')) !== null);
+    await go('guide/water.find', '.cat-art'); check('every guide has a topic banner', (await page.$('svg.cat-art')) !== null);
+    await go('figures', 'figure.fig'); check('illustration gallery lists 26 drawings', (await page.$$eval('figure.fig', (e) => e.length)) === 26);
+  }
   // Structure: five tabs, Explore and More hubs, grouped scenarios
   {
     await go('', '.tabbar'); const tabs = await page.$$eval('.tabbar a', (e) => e.length); check('tab bar has 5 tabs', tabs === 5, `(${tabs})`);

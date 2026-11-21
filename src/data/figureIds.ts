@@ -1,0 +1,2 @@
+/** Ids of the technique illustrations in src/components/figures (checked by a test and by the content validator). */
+export const FIGURE_IDS = ['cpr', 'recovery', 'bleeding', 'burn', 'choking', 'splint', 'tick', 'compass', 'shadow', 'polaris', 'contours', 'leanto', 'aframe', 'debris', 'snowtrench', 'firelays', 'signalfires', 'solarstill', 'sandfilter', 'boil', 'raintarp', 'groundsigns', 'lightning', 'rivercross', 'campsite', 'layering'] as const;

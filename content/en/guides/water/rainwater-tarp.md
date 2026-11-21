@@ -21,6 +21,12 @@ related: [water.rain-collect, shelter.a-frame-tarp]
 mistakes:
   - "Collecting the first dirty flow."
   - "Using chemical-treated cloth."
+figure: raintarp
+details:
+  - "Rain is usually the cleanest wild water, but the surface it runs over can add dirt and germs. Rinse the tarp, catch the water in a clean container and treat it before drinking."
+  - "Tilt a clean tarp so the water runs to one low corner and funnel it into a bottle with a leaf or cut bottle neck. Collect the first few minutes of rain separately to wash away dust."
+tips:
+  - "Cover your containers while they fill to keep out insects and dirt."
 review:
   date: 2026-11-19
   level: draft

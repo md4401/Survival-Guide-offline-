@@ -24,6 +24,7 @@ related: [scenario.lost, shelter.fire]
 mistakes:
   - "Gastar a bateria com jogos ou vídeo."
   - "Sair do local sem deixar um sinal."
+figure: groundsigns
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,7 @@ related: [weather.flash-flood-signs, nature.river-hazards]
 mistakes:
   - "Camping on a gravel bar."
   - "Ignoring a sudden change in colour or noise."
+figure: campsite
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,12 @@ related: [shelter.camp-setup, travel.camping-safety, disaster.lightning-safety]
 mistakes:
   - "Acampar em baixada que alaga."
   - "Armar sob uma árvore alta isolada."
+figure: campsite
+details:
+  - "Um bom local de acampamento é plano, seco, um pouco elevado e protegido do vento, com saída segura. Muitos acidentes ao ar livre começam por um local mal escolhido."
+  - "Olhe para cima atrás de galhos mortos, ao redor atrás de marcas de enchente e pedras soltas e para baixo atrás do escoamento. Fique bem acima e longe de rios e não acampe em leitos secos, baixadas, trilhas de animais ou sob árvore alta isolada."
+tips:
+  - "Mantenha comida e cozinha longe de onde dorme e ponha o fogo a favor do vento em relação às barracas."
 review:
   date: 2026-11-19
   level: draft

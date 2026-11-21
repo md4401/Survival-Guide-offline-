@@ -21,6 +21,7 @@ related: [nav.compass, nav.landmarks]
 mistakes:
   - "Segurar a bússola perto de faca ou celular."
   - "Inclinar a bússola."
+figure: compass
 review:
   date: 2026-11-19
   level: draft

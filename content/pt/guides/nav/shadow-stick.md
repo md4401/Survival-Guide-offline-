@@ -21,6 +21,12 @@ related: [nav.sun-stars, nav.compass]
 mistakes:
   - "Usar vara inclinada."
   - "Mexer na vara entre as marcas."
+figure: shadow
+details:
+  - "O sol cruza o céu de leste a oeste, então a sombra se move no sentido oposto. Marcar a ponta da sombra duas vezes, com alguns minutos de intervalo, dá uma linha aproximada de oeste a leste."
+  - "Fixe uma vara reta na vertical em terreno plano. Marque a ponta da sombra com uma pedra, espere uns 15 minutos e marque a nova ponta. A primeira marca é oeste e a segunda é leste."
+tips:
+  - "O método é aproximado e funciona melhor no meio do dia. Confirme com outro sinal quando puder."
 review:
   date: 2026-11-19
   level: draft

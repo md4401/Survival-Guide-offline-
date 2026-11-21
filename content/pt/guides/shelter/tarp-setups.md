@@ -22,6 +22,7 @@ related: [shelter.tent, shelter.lean-to]
 mistakes:
   - "Armar plana de modo que a água acumule."
   - "Amarrar em galhos fracos."
+figure: aframe
 review:
   date: 2026-11-19
   level: draft

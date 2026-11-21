@@ -22,6 +22,18 @@ mistakes:
   - "Removing the cloth to look."
   - "Pressing too lightly."
   - "Using a tourniquet without training on a minor wound."
+figure: bleeding
+details:
+  - "Direct, firm pressure is the first and most reliable way to control bleeding. Keep pressing on the wound with a clean cloth, a dressing or your hand, and do not lift it to look."
+  - "If blood soaks through, add more material on top and keep pressing. Once the bleeding slows, bind the pad firmly in place, but check that fingers or toes beyond the bandage stay warm and pink."
+signs:
+  - "Blood that spurts, pools quickly or does not slow after several minutes of pressure."
+  - "Pale, cold, clammy skin, fast breathing or confusion can mean the person is going into shock."
+help:
+  - "Call emergency services for heavy bleeding, deep wounds, bleeding from the head or torso, or if pressure does not control it."
+tips:
+  - "Lay the person down and raise the injured limb above the heart if there is no suspected fracture."
+  - "Wear gloves or use a plastic bag over your hand to protect yourself from blood."
 review:
   date: 2026-11-19
   level: draft

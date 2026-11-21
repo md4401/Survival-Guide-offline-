@@ -22,6 +22,17 @@ mistakes:
   - "Usar gelo, manteiga ou pasta de dente."
   - "Estourar bolhas."
   - "Arrancar roupa grudada na pele."
+figure: burn
+details:
+  - "Resfriar impede que a queimadura aprofunde e alivia a dor. Mantenha a queimadura sob água corrente limpa e fresca por cerca de 10 minutos, o quanto antes."
+  - "Retire anéis, relógios e roupas apertadas perto da queimadura antes de inchar, a menos que estejam grudados na pele. Cubra sem apertar com curativo limpo não aderente ou filme plástico."
+signs:
+  - "Bolhas grandes, pele branca ou carbonizada, ou queimadura que não dói indicam queimadura profunda."
+help:
+  - "Busque ajuda médica urgente para queimaduras maiores que a palma da mão da pessoa, no rosto, mãos, pés, genitais ou articulações, queimaduras elétricas ou químicas e qualquer queimadura em criança ou idoso."
+tips:
+  - "Não use gelo, manteiga, pasta de dente ou óleos. Não estoure bolhas."
+  - "Mantenha o resto do corpo aquecido enquanto resfria a queimadura, sobretudo em crianças."
 review:
   date: 2026-11-19
   level: draft

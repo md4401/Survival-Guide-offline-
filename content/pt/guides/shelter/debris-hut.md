@@ -22,6 +22,16 @@ related: [shelter.emergency, shelter.tent]
 mistakes:
   - "Fazer grande demais para manter o calor."
   - "Usar paredes finas."
+figure: debris
+details:
+  - "O abrigo de detritos retém o calor do corpo num espaço pequeno e isolado. Leva tempo e muitas folhas, mas pode aquecer você quase sem equipamento em tempo próximo de zero."
+  - "Faça uma cumeeira do seu comprimento mais um braço, com uma ponta num toco ou forquilha. Acrescente costelas dos dois lados, cubra com gravetos e amontoe folhas com um metro de espessura. Deixe o espaço só do tamanho do corpo."
+signs:
+  - "Se enxergar luz do dia pelas paredes, a camada está fina demais."
+help:
+  - "Folhas molhadas isolam mal. Use material seco e longe do chão molhado."
+tips:
+  - "Encha o interior com folhas secas e vede a entrada com uma mochila ou um monte de folhas."
 review:
   date: 2026-11-19
   level: draft

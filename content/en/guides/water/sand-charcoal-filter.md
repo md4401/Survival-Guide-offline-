@@ -21,6 +21,7 @@ related: [water.diy-filter, water.boil-how]
 mistakes:
   - "Trusting the filter alone."
   - "Using ash from burnt plastic."
+figure: sandfilter
 review:
   date: 2026-11-19
   level: draft

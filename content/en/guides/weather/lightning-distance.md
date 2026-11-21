@@ -22,6 +22,7 @@ related: [disaster.lightning-safety, weather.read-sky]
 mistakes:
   - "Staying outside because it is far."
   - "Stopping counting too early."
+figure: lightning
 review:
   date: 2026-11-19
   level: draft

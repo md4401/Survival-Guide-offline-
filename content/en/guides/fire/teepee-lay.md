@@ -21,6 +21,7 @@ related: [fire.fire-lay, fire.fuel-sizes]
 mistakes:
   - "Packing sticks too tightly."
   - "Blowing too hard."
+figure: firelays
 review:
   date: 2026-11-19
   level: draft

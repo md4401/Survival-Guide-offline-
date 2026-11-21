@@ -21,6 +21,7 @@ related: [firstaid.fracture, tools.stretcher]
 mistakes:
   - "Forçar o membro a ficar reto."
   - "Amarrar apertado demais."
+figure: splint
 review:
   date: 2026-11-19
   level: draft

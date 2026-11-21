@@ -22,6 +22,14 @@ related: [firstaid.lightning-strike, weather.read-sky, scenario.storm]
 mistakes:
   - "Abrigar-se sob uma árvore só."
   - "Deitar-se no chão."
+figure: lightning
+details:
+  - "O raio pode cair a muitos quilômetros da tempestade. Conte os segundos do relâmpago ao trovão: cerca de 3 segundos por quilômetro. Se for 30 segundos ou menos, abrigue-se."
+  - "Locais seguros são um prédio fechado grande ou um carro com os vidros fechados. Fique longe de campo aberto, topos de morro, água, árvores isoladas e cercas de metal. Espere 30 minutos após o último trovão antes de sair do abrigo."
+signs:
+  - "Cabelo arrepiado, formigamento na pele ou zumbido indicam raio muito perto: agache-se sobre os pés e saia de local alto."
+help:
+  - "Quem foi atingido por raio não retém carga. Chame a emergência e comece a RCP se não respirar."
 review:
   date: 2026-11-19
   level: draft

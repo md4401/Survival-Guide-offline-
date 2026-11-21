@@ -247,3 +247,13 @@ describe('field tools', () => {
     expect(F.pendingSms(q).length).toBe(1); expect(F.nextSms(q, 2000)).toBeNull(); expect(F.nextSms(q, 62000)!.id).toBe('b'); expect(F.sosBody({ name: 'Ana', lat: -20.7, lon: -45.8, acc: 12, batt: 0.5 })).toContain('SOS | Ana | -20.70000,-45.80000 ±12m');
   });
 });
+import { FIGURE_IDS } from '../src/data/figureIds';
+import { FIGURES } from '../src/components/figures/Figures';
+import en from '../src/i18n/locales/en.json';
+import ptj from '../src/i18n/locales/pt.json';
+describe('guide illustrations', () => {
+  it('every figure id has a drawing and a caption in en and pt', () => {
+    expect(Object.keys(FIGURES).sort()).toEqual([...FIGURE_IDS].sort());
+    for (const id of FIGURE_IDS) { expect((en as any)[`fig.${id}`], id).toBeTruthy(); expect((ptj as any)[`fig.${id}`], id).toBeTruthy(); }
+  });
+});

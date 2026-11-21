@@ -29,6 +29,14 @@ mistakes:
   - Usar recipientes e tecidos sujos.
   - Inverter a ordem das camadas ou despejar rápido demais.
   - Usar o filtro por muito tempo sem trocar as camadas.
+figure: sandfilter
+details:
+  - "O filtro caseiro tira lama e detritos, mas não remove germes. Sempre ferva, trate quimicamente ou desinfete a água depois de filtrar."
+  - "Corte o fundo de uma garrafa plástica e vire de cabeça para baixo. Do gargalo para cima ponha pano, carvão, areia fina e cascalho em camadas. Enxágue o filtro com água limpa antes e depois despeje a água suja devagar, coletando num copo limpo."
+signs:
+  - "Água turva, com cheiro ou cor após filtrar ainda precisa de tratamento."
+tips:
+  - "Use carvão de fogueira de madeira, não de plástico queimado nem madeira tratada."
 review:
   date: 2026-11-18
   level: draft

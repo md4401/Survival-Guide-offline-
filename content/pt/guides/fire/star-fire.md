@@ -21,6 +21,7 @@ related: [fire.fire-lay, fire.keep-overnight]
 mistakes:
   - "Usar uma só tora enorme."
   - "Deixar toras rolarem."
+figure: firelays
 review:
   date: 2026-11-19
   level: draft

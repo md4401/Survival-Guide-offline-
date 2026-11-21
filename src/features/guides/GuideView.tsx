@@ -68,6 +68,8 @@ function Notes({ g }: { g: Guide }) {
   );
 }
 
+import { CategoryArt, Figure, hasFigure } from '../../components/figures/Figures';
+
 export function GuideView({ id }: { id: string }) {
   useSettings();
   const [g, setG] = useState<Guide | null | undefined>(undefined);
@@ -89,6 +91,7 @@ export function GuideView({ id }: { id: string }) {
         <h1 style="flex:1">{g.title}</h1>
         <FavButton id={g.id} />
       </div>
+      {!g.vital && <CategoryArt category={g.category} kind={g.kind} />}
       {fallback && <p class="danger-box">{t('lang.fallback')}</p>}
       <p>{g.summary}</p>
       <p class="muted">
@@ -104,6 +107,12 @@ export function GuideView({ id }: { id: string }) {
         {(FLAGS.voice || getSettingsDev()) && g.now.length > 0 && <div class="row"><button onClick={() => voiceReader.readSteps(g.now, getLocale())}>🔊 {t('voice.read')}</button><button onClick={() => voiceReader.stop()}>{t('whistle.stop')}</button></div>}
         {g.now.length ? <ol class="steps">{g.now.map((s) => <li>{s}</li>)}</ol> : <p class="muted">{t('guide.empty')}</p>}
       </section>
+      {g.vital && <CategoryArt category={g.category} kind={g.kind} />}
+      {hasFigure(g.figure) && <Figure id={g.figure} />}
+      {g.details && g.details.length > 0 && <section class="card detail"><h2>{t('guide.details')}</h2>{g.details.map((p) => <p>{p}</p>)}</section>}
+      {g.signs && g.signs.length > 0 && <section><h2>{t('guide.signs')}</h2><ul>{g.signs.map((x) => <li>{x}</li>)}</ul></section>}
+      {g.tips && g.tips.length > 0 && <section><h2>{t('guide.tips')}</h2><ul>{g.tips.map((x) => <li>{x}</li>)}</ul></section>}
+      {g.help && g.help.length > 0 && <section class="danger-box"><h2>{t('guide.help')}</h2><ul>{g.help.map((x) => <li>{x}</li>)}</ul></section>}
       {g.timeline && Object.keys(g.timeline).length > 0 && (
         <section><h2>{t('crisis.timeline')}</h2>
           {(['10min', '1h', '24h', '72h', '7d', '30d'] as const).filter((k) => g.timeline![k]?.length).map((k) => (

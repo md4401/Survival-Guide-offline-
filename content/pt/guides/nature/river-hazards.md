@@ -21,6 +21,7 @@ related: [nav.river-crossing, weather.flash-flood-signs, firstaid.drowning]
 mistakes:
   - "Cruzar após chuva forte."
   - "Atravessar descalço."
+figure: rivercross
 review:
   date: 2026-11-19
   level: draft

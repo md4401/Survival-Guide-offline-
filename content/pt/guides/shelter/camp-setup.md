@@ -31,6 +31,7 @@ mistakes:
   - Armar a barraca no leito de um rio seco.
   - Deixar o fogo sem vigilância.
   - Não combinar com o grupo um ponto de encontro e um sinal de emergência.
+figure: campsite
 review:
   date: 2026-11-18
   level: draft

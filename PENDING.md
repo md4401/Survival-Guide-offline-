@@ -73,3 +73,8 @@
 - Daylight (finger method ~15 min per finger), food-safety hours, hike water per hour, pack weight (20% of body weight), hydration colours, pulse and breath ranges, ration placeholders (3 L, 2,000 kcal): all need professional review
 - Inclinometer needs a real device (sensor permission on iOS); pulse/breath counters are informative only
 - Not built from the idea list: offline star map, tide tables (Premium data), barcode inventory, contraction counter (Premium), trip checklist generator, consumption log and crisis menu (extend the stock tool)
+
+## Illustrations and detail
+- Only 26 guides have the longer sections (details, signs, tips, help) and 42 have a technique drawing; the other ~550 have steps only. Add more with `scripts/enrich/*.txt` + `python3 scripts/enrich-guides.py`
+- The drawings are schematic: a designer should redraw them (CPR, recovery position, choking, burn are the crudest) and add drawings for knots, tourniquet, signal mirror, compass declination, star maps
+- Photos are not used (no licence-free source could be checked here); all text in the new sections is draft and needs professional review; es/fr/ar/hi/zh guides do not have the new sections

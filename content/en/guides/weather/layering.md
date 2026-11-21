@@ -21,6 +21,14 @@ related: [firstaid.hypothermia, weather.using-wind-chill]
 mistakes:
   - "Wearing cotton."
   - "Staying in a wet layer."
+figure: layering
+details:
+  - "Several thin layers keep you warmer and let you adjust to changing weather. Each layer has a job: the base moves sweat away, the middle holds heat, the shell stops wind and rain."
+  - "Take layers off before you sweat and put them on before you get cold. Wet clothing loses most of its warmth, so avoid cotton in cold, wet weather."
+help:
+  - "Shivering that will not stop, clumsiness and confusion mean the person is getting dangerously cold: shelter, dry clothes and warm drinks, and get help."
+tips:
+  - "Keep one dry layer in a waterproof bag for the camp or an emergency stop."
 review:
   date: 2026-11-19
   level: draft

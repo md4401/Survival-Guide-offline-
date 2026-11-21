@@ -21,6 +21,16 @@ related: [shelter.snow, disaster.avalanche, firstaid.hypothermia]
 mistakes:
   - "Sealing the shelter fully."
   - "Digging on a steep slope."
+figure: snowtrench
+details:
+  - "Snow is a good insulator. A trench just wider than your body, roofed over, keeps the wind off and holds heat far better than the open air."
+  - "Pick deep, firm snow away from avalanche slopes. Dig a trench, roof it with snow blocks, branches or a tarp covered with snow, and leave a small vent hole. Insulate the floor with branches or your pack."
+signs:
+  - "Headache, drowsiness or a very stuffy feeling mean the air is bad: open the vent and get out."
+help:
+  - "Never seal the shelter completely and never cook inside it."
+tips:
+  - "Keep a tool inside in case the roof collapses and mark the outside so others can find you."
 review:
   date: 2026-11-19
   level: draft
