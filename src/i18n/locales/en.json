@@ -1417,5 +1417,6 @@
   "msg.mute": "Mute this person",
   "msg.unmute": "Unmute",
   "msg.mutedtext": "Muted. Messages from this person are hidden and no longer stored or passed on.",
-  "msg.verifyhint": "Verify a person by comparing the short code with them in person or by phone, then mark them as verified."
+  "msg.verifyhint": "Verify a person by comparing the short code with them in person or by phone, then mark them as verified.",
+  "plans.feature": "Feature"
 }

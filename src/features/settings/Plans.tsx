@@ -19,7 +19,7 @@ export function Plans() {
         );
       })}
       <section class="card"><h2>{t('plans.limits')}</h2>
-        <table class="cal"><thead><tr><th /><th>{t('plans.free')}</th><th>{t('plans.premium')}</th></tr></thead>
+        <table class="cal"><thead><tr><th><span class="sr-only">{t('plans.feature')}</span></th><th>{t('plans.free')}</th><th>{t('plans.premium')}</th></tr></thead>
           <tbody>{(Object.keys(LIMITS_BY_PLAN) as Array<keyof typeof LIMITS_BY_PLAN>).map((k) => <tr><td>{t(`plans.limit.${k}`)}</td><td>{LIMITS_BY_PLAN[k].free}</td><td>{Number.isFinite(LIMITS_BY_PLAN[k].premium) ? LIMITS_BY_PLAN[k].premium : t('plans.unlimited')}</td></tr>)}</tbody></table></section>
       <p class="muted">{t('plans.rules')}</p>
     </main>

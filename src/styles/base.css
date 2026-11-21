@@ -58,7 +58,7 @@ ol.steps li::before { content: counter(step); flex: none; inline-size: 2rem; blo
 .list a:active { border-inline-start-color: var(--on-neon); }
 
 .topbar { position: sticky; inset-block-start: 0; z-index: 5; display: flex; gap: .5rem; align-items: center; padding: .5rem 1rem; padding-block-start: calc(.5rem + var(--sat)); background: var(--bar-bg); -webkit-backdrop-filter: blur(var(--blur)) saturate(1.4); backdrop-filter: blur(var(--blur)) saturate(1.4); border-block-end: 4px solid var(--neon); }
-.topbar .brand { flex: 1; font-size: 1.15em; text-transform: uppercase; color: var(--text); text-decoration: none; min-block-size: var(--tap); display: flex; align-items: center; gap: .5rem; line-height: 1.05; }
+.topbar .brand { flex: 1 1 0; min-inline-size: 0; overflow: hidden; font-size: 1.15em; text-transform: uppercase; color: var(--text); text-decoration: none; min-block-size: var(--tap); display: flex; align-items: center; gap: .5rem; line-height: 1.05; }
 .topbar .brand::before { content: ''; flex: none; inline-size: .8rem; block-size: .8rem; background: var(--neon); transform: rotate(45deg); }
 .tabbar { position: fixed; inset-block-end: 0; z-index: 5; display: grid; grid-template-columns: repeat(5, 1fr); background: var(--bar-bg); -webkit-backdrop-filter: blur(var(--blur)) saturate(1.4); backdrop-filter: blur(var(--blur)) saturate(1.4); border-block-start: 2px solid var(--border-strong); padding-block-end: var(--sab); inset-inline: var(--sal) var(--sar); }
 .tabbar a { min-block-size: calc(var(--tap) + 10px); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .1rem; font-size: .78em; color: var(--muted); text-decoration: none; text-transform: uppercase; border-block-start: 4px solid transparent; }
@@ -106,3 +106,7 @@ details summary { min-block-size: var(--tap); display: flex; align-items: center
 .bubble p { margin: 0; }
 .composer { position: sticky; inset-block-end: calc(var(--tap) + 24px); background: var(--bar-bg); padding-block: .4rem; z-index: 2; }
 .install-bar { inline-size: 100%; justify-content: flex-start; }
+
+select, input, textarea { max-inline-size: 100%; }
+.topbar > * { flex-shrink: 0; }
+.topbar > .brand { flex-shrink: 1; }

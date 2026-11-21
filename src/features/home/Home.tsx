@@ -35,6 +35,7 @@ export function Home() {
   const pinned = favs.slice(0, 6).map((id) => guides.find((g) => g.id === id)).filter(Boolean) as Guide[];
   return (
     <main class="stack">
+      <h1 class="sr-only">{t('app.name')}</h1>
       <a class="btn search-bar" href={href('search')}>🔍 <span>{t('explore.search')}</span></a>
       <a class="btn btn-danger btn-block help-btn" href={href('triage')}>{t('home.help')}</a>
       <a class="btn btn-block" href={href('crisis')}>{crisis ? `${t('crisis.active')}: ${t('counter.day', { n: dayNumber(crisis.start, Date.now()) })}` : t('crisis.living')}</a>

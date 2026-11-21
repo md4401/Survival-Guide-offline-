@@ -1417,5 +1417,6 @@
   "msg.mute": "Silenciar esta pessoa",
   "msg.unmute": "Reativar",
   "msg.mutedtext": "Silenciado. As mensagens desta pessoa ficam ocultas e deixam de ser guardadas e repassadas.",
-  "msg.verifyhint": "Verifique uma pessoa comparando o código curto com ela, pessoalmente ou por telefone, e depois marque como verificada."
+  "msg.verifyhint": "Verifique uma pessoa comparando o código curto com ela, pessoalmente ou por telefone, e depois marque como verificada.",
+  "plans.feature": "Recurso"
 }
