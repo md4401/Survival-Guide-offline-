@@ -32,6 +32,7 @@ Survival Guide Offline keeps step-by-step help on your phone for when there is n
 - Location: coordinates, sun times, return trail, SOS position, family circles, optional location channels.
 - Camera: flashlight and QR scanning. Microphone: recorder and sound meter only when pressed.
 - Bluetooth (nearby devices) and foreground service: optional nearby mesh and position sharing in the background (one ongoing notification).
+- SMS (Android, optional): sends an SOS text message you queue, through your SIM; asked only then.
 - Notifications: reminders for expiring supplies and agenda events, install and alert messages.
 - Internet: only for features the user turns on (model download, forecast, location channels, updates).
 

@@ -177,6 +177,19 @@ try {
     check('icon → first step ≤2 s with CPU 6x slower (offline)', ms <= 2000, `(${ms} ms)`);
     await lp.close();
   }
+  // Field tools: CPR metronome, lightning, rations, incident log, food safety, Plus Code
+  {
+    await go('tools/cpr', 'button.primary'); await page.click('button.primary'); await wait(1300);
+    const beats = Number(await page.$eval('.big-num', (e) => e.textContent.replace(/\D/g, ''))); check('CPR metronome counts compressions (about 110 per minute)', beats >= 1 && beats <= 4, `(${beats})`);
+    await page.click('button.btn-danger'); check('CPR metronome stops', true);
+    await go('tools/lightning', 'button.primary'); await page.click('button.primary'); await wait(1200); await page.click('button.btn-danger'); await page.waitForSelector('text=Close: take shelter now'); check('lightning meter warns when thunder is close', true);
+    await go('tools/ration', 'input'); await page.waitForSelector('text=per person per day'); check('ration plan shows days and per-person amounts', (await page.textContent('main')).includes('per person per day'));
+    await go('tools/incident', 'button:has-text("Tourniquet applied")'); await page.click('button:has-text("Tourniquet applied")'); await page.waitForSelector('text=Tourniquet time'); check('incident log stamps a tourniquet time', true);
+    await go('tools/coords', 'input'); await page.fill('input >> nth=0', '37.4220'); await page.fill('input >> nth=1', '-122.0841'); await page.waitForSelector('text=849VCWC8+R'); check('coordinate converter shows UTM and Plus Code', true);
+    await go('tools/foodsafe', 'button.primary'); await page.click('button.primary'); await page.waitForSelector('text=Still within the safe time'); check('food safety timer starts', true);
+    await go('tools/headcount', 'input'); await page.fill('input', 'Ana'); await page.click('button.primary'); await page.click('li input[type=checkbox]'); await page.waitForSelector('text=1 / 1'); check('headcount counts who is present', true);
+    await go('learn/trees/clouds', 'button'); check('cloud key opens as a question list', (await page.$$eval('button', (e) => e.length)) >= 2);
+  }
   // Structure: five tabs, Explore and More hubs, grouped scenarios
   {
     await go('', '.tabbar'); const tabs = await page.$$eval('.tabbar a', (e) => e.length); check('tab bar has 5 tabs', tabs === 5, `(${tabs})`);

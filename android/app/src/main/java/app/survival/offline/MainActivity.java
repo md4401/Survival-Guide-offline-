@@ -20,6 +20,7 @@ public class MainActivity extends BridgeActivity {
         registerPlugin(BlePlugin.class);
         registerPlugin(BackgroundPlugin.class);
         registerPlugin(TorPlugin.class);
+        registerPlugin(SmsPlugin.class);
         applyLiveUpdate();
         super.onCreate(savedInstanceState);
     }

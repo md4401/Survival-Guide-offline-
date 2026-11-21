@@ -18,6 +18,8 @@ const TAB_OF: Record<string, string> = {
 export const tabOf = (route: string) => (TABS.some(([, r]) => r === route) ? route : TAB_OF[route] ?? '');
 
 export function Layout({ route, children }: { route: string; children: ComponentChildren }) {
+  const [bat, setBat] = useState<{ p: number; charging: boolean } | null>(null); const [dismissed, setDismissed] = useState(0);
+  useEffect(() => { let b: any; const on = () => setBat({ p: Math.round(b.level * 100), charging: !!b.charging }); (navigator as any).getBattery?.().then((x: any) => { b = x; on(); x.addEventListener('levelchange', on); x.addEventListener('chargingchange', on); }).catch(() => {}); return () => { b?.removeEventListener?.('levelchange', on); b?.removeEventListener?.('chargingchange', on); }; }, []);
   const [upd, setUpd] = useState(false); const [inst, setInst] = useState(installState());
   useEffect(() => onInstall(() => setInst(installState())), []);
   useEffect(() => { const check = () => updateAllowed().then(setUpd); check(); return onUpdateChange(check); }, [route]);
@@ -31,6 +33,7 @@ export function Layout({ route, children }: { route: string; children: Component
         <a class="btn" href={href('settings')} aria-label={t('settings.title')}>⚙️</a>
         <a class="btn btn-danger" href={href('emergency')}>{t('nav.emergency')}</a>
       </header>
+      {bat && !bat.charging && bat.p <= 20 && bat.p < dismissed - 0 + 100 && dismissed !== bat.p && <div class="card danger-box row" role="status"><span style="flex:1">🔋 {t(bat.p <= 10 ? 'bat.critical' : 'bat.low', { p: bat.p })} <a href={href('tools', 'autonomy')}>{t('bat.more')}</a></span><button class="btn" aria-label={t('common.close')} onClick={() => setDismissed(bat.p)}>✕</button></div>}
       {upd && !quiet && <div class="card row" role="status"><span style="flex:1">{t('update.available')}</span><button onClick={() => applyUpdate()}>{t('update.apply')}</button></div>}
       {(inst.status === 'running' || inst.status === 'retrying') && route !== 'assistant' && !quiet && <a class="btn card install-bar" href={href('assistant', 'models')}>⬇ {t('ai.installing', { name: inst.label })}{inst.progress && inst.progress.total ? ` ${Math.round((inst.progress.loaded / inst.progress.total) * 100)}%` : ''}</a>}
       {children}

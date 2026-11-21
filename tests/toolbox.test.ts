@@ -227,3 +227,23 @@ describe('mesh moderation', () => {
     expect(r.allow({ from: 'a', kind: 'text' }, t0 + 1500)).toBe(true);
   });
 });
+import * as F from '../src/lib/field';
+describe('field tools', () => {
+  it('cpr metronome', () => { expect(F.clampBpm(90)).toBe(100); expect(F.clampBpm(150)).toBe(120); expect(F.clampBpm(NaN)).toBe(110); expect(Math.round(F.beatMs(120))).toBe(500); expect(F.cprPhase(30, true)).toEqual({ inCycle: 30, breaths: true }); expect(F.cprPhase(31, true)).toEqual({ inCycle: 1, breaths: false }); expect(F.cprPhase(45, false).breaths).toBe(false); });
+  it('lightning', () => { expect(F.lightningKm(3)).toBe(1); expect(F.lightningKm(10)).toBe(3.4); expect(F.lightningLevel(20)).toBe('danger'); expect(F.lightningLevel(45)).toBe('warn'); expect(F.lightningLevel(90)).toBe('watch'); });
+  it('daylight', () => { expect(F.fingersToMinutes(4)).toBe(60); expect(F.minutesToFingers(30)).toBe(2); expect(F.minutesLeft(0, 3600000)).toBe(60); expect(F.minutesLeft(0, null)).toBeNull(); expect([-5, 30, 80, 200].map(F.daylightAdvice)).toEqual(['dark', 'camp-now', 'plan-camp', 'continue']); });
+  it('incident log text and elapsed time', () => { expect(F.elapsedLabel(0, 95 * 60000)).toBe('1 h 35 min'); expect(F.elapsedLabel(0, 5 * 60000)).toBe('5 min'); const t = F.incidentText([{ id: '2', at: 2, kind: 'call', text: '' }, { id: '1', at: 1, kind: 'tourniquet', text: 'left arm' }], 'Ana', (k) => k.toUpperCase(), (a) => `t${a}`); expect(t).toBe('Ana\nt1  TOURNIQUET: left arm\nt2  CALL'); });
+  it('rations', () => { const r = F.rationPlan({ waterL: 60, kcal: 40000, people: 4, targetDays: 5 }); expect(r.waterDays).toBe(5); expect(r.foodDays).toBe(5); expect(r.enough).toBe(true); expect(r.waterPerPersonDay).toBe(3); const s = F.rationPlan({ waterL: 30, kcal: 80000, people: 4, targetDays: 5 }); expect(s.limiting).toBe('water'); expect(s.enough).toBe(false); expect(s.shortfallDays).toBe(2.5); expect(s.waterPerPersonDay).toBe(1.5); });
+  it('food safety timers', () => { expect(F.foodSafety('fridge', 0, 3 * 3600000).status).toBe('soon'); expect(F.foodSafety('fridge', 0, 1 * 3600000).status).toBe('safe'); expect(F.foodSafety('fridge', 0, 5 * 3600000).status).toBe('over'); expect(F.foodSafety('freezerFull', 0, 47 * 3600000).hoursLeft).toBe(1); expect(F.foodSafety('freezerHalf', 0, 20 * 3600000, true).status).toBe('over'); });
+  it('hike planning with Naismith', () => { expect(F.naismithHours(10, 600)).toBe(3); const p = F.hikePlan({ km: 10, ascentM: 600, breakMin: 30, people: 2, bodyKg: 70 }); expect(p.walkH).toBe(3); expect(p.totalH).toBe(3.5); expect(p.waterL).toBe(3.5); expect(p.packMaxKg).toBe(14); });
+  it('watch shifts rotate and cover the night', () => { const s = F.shiftSchedule(['A', 'B', ''], 0, 8, 120); expect(s.length).toBe(4); expect(s.map((x) => x.who)).toEqual(['A', 'B', 'A', 'B']); expect(s.at(-1)!.end).toBe(8 * 3600000); expect(F.shiftSchedule([], 0, 8, 60)).toEqual([]); });
+  it('plus codes round trip and known place', () => { const c = F.encodePlus(37.4220, -122.0841); expect(c.startsWith('849VCWC8+R')).toBe(true); const d = F.decodePlus(c)!; expect(d.lat).toBeCloseTo(37.4220, 3); expect(d.lon).toBeCloseTo(-122.0841, 3); expect(F.decodePlus('nope')).toBeNull(); });
+  it('slope, vitals, hydration, battery, sms', () => {
+    expect(F.slopeDeg(0, 0)).toBe(0); expect(F.slopeDeg(30, 0)).toBe(30); expect(F.gradePct(45)).toBe(100);
+    expect(F.bpmFromTaps([0, 600, 1200, 1800, 2400])).toBe(100); expect(F.bpmFromTaps([0, 500])).toBeNull(); expect(F.rateFromCount(7, 30)).toBe(14);
+    expect(F.hydrationAdvice(2, false)).toBe('ok'); expect(F.hydrationAdvice(3, true)).toBe('drink'); expect(F.hydrationAdvice(7, false)).toBe('drinkMore');
+    expect(F.autonomy({ batteryPct: 50, drainPctPerHour: 5 }).hours).toBe(10); expect(F.autonomy({ batteryPct: 50, drainPctPerHour: 5, bankMah: 10000, phoneMah: 5000 }).extraPct).toBe(140);
+    const q = [{ id: 'a', to: '1', body: 'x', at: 0, tries: 0, sentAt: 5 }, { id: 'b', to: '2', body: 'y', at: 0, tries: 1, lastTry: 1000 }];
+    expect(F.pendingSms(q).length).toBe(1); expect(F.nextSms(q, 2000)).toBeNull(); expect(F.nextSms(q, 62000)!.id).toBe('b'); expect(F.sosBody({ name: 'Ana', lat: -20.7, lon: -45.8, acc: 12, batt: 0.5 })).toContain('SOS | Ana | -20.70000,-45.80000 ±12m');
+  });
+});

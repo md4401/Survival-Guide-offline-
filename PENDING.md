@@ -66,3 +66,10 @@
 - Rate limit (20 text and 12 location messages per minute per sender) and mute/verify lists are local; no forward secrecy; verification is manual (compare the short code in person)
 - AI runtime script is now shipped inside the app (`public/ai-runtime/`, Apache-2.0); the WebAssembly files (~21 MB) still come from a CDN on the first model install, then stay cached. Bundling them is possible but adds 21 MB to every build
 - Own-title retrieval check in `npm run eval:ai` is informational (99%); the real-model evaluation still needs a device
+
+## Field tools (built, not run on a phone)
+- SOS by SMS: test on a real SIM (permission prompt, no-service retry, multipart messages, Play Store policy: SEND_SMS is restricted there, fine for sideloading); the app cannot know the carrier signal, it simply retries every 30 s while it is running
+- CPR metronome: check timing and vibration on real phones; the 5 to 6 cm depth and breath pause text need professional review
+- Daylight (finger method ~15 min per finger), food-safety hours, hike water per hour, pack weight (20% of body weight), hydration colours, pulse and breath ranges, ration placeholders (3 L, 2,000 kcal): all need professional review
+- Inclinometer needs a real device (sensor permission on iOS); pulse/breath counters are informative only
+- Not built from the idea list: offline star map, tide tables (Premium data), barcode inventory, contraction counter (Premium), trip checklist generator, consumption log and crisis menu (extend the stock tool)
