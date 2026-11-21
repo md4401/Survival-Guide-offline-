@@ -162,3 +162,59 @@ describe('scenario groups', () => {
   });
   it('every scenario lands in exactly one group', () => { const ids = ['scenario.a', 'scenario.lost', 'scenario.storm']; const gs = groupScenarios(ids.map((id) => ({ id }))); expect(gs.flatMap((g) => g.items).length).toBe(3); expect(SCENARIO_GROUPS.length).toBe(8); });
 });
+import { encodeLoc, parseLoc, latestByMember, freshness, ago, relative, radarRadius, transitions, inside, intervalFor, fmtDistance } from '../src/lib/circles';
+describe('family circles', () => {
+  it('encodes, parses and rejects bad payloads', () => {
+    const s = encodeLoc(-20.71234567, -45.81234567, 12.4, 0.756, 'ok', 1000, 'approx'); const p = parseLoc(s)!; expect(p.la).toBe(-20.712); expect(p.lo).toBe(-45.812); expect(p.bt).toBe(76); expect(p.ac).toBe(12);
+    expect(parseLoc('{"la":99,"lo":0,"ac":1,"ts":1,"st":"ok"}')).toBeNull(); expect(parseLoc('nope')).toBeNull(); expect(parseLoc('{"la":1,"lo":1,"ac":1,"ts":1,"st":"x"}')).toBeNull();
+    expect(encodeLoc(1.123456789, 2, 1, null, 'sos', 5)).toContain('1.12346');
+  });
+  it('keeps the newest position per person and puts SOS first', () => {
+    const mk = (from: string, ts: number, st = 'ok') => ({ from, name: from, ts, text: encodeLoc(1, 1, 5, null, st as any, ts) });
+    const m = latestByMember([mk('a', 10), mk('a', 20), mk('b', 15, 'sos'), { from: 'c', name: 'c', ts: 1, text: null }, { from: 'd', name: 'd', ts: 1, text: 'bad' }]);
+    expect(m.map((x) => x.from)).toEqual(['b', 'a']); expect(m[1].loc.ts).toBe(20);
+  });
+  it('freshness and age', () => {
+    expect(freshness(0, 30e3)).toBe('live'); expect(freshness(0, 10 * 60e3)).toBe('recent'); expect(freshness(0, 2 * 3600e3)).toBe('old'); expect(freshness(0, 5 * 3600e3)).toBe('stale');
+    expect(ago(0, 30e3)).toEqual({ n: 30, unit: 's' }); expect(ago(0, 10 * 60e3)).toEqual({ n: 10, unit: 'm' }); expect(ago(0, 3 * 3600e3)).toEqual({ n: 3, unit: 'h' }); expect(ago(0, 3 * 86400e3)).toEqual({ n: 3, unit: 'd' });
+  });
+  it('relative position, radar scale and distance text', () => {
+    const r = relative({ la: 0, lo: 0 }, { la: 0.001, lo: 0 }); expect(r.d).toBeGreaterThan(105); expect(r.d).toBeLessThan(118); expect(Math.round(r.br)).toBe(0); expect(r.y).toBeGreaterThan(100); expect(Math.abs(r.x)).toBeLessThan(1);
+    expect(radarRadius([30])).toBe(100); expect(radarRadius([700])).toBe(1000); expect(radarRadius([])).toBe(100); expect(fmtDistance(420)).toBe('420 m'); expect(fmtDistance(2500)).toBe('2.5 km'); expect(fmtDistance(25000)).toBe('25 km');
+  });
+  it('geofences report arrive and leave once', () => {
+    const home = { id: 'h', name: 'Home', la: 0, lo: 0, r: 100 }; expect(inside(home, 0.0005, 0)).toBe(true); expect(inside(home, 0.01, 0)).toBe(false);
+    expect(transitions([home], { la: 0.01, lo: 0 }, { la: 0.0002, lo: 0 }).map((x) => x.kind)).toEqual(['arrive']); expect(transitions([home], { la: 0, lo: 0 }, { la: 0.01, lo: 0 }).map((x) => x.kind)).toEqual(['leave']);
+    expect(transitions([home], { la: 0, lo: 0 }, { la: 0.0001, lo: 0 })).toEqual([]); expect(transitions([home], null, { la: 0, lo: 0 })).toEqual([]);
+  });
+  it('slows down sharing to save battery', () => { expect(intervalFor('live', 0.9)).toBe(60); expect(intervalFor('live', 0.1)).toBe(300); expect(intervalFor('saver', null)).toBe(300); });
+});
+import { createMessage as cm, verifyMessage as vm, readText as rt } from '../src/lib/mesh/protocol';
+import { newIdentity as ni, deriveChannel as dc } from '../src/lib/mesh/crypto';
+describe('location messages over the mesh', () => {
+  it('a circle position is encrypted, signed and readable only with the circle key', async () => {
+    const me = ni('Ana'); const key = await dc('correct horse battery staple'); const m = await cm(me, { id: key.id, key }, encodeLoc(-20.7, -45.8, 8, 0.5, 'ok', Date.now()), 'loc');
+    expect(m.kind).toBe('loc'); expect(m.body).not.toContain('-20.7'); const v = await vm(m); expect(v.ok).toBe(true);
+    const txt = await rt(m, new Map([[key.id, key]])); expect(parseLoc(txt!)!.la).toBeCloseTo(-20.7, 3);
+    const other = await dc('another passphrase entirely'); expect(await rt(m, new Map([[key.id, other]])).catch(() => null)).toBeNull();
+  });
+});
+import { autoTitle, historyMessages, chatToText } from '../src/ai/chats';
+import { retrievalQuery, buildMessages } from '../src/ai/rag';
+import { backoffMs } from '../src/ai/installer';
+describe('assistant chats and installer', () => {
+  it('titles, history and export', () => {
+    expect(autoTitle('How do I purify water from a river when I have no filter at all today')).toMatch(/…$/); expect(autoTitle('  short   one ')).toBe('short one');
+    const turns = Array.from({ length: 8 }, (_, i) => ({ role: (i % 2 ? 'ai' : 'user') as 'user' | 'ai', text: 'x'.repeat(500) + i, at: i }));
+    const h = historyMessages(turns); expect(h.length).toBe(4); expect(h[0].role).toBe('user'); expect(h.every((m) => m.content.length <= 360)).toBe(true); expect(historyMessages([{ role: 'user', text: '  ', at: 1 }])).toEqual([]);
+    expect(chatToText({ title: 'T', turns: [{ role: 'user', text: 'q', at: 1 }, { role: 'ai', text: 'a', at: 2, ids: ['g.x'] }] }, { user: 'Me', ai: 'AI' })).toBe('T\n\nMe: q\nAI: a  [g.x]');
+  });
+  it('short follow-ups reuse the previous question, long ones do not', () => {
+    expect(retrievalQuery('and for children?', 'how to treat a burn')).toBe('how to treat a burn and for children?'); expect(retrievalQuery('how do I light a fire in the rain', 'burn')).toBe('how do I light a fire in the rain'); expect(retrievalQuery('x')).toBe('x');
+  });
+  it('history goes between the guide excerpts and the new question; drafts are flagged', () => {
+    const m = buildMessages('en', 'and children?', [{ id: 'a', title: 'A', text: 't' }], false, [{ role: 'user', content: 'burn' }, { role: 'assistant', content: 'cool it' }], true);
+    expect(m.map((x) => x.role)).toEqual(['system', 'user', 'assistant', 'user']); expect(m[0].content).toContain('unreviewed drafts'); expect(buildMessages('en', 'q', [], false)[0].content).not.toContain('unreviewed');
+  });
+  it('retry waits grow and are capped', () => { expect([1, 2, 3, 4, 5, 9].map(backoffMs)).toEqual([2000, 4000, 8000, 16000, 32000, 60000]); });
+});

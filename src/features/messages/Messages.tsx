@@ -51,6 +51,7 @@ export function MessagesHub() {
         <li><a class="btn btn-block" href={href('messages', 'c', PUBLIC)}>📢 {t('msg.public')}</a><p class="muted">{t('msg.public.hint')}</p></li>
         {channels.map((c) => <li><a class="btn btn-block" href={href('messages', 'c', c.id)}>🔒 {c.name}</a></li>)}
       </ul>
+      <a class="btn btn-block" href={href('circles')}>👪 {t('circ.title')}</a>
       <BleCard />
       <a class="btn btn-block" href={href('messages', 'geo')}>📍 {t('geo.title')}</a>
       <a class="btn btn-block btn-danger" href={href('messages', 'sync')}>🔄 {t('msg.sync')}</a>
@@ -79,7 +80,7 @@ export function Thread({ id }: { id: string }) {
   const ch = channels.find((c) => c.id === id); const isPublic = id === PUBLIC;
   useEffect(() => {
     (async () => {
-      const keys = keyMap(channels); const list = await dbStore.list(id, 300);
+      const keys = keyMap(channels); const list = (await dbStore.list(id, 300)).filter((m) => m.kind !== 'loc');
       setRows(await Promise.all(list.map(async (m) => ({ m, text: await readText(m, keys) }))));
     })();
   }, [id, channels, tick]);

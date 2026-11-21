@@ -137,12 +137,15 @@ export async function getGenerator(m: { repo: string; dtype: string; qwen3?: boo
   catch { gen = await lib.pipeline('text-generation', m.repo, { dtype: m.dtype, device: 'wasm' }); }
   engineCache.set(m.repo, gen); return gen;
 }
-/** Streams a reply from the installed model (max ~320 new tokens, greedy decoding). */
-export async function generate(m: { repo: string; dtype: string; qwen3?: boolean }, messages: Array<{ role: string; content: string }>, onToken: (t: string) => void): Promise<string> {
+export interface GenOpts { maxTokens?: number; stopper?: { interrupt?: () => void } }
+/** Streams a reply from the installed model (greedy decoding). Pass a `stopper` object to be able to stop it early with `stopper.interrupt()`. */
+export async function generate(m: { repo: string; dtype: string; qwen3?: boolean }, messages: Array<{ role: string; content: string }>, onToken: (t: string) => void, opts: GenOpts = {}): Promise<string> {
   const lib = await runtime(); const gen = await getGenerator(m);
   let acc = '';
   const streamer = new lib.TextStreamer(gen.tokenizer, { skip_prompt: true, skip_special_tokens: true, callback_function: (t: string) => { acc += t; onToken(t); } });
-  const out = await gen(messages, { max_new_tokens: 320, do_sample: false, streamer });
+  const crit = opts.stopper && lib.InterruptableStoppingCriteria ? new lib.InterruptableStoppingCriteria() : null;
+  if (crit && opts.stopper) opts.stopper.interrupt = () => crit.interrupt();
+  const out = await gen(messages, { max_new_tokens: opts.maxTokens ?? 320, do_sample: false, streamer, ...(crit ? { stopping_criteria: crit } : {}) });
   const last = out?.[0]?.generated_text; const text = Array.isArray(last) ? last.at(-1)?.content : last;
   return typeof text === 'string' && text ? text : acc;
 }

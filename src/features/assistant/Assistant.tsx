@@ -1,13 +1,15 @@
 import { addReport } from '../../lib/reports';
-import { useEffect, useMemo, useState } from 'preact/hooks';
+import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { t } from '../../i18n';
 import { href } from '../../router';
 import { getSettings, useSettings } from '../../db/settings';
-import { getKV } from '../../db/dexie';
+import { getKV, setKV, type ChatRow, type ChatTurn } from '../../db/dexie';
+import { autoTitle, chatToText, deleteChat, historyMessages, listChats, newChat, renameChat, saveChat } from '../../ai/chats';
 import { loadGuides, getGuide } from '../../content/loader';
 import { buildIndex } from '../../search';
 import { ask, type Result } from '../../ai/rag';
 import { generate, loadAi, saveAi, type AiState } from '../../ai/manager';
+import { installState, onInstall } from '../../ai/installer';
 import { MODELS, customModel } from '../../ai/models';
 import type { Guide } from '../../content/types';
 
@@ -55,55 +57,108 @@ function Extras({ q, text, ids, guides }: { q: string; text: string; ids: string
   );
 }
 
+function VitalCard({ id }: { id: string }) {
+  const [g, setG] = useState<Guide | null | undefined>();
+  useEffect(() => { getGuide(id).then((x) => setG(x ?? null)); }, [id]);
+  return (
+    <section class="stack">
+      {g ? <><h3>{g.title}</h3><p class="muted">{t('ai.vital')}</p><ol class="steps">{g.now.map((x) => <li>{x}</li>)}</ol><a class="btn" href={href('guide', g.id)}>{t('ai.openguide')}</a></> :
+        g === null ? <p class="danger-box">{t('triage.underReview')} {t('triage.underReviewHelp')}</p> : <p>{t('app.loading')}</p>}
+      <a class="btn btn-danger" href={href('emergency')}>{t('nav.emergency')}</a>
+    </section>
+  );
+}
+
+const toTurn = (r: Result): ChatTurn => {
+  const at = Date.now();
+  switch (r.kind) {
+    case 'vital': return { role: 'ai', at, kind: 'vital', text: '', ids: [r.guideId] };
+    case 'blocked': return { role: 'ai', at, kind: 'blocked', text: t(`ai.blocked.${r.topic}`) };
+    case 'noresult': return { role: 'ai', at, kind: 'noresult', text: t('ai.noresult') };
+    case 'guides': return { role: 'ai', at, kind: 'guides', text: t(r.reason === 'no-model' ? 'ai.noModel' : r.reason === 'rejected' ? 'ai.rejected' : 'ai.error'), ids: r.excerpts.map((e) => e.id) };
+    case 'answer': return { role: 'ai', at, kind: 'answer', text: r.text, ids: r.excerpts.map((e) => e.id), draft: r.draft };
+  }
+};
+
 export function Assistant() {
   const s = useSettings();
-  const [guides, setGuides] = useState<Guide[]>([]);
-  const [st, setSt] = useState<AiState | null>(null);
-  const [crisis, setCrisis] = useState(false);
-  const [q, setQ] = useState('');
-  const [busy, setBusy] = useState(false);
-  const [stream, setStream] = useState('');
-  const [res, setRes] = useState<Result | null>(null);
-  const [vital, setVital] = useState<Guide | null | undefined>();
+  const [guides, setGuides] = useState<Guide[]>([]); const [st, setSt] = useState<AiState | null>(null); const [crisis, setCrisis] = useState(false);
+  const [chat, setChat] = useState<ChatRow>(newChat()); const [chats, setChats] = useState<ChatRow[]>([]); const [showList, setShowList] = useState(false); const [renaming, setRenaming] = useState<number | null>(null); const [newTitle, setNewTitle] = useState('');
+  const [q, setQ] = useState(''); const [busy, setBusy] = useState(false); const [stream, setStream] = useState(''); const [drafts, setDrafts] = useState(true); const [short, setShort] = useState(false);
+  const [inst, setInst] = useState(installState()); const stopper = useRef<{ interrupt?: () => void }>({}); const end = useRef<HTMLDivElement>(null);
   useEffect(() => { loadGuides().then((r) => setGuides(r.guides)); loadAi().then(setSt); getKV('crisis', null).then((c) => setCrisis(!!c)); }, [s.locale, s.dev]);
-  const index = useMemo(() => buildIndex(guides.filter((g) => g.status === 'published')), [guides]);
-
+  useEffect(() => { void listChats().then(setChats); void getKV('ai.drafts', true).then(setDrafts); void getKV('ai.short', false).then(setShort); return onInstall(() => setInst(installState())); }, []);
+  useEffect(() => { end.current?.scrollIntoView?.({ block: 'end' }); }, [chat.turns.length, stream]);
+  const index = useMemo(() => buildIndex(guides.filter((g) => drafts || g.status === 'published')), [guides, drafts]);
+  const byId = useMemo(() => new Map(guides.map((g) => [g.id, g])), [guides]);
   const model = st?.active ? (MODELS.find((m) => m.id === st.active) ?? (st.installed[st.active] ? customModel(st.installed[st.active].repo) : null)) : null;
   const aiOff = crisis && !st?.enabledInCrisis; // spec: AI off by default in Crisis Mode
-  const send = async () => {
-    if (!q.trim() || busy) return;
-    setBusy(true); setRes(null); setStream(''); setVital(undefined);
-    const r = await ask(q, {
-      index, guides, locale: getSettings().locale,
-      generate: model && !aiOff ? (m, tok) => generate(model, m, (x) => { setStream((a) => a + x); tok(x); }) : null,
+
+  const persist = async (c: ChatRow) => { const saved = await saveChat(c); setChat(saved); setChats(await listChats()); return saved; };
+  const run = async (question: string, base: ChatRow) => {
+    const prevQ = [...base.turns].reverse().find((x) => x.role === 'user')?.text; const history = historyMessages(base.turns);
+    const withQ: ChatRow = { ...base, title: base.title || autoTitle(question), turns: [...base.turns, { role: 'user', text: question, at: Date.now() }] };
+    setChat(withQ); setBusy(true); setStream(''); stopper.current = {};
+    const r = await ask(question, {
+      index, guides, locale: getSettings().locale, includeDrafts: drafts, history, previousQuestion: prevQ,
+      generate: model && !aiOff ? (m, tok) => generate(model, m, (x) => { setStream((a) => a + x); tok(x); }, { stopper: stopper.current, maxTokens: short ? 200 : 320 }) : null,
       noThink: !!(model as any)?.qwen3,
     });
-    setRes(r); setStream('');
-    if (r.kind === 'vital') setVital((await getGuide(r.guideId)) ?? null);
-    setBusy(false);
+    setStream(''); setBusy(false); await persist({ ...withQ, turns: [...withQ.turns, toTurn(r)] });
   };
-  const cards = (ids: Array<{ id: string; title: string }>) => <ul class="list">{ids.map((e) => <li><a class="btn" href={href('guide', e.id)}>{e.title}</a></li>)}</ul>;
-  const reason = (r: 'no-model' | 'rejected' | 'error') => t(r === 'no-model' ? 'ai.noModel' : r === 'rejected' ? 'ai.rejected' : 'ai.error');
+  const send = async (text = q) => { const v = text.trim(); if (!v || busy) return; setQ(''); await run(v, chat); };
+  const regenerate = async () => { if (busy) return; const i = [...chat.turns].map((x) => x.role).lastIndexOf('user'); if (i < 0) return; const question = chat.turns[i].text; await run(question, { ...chat, turns: chat.turns.slice(0, i) }); };
+  const open = (c: ChatRow) => { setChat(c); setShowList(false); };
+  const fresh = () => { setChat(newChat()); setShowList(false); setQ(''); };
+  const exportChat = (c: ChatRow) => { const blob = new Blob([chatToText(c, { user: t('ai.you'), ai: t('ai.title') })], { type: 'text/plain' }); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `${(c.title || 'chat').replace(/[^\w-]+/g, '_')}.txt`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); };
+  const del = async (c: ChatRow) => { if (c.id != null) await deleteChat(c.id); if (chat.id === c.id) setChat(newChat()); setChats(await listChats()); };
+  const links = (ids?: string[]) => ids && ids.length > 0 ? <ul class="list">{ids.map((id) => <li><a class="btn" href={href('guide', id)}>{byId.get(id)?.title ?? id}</a></li>)}</ul> : null;
+  const lastUser = (i: number) => [...chat.turns].slice(0, i).reverse().find((x) => x.role === 'user')?.text ?? '';
+  const prompts = [t('ai.p1'), t('ai.p2'), t('ai.p3'), t('ai.p4')];
 
   return (
     <main class="stack">
-      <h1>{t('ai.title')}</h1>
+      <div class="row" style="justify-content:space-between"><h1 style="margin:0">{t('ai.title')}</h1>
+        <div class="row"><button class="btn" aria-pressed={showList} onClick={() => setShowList(!showList)}>🗂 {t('ai.chats')} ({chats.length})</button><button class="btn primary" onClick={fresh}>＋ {t('ai.newchat')}</button></div></div>
       <p class="muted">{model ? t('ai.using', { name: model.label }) : t('ai.noModel')}</p>
+      {(inst.status === 'running' || inst.status === 'retrying') && <a class="btn card" href={href("assistant", "models")}>⬇ {t('ai.installing', { name: inst.label })}{inst.progress && inst.progress.total ? ` ${Math.round((inst.progress.loaded / inst.progress.total) * 100)}%` : ''}</a>}
       {aiOff && st && <div class="card row"><span style="flex:1">{t('ai.crisisOff')}</span><button onClick={async () => { const n = { ...st, enabledInCrisis: true }; await saveAi(n); setSt(n); }}>{t('ai.crisisOn')}</button></div>}
-      <div class="row"><input style="flex:1" value={q} onInput={(e) => setQ((e.target as HTMLInputElement).value)} onKeyDown={(e) => e.key === 'Enter' && send()} placeholder={t('ai.ask.ph')} aria-label={t('ai.ask.ph')} />
-        <button class="btn-danger" disabled={busy} onClick={send}>{busy ? t('app.loading') : t('ai.ask')}</button></div>
-      {stream && <p class="card" style="white-space:pre-wrap">{stream}</p>}
-      {res?.kind === 'vital' && (
-        <section class="card stack">
-          {vital ? <><h2>{vital.title}</h2><p class="muted">{t('ai.vital')}</p><ol class="steps">{vital.now.map((x) => <li>{x}</li>)}</ol><a class="btn" href={href('guide', vital.id)}>{t('ai.openguide')}</a></> :
-            vital === null ? <p class="danger-box">{t('triage.underReview')} {t('triage.underReviewHelp')}</p> : <p>{t('app.loading')}</p>}
-          <a class="btn btn-danger" href={href('emergency')}>{t('nav.emergency')}</a>
+      {showList && (
+        <section class="card stack"><h2>{t('ai.chats')}</h2>
+          {chats.length === 0 ? <p class="muted">{t('ai.nochats')}</p> : <ul class="list">{chats.map((c) => (
+            <li class="stack">{renaming === c.id ? (
+              <div class="row"><input style="flex:1" value={newTitle} onInput={(e) => setNewTitle((e.target as HTMLInputElement).value)} aria-label={t('ai.rename')} /><button class="btn primary" onClick={async () => { if (c.id != null) await renameChat(c.id, newTitle); setRenaming(null); setChats(await listChats()); if (chat.id === c.id) setChat({ ...chat, title: newTitle }); }}>{t('common.save')}</button></div>
+            ) : <div class="row"><button class="btn" style="flex:1;text-align:start" onClick={() => open(c)}><b>{c.title || t('ai.untitled')}</b><br /><span class="muted">{new Date(c.at).toLocaleString(s.locale, { dateStyle: 'medium', timeStyle: 'short' })} · {c.turns.length}</span></button>
+              <button class="btn" aria-label={t('ai.rename')} onClick={() => { setRenaming(c.id!); setNewTitle(c.title); }}>✎</button><button class="btn" aria-label={t('ai.export')} onClick={() => exportChat(c)}>⤓</button><button class="btn" aria-label={t('common.delete')} onClick={() => void del(c)}>✕</button></div>}</li>))}</ul>}
         </section>
       )}
-      {res?.kind === 'blocked' && <section class="card stack"><p class="danger-box">{t(`ai.blocked.${res.topic}`)}</p><a class="btn" href={href('guides')}>{t('list.guides')}</a><a class="btn" href={href('emergency')}>{t('nav.emergency')}</a></section>}
-      {res?.kind === 'noresult' && <section class="card stack"><p>{t('ai.noresult')}</p><a class="btn" href={href('search')}>{t('common.search')}</a></section>}
-      {res?.kind === 'guides' && <section class="card stack"><p class="muted">{reason(res.reason)}</p>{cards(res.excerpts)}<Extras q={q} text={res.reason} ids={res.excerpts.map((e) => e.id)} guides={guides} /></section>}
-      {res?.kind === 'answer' && <section class="card stack"><p style="white-space:pre-wrap">{res.text}</p><h2>{t('guide.related')}</h2>{cards(res.excerpts)}<p class="danger-box">{t('ai.notice')}</p><Extras q={q} text={res.text} ids={res.excerpts.map((e) => e.id)} guides={guides} /></section>}
+      <section class="stack" aria-live="polite">
+        {chat.turns.length === 0 && <div class="card stack"><p>{t('ai.welcome')}</p><div class="row chips">{prompts.map((p) => <button class="btn" onClick={() => void send(p)}>{p}</button>)}</div></div>}
+        {chat.turns.map((x, i) => x.role === 'user'
+          ? <div class="bubble me"><p>{x.text}</p></div>
+          : <div class="bubble ai stack">
+              {x.kind === 'vital' && x.ids?.[0] ? <VitalCard id={x.ids[0]} /> : (
+                <>
+                  {x.kind === 'blocked' ? <p class="danger-box">{x.text}</p> : <p style="white-space:pre-wrap">{x.text}</p>}
+                  {x.kind === 'blocked' && <div class="row"><a class="btn" href={href('guides')}>{t('list.guides')}</a><a class="btn" href={href('emergency')}>{t('nav.emergency')}</a></div>}
+                  {x.kind === 'noresult' && <a class="btn" href={href('search')}>{t('common.search')}</a>}
+                  {links(x.ids)}
+                  {x.kind === 'answer' && <p class="danger-box">{t('ai.notice')}{x.draft ? ` ${t('ai.draftnote')}` : ''}</p>}
+                  {(x.kind === 'answer' || x.kind === 'guides') && <Extras q={lastUser(i)} text={x.text} ids={x.ids ?? []} guides={guides} />}
+                </>
+              )}
+              <div class="row"><button class="btn" onClick={() => void navigator.clipboard?.writeText(x.text)} disabled={!x.text}>⧉ {t('ai.copy')}</button>{i === chat.turns.length - 1 && !busy && <button class="btn" onClick={() => void regenerate()}>↻ {t('ai.regenerate')}</button>}</div>
+            </div>)}
+        {busy && <div class="bubble ai stack">{stream ? <p style="white-space:pre-wrap">{stream}</p> : <p class="muted">{t('ai.thinking')}</p>}<button class="btn btn-danger" onClick={() => stopper.current.interrupt?.()}>■ {t('ai.stop')}</button></div>}
+        <div ref={end} />
+      </section>
+      <div class="row composer"><input style="flex:1" value={q} onInput={(e) => setQ((e.target as HTMLInputElement).value)} onKeyDown={(e) => e.key === 'Enter' && void send()} placeholder={t('ai.ask.ph')} aria-label={t('ai.ask.ph')} />
+        <button class="btn primary" disabled={busy || !q.trim()} onClick={() => void send()}>{t('ai.ask')}</button></div>
+      <section class="card stack"><h2>{t('ai.options')}</h2>
+        <label class="row"><input type="checkbox" checked={drafts} onChange={async (e) => { const v = (e.target as HTMLInputElement).checked; setDrafts(v); await setKV('ai.drafts', v); }} /><span>{t('ai.opt.drafts')}</span></label>
+        <label class="row"><input type="checkbox" checked={short} onChange={async (e) => { const v = (e.target as HTMLInputElement).checked; setShort(v); await setKV('ai.short', v); }} /><span>{t('ai.opt.short')}</span></label>
+        <p class="muted">{t('ai.opt.hint')}</p>
+      </section>
       {s.dev && <EvalPanel index={index} guides={guides} model={!aiOff ? model : null} locale={s.locale} />}
       <a class="btn btn-block" href={href('assistant', 'models')}>{t('ai.models.title')}</a>
     </main>

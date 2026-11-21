@@ -99,3 +99,10 @@ details summary { min-block-size: var(--tap); display: flex; align-items: center
 .quick-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--gap); }
 .quick-row .tool { min-block-size: 5rem; font-size: .85em; padding-inline: .2rem; }
 @media (max-width: 380px) { .grid3 { grid-template-columns: repeat(2, 1fr); } .quick-row { grid-template-columns: repeat(2, 1fr); } }
+/* Assistant chat */
+.bubble { max-inline-size: 92%; padding: .7rem .9rem; border-radius: 16px; border: 1px solid var(--glass-border); background: var(--glass-bg); -webkit-backdrop-filter: blur(var(--blur, 10px)); backdrop-filter: blur(var(--blur, 10px)); }
+.bubble.me { align-self: flex-end; background: var(--neon); color: var(--on-neon); border-color: var(--neon); border-end-end-radius: 4px; }
+.bubble.ai { align-self: flex-start; border-end-start-radius: 4px; }
+.bubble p { margin: 0; }
+.composer { position: sticky; inset-block-end: calc(var(--tap) + 24px); background: var(--bar-bg); padding-block: .4rem; z-index: 2; }
+.install-bar { inline-size: 100%; justify-content: flex-start; }

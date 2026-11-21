@@ -66,10 +66,14 @@ import { MetalDetector } from './features/tools/MetalDetector';
 import { Library, Myths, Facts, Cases, Diy, Glossary, Phrases, Find, Scales } from './features/library/Library';
 import { Learn, Quiz, Trees, KnowledgeMap, Drill } from './features/learn/Learn';
 import { ExploreHub, MoreHub } from './features/home/Hubs';
+import { CirclesHub, CircleView } from './features/circles/Circles';
+import { useEffect } from 'preact/hooks';
+import { resumePending } from './ai/installer';
 import { t } from './i18n';
 
 export function App() {
   useSettings();
+  useEffect(() => { const id = setTimeout(() => { void resumePending(); }, 4000); return () => clearTimeout(id); }, []);
   const [r, arg, arg2] = usePath();
   let view;
   switch (r) {
@@ -96,6 +100,7 @@ export function App() {
     case 'guide': view = <GuideView id={arg ?? ''} />; break;
     case 'scenarios': view = <ListPage kind="scenario" titleKey="list.scenarios" />; break;
     case 'guides': view = <ListPage kind="guide" titleKey="list.guides" initialCat={arg ?? ''} key={arg ?? ''} />; break;
+    case 'circles': view = arg ? <CircleView id={arg} key={arg} /> : <CirclesHub />; break;
     case 'explore': view = <ExploreHub />; break;
     case 'more': view = <MoreHub />; break;
     case 'prepare': view = arg === 'kit' ? <Kit kit={arg2 ?? '72h'} /> : arg === 'family' ? <Family /> : arg === 'water' ? <Water /> : arg === 'stock' ? <Stock /> : arg === 'energy' ? <Energy /> : arg === 'docs' ? <Documents /> : arg === 'plan72' ? <Plan72 /> : arg === 'score' ? <Readiness /> : <Prepare />; break;

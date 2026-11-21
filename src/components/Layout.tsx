@@ -3,6 +3,7 @@ import { t } from '../i18n';
 import { useEffect, useState } from 'preact/hooks';
 import { href, back } from '../router';
 import { applyUpdate, onUpdateChange, updateAllowed } from '../pwa';
+import { installState, onInstall } from '../ai/installer';
 
 const TABS: Array<[string, string, string]> = [
   ['home', '', '🏠'], ['explore', 'explore', '🧭'], ['tools', 'tools', '🧰'], ['prepare', 'prepare', '🎒'], ['more', 'more', '☰'],
@@ -12,12 +13,13 @@ const TAB_OF: Record<string, string> = {
   guide: 'explore', guides: 'explore', scenarios: 'explore', search: 'explore', library: 'explore', learn: 'explore', assistant: 'explore',
   compass: 'tools', gps: 'tools', torch: 'tools', whistle: 'tools', numbers: 'tools', signal: 'tools', trail: 'tools', medcard: 'tools', silent: 'tools',
   inventory: 'prepare', crisis: 'prepare',
-  world: 'more', messages: 'more', settings: 'more', system: 'more', plans: 'more', about: 'more', legal: 'more',
+  world: 'more', circles: 'more', messages: 'more', settings: 'more', system: 'more', plans: 'more', about: 'more', legal: 'more',
 };
 export const tabOf = (route: string) => (TABS.some(([, r]) => r === route) ? route : TAB_OF[route] ?? '');
 
 export function Layout({ route, children }: { route: string; children: ComponentChildren }) {
-  const [upd, setUpd] = useState(false);
+  const [upd, setUpd] = useState(false); const [inst, setInst] = useState(installState());
+  useEffect(() => onInstall(() => setInst(installState())), []);
   useEffect(() => { const check = () => updateAllowed().then(setUpd); check(); return onUpdateChange(check); }, [route]);
   const quiet = ['emergency', 'triage', 'crisis', 'torch', 'whistle', 'gps', 'numbers'].includes(route);
   return (
@@ -30,6 +32,7 @@ export function Layout({ route, children }: { route: string; children: Component
         <a class="btn btn-danger" href={href('emergency')}>{t('nav.emergency')}</a>
       </header>
       {upd && !quiet && <div class="card row" role="status"><span style="flex:1">{t('update.available')}</span><button onClick={() => applyUpdate()}>{t('update.apply')}</button></div>}
+      {(inst.status === 'running' || inst.status === 'retrying') && route !== 'assistant' && !quiet && <a class="btn card install-bar" href={href('assistant', 'models')}>⬇ {t('ai.installing', { name: inst.label })}{inst.progress && inst.progress.total ? ` ${Math.round((inst.progress.loaded / inst.progress.total) * 100)}%` : ''}</a>}
       {children}
       <nav class="tabbar" aria-label={t('nav.main')}>
         {TABS.map(([k, r, icon]) => (

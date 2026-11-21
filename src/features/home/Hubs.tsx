@@ -37,6 +37,7 @@ export function ExploreHub() {
 /** Everything else: nearby messages, the world almanac, assistant, settings and information. */
 export function MoreHub() {
   const rows: Array<[string, string, string, string]> = [
+    ['👪', 'circ.title', 'more.circles.sub', href('circles')],
     ['💬', 'home.messages', 'more.messages.sub', href('messages')],
     ['🌍', 'world.title', 'more.world.sub', href('world')],
     ['🤖', 'ai.title', 'more.ai.sub', href('assistant')],

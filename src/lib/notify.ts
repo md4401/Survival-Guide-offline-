@@ -29,3 +29,13 @@ export async function scheduleAgenda(events: EventRow[], now = Date.now()): Prom
   if (list.length) await LocalNotifications.schedule({ notifications: list });
   return list.length;
 }
+
+/** One notification right now (native app only; does nothing on the web, where the screen already shows the event). */
+export async function notifyNow(title: string, body: string): Promise<void> {
+  if (!Capacitor.isNativePlatform()) return;
+  try {
+    const { LocalNotifications } = await import('@capacitor/local-notifications');
+    if ((await LocalNotifications.requestPermissions()).display !== 'granted') return;
+    await LocalNotifications.schedule({ notifications: [{ id: 2_000_000 + (Date.now() % 1_000_000), title, body, schedule: { at: new Date(Date.now() + 500) } }] });
+  } catch { /* notifications unavailable */ }
+}

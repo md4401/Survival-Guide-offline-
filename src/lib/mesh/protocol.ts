@@ -3,7 +3,7 @@ import { dec, decryptText, enc, encryptText, fromHex, sha256, sign, toHex, verif
 
 export const PUBLIC = 'public';
 export const LIMITS = { maxBody: 600, maxName: 32, maxHops: 8, maxFutureMs: 3600e3, maxAgeMs: 7 * 86400e3, maxStored: 2000, maxPerFrame: 60 } as const;
-export type Kind = 'text' | 'sos';
+export type Kind = 'text' | 'sos' | 'loc';
 export interface Msg { v: 1; id: string; ch: string; from: string; name: string; ts: number; kind: Kind; enc: 0 | 1; iv: string; body: string; sig: string; hops: number }
 
 /** Bytes that are signed and hashed: everything except `hops` (which relays change). */
@@ -26,7 +26,7 @@ export type Reject = 'format' | 'size' | 'time' | 'id' | 'signature';
 export async function verifyMessage(m: unknown, now = Date.now()): Promise<{ ok: true; msg: Msg } | { ok: false; reason: Reject }> {
   const x = m as Msg;
   if (!x || typeof x !== 'object' || x.v !== 1 || ![x.id, x.ch, x.from, x.name, x.iv, x.body, x.sig].every((s) => typeof s === 'string')) return { ok: false, reason: 'format' };
-  if ((x.kind !== 'text' && x.kind !== 'sos') || (x.enc !== 0 && x.enc !== 1) || !Number.isFinite(x.ts) || !Number.isInteger(x.hops) || x.hops < 0 || x.hops > LIMITS.maxHops) return { ok: false, reason: 'format' };
+  if ((x.kind !== 'text' && x.kind !== 'sos' && x.kind !== 'loc') || (x.enc !== 0 && x.enc !== 1) || !Number.isFinite(x.ts) || !Number.isInteger(x.hops) || x.hops < 0 || x.hops > LIMITS.maxHops) return { ok: false, reason: 'format' };
   if (!/^[0-9a-f]{64}$/.test(x.from) || !/^[0-9a-f]{128}$/.test(x.sig) || x.ch.length > 32 || (x.ch === PUBLIC) !== (x.enc === 0)) return { ok: false, reason: 'format' };
   if (x.name.length > LIMITS.maxName || x.body.length > LIMITS.maxBody * 2 || x.iv.length > 32) return { ok: false, reason: 'size' };
   if (x.ts > now + LIMITS.maxFutureMs || x.ts < now - LIMITS.maxAgeMs) return { ok: false, reason: 'time' };

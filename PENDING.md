@@ -61,3 +61,5 @@
 - `live-update.yml` and the `latest` release only run after a merge to `main`; enable nothing else in GitHub settings is needed
 - Offline AI after the model is downloaded relies on Cache Storage keeping the runtime script; confirm on a phone
 
+- Family circles: sharing works only while the app is open; an Android foreground service (background location + Bluetooth) is not built. No offline map tiles: positions are shown on a radar. Needs testing on real phones, including battery use.
+- Assistant: the model download still runs inside the web view (no Android foreground service); real-phone check of the download, resume and stop-generation is pending.
