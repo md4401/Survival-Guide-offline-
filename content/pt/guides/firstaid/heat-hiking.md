@@ -21,6 +21,12 @@ related: [firstaid.heat, nature.heat-in-forest]
 mistakes:
   - "Continuar a caminhada."
   - "Dar líquidos a pessoa inconsciente."
+details:
+  - "A doença do calor surge quando o corpo não consegue eliminar calor. Descanse na sombra, resfrie a pele e beba goles pequenos e regulares."
+signs:
+  - "Suor intenso, dor de cabeça, tontura ou cãibras."
+help:
+  - "Confusão, desmaio ou pele muito quente e seca é emergência. Resfrie a pessoa e peça ajuda."
 review:
   date: 2026-11-19
   level: draft

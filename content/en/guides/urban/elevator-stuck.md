@@ -22,6 +22,10 @@ related: [mental.calm, comms.phone-sos]
 mistakes:
   - "Climbing out through the ceiling."
   - "Prying the doors open."
+details:
+  - "Elevators are built with safety brakes and ventilation. Waiting calmly for rescue is safer than trying to climb out."
+tips:
+  - "Use the alarm button or emergency phone, and do not force the doors."
 review:
   date: 2026-11-19
   level: draft

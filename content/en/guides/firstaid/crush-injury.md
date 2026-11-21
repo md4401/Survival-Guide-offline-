@@ -21,6 +21,10 @@ related: [firstaid.shock, firstaid.bleeding, comms.phone-sos]
 mistakes:
   - "Pulling the person out by force."
   - "Leaving the person alone."
+details:
+  - "Long compression of limbs can release harmful substances once pressure is lifted. Medical teams should manage this whenever possible."
+help:
+  - "Call emergency services and give them the exact time of entrapment. Control bleeding and keep the person warm."
 review:
   date: 2026-11-19
   level: draft

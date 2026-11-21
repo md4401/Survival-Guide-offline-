@@ -22,6 +22,10 @@ related: [fire.charcoal-safety, scenario.blackout]
 mistakes:
   - "Running it in a garage."
   - "Refuelling while hot."
+details:
+  - "Generators make carbon monoxide and must run outdoors, well away from doors, windows and vents."
+tips:
+  - "Keep the generator dry and let it cool before refuelling. Store fuel safely away from living space."
 review:
   date: 2026-11-19
   level: draft

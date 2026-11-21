@@ -22,6 +22,12 @@ related: [scenario.flood, food.after-flood, water.disinfect]
 mistakes:
   - "Andar dentro de água de enchente."
   - "Usar máquinas a gás ou gasolina dentro de casa."
+details:
+  - "A água da enchente pode conter esgoto, produtos químicos e entulho cortante. Considere-a contaminada e evite contato sempre que possível."
+help:
+  - "Nunca atravesse água em movimento a pé ou de carro. Mesmo corrente rasa pode derrubar você."
+tips:
+  - "Não ligue energia nem gás até uma pessoa qualificada confirmar que é seguro."
 review:
   date: 2026-11-19
   level: draft

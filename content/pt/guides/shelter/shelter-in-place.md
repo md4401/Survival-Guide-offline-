@@ -22,6 +22,10 @@ related: [disaster.chemical-release, disaster.radiation-emergency, comms.radio]
 mistakes:
   - "Sair para conferir."
   - "Abrir janelas cedo demais."
+details:
+  - "Abrigar-se no local significa ficar dentro, fechar portas e janelas e seguir as instruções oficiais até ser seguro."
+tips:
+  - "Mantenha rádio, água, luz e suprimentos básicos juntos em um cômodo."
 review:
   date: 2026-11-19
   level: draft

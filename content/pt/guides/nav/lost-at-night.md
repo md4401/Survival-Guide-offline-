@@ -21,6 +21,10 @@ related: [scenario.lost, nature.stop-method, comms.whistle-codes]
 mistakes:
   - "Continuar andando no escuro."
   - "Ficar sem luz e sem abrigo."
+details:
+  - "Andar no escuro aumenta o risco de ferimentos e de se perder mais. Ficar parado até o amanhecer costuma ser mais seguro."
+tips:
+  - "Vista camadas secas, abrigue-se do vento e deixe seu local fácil de encontrar."
 review:
   date: 2026-11-19
   level: draft

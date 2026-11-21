@@ -21,6 +21,12 @@ related: [shelter.fire-safety-shelter, firstaid.cpr, firstaid.poisoning]
 mistakes:
   - "Ficar dentro esperando sintomas."
   - "Usar o fogareiro de novo."
+details:
+  - "O monóxido de carbono é invisível e sem cheiro. Combustível queimado em ambientes fechados, geradores e carvão dentro de casa são causas comuns."
+signs:
+  - "Dor de cabeça, tontura, náusea ou sonolência que melhora ao sair para o ar livre."
+help:
+  - "Leve todos para o ar livre primeiro e depois ligue para a emergência. Não volte para dentro."
 review:
   date: 2026-11-19
   level: draft

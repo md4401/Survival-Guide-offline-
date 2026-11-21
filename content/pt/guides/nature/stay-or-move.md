@@ -21,6 +21,10 @@ related: [scenario.lost, nav.backtracking, comms.signals]
 mistakes:
   - "Andar sem plano."
   - "Andar à noite cansado."
+details:
+  - "Os socorristas costumam procurar perto de onde você deveria estar. Ficar parado e visível geralmente os ajuda a achar você mais rápido."
+help:
+  - "Mova-se só diante de perigo claro, como enchente, fogo ou queda de pedras, ou para chegar a um lugar mais seguro que você consiga ver."
 review:
   date: 2026-11-19
   level: draft

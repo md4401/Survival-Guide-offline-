@@ -22,6 +22,10 @@ mistakes:
   - "Reaproveitar recipientes que tiveram químicos."
   - "Deixar recipientes abertos."
   - "Guardar perto de combustível ou ao sol."
+details:
+  - "Guarde água potável em recipientes limpos, próprios para alimentos, com tampa bem fechada, em local fresco e escuro."
+tips:
+  - "Etiquete os recipientes com a data e troque a água guardada com regularidade."
 review:
   date: 2026-11-19
   level: draft

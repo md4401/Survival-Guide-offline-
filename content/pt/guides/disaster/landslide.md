@@ -24,6 +24,10 @@ related: [scenario.flood, scenario.storm]
 mistakes:
   - "Ficar para proteger pertences."
   - "Atravessar a área do deslizamento a pé."
+details:
+  - "Sinais de alerta incluem rachaduras novas, árvores inclinadas, córregos barrentos e um ronco baixo. Afaste-se do caminho da encosta, não desça por ele."
+help:
+  - "Saia rápido e na lateral do caminho do deslizamento e avise os outros. Não volte até as autoridades liberarem."
 review:
   date: 2026-11-19
   level: draft

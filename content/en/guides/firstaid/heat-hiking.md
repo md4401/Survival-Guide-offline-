@@ -21,6 +21,12 @@ related: [firstaid.heat, nature.heat-in-forest]
 mistakes:
   - "Continuing the hike."
   - "Giving fluids to an unconscious person."
+details:
+  - "Heat illness builds up as the body cannot shed heat. Rest in shade, cool the skin and drink small, regular sips."
+signs:
+  - "Heavy sweating, headache, dizziness or cramps."
+help:
+  - "Confusion, fainting or very hot dry skin is an emergency. Cool the person and call for help."
 review:
   date: 2026-11-19
   level: draft

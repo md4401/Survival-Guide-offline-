@@ -24,6 +24,10 @@ related: [scenario.earthquake, prepare.family-plan]
 mistakes:
   - "Esperar confirmação para sair."
   - "Voltar para buscar pertences."
+details:
+  - "Um terremoto forte ou longo perto da costa, ou o recuo repentino do mar, pode indicar um tsunami. Não espere um aviso oficial."
+help:
+  - "Vá para um terreno alto ou para o interior na hora, a pé se puder. Fique longe até as autoridades liberarem, pois as ondas podem se repetir."
 review:
   date: 2026-11-19
   level: draft

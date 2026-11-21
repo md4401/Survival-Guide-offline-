@@ -23,6 +23,12 @@ related: [scenario.earthquake, disaster.tsunami, disaster.gas-leak]
 mistakes:
   - "Voltar a prédio rachado para pegar pertences."
   - "Acender fósforo ou isqueiro com cheiro de gás."
+details:
+  - "Réplicas podem ocorrer por horas ou dias. Afaste-se de prédios danificados, vidros e objetos soltos e verifique cheiro de gás."
+help:
+  - "Se sentir cheiro de gás ou vir danos na estrutura, saia e ligue para a emergência do lado de fora."
+tips:
+  - "Calce sapatos firmes e use mensagens de texto em vez de ligações para deixar as linhas livres."
 review:
   date: 2026-11-19
   level: draft

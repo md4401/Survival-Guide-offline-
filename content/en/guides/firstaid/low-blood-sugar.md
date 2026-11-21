@@ -22,6 +22,10 @@ related: [firstaid.fainting, firstaid.seizure]
 mistakes:
   - "Giving food to someone who cannot swallow."
   - "Waiting without checking again."
+details:
+  - "Low blood sugar can cause shakiness, sweating and confusion, especially in people with diabetes. Quick sugar by mouth is the usual first step if the person is awake and can swallow."
+help:
+  - "If the person is drowsy, cannot swallow or does not improve, call emergency services. Never put food in the mouth of an unconscious person."
 review:
   date: 2026-11-19
   level: draft

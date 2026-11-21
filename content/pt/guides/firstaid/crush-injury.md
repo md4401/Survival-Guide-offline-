@@ -21,6 +21,10 @@ related: [firstaid.shock, firstaid.bleeding, comms.phone-sos]
 mistakes:
   - "Puxar a pessoa à força."
   - "Deixar a pessoa sozinha."
+details:
+  - "A compressão prolongada de membros pode liberar substâncias nocivas quando a pressão é retirada. Sempre que possível, equipes médicas devem conduzir isso."
+help:
+  - "Ligue para a emergência e informe o horário exato do aprisionamento. Controle o sangramento e mantenha a pessoa aquecida."
 review:
   date: 2026-11-19
   level: draft

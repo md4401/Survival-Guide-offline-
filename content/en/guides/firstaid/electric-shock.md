@@ -22,6 +22,10 @@ related: [firstaid.cpr, firstaid.burns]
 mistakes:
   - "Grabbing the person with bare hands."
   - "Thinking small shocks never matter."
+details:
+  - "Touching the person while they are still in contact with the current can shock you too. Cut the power or use a dry non-metal object only if it is safe."
+help:
+  - "Call emergency services for every electric shock, even if the person seems fine. Internal injuries and heart rhythm problems can appear later."
 review:
   date: 2026-11-19
   level: draft

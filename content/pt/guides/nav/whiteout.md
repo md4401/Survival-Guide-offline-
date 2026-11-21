@@ -21,6 +21,10 @@ related: [nav.compass, shelter.snow, disaster.blizzard]
 mistakes:
   - "Andar às cegas rumo a um desnível."
   - "Separar-se do grupo."
+details:
+  - "Numa nevasca branca você perde a noção de cima, baixo e distância. Andar às cegas pode levar você a um precipício."
+tips:
+  - "Se precisar andar, teste cada passo e fique encordado ou em contato com o grupo."
 review:
   date: 2026-11-19
   level: draft

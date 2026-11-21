@@ -21,6 +21,10 @@ related: [nav.compass, shelter.snow, disaster.blizzard]
 mistakes:
   - "Walking blind toward a drop."
   - "Separating from the group."
+details:
+  - "In a whiteout you lose sense of up, down and distance. Moving blindly can lead you off a ledge."
+tips:
+  - "If you must move, test each step and stay roped or in contact with your group."
 review:
   date: 2026-11-19
   level: draft

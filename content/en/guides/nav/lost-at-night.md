@@ -21,6 +21,10 @@ related: [scenario.lost, nature.stop-method, comms.whistle-codes]
 mistakes:
   - "Walking on in the dark."
   - "Running out of light with no shelter."
+details:
+  - "Moving in the dark raises the risk of injury and of getting more lost. Staying put until daylight is usually safer."
+tips:
+  - "Put on dry layers, shelter from wind, and make your location easy to find."
 review:
   date: 2026-11-19
   level: draft

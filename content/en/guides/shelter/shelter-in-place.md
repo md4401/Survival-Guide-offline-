@@ -22,6 +22,10 @@ related: [disaster.chemical-release, disaster.radiation-emergency, comms.radio]
 mistakes:
   - "Going out to check."
   - "Opening windows too early."
+details:
+  - "Sheltering in place means staying inside, closing doors and windows, and following official instructions until it is safe."
+tips:
+  - "Keep a radio, water, light and basic supplies together in one room."
 review:
   date: 2026-11-19
   level: draft

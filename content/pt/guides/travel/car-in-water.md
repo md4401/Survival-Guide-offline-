@@ -22,6 +22,8 @@ related: [firstaid.drowning, scenario.flood]
 mistakes:
   - "Esperar para abrir a porta."
   - "Ligar antes de sair."
+details:
+  - "O carro pode flutuar por pouco tempo. Aja na hora: solte o cinto, abra a janela, crianças primeiro, depois saia."
 review:
   date: 2026-11-19
   level: draft

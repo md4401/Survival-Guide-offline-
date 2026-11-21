@@ -22,6 +22,8 @@ related: [firstaid.drowning, scenario.flood]
 mistakes:
   - "Waiting to open the door."
   - "Calling before getting out."
+details:
+  - "A car may float for a short time. Act at once: seatbelt off, window open, children first, then out."
 review:
   date: 2026-11-19
   level: draft

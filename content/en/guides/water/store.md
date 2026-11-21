@@ -22,6 +22,10 @@ mistakes:
   - "Reusing containers that held chemicals."
   - "Leaving containers open."
   - "Storing near fuel or in sunlight."
+details:
+  - "Store drinking water in clean, food-safe containers with tight lids, in a cool, dark place."
+tips:
+  - "Label containers with the date and replace stored water regularly."
 review:
   date: 2026-11-19
   level: draft

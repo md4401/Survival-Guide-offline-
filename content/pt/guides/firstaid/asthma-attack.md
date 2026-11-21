@@ -22,6 +22,12 @@ related: [firstaid.allergic-reaction, firstaid.cpr]
 mistakes:
   - "Deitar a pessoa de costas."
   - "Deixar a pessoa sozinha."
+details:
+  - "Durante a crise as vias aéreas se estreitam. Manter a calma e sentar-se ereto facilita a respiração mais do que deitar."
+help:
+  - "Ligue para a emergência se a respiração não melhorar, a pessoa não conseguir falar frases completas ou os lábios ficarem azulados."
+tips:
+  - "Ajude a pessoa a usar o próprio remédio de alívio prescrito, conforme o plano dela."
 review:
   date: 2026-11-19
   level: draft

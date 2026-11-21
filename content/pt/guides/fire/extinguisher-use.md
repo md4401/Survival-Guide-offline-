@@ -22,6 +22,12 @@ related: [scenario.house-fire, prepare.home-checklist]
 mistakes:
   - "Combater fogo grande."
   - "Usar água em fogo de óleo ou elétrico."
+details:
+  - "Use o extintor só em fogo pequeno, com as costas voltadas para uma saída livre. Se o fogo crescer, saia."
+help:
+  - "Ligue primeiro para a emergência se o fogo for maior que pequeno. Nunca enfrente um fogo que bloqueie sua saída."
+tips:
+  - "Lembre de PASS: puxe o pino, mire na base, aperte o gatilho, varra de um lado a outro."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,10 @@ related: [firstaid.hypothermia, firstaid.drowning, water.lake-ice-safety]
 mistakes:
   - "Rubbing the skin hard."
   - "Giving alcohol."
+details:
+  - "Sudden cold water can make you gasp and lose strength in minutes. The first minute is about controlling your breathing, not swimming."
+help:
+  - "Get out of the water if you safely can, then warm the person gently and call emergency services."
 review:
   date: 2026-11-19
   level: draft

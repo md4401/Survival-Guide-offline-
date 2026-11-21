@@ -24,6 +24,10 @@ related: [scenario.earthquake, prepare.family-plan]
 mistakes:
   - "Waiting for confirmation before leaving."
   - "Going back for belongings."
+details:
+  - "A strong or long earthquake near the coast, or a sudden sea retreat, can mean a tsunami is coming. Do not wait for an official warning."
+help:
+  - "Move to high ground or inland at once, on foot if you can. Stay away until officials say it is safe, since waves can repeat."
 review:
   date: 2026-11-19
   level: draft

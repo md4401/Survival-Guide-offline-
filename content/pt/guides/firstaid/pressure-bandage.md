@@ -21,6 +21,13 @@ related: [firstaid.bleeding, firstaid.wounds]
 mistakes:
   - "Retirar o pano para olhar."
   - "Enrolar tão apertado que o membro fica azulado."
+figure: bleeding
+details:
+  - "Pressão firme e constante é a primeira e melhor resposta a um sangramento forte. Uma compressa apertada sobre a ferida ajuda o sangue a coagular."
+help:
+  - "Ligue para a emergência se o sangramento forte não diminuir, ou se a pessoa ficar pálida, confusa ou fraca."
+tips:
+  - "Se o sangue atravessar, coloque mais compressas por cima em vez de tirar as primeiras."
 review:
   date: 2026-11-19
   level: draft

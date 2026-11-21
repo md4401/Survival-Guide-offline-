@@ -22,6 +22,8 @@ related: [shelter.home-heating-safe, firstaid.poisoning, disaster.gas-leak]
 mistakes:
   - "Aquecer um cômodo com churrasqueira."
   - "Ignorar dor de cabeça enquanto aquece."
+details:
+  - "Carvão em brasa produz monóxido de carbono. Use só ao ar livre, nunca dentro de barraca, carro ou casa."
 review:
   date: 2026-11-19
   level: draft

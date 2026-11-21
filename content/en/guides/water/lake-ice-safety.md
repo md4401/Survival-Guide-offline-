@@ -21,6 +21,10 @@ related: [firstaid.hypothermia, water.snow-ice-melt, disaster.ice-storm]
 mistakes:
   - "Going out to help without a plan."
   - "Standing up on thin ice."
+details:
+  - "Ice thickness is not even and can change fast, especially near inlets, currents and in warm spells."
+help:
+  - "If you fall through, keep calm, kick and pull yourself out flat, and roll away. Call emergency services."
 review:
   date: 2026-11-19
   level: draft

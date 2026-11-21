@@ -21,6 +21,10 @@ related: [scenario.lost, nav.backtracking, comms.signals]
 mistakes:
   - "Wandering without a plan."
   - "Walking at night when tired."
+details:
+  - "Searchers usually look near where you were last expected. Staying put and being visible usually helps them find you faster."
+help:
+  - "Move only for clear danger, such as flood, fire or falling rock, or to reach a safer spot you can see."
 review:
   date: 2026-11-19
   level: draft
