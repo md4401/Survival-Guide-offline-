@@ -60,7 +60,7 @@
 
 ## Background, Tor and moderation (built, not run on a phone)
 - Android foreground service (`KeepAliveService`, plugin `Background`) keeps position sharing, Bluetooth mesh and model installs alive in the background with one ongoing notification. Verify on real phones: Android 12–15 permission prompts (location, Bluetooth, notifications), battery use over a day, manufacturers that kill background apps (Xiaomi, Oppo, Huawei: the user may need to allow "autostart" / "no battery restrictions")
-- Tor (`TorPlugin`, tor-android 0.4.9.17, arm64 + armv7 only) routes all web view traffic through a local SOCKS5 proxy via `ProxyController`. Verify that the proxy rule `socks5://` is accepted by the installed WebView, that the app itself (served from localhost) still loads, start-up time, and APK size (about +10 MB per CPU type)
+- Tor (`TorPlugin`, tor-android 0.4.9.5, arm64 + armv7 only) routes all web view traffic through a local SOCKS5 proxy via `ProxyController`. Verify that the proxy rule `socks5://` is accepted by the installed WebView, that the app itself (served from localhost) still loads, start-up time, and APK size (about +10 MB per CPU type)
 - Bluetooth mesh: two real phones are needed to test (advertise/scan/connect, MTU 185, reconnection, many peers); duplicate links are possible and harmless
 - Family circles: no offline map tiles (radar only); positions can be old because delivery depends on phones meeting; test arrive/leave alerts and battery use
 - Rate limit (20 text and 12 location messages per minute per sender) and mute/verify lists are local; no forward secrecy; verification is manual (compare the short code in person)
