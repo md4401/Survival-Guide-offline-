@@ -11,6 +11,7 @@ import { addChannel, dbStore, ensureIdentity, keyMap, loadChannels, loadCircleId
 import { getNode, onMeshChange } from '../../lib/mesh/hub';
 import { encodeLoc, latestByMember, freshness, ago, relative, radarRadius, fmtDistance, transitions, intervalFor, type Member, type Place, type SharePrecision, type LocState } from '../../lib/circles';
 import { notifyNow } from '../../lib/notify';
+import { loadShare, sendLoc, syncSharing, DEF_SHARE, type Share } from '../../lib/circleShare';
 import type { Identity } from '../../lib/mesh/crypto';
 
 const JOIN = { raw: 'SGMJ0.', zip: 'SGMJ1.' };
@@ -55,8 +56,6 @@ export function CirclesHub() {
   );
 }
 
-interface Share { on: boolean; mode: 'live' | 'saver'; precision: SharePrecision }
-const DEF: Share = { on: false, mode: 'live', precision: 'exact' };
 type Ev = { at: number; text: string };
 
 function Radar({ me, members, now }: { me: { la: number; lo: number }; members: Member[]; now: number }) {
@@ -77,11 +76,11 @@ function Radar({ me, members, now }: { me: { la: number; lo: number }; members: 
 /** One circle: share my position, see everyone on a radar and list, set places and get arrive/leave alerts. */
 export function CircleView({ id }: { id: string }) {
   useSettings();
-  const [me, setMe] = useState<Identity | null>(null); const [ch, setCh] = useState<Channel | null>(null); const [members, setMembers] = useState<Member[]>([]); const [share, setShare] = useState<Share>(DEF);
+  const [me, setMe] = useState<Identity | null>(null); const [ch, setCh] = useState<Channel | null>(null); const [members, setMembers] = useState<Member[]>([]); const [share, setShare] = useState<Share>(DEF_SHARE);
   const [pos, setPos] = useState<{ la: number; lo: number; ac: number } | null>(null); const [places, setPlaces] = useState<Place[]>([]); const [events, setEvents] = useState<Ev[]>([]); const [pname, setPname] = useState('');
   const [err, setErr] = useState(''); const [now, setNow] = useState(Date.now()); const [invite, setInvite] = useState<string | null>(null); const [sent, setSent] = useState(0);
   const last = useRef(0); const prev = useRef(new Map<string, { la: number; lo: number }>()); const seen = useRef(false);
-  useEffect(() => { (async () => { setMe(await ensureIdentity('')); setCh((await loadChannels()).find((c) => c.id === id) ?? null); setShare({ ...DEF, ...(await getKV<Partial<Share>>(`circle.share.${id}`, {})) }); setPlaces(await getKV<Place[]>(`circle.places.${id}`, [])); setEvents(await getKV<Ev[]>(`circle.events.${id}`, [])); })(); }, [id]);
+  useEffect(() => { (async () => { setMe(await ensureIdentity('')); setCh((await loadChannels()).find((c) => c.id === id) ?? null); setShare(await loadShare(id)); setPlaces(await getKV<Place[]>(`circle.places.${id}`, [])); setEvents(await getKV<Ev[]>(`circle.events.${id}`, [])); })(); }, [id]);
   useEffect(() => { const i = setInterval(() => setNow(Date.now()), 15000); return () => clearInterval(i); }, []);
   const refresh = async () => {
     const chs = await loadChannels(); const c = chs.find((x) => x.id === id); if (!c) return; const keys = keyMap(chs); const list = (await dbStore.list(id, 400)).filter((m) => m.kind === 'loc');
@@ -91,23 +90,13 @@ export function CircleView({ id }: { id: string }) {
     if (evs.length) { const all = [...evs, ...events].slice(0, 30); setEvents(all); void setKV(`circle.events.${id}`, all); for (const e of evs) void notifyNow(t('circ.title'), e.text); }
   };
   useEffect(() => { void refresh(); return onMeshChange(() => void refresh()); }, [id, places]);
-  const update = async (s: Partial<Share>) => { const n = { ...share, ...s }; setShare(n); await setKV(`circle.share.${id}`, n); };
-  const battery = async (): Promise<number | null> => { try { const b = await (navigator as any).getBattery?.(); return b ? b.level : null; } catch { return null; } };
-  const send = async (st: LocState, p = pos) => {
-    if (!me || !ch || !p) return; const bt = await battery();
-    const m = await createMessage(me, { id: ch.id, key: keyMap([ch]).get(ch.id) }, encodeLoc(p.la, p.lo, p.ac, bt, st, Date.now(), share.precision), 'loc');
-    await getNode().publish(m); await dbStore.markMine(m.id); setSent(Date.now()); last.current = Date.now(); void refresh();
-  };
+  const update = async (s: Partial<Share>) => { const n = { ...share, ...s }; setShare(n); await setKV(`circle.share.${id}`, n); await syncSharing(); };
+  const send = async (st: LocState, p = pos) => { if (!p) return; const at = await sendLoc(id, st, p, share.precision); if (at) { setSent(at); last.current = at; void refresh(); } };
   useEffect(() => {
     if (!navigator.geolocation) return; setErr('');
     const w = navigator.geolocation.watchPosition((g) => { const p = { la: g.coords.latitude, lo: g.coords.longitude, ac: g.coords.accuracy }; setPos(p); }, () => setErr(t('circ.nogps')), { enableHighAccuracy: true, maximumAge: 20000, timeout: 30000 });
     return () => navigator.geolocation.clearWatch(w);
   }, []);
-  useEffect(() => { // share on a timer while the app is open
-    if (!share.on || !pos) return; let dead = false;
-    const tick = async () => { if (dead) return; const every = intervalFor(share.mode, await battery()) * 1000; if (Date.now() - last.current >= every) await send('ok'); };
-    void tick(); const i = setInterval(() => void tick(), 15000); return () => { dead = true; clearInterval(i); };
-  }, [share.on, share.mode, share.precision, !!pos, ch?.id]);
   const mePlain = useMemo(() => pos, [pos?.la, pos?.lo]);
   const addPlace = async () => { if (!pos || !pname.trim()) return; const n = [...places, { id: String(Date.now()), name: pname.trim().slice(0, 32), la: pos.la, lo: pos.lo, r: 150 }]; setPlaces(n); setPname(''); await setKV(`circle.places.${id}`, n); };
   const delPlace = async (pid: string) => { const n = places.filter((p) => p.id !== pid); setPlaces(n); await setKV(`circle.places.${id}`, n); };

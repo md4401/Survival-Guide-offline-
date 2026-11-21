@@ -69,11 +69,13 @@ import { ExploreHub, MoreHub } from './features/home/Hubs';
 import { CirclesHub, CircleView } from './features/circles/Circles';
 import { useEffect } from 'preact/hooks';
 import { resumePending } from './ai/installer';
+import { syncSharing } from './lib/circleShare';
+import { resumeBle } from './lib/mesh/bleRuntime';
 import { t } from './i18n';
 
 export function App() {
   useSettings();
-  useEffect(() => { const id = setTimeout(() => { void resumePending(); }, 4000); return () => clearTimeout(id); }, []);
+  useEffect(() => { const id = setTimeout(() => { void resumePending(); void syncSharing(); void resumeBle(); }, 4000); return () => clearTimeout(id); }, []);
   const [r, arg, arg2] = usePath();
   let view;
   switch (r) {

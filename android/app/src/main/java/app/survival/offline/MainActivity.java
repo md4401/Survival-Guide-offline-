@@ -18,6 +18,8 @@ public class MainActivity extends BridgeActivity {
     public void onCreate(Bundle savedInstanceState) {
         registerPlugin(MagnetometerPlugin.class);
         registerPlugin(BlePlugin.class);
+        registerPlugin(BackgroundPlugin.class);
+        registerPlugin(TorPlugin.class);
         applyLiveUpdate();
         super.onCreate(savedInstanceState);
     }
