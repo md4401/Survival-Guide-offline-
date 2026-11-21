@@ -13,7 +13,8 @@
 - Gemma may require accepting a license on Hugging Face
 
 ## Languages
-- es/fr/ar/hi/zh: ~170 essential UI keys (and the 24 guides, as drafts) are machine-translated → native-speaker review before anything is published; remaining UI keys fall back to English; Arabic needs a visual pass on every screen
+- es/fr/ar/hi/zh: about 1,050 of 1,420 UI keys are machine-translated drafts (home, explore, tools, circles, messages, calculator, agenda, notes, signals, trail, inventory, updates...) and need native-speaker review. About 370 keys (mostly plans/premium, assistant model screens, library, learn, climate, family plan, readiness) still fall back to English. Guides and scenarios exist there only as title and summary
+- Arabic: the automated layout sweep (`npm run test:a11y`, en/pt/ar, 38 screens at 360 px) is clean; a visual pass on a real device is still needed
 
 ## Product / engineering
 - Build and run android/ and ios/ (Android Studio / Xcode); test torch, GPS, wake lock, battery API on real phones; test on a low-end Android with low battery
@@ -22,7 +23,6 @@
 - Compass needs a real-device test; backup UI tested only in headless Chromium
 - Error reports have no server (endpoint `null`)
 - Readiness score, learn/quizzes, offline maps, regional risk rules: out of MVP scope
-- Not translated: scenario `timeline` text in es/fr/ar/hi/zh; 72 UI keys (AI screens, climate-zone descriptions) in those languages
 - Legal: `docs/PRIVACY.md` / `docs/TERMS.md` are drafts for a lawyer (publisher identity, governing law, liability)
 - Store: screenshots exist in `store/` (en/pt/ar, phone size); need icons/feature graphic/listing text and store accounts
 
