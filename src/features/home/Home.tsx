@@ -51,7 +51,7 @@ export function Home() {
         <a class="btn tool" href={href('gps')}><span class="ico" aria-hidden="true">📍</span><span>{t('home.gps')}</span></a>
         <a class="btn tool" href={href('compass')}><span class="ico" aria-hidden="true">🧭</span><span>{t('compass.title')}</span></a>
         <a class="btn tool" href={href('signal')}><span class="ico" aria-hidden="true">🆘</span><span>{t('home.sos')}</span></a>
-        <a class="btn tool" href={href('messages')}><span class="ico" aria-hidden="true">💬</span><span>{t('home.messages')}</span></a>
+        <a class="btn tool" href={href('circles')}><span class="ico" aria-hidden="true">👪</span><span>{t('circ.title')}</span></a>
         {hasAi ? <a class="btn tool" href={href('assistant')}><span class="ico" aria-hidden="true">🤖</span><span>{t('ai.title')}</span></a> : <a class="btn tool" href={href('prepare', 'kit', '72h')}><span class="ico" aria-hidden="true">🎒</span><span>{t('nav.prepare')}</span></a>}
       </div>
       <a class="btn card hub-card" href={href('explore')}><span class="ico" aria-hidden="true">🧭</span><b>{t('home.explore')}</b><span class="muted">{t('home.tagline')}</span></a>
