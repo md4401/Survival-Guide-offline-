@@ -1,7 +1,7 @@
 # Premium plan: what is Free and what is Premium
 
 > Generated from `src/data/plans.ts` by `npm run plans`. Edit the data file, not this document.
-> **Status:** Premium is **not on sale yet** (`FLAGS.premium = false`). Prices below are hypotheses to validate, not decisions.
+> **Status:** everything is **free** (DECISIONS #78). No Premium plan is on sale.
 
 ## 1. Principles (from the product spec §1-2 and §11)
 1. **Whatever protects life is always free**, in every language: triage, emergency numbers, flashlight/SOS, first aid essentials, water, shelter, evacuation, nearby messaging for SOS. The code enforces it (`canAccess()`, the validator, and a test that fails if any `vital` feature is not free).
@@ -13,9 +13,9 @@
 ## 2. Summary
 | | Count |
 |---|---|
-| Free | 30 |
-| Free + Premium (essential version free, depth in Premium) | 3 |
-| Premium | 23 |
+| Free | 60 |
+| Free + Premium (essential version free, depth in Premium) | 0 |
+| Premium | 0 |
 | Vital (always free) | 19 |
 
 ## 3. Feature matrix
@@ -24,8 +24,8 @@
 | Feature | Plan | Vital | Built | Note |
 |---|---|---|---|---|
 | Optional AI assistant (any model size) | **Free** |  | yes | ask and summarise from reviewed guides; the user picks any model size |
-| AI personal plan, tutor and quiz | **Premium** |  | planned | personalised 72 h plan, tutor, quiz, emergency phrases |
-| Read steps aloud | **Premium** |  | yes | read steps aloud, offline voices |
+| AI personal plan, tutor and quiz | **Free** |  | planned | personalised 72 h plan, tutor, quiz, emergency phrases |
+| Read steps aloud | **Free** |  | yes | read steps aloud, offline voices |
 
 ### Almanac
 | Feature | Plan | Vital | Built | Note |
@@ -35,16 +35,16 @@
 | 250 countries and territories | **Free** |  | yes |  |
 | Köppen climate for all countries and 1100+ cities | **Free** |  | yes | Köppen class for all countries and up to 5 cities each |
 | Reference tables | **Free** |  | yes |  |
-| Climate comparator and monthly normals | **Premium** |  | planned | compare two places, monthly normals, filters |
-| Disaster-risk sheet per country | **Premium** |  | planned | disaster-risk sheet per country |
+| Climate comparator and monthly normals | **Free** |  | planned | compare two places, monthly normals, filters |
+| Disaster-risk sheet per country | **Free** |  | planned | disaster-risk sheet per country |
 
 ### Communication
 | Feature | Plan | Vital | Built | Note |
 |---|---|---|---|---|
 | Nearby messages: SOS, public channel, QR bundles, live link, 3 private channels | **Free** | yes | yes | signed messages, public channel + SOS broadcast, QR/text bundles, live link with 1 device, 3 private channels, 7-day history |
-| Nearby messages plus: unlimited channels, 5 live links, 30-day history | **Premium** |  | yes | unlimited private channels, up to 5 live links relaying at once, 30-day history, verified contacts |
+| Nearby messages plus: unlimited channels, 5 live links, 30-day history | **Free** |  | yes | unlimited private channels, up to 5 live links relaying at once, 30-day history, verified contacts |
 | Morse converter and phonetic alphabet | **Free** | yes | yes |  |
-| Radio guide | **Premium** |  | planned |  |
+| Radio guide | **Free** |  | planned |  |
 
 ### Emergency
 | Feature | Plan | Vital | Built | Note |
@@ -55,62 +55,62 @@
 | Whistle and alarm | **Free** | yes | yes |  |
 | Share GPS coordinates | **Free** | yes | yes |  |
 | Visual signalling screen | **Free** | yes | yes |  |
-| Full emergency medical card | **Premium** |  | yes | full medical card with allergies, medicines and contacts |
-| Silent mode | **Premium** |  | yes |  |
+| Full emergency medical card | **Free** |  | yes | full medical card with allergies, medicines and contacts |
+| Silent mode | **Free** |  | yes |  |
 
 ### Family plan
 | Feature | Plan | Vital | Built | Note |
 |---|---|---|---|---|
 | Family plan: contacts and meeting point | **Free** | yes | yes | contacts and meeting points |
-| Full family plan, routes and PDF | **Premium** |  | yes | evacuation routes, roles, children rules, medical file, PDF |
+| Full family plan, routes and PDF | **Free** |  | yes | evacuation routes, roles, children rules, medical file, PDF |
 
 ### First aid
 | Feature | Plan | Vital | Built | Note |
 |---|---|---|---|---|
 | Life-saving first aid | **Free** | yes | yes |  |
-| Extended first-aid library and decision trees | Free + Premium |  | yes | decision trees, children/older adults/pregnancy adaptations are premium |
+| Extended first-aid library and decision trees | **Free** |  | yes | decision trees, children/older adults/pregnancy adaptations are premium |
 
 ### Food
 | Feature | Plan | Vital | Built | Note |
 |---|---|---|---|---|
 | Food basics: rationing, keeping, cooking | **Free** | yes | yes |  |
-| Wild plants, fishing, crisis garden | **Premium** |  | planned | wild plants, fishing, crisis garden |
+| Wild plants, fishing, crisis garden | **Free** |  | yes | wild plants, fishing, crisis garden |
 
 ### Learn
 | Feature | Plan | Vital | Built | Note |
 |---|---|---|---|---|
 | Intro lessons | **Free** |  | yes |  |
-| Full tracks, drills and certificate | **Premium** |  | yes | full tracks, crisis drills, certificate |
+| Full tracks, drills and certificate | **Free** |  | yes | full tracks, crisis drills, certificate |
 
 ### Navigation
 | Feature | Plan | Vital | Built | Note |
 |---|---|---|---|---|
 | Compass | **Free** | yes | yes |  |
-| Offline maps | **Premium** |  | planned |  |
-| Return trail | **Premium** |  | yes |  |
-| Altimeter and barometer | **Premium** |  | planned |  |
+| Offline maps | **Free** |  | planned |  |
+| Return trail | **Free** |  | yes |  |
+| Altimeter and barometer | **Free** |  | planned |  |
 
 ### Prepare
 | Feature | Plan | Vital | Built | Note |
 |---|---|---|---|---|
 | 72 h and car kits with checklist and calculator | **Free** |  | yes | 72 h kit and car kit with checklist and people × days calculator |
-| Readiness score | Free + Premium |  | yes | score and next step free; detailed breakdown per profile premium |
-| Inventory with expiry reminders | **Premium** |  | yes | items with quantity, expiry date and reminders |
-| Kits by profile and region | **Premium** |  | planned |  |
+| Readiness score | **Free** |  | yes | score and next step free; detailed breakdown per profile premium |
+| Inventory with expiry reminders | **Free** |  | yes | items with quantity, expiry date and reminders |
+| Kits by profile and region | **Free** |  | yes |  |
 
 ### Scenarios
 | Feature | Plan | Vital | Built | Note |
 |---|---|---|---|---|
 | 8 essential scenarios | **Free** | yes | yes | blackout, storm, flood, house fire, heat, cold, earthquake, lost |
 | Crisis mode (day counter, timeline, diary) | **Free** | yes | yes |  |
-| All 40+ scenarios | **Premium** |  | planned | 40+ scenarios with the full timeline |
-| Variants by profile (baby, older adult, pet…) | **Premium** |  | planned | baby, older adult, reduced mobility, pet, high-rise |
+| All 40+ scenarios | **Free** |  | yes | 40+ scenarios with the full timeline |
+| Variants by profile (baby, older adult, pet…) | **Free** |  | planned | baby, older adult, reduced mobility, pet, high-rise |
 
 ### Shelter and fire
 | Feature | Plan | Vital | Built | Note |
 |---|---|---|---|---|
 | Shelter, fire and temperature | **Free** | yes | yes |  |
-| Knots with illustrations | **Premium** |  | planned |  |
+| Knots with illustrations | **Free** |  | yes |  |
 
 ### System
 | Feature | Plan | Vital | Built | Note |
@@ -118,30 +118,34 @@
 | Offline search and favorites | **Free** |  | yes |  |
 | Dark/red themes, font size, accessibility | **Free** | yes | yes |  |
 | All languages | **Free** | yes | yes | all languages are free; only review status differs |
-| Encrypted backup and restore | Free + Premium |  | yes | encrypted file backup free; scheduled reminders premium |
-| PDF to print | **Premium** |  | yes |  |
-| Optional account to sync devices | **Premium** |  | planned | optional account, only to sync devices/family |
+| Encrypted backup and restore | **Free** |  | yes | encrypted file backup free; scheduled reminders premium |
+| PDF to print | **Free** |  | yes |  |
+| Optional account to sync devices | **Free** |  | planned | optional account, only to sync devices/family |
 | No ads, no upgrade prompts in emergencies | **Free** | yes | yes | no upgrade prompt in Emergency or Crisis, no ads ever |
 
 ### Tools
 | Feature | Plan | Vital | Built | Note |
 |---|---|---|---|---|
 | Timer, converter and notes | **Free** |  | yes |  |
+| Contraction timer | **Free** |  | yes |  |
+| Offline star map | **Free** |  | yes |  |
+| Trip checklist generator | **Free** |  | yes |  |
+| Supply consumption log and daily menu | **Free** |  | yes |  |
 | undefined | **Free** |  | yes | calculator, audio recorder, QR reader, agenda, sound level meter, metal detector (magnetic sensor), compass, level, clock, calendar, notes |
 
 ### Water
 | Feature | Plan | Vital | Built | Note |
 |---|---|---|---|---|
 | Water: find, purify, store, calculators | **Free** | yes | yes | find, boil, chlorine, filter, store, calculators |
-| Water by region | **Premium** |  | planned |  |
-| 30-day water plan | **Premium** |  | planned |  |
+| Water by region | **Free** |  | planned |  |
+| 30-day water plan | **Free** |  | planned |  |
 
 ## 4. Numeric limits
 | Limit | Free | Premium |
 |---|---|---|
-| Private message channels | 3 | unlimited |
-| Live links at once | 1 | 5 |
-| Message history (days) | 7 | 30 |
+| Private message channels | Infinity | unlimited |
+| Live links at once | 5 | 5 |
+| Message history (days) | 30 | 30 |
 
 While Premium is off, **everyone gets the Free values** and Premium-only features are simply unavailable.
 

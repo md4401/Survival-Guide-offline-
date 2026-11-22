@@ -268,3 +268,30 @@ describe('step pictograms', () => {
     for (const s of ['Wash hands', 'Cubra a ferida', 'Walk away', 'zzz']) expect(PICTO_IDS).toContain(pictoFor(s));
   });
 });
+
+import { altAz, STARS, visibleStars, tripList, contractionStats, daysLeft, crisisMenu } from '../src/lib/extras';
+describe('extras', () => {
+  it('Polaris altitude is about the latitude in the north', () => {
+    const p = STARS.find((s) => s.name === 'Polaris')!; const a = altAz(p, 45, 10, Date.UTC(2026, 5, 1, 22)); expect(Math.abs(a.alt - 45)).toBeLessThan(2); expect(a.az < 5 || a.az > 355).toBe(true);
+  });
+  it('a star on the meridian has altitude 90 - |lat - dec|', () => {
+    const s = { name: 'x', ra: 0, dec: 20, mag: 1 }; const ms = Date.UTC(2026, 2, 1, 0); const lon = (s.ra * 15 - ((Math.floor(0) + 0) || 0)); void lon;
+    const g = ((280.46061837 + 360.98564736629 * (ms / 86400000 + 2440587.5 - 2451545.0)) % 360 + 360) % 360; const l = (s.ra * 15 - g + 360) % 360;
+    expect(altAz(s, 40, l, ms).alt).toBeCloseTo(70, 1);
+  });
+  it('southern observers see the Southern Cross, northern ones usually do not', () => {
+    const t = Date.UTC(2026, 3, 15, 23); const south = visibleStars(-30, 25, t).map((x) => x.s.name); const north = visibleStars(60, 25, t).map((x) => x.s.name);
+    expect(south.length).toBeGreaterThan(0); expect(north).not.toContain('Acrux');
+  });
+  it('trip list scales with people and days and adds activity items', () => {
+    const l = tripList({ activity: 'boat', days: 2, people: 3, cold: false }); expect(l.find((x) => x.id === 'water')!.qty).toBe(12); expect(l.find((x) => x.id === 'pfd')!.qty).toBe(3); expect(tripList({ activity: 'winter', days: 1, people: 1, cold: true }).some((x) => x.id === 'shovel')).toBe(true);
+  });
+  it('contraction stats', () => {
+    const s = contractionStats([{ start: 0, end: 60000 }, { start: 600000, end: 660000 }, { start: 1200000, end: 1250000 }]);
+    expect(s.count).toBe(3); expect(Math.round(s.avgDuration)).toBe(57); expect(s.avgInterval).toBe(600);
+  });
+  it('days left and menu', () => {
+    expect(daysLeft(60, 40000, 2, [], 3, 2000).water).toBe(10); expect(daysLeft(60, 40000, 2, [{ at: 0, water: 6, kcal: 4000 }]).food).toBe(9);
+    expect(crisisMenu(2000, 4)).toHaveLength(4); expect(crisisMenu(2000, 4)[0].kcal).toBe(500);
+  });
+});

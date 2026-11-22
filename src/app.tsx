@@ -74,10 +74,11 @@ import { processQueue } from './lib/sms';
 import { resumeBle } from './lib/mesh/bleRuntime';
 import { CprMetronome, Lightning, Daylight, Incident, Ration, FoodSafe } from './features/tools/Field1';
 import { Chlorine, EvacTimer, HikePlan, Headcount, Shifts, Inclinometer, CoordConv, Autonomy, Vitals, Hydration, Meds, HouseMap, Daily, SosSms } from './features/tools/Field2';
+import { Contractions, StarMap, TripList, Consumption } from './features/tools/Field3';
 import { FIGURES, Figure } from './components/figures/Figures';
 import { t } from './i18n';
 
-const TOOL: Record<string, any> = { cpr: CprMetronome, lightning: Lightning, daylight: Daylight, incident: Incident, ration: Ration, foodsafe: FoodSafe, chlorine: Chlorine, evac: EvacTimer, hike: HikePlan, headcount: Headcount, shifts: Shifts, inclinometer: Inclinometer, coords: CoordConv, autonomy: Autonomy, vitals: Vitals, hydration: Hydration, meds: Meds, housemap: HouseMap, daily: Daily, sms: SosSms };
+const TOOL: Record<string, any> = { contractions: Contractions, stars: StarMap, trip: TripList, consumption: Consumption, cpr: CprMetronome, lightning: Lightning, daylight: Daylight, incident: Incident, ration: Ration, foodsafe: FoodSafe, chlorine: Chlorine, evac: EvacTimer, hike: HikePlan, headcount: Headcount, shifts: Shifts, inclinometer: Inclinometer, coords: CoordConv, autonomy: Autonomy, vitals: Vitals, hydration: Hydration, meds: Meds, housemap: HouseMap, daily: Daily, sms: SosSms };
 
 export function App() {
   useSettings();

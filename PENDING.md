@@ -82,3 +82,8 @@
 ## Guide completeness (step pictograms + vital batch)
 - Every step of every guide now shows an auto-chosen pictogram (`src/lib/picto.ts`, 47 icons; ~80% en / ~75% pt steps map to a specific icon, rest use a neutral dot).
 - 218 guides now have long sections (details/signs/tips/help), including ALL vital guides and scenarios; 42 have drawings. About 420 non-vital guides still only have steps. Continue with new `scripts/enrich/*.txt` batches. All text is draft and needs professional review.
+
+## Everything free + last tools (DECISIONS #78)
+- All features are free; licensing, billing and pack-server items above are no longer planned. Revisit only if a paid tier is decided.
+- Still NOT built (cannot be done honestly here): offline maps (no tile source), altimeter/barometer (no web sensor), official alerts (no verifiable API), account sync, tide tables and monthly climate normals (no data source), barcode inventory, semaphore alphabet table (content not verified), regional water rules, 30-day water plan, wild-plant ID by photo (deliberately excluded for safety).
+- Star map shows ~28 stars only, no planets or Moon; contraction timer, consumption defaults (3 L, 2,000 kcal) and trip lists are drafts that need professional review.

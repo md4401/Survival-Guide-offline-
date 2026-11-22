@@ -74,7 +74,7 @@ try {
   await go('world/cmap', 'svg circle'); await page.waitForFunction(() => document.querySelectorAll('main svg circle').length > 1000, null, { timeout: 15000 }).catch(() => {}); check('climate map plots 1000+ cities', (await page.$$eval('main svg circle', (e) => e.length)) > 1000);
   await go('world/numbers', 'section.card'); await page.waitForSelector('text=250 countries and territories'); check('world in numbers', true);
   await go('guide/water.diy-filter', 'ol.steps li');
-  await page.click('button:has-text("Report an error")'); await page.fill('textarea', 'step 3 unclear'); await page.click('button.btn-danger');
+  await page.click('button:has-text("Report an error")'); await page.fill('textarea[placeholder="What is wrong or unclear?"]', 'step 3 unclear'); await page.click('main button.btn-danger');
   await page.waitForSelector('[role=status]:has-text("Saved on this device")'); check('error report saved offline', true);
   await go('settings', 'input[type=password]');
   await page.waitForSelector('text=Saved error reports (1)'); check('report listed in settings', true);
@@ -129,7 +129,7 @@ try {
     await go('library/scales', 'main'); check('heat index calculator works', (await page.textContent('main')).includes('°C'));
     await go('learn/quiz', 'main'); await page.click('main section button >> nth=0'); check('quiz gives feedback', (await page.textContent('main')).length > 40);
     const gated = ['trail', 'medcard', 'silent', 'inventory', 'learn/drill'];
-    for (const h of gated) { await go(h, 'main'); check(`#/${h} is gated for normal users`, (await page.textContent('main')).includes('not available yet')); }
+    for (const h of gated) { await go(h, 'main'); check(`#/${h} is free for everyone`, !(await page.textContent('main')).includes('not available yet')); }
     await go('settings', 'select'); await page.check('input[type=checkbox] >> nth=2');
     for (const h of ['guide/comms.signals', 'guide/firstaid.triage', 'guide/shelter.fire']) { await go(h, 'ol.steps li'); check(`${h} (draft) renders in Developer mode`, true); }
     for (const h of gated) { await go(h, 'main'); check(`#/${h} opens in Developer mode`, !(await page.textContent('main')).includes('not available yet')); }
@@ -184,6 +184,9 @@ try {
     await page.click('button.btn-danger'); check('CPR metronome stops', true);
     await go('tools/lightning', 'button.primary'); await page.click('button.primary'); await wait(1200); await page.click('button.btn-danger'); await page.waitForSelector('text=Close: take shelter now'); check('lightning meter warns when thunder is close', true);
     await go('tools/ration', 'input'); await page.waitForSelector('text=per person per day'); check('ration plan shows days and per-person amounts', (await page.textContent('main')).includes('per person per day'));
+    await go('tools/trip', 'ul.list li'); check('trip checklist generates items', (await page.$$eval('ul.list li', (e) => e.length)) > 10);
+    await go('tools/stars', 'svg[role=img]'); check('star map renders', !!(await page.$('svg[role=img]')));
+    await go('tools/contractions', 'button.help-btn'); await page.click('button.help-btn'); check('contraction timer starts', !!(await page.$('[role=timer]')));
     await go('tools/incident', 'button:has-text("Tourniquet applied")'); await page.click('button:has-text("Tourniquet applied")'); await page.waitForSelector('text=Tourniquet time'); check('incident log stamps a tourniquet time', true);
     await go('tools/coords', 'input'); await page.fill('input >> nth=0', '37.4220'); await page.fill('input >> nth=1', '-122.0841'); await page.waitForSelector('text=849VCWC8+R'); check('coordinate converter shows UTM and Plus Code', true);
     await go('tools/foodsafe', 'button.primary'); await page.click('button.primary'); await page.waitForSelector('text=Still within the safe time'); check('food safety timer starts', true);

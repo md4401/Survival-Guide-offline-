@@ -1,8 +1,6 @@
-import { FLAGS } from '../flags';
-import { licenseStatus, type License } from '../interfaces/license';
+import type { License } from '../interfaces/license';
 
-/** Premium features are usable with an active/grace license while Premium is on, OR in Developer mode (so they can be tried before launch). Vital features never call this. */
-export function premiumUnlocked(o: { dev: boolean }, lic: License | null, nowSec = Date.now() / 1000): boolean {
-  if (o.dev) return true;
-  return FLAGS.premium && !!lic && licenseStatus(lic, nowSec) !== 'expired';
+/** Everything in the app is free (DECISIONS #78): this always returns true. Kept as a single switch in case a paid tier is ever reintroduced; vital features never depend on it. */
+export function premiumUnlocked(_o: { dev: boolean }, _lic: License | null, _nowSec = Date.now() / 1000): boolean {
+  return true;
 }
