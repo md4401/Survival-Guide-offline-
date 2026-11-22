@@ -328,3 +328,40 @@ describe('games', () => {
     expect(G.breathPhase([4, 0, 6, 0], 5)).toEqual({ phase: 2, left: 5 }); expect(G.breathPhase([4, 4, 4, 4], 4.5).phase).toBe(1);
   });
 });
+
+import * as H from '../src/lib/games2';
+describe('games 2', () => {
+  it('sudoku puzzle has one solution and the right number of blanks', () => {
+    const { puzzle, solution } = H.sudokuPuzzle(40); expect(puzzle.filter((v) => !v).length).toBe(40); expect(H.countSolutions(puzzle.slice())).toBe(1);
+    expect(solution.every((v) => v >= 1 && v <= 9)).toBe(true); expect(H.sudokuConflicts(solution).size).toBe(0); expect(puzzle.every((v, i) => !v || v === solution[i])).toBe(true);
+    const bad = solution.slice(); bad[0] = bad[1]; expect(H.sudokuConflicts(bad).size).toBeGreaterThan(0);
+  });
+  it('connect four: gravity, wins, and the AI blocks and wins', () => {
+    let b = H.c4New(); for (let i = 0; i < 4; i++) b = H.c4Drop(b, 0, 1)!; expect(H.c4Winner(b)).toBe(1); expect(H.c4Drop(Array(42).fill(1) as H.C4, 0, 1)).toBeNull();
+    let t = H.c4New(); for (const c of [0, 1, 2]) t = H.c4Drop(t, c, 1)!; expect(H.c4Best(t, 2, 4)).toBe(3);
+    let w = H.c4New(); for (const c of [1, 2, 3]) w = H.c4Drop(w, c, 2)!; expect([0, 4]).toContain(H.c4Best(w, 2, 4));
+  });
+  it('reversi: opening moves, flips and counts', () => {
+    const b = H.rvNew(); expect(H.rvMoves(b, 1).sort((a, c) => a - c)).toEqual([19, 26, 37, 44]); const n = H.rvPlay(b, 19, 1); expect(H.rvCount(n)).toEqual({ black: 4, white: 1 }); expect(H.rvBest(b, 2)).toBeGreaterThanOrEqual(0);
+  });
+  it('sliding puzzle shuffles to an unsolved, reachable state', () => {
+    const s = H.slideShuffle(); expect(H.slideSolved(s)).toBe(false); expect(s.slice().sort()).toEqual([0, 1, 2, 3, 4, 5, 6, 7, 8]);
+    let b = [1, 2, 3, 4, 5, 6, 7, 0, 8]; b = H.slideMove(b, 8); expect(H.slideSolved(b)).toBe(true);
+  });
+  it('snake moves, grows and dies at walls', () => {
+    let s = H.snakeNew(10); s = { ...s, food: [5, 4] }; s = H.snakeStep(s); expect(s.snake[0]).toEqual([5, 4]); expect(s.score).toBe(1); expect(s.snake.length).toBe(4);
+    expect(H.snakeTurn(s, [0, -1]).dir).toEqual([0, 1]); let w = H.snakeNew(5); for (let i = 0; i < 10; i++) w = H.snakeStep(w); expect(w.alive).toBe(false);
+  });
+  it('word marks handle repeated letters', () => {
+    expect(H.wordMarks('WATER', 'WATER')).toEqual(['hit', 'hit', 'hit', 'hit', 'hit']); expect(H.wordMarks('ABBEY', 'BABES')).toEqual(['near', 'near', 'hit', 'hit', 'miss']); expect(H.wordMarks('PEDRA', 'pêdra').every((m) => m === 'hit')).toBe(true);
+    for (const l of Object.values(H.WORDS5)) for (const w of l) expect(w.length).toBe(5);
+  });
+  it('colour sort pours only onto matching tops', () => {
+    const t = H.sortNew(); expect(t.flat().length).toBe(20); expect(t.length).toBe(7); const a = [[1, 2], [1], [], [2, 2]]; expect(H.sortPour(a, 0, 1)).toBeNull(); expect(H.sortPour(a, 0, 3)![3].length).toBe(3); expect(H.sortPour(a, 1, 2)![2]).toEqual([1]); expect(H.sortSolved([[1, 1, 1, 1], [], [2, 2, 2, 2]])).toBe(true);
+  });
+  it('mancala: sowing, extra turn, capture and end', () => {
+    const b = H.kNew(); const r = H.kMove(b, 2, 0); expect(r.again).toBe(true); expect(r.board[6]).toBe(1); expect(r.board.reduce((a, c) => a + c, 0)).toBe(48);
+    const cap = [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0]; const c = H.kMove(cap, 0, 0); expect(c.board[6]).toBe(6);
+    const end = [0, 0, 0, 0, 0, 1, 10, 3, 0, 0, 0, 0, 0, 5]; const e = H.kMove(end, 5, 0); expect(e.over).toBe(true); expect(e.board[6] + e.board[13]).toBe(19); expect(H.kBest(H.kNew(), 0, 4)).toBeGreaterThanOrEqual(0);
+  });
+});

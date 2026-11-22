@@ -204,10 +204,16 @@ try {
   }
   // Games
   {
-    await go('games', '.hub-card'); check('games hub lists 12 games', (await page.$$eval('.hub-card', (e) => e.length)) === 12);
+    await go('games', '.game-card'); check('games hub lists 21 games', (await page.$$eval('.game-card', (e) => e.length)) === 21);
     await go('games/memory', '.gm-cell'); await page.click('.gm-cell >> nth=0'); await page.click('.gm-cell >> nth=1'); check('memory flips cards', (await page.$$eval('.gm-cell', (e) => e.length)) === 16);
     await go('games/ttt', '.gm-cell'); await page.click('.gm-cell >> nth=4'); check('tic-tac-toe answers', (await page.$$eval('.gm-cell', (e) => e.filter((c) => c.textContent).length)) === 2);
     await go('games/g2048', '.tile'); check('2048 renders 16 tiles', (await page.$$eval('.tile', (e) => e.length)) === 16);
+    await go('games/sudoku', '.sdk-c'); check('sudoku renders 81 cells with givens', (await page.$$eval('.sdk-c', (e) => e.length)) === 81 && (await page.$$eval('.sdk-c.given', (e) => e.length)) > 30);
+    await go('games/four', '.disc'); await page.click('.disc >> nth=3'); await page.waitForTimeout(300); check('four in a row: AI answers', (await page.$$eval('.disc.d1, .disc.d2', (e) => e.length)) === 2);
+    await go('games/reversi', '.rv-c'); check('reversi shows 4 starting stones', (await page.$$eval('.stone', (e) => e.length)) === 4);
+    await go('games/snake', '.sn'); check('snake grid renders', (await page.$$eval('.sn', (e) => e.length)) === 196);
+    await go('games/wordle', 'input'); await page.fill('input', 'water'); await page.click('button.primary'); check('word guess accepts a guess', (await page.$$eval('.wd-c.hit, .wd-c.near, .wd-c.miss', (e) => e.length)) === 5);
+    await go('games/mancala', '.mc-pit'); await page.click('.mc-pit:not(.them) >> nth=2'); check('mancala sows seeds', (await page.textContent('main')).includes('You 1'));
     await go('games/mines', '.gm-cell'); await page.click('.gm-cell >> nth=14'); check('minesweeper opens a square', (await page.$$eval('.gm-cell.open', (e) => e.length)) >= 1);
   }
   // Structure: five tabs, Explore and More hubs, grouped scenarios

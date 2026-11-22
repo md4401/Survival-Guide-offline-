@@ -5,6 +5,7 @@ import { getKV, setKV } from '../../db/dexie';
 import { getSettings, useSettings } from '../../db/settings';
 import { beep, buzz } from '../../lib/beep';
 import * as G from '../../lib/games';
+import { Sudoku, ConnectFour, Reversi, SlidePuzzle, SnakeGame, WordGuess, ColourSort, PopIt, Mancala } from './GamesMore';
 
 const Page = ({ title, children }: { title: string; children: any }) => <main class="stack"><h1>{title}</h1>{children}</main>;
 const num = (v: string) => { const n = parseInt(v, 10); return Number.isFinite(n) ? n : 0; };
@@ -15,17 +16,24 @@ function useBest(key: string): [number, (n: number, lowerIsBetter?: boolean) => 
   return [b, (n, low) => { if (n > 0 && (b === 0 || (low ? n < b : n > b))) { setB(n); void setKV(`games.best.${key}`, n); } }];
 }
 
-export const GAMES: Array<[id: string, icon: string, title: string, sub: string]> = [
-  ['memory', '🃏', 'gm.memory', 'gm.memory.sub'], ['ttt', '❌', 'gm.ttt', 'gm.ttt.sub'], ['hangman', '🔤', 'gm.hangman', 'gm.hangman.sub'], ['scramble', '🔀', 'gm.scramble', 'gm.scramble.sub'],
-  ['mines', '💣', 'gm.mines', 'gm.mines.sub'], ['g2048', '🔢', 'gm.g2048', 'gm.g2048.sub'], ['simon', '🎵', 'gm.simon', 'gm.simon.sub'], ['dice', '🎲', 'gm.dice', 'gm.dice.sub'],
-  ['picker', '🎯', 'gm.picker', 'gm.picker.sub'], ['teams', '👥', 'gm.teams', 'gm.teams.sub'], ['breathe', '🫁', 'gm.breathe', 'gm.breathe.sub'], ['tally', '➕', 'gm.tally', 'gm.tally.sub'],
+/** [id, icon, title key, sub key, category, gradient from, gradient to]. Dark gradients so the white label keeps its contrast. */
+export const GAMES: Array<[string, string, string, string, string, string, string]> = [
+  ['sudoku', '🔢', 'gm.sudoku', 'gm.sudoku.sub', 'puzzle', '#14507a', '#0b2a44'], ['slide', '🧩', 'gm.slide', 'gm.slide.sub', 'puzzle', '#6a2d83', '#33153f'], ['sort', '🧪', 'gm.sort', 'gm.sort.sub', 'puzzle', '#7a3b6a', '#3a1a33'],
+  ['g2048', '🔟', 'gm.g2048', 'gm.g2048.sub', 'puzzle', '#8a4a14', '#40220a'], ['mines', '💣', 'gm.mines', 'gm.mines.sub', 'puzzle', '#364049', '#171c21'], ['memory', '🃏', 'gm.memory', 'gm.memory.sub', 'puzzle', '#5c3a2a', '#2a1a12'],
+  ['ttt', '❌', 'gm.ttt', 'gm.ttt.sub', 'board', '#1b5a8a', '#0c2b44'], ['four', '🔴', 'gm.four', 'gm.four.sub', 'board', '#1f4d7a', '#0e2640'], ['reversi', '⚫', 'gm.reversi', 'gm.reversi.sub', 'board', '#1f6b3a', '#0d331c'], ['mancala', '🪨', 'gm.mancala', 'gm.mancala.sub', 'board', '#8a4a1c', '#3f200c'],
+  ['wordle', '🔠', 'gm.wordle', 'gm.wordle.sub', 'words', '#4a5a1b', '#222b0c'], ['hangman', '🔤', 'gm.hangman', 'gm.hangman.sub', 'words', '#8a3a1b', '#401a0c'], ['scramble', '🔀', 'gm.scramble', 'gm.scramble.sub', 'words', '#5a3a8a', '#2a1a44'],
+  ['snake', '🐍', 'gm.snake', 'gm.snake.sub', 'arcade', '#2a6b2a', '#123312'], ['simon', '🎵', 'gm.simon', 'gm.simon.sub', 'arcade', '#1b5a6b', '#0c2b33'], ['popit', '🫧', 'gm.popit', 'gm.popit.sub', 'arcade', '#7a5a14', '#3a2a0a'],
+  ['dice', '🎲', 'gm.dice', 'gm.dice.sub', 'tools', '#6b2a2a', '#331212'], ['picker', '🎯', 'gm.picker', 'gm.picker.sub', 'tools', '#2a4a6b', '#122233'], ['teams', '👥', 'gm.teams', 'gm.teams.sub', 'tools', '#2a6b5a', '#12332b'],
+  ['breathe', '🫁', 'gm.breathe', 'gm.breathe.sub', 'tools', '#1b6a6b', '#0c3233'], ['tally', '➕', 'gm.tally', 'gm.tally.sub', 'tools', '#4a4a4a', '#222'],
 ];
+const CATS = ['puzzle', 'board', 'words', 'arcade', 'tools'];
 
 export function GamesHub() {
   return (
     <Page title={t('gm.title')}>
       <p class="muted">{t('gm.intro')}</p>
-      <div class="grid2">{GAMES.map(([id, i, k, sub]) => <a class="btn hub-card" style="--c:var(--sky)" href={href('games', id)}><span class="ico" aria-hidden="true">{i}</span><b>{t(k)}</b><span class="muted">{t(sub)}</span></a>)}</div>
+      {CATS.map((c) => <section class="stack"><h2>{t(`gm.cat.${c}`)}</h2>
+        <div class="grid2">{GAMES.filter((g) => g[4] === c).map(([id, i, k, sub, , a, b]) => <a class="btn game-card" style={`--g1:${a};--g2:${b}`} href={href('games', id)}><span class="gc-ico" aria-hidden="true">{i}</span><b>{t(k)}</b><span>{t(sub)}</span></a>)}</div></section>)}
     </Page>
   );
 }
@@ -218,5 +226,5 @@ function Tally() {
   );
 }
 
-const VIEWS: Record<string, any> = { memory: Memory, ttt: Ttt, hangman: Hangman, scramble: Scramble, mines: Mines, g2048: G2048, simon: Simon, dice: Dice, picker: Picker, teams: Teams, breathe: Breathe, tally: Tally };
+const VIEWS: Record<string, any> = { sudoku: Sudoku, four: ConnectFour, reversi: Reversi, slide: SlidePuzzle, snake: SnakeGame, wordle: WordGuess, sort: ColourSort, popit: PopIt, mancala: Mancala, memory: Memory, ttt: Ttt, hangman: Hangman, scramble: Scramble, mines: Mines, g2048: G2048, simon: Simon, dice: Dice, picker: Picker, teams: Teams, breathe: Breathe, tally: Tally };
 export function Games({ id }: { id?: string }) { const V = id ? VIEWS[id] : null; void getSettings; return V ? <V /> : <GamesHub />; }
