@@ -21,6 +21,8 @@ related: [scenario.desert-survival, shelter.desert, water.trek-rationing]
 mistakes:
   - "Hiking at noon."
   - "Counting on finding water."
+details:
+  - "Heat, little water and long distances make careful timing vital. Walk early or late, rest in shade and carry more water than you expect to use."
 review:
   date: 2026-11-19
   level: draft

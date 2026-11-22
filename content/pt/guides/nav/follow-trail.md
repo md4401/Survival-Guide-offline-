@@ -22,6 +22,8 @@ related: [nav.route-planning, scenario.lost]
 mistakes:
   - "Seguir rastros de animais."
   - "Cortar caminho nas curvas da trilha."
+details:
+  - "Fique na trilha e perceba quando sair dela. Se o caminho sumir, volte ao último ponto onde tinha certeza."
 review:
   date: 2026-11-19
   level: draft

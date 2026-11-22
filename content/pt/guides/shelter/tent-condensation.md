@@ -21,6 +21,8 @@ related: [shelter.tent, shelter.fire-safety-shelter]
 mistakes:
   - "Cozinhar dentro de barraca fechada."
   - "Pendurar roupa molhada dentro."
+details:
+  - "A respiração e equipamentos molhados enchem a barraca de umidade. Abra os respiros, deixe roupas molhadas fora da área de dormir e evite cozinhar dentro."
 review:
   date: 2026-11-19
   level: draft

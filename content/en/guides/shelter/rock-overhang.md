@@ -21,6 +21,8 @@ related: [shelter.cave-safety, shelter.fire-reflector]
 mistakes:
   - "Lighting a big fire under a low roof."
   - "Ignoring signs of animals."
+details:
+  - "An overhang can shelter you fast, but check for loose rock above, animal signs and the path of runoff. Never stay under a rock that looks unstable."
 review:
   date: 2026-11-19
   level: draft

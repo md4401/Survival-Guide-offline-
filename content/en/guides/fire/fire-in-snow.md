@@ -21,6 +21,10 @@ related: [fire.wet-weather-fire, shelter.snow]
 mistakes:
   - "Building directly on snow."
   - "Lighting under a laden tree."
+details:
+  - "Snow melts under the fire and puts it out. A platform of green logs or stones keeps the flame above the wet."
+tips:
+  - "Keep the fire away from low branches, where heat can drop snow on it."
 review:
   date: 2026-11-19
   level: draft

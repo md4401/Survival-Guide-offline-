@@ -22,6 +22,8 @@ related: [shelter.tarp-setups, shelter.sleeping-insulation]
 mistakes:
   - "Pendurar alto demais."
   - "Esquecer o isolamento por baixo."
+details:
+  - "Pendure a rede entre duas árvores fortes num ângulo suave, sem esticar demais, e confira se ambas estão vivas e firmes. O ar frio passa por baixo, então coloque isolamento abaixo de você."
 review:
   date: 2026-11-19
   level: draft

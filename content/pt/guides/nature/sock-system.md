@@ -21,6 +21,8 @@ related: [hygiene.foot-care, firstaid.blisters]
 mistakes:
   - "Usar meias de algodão."
   - "Ignorar um ponto quente."
+details:
+  - "Boas meias evitam bolhas. Use um par justo e seco, leve reservas, troque quando úmidas e trate pontos quentes logo."
 review:
   date: 2026-11-19
   level: draft

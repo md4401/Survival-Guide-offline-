@@ -22,6 +22,8 @@ related: [shelter.tarp-setups, shelter.sleeping-insulation]
 mistakes:
   - "Hanging too high."
   - "Forgetting insulation below."
+details:
+  - "Hang a hammock between two strong trees at a gentle angle, not too tight, and check that both trees are alive and sturdy. Cold air flows under you, so add insulation below."
 review:
   date: 2026-11-19
   level: draft

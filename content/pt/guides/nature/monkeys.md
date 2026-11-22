@@ -21,6 +21,10 @@ related: [nature.rabies-awareness, firstaid.animal-bite]
 mistakes:
   - "Alimentá-los."
   - "Segurar comida à vista."
+details:
+  - "Não mostre nem ofereça comida, mantenha as bolsas fechadas e não encare nem sorria mostrando os dentes. Recue com calma se um macaco se aproximar."
+help:
+  - "Lave bem qualquer mordida ou arranhão e procure orientação médica."
 review:
   date: 2026-11-19
   level: draft

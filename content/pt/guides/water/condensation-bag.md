@@ -21,6 +21,8 @@ related: [water.solar-still, water.plant-water]
 mistakes:
   - "Usar plantas venenosas."
   - "Esperar grande quantidade."
+details:
+  - "Um saco transparente amarrado sobre galhos com folhas junta pouca água ao sol. É lento, então use como ajuda, não como fonte única."
 review:
   date: 2026-11-19
   level: draft

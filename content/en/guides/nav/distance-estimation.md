@@ -22,6 +22,8 @@ related: [nav.pace-counting, nav.topo-map]
 mistakes:
   - "Trusting a single guess."
   - "Judging across water or desert."
+details:
+  - "Compare to something of known size, count how many times a known length fits, and remember that clear air and flat ground make things look closer."
 review:
   date: 2026-11-19
   level: draft

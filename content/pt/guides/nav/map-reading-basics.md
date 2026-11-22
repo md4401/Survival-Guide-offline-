@@ -21,6 +21,8 @@ related: [nav.topo-map, nav.compass, nav.terrain-association]
 mistakes:
   - "Segurar o mapa sem alinhar o norte."
   - "Confiar em mapa antigo."
+details:
+  - "Aprenda os símbolos, cores e a seta do norte e consulte a legenda. Sempre oriente o mapa ao terreno antes de escolher a rota."
 review:
   date: 2026-11-19
   level: draft

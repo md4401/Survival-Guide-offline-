@@ -21,6 +21,8 @@ related: [weather.flash-flood-signs, scenario.canyon-flash-flood]
 mistakes:
   - "Waiting to see how high it gets."
   - "Camping in a gully."
+details:
+  - "Valleys, gullies and dry riverbeds can flood fast, even when it is not raining where you are. Camp and rest on higher ground and watch the sky upstream."
 review:
   date: 2026-11-19
   level: draft

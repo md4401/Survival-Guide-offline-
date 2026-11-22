@@ -21,6 +21,8 @@ related: [shelter.snow, firstaid.frostbite, water.snow-ice-melt]
 mistakes:
   - "Sleeping in damp clothes."
   - "Skipping food at night."
+details:
+  - "Cold costs extra insulation, extra food and extra time. Keep a routine: eat, stay dry, change out of sweaty clothes and warm your feet before you sleep."
 review:
   date: 2026-11-19
   level: draft

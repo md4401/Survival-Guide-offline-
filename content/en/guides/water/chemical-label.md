@@ -21,6 +21,8 @@ related: [water.purification-tablets, water.chlorine-home]
 mistakes:
   - "Skipping the waiting time."
   - "Using expired tablets."
+details:
+  - "Treatment tablets and drops vary. Follow the label for the amount and the waiting time, and let cold or cloudy water wait longer if the label says so."
 review:
   date: 2026-11-19
   level: draft

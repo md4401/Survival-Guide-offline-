@@ -24,6 +24,8 @@ related: [nav.compass, nav.sun-stars, scenario.lost]
 mistakes:
   - "Andar sem consultar o mapa."
   - "Ignorar a escala."
+details:
+  - "As curvas de nível mostram a altura do terreno: linhas juntas indicam terreno íngreme, afastadas indicam suave. Leia a escala e a legenda primeiro."
 review:
   date: 2026-11-19
   level: draft

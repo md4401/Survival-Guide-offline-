@@ -22,6 +22,8 @@ related: [nav.pace-counting, nav.topo-map]
 mistakes:
   - "Confiar num único palpite."
   - "Julgar sobre água ou deserto."
+details:
+  - "Compare com algo de tamanho conhecido, conte quantas vezes um comprimento conhecido cabe e lembre que ar limpo e terreno plano fazem as coisas parecerem mais perto."
 review:
   date: 2026-11-19
   level: draft

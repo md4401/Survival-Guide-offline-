@@ -22,6 +22,8 @@ related: [firstaid.snakebite, nature.spiders-scorpions]
 mistakes:
   - "Poking a snake."
   - "Walking in tall grass barefoot."
+details:
+  - "Watch where you step and put your hands, wear boots and long trousers, and use a light at night. Most snakes avoid people and bite when startled or handled."
 review:
   date: 2026-11-19
   level: draft

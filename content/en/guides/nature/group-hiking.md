@@ -21,6 +21,8 @@ related: [comms.whistle-codes, mental.leadership-crisis, nav.lost-with-kids]
 mistakes:
   - "Splitting up to go faster."
   - "Ignoring a tired member."
+details:
+  - "Walk at the pace of the slowest, keep a leader and a sweeper at the back, and check that everyone is present at each stop."
 review:
   date: 2026-11-19
   level: draft

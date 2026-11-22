@@ -22,6 +22,8 @@ related: [water.rain-collect, water.disinfect]
 mistakes:
   - "Coletar de plantas com agrotóxico ou sujas."
   - "Beber sem tratar."
+details:
+  - "Absorva o orvalho da manhã na grama com um pano limpo e torça num recipiente. É um trabalho lento, mas ajuda em locais secos."
 review:
   date: 2026-11-19
   level: draft

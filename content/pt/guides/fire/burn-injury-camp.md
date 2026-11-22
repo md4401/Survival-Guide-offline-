@@ -21,6 +21,10 @@ related: [firstaid.burns, fire.safe-site]
 mistakes:
   - "Usar manteiga ou pasta de dente."
   - "Usar gelo direto."
+details:
+  - "Esfriar a queimadura com água limpa e fresca corrente logo depois limita o dano. Não use gelo, manteiga nem cremes e não estoure bolhas."
+help:
+  - "Procure atendimento para queimaduras grandes, no rosto, nas mãos ou articulações, ou qualquer queimadura que pareça funda ou esbranquiçada."
 review:
   date: 2026-11-19
   level: draft

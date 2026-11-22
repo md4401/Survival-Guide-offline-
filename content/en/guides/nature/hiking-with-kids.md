@@ -21,6 +21,8 @@ related: [nav.lost-with-kids, travel.hiking-safety, comms.whistle-codes]
 mistakes:
   - "Planning too long a route."
   - "Letting children run ahead."
+details:
+  - "Keep trips short, fun and well supplied, with snacks, water and extra layers. Let children set part of the pace and give them small jobs."
 review:
   date: 2026-11-19
   level: draft

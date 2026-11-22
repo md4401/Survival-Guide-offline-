@@ -22,6 +22,10 @@ related: [scenario.heatwave, disaster.urban-heat, firstaid.heat-cramps]
 mistakes:
   - "Abrir janelas ao meio-dia."
   - "Usar o forno."
+details:
+  - "Numa onda de calor, feche cortinas e janelas de dia, abra à noite quando esfria e fique no andar mais baixo. Beba água com regularidade e descanse."
+help:
+  - "Veja como estão idosos, bebês e animais e peça ajuda se alguém estiver confuso, fraco ou com pele quente e seca."
 review:
   date: 2026-11-19
   level: draft

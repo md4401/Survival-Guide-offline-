@@ -21,6 +21,8 @@ related: [nav.gps-use, comms.low-battery, energy.power-bank-care]
 mistakes:
   - "Relying on signal for maps."
   - "Having no paper backup."
+details:
+  - "Download maps before you go, since they work without signal. Check that they open offline and that your phone has enough storage."
 review:
   date: 2026-11-19
   level: draft

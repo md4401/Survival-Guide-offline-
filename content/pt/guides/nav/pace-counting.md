@@ -22,6 +22,8 @@ related: [nav.topo-map, nav.compass]
 mistakes:
   - "Usar o passo plano em terreno íngreme."
   - "Perder a conta sem registro."
+details:
+  - "Conte seus passos numa distância conhecida para saber seu passo e use isso para estimar quanto andou. Conte de novo em subidas e terreno irregular."
 review:
   date: 2026-11-19
   level: draft

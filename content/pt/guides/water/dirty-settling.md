@@ -21,6 +21,8 @@ related: [water.cloth-filter, water.boil-how]
 mistakes:
   - "Mexer a sujeira de novo."
   - "Pular o tratamento."
+details:
+  - "Deixe a água barrenta parada num recipiente e despeje devagar a parte mais clara em outro. Decantar tira a sujeira, mas não deixa a água segura."
 review:
   date: 2026-11-19
   level: draft

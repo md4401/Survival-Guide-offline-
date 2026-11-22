@@ -21,6 +21,8 @@ related: [weather.fog, nav.take-bearing, nav.pace-counting]
 mistakes:
   - "Wandering in circles."
   - "Pushing on near edges."
+details:
+  - "Slow down, use small sure steps and stay close to your group. If you are not sure of the way, stop and wait for it to lift."
 review:
   date: 2026-11-19
   level: draft

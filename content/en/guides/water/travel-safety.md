@@ -22,6 +22,8 @@ related: [water.disinfect, hygiene.laundry]
 mistakes:
   - "Assuming tap water is safe everywhere."
   - "Drinking from streams without treatment."
+details:
+  - "When travelling, use sealed bottled water or treat water yourself. Avoid ice of unknown origin and wash hands before eating."
 review:
   date: 2026-11-19
   level: draft

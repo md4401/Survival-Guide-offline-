@@ -21,6 +21,8 @@ related: [scenario.lost-in-jungle, nature.heat-in-forest]
 mistakes:
   - "Camping near rivers."
   - "Wearing cotton."
+details:
+  - "Heat, humidity, rain and rivers that rise fast are the main challenges. Keep clothes and gear dry, avoid camping near rivers and expect insects."
 review:
   date: 2026-11-19
   level: draft

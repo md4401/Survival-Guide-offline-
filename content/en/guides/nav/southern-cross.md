@@ -21,6 +21,8 @@ related: [nav.sun-stars, nav.night-navigation]
 mistakes:
   - "Confusing it with the false cross."
   - "Using it in the north hemisphere."
+details:
+  - "In the southern hemisphere, the long axis of the Southern Cross points toward the south pole. Find the point on the horizon below it to get south."
 review:
   date: 2026-11-19
   level: draft

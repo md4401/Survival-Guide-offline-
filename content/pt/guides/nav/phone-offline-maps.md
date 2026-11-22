@@ -21,6 +21,8 @@ related: [nav.gps-use, comms.low-battery, energy.power-bank-care]
 mistakes:
   - "Depender de sinal para mapas."
   - "Não ter reserva em papel."
+details:
+  - "Baixe mapas antes de sair, pois funcionam sem sinal. Confira se abrem offline e se o celular tem espaço suficiente."
 review:
   date: 2026-11-19
   level: draft

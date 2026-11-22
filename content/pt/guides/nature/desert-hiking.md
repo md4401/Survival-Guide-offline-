@@ -21,6 +21,8 @@ related: [scenario.desert-survival, shelter.desert, water.trek-rationing]
 mistakes:
   - "Caminhar ao meio-dia."
   - "Contar com achar água."
+details:
+  - "Calor, pouca água e longas distâncias tornam o horário essencial. Ande cedo ou tarde, descanse na sombra e leve mais água do que acha que vai usar."
 review:
   date: 2026-11-19
   level: draft

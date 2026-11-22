@@ -24,6 +24,8 @@ related: [water.find, water.disinfect, water.diy-filter]
 mistakes:
   - "Beber água de nascente sem tratar."
   - "Usar poço ao lado de latrina."
+details:
+  - "Nascentes e poços podem ser limpos, mas também contaminados por dejetos, animais ou enchentes por perto. Veja os arredores e trate a água antes de beber."
 review:
   date: 2026-11-19
   level: draft

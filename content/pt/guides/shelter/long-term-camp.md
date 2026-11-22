@@ -21,6 +21,8 @@ related: [shelter.camp-setup, comms.signals, mental.hope-purpose]
 mistakes:
   - "Deixar o acampamento sujo."
   - "Ficar sem sinal em área aberta."
+details:
+  - "Se o resgate pode demorar dias, organize uma rotina: lugar seco para dormir, local do fogo, fonte de água, banheiro longe da água e um sinal visível."
 review:
   date: 2026-11-19
   level: draft

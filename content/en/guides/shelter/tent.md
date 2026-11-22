@@ -24,6 +24,8 @@ related: [shelter.camp-setup, shelter.emergency]
 mistakes:
   - "Pitching in a dry riverbed."
   - "Cooking inside the tent."
+details:
+  - "Choose flat, dry ground cleared of sharp stones and away from water paths and dead branches. Stake the corners first, then tension the lines so the fabric is taut."
 review:
   date: 2026-11-19
   level: draft

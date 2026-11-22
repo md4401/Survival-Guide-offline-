@@ -21,6 +21,8 @@ related: [travel.hiking-safety, nav.route-planning, prepare.evac-bag]
 mistakes:
   - "Ir sozinho sem avisar ninguém."
   - "Ignorar o primeiro sinal de problema."
+details:
+  - "Perigos comuns em florestas incluem queda de galhos, terreno irregular, animais, se perder e mudança de tempo. Conheça-os e leve mapa e luz."
 review:
   date: 2026-11-19
   level: draft

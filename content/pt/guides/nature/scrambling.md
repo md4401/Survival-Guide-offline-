@@ -21,6 +21,8 @@ related: [nature.steep-terrain, nature.loose-rock]
 mistakes:
   - "Subir o que não consegue descer."
   - "Usar apoios soltos."
+details:
+  - "Escalaminhada usa as mãos em rocha fácil. Teste os apoios antes de confiar, mantenha três pontos de contato e saiba como vai descer."
 review:
   date: 2026-11-19
   level: draft

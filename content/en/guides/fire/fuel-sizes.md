@@ -21,6 +21,10 @@ related: [fire.tinder, fire.fire-lay]
 mistakes:
   - "Using big logs too early."
   - "Smothering the flame."
+details:
+  - "A fire needs three sizes in order: tinder as thin as hair, kindling as thin as a pencil, then thicker fuel. Skipping a size is the most common reason fires die."
+tips:
+  - "Gather more than you think you need before you strike the first spark."
 review:
   date: 2026-11-19
   level: draft

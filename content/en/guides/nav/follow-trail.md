@@ -22,6 +22,8 @@ related: [nav.route-planning, scenario.lost]
 mistakes:
   - "Following animal tracks instead."
   - "Cutting corners across switchbacks."
+details:
+  - "Stay on the trail and notice when you leave it. If the path fades, go back to the last place you were sure of."
 review:
   date: 2026-11-19
   level: draft

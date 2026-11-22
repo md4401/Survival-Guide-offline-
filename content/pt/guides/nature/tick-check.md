@@ -21,6 +21,10 @@ related: [firstaid.tick-removal, nature.leeches-insects]
 mistakes:
   - "Queimar ou sufocar o carrapato."
   - "Não examinar as crianças."
+details:
+  - "Confira o corpo todo, sobretudo dobras quentes e o couro cabeludo, após caminhadas na grama ou mata. Retire o carrapato logo com uma pinça fina, puxando reto para fora."
+help:
+  - "Procure um médico se surgir erupção, febre ou cansaço após uma picada."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [firstaid.drowning, firstaid.cold-water]
 mistakes:
   - "Mergulhar em água desconhecida."
   - "Nadar em correnteza de cheia."
+details:
+  - "Água fria, correntezas e objetos escondidos são riscos reais. Verifique a profundidade e a correnteza, nade acompanhado e nunca nade depois de beber álcool."
 review:
   date: 2026-11-19
   level: draft

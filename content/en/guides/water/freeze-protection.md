@@ -21,6 +21,8 @@ related: [water.snow-ice-melt, shelter.winter-camp]
 mistakes:
   - "Leaving bottles outside."
   - "Eating snow to hydrate."
+details:
+  - "Keep bottles inside your jacket or sleeping bag, store them upside down so ice forms at the bottom, and insulate them. Warm water freezes more slowly."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,10 @@ related: [fire.wet-weather-fire, shelter.snow]
 mistakes:
   - "Fazer fogo direto na neve."
   - "Acender sob árvore carregada."
+details:
+  - "A neve derrete sob o fogo e o apaga. Uma plataforma de troncos verdes ou pedras mantém a chama acima da umidade."
+tips:
+  - "Mantenha o fogo longe de galhos baixos, de onde o calor pode derrubar neve sobre ele."
 review:
   date: 2026-11-19
   level: draft

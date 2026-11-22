@@ -21,6 +21,8 @@ related: [tools.tarp-repair, tools.duct-tape-repairs, tools.sewing-repair]
 mistakes:
   - "Fita em tecido molhado."
   - "Ignorar um rasgo pequeno."
+details:
+  - "Fita, cordão e agulha consertam muitos rasgos e varas quebradas. Remende os dois lados do rasgo e use um graveto como tala para uma vara partida."
 review:
   date: 2026-11-19
   level: draft

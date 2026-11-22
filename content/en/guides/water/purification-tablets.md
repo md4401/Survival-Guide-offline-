@@ -22,6 +22,8 @@ related: [water.disinfect, water.chlorine-home, water.diy-filter]
 mistakes:
   - "Drinking before the waiting time ends."
   - "Using more tablets than the label says."
+details:
+  - "Use tablets exactly as the label says and wait the full time. Cloudy water may need filtering first, and treated water can taste of the chemical."
 review:
   date: 2026-11-19
   level: draft

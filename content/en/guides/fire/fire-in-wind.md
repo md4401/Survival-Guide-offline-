@@ -21,6 +21,10 @@ related: [fire.safe-site, disaster.wildfire]
 mistakes:
   - "Lighting in open wind."
   - "Ignoring flying sparks."
+details:
+  - "Wind helps a fire breathe but also scatters sparks. Use a hollow, a wall of stones or a log to shield the flame, and keep the fire small."
+help:
+  - "In strong wind in dry places, do not light a fire at all."
 review:
   date: 2026-11-19
   level: draft

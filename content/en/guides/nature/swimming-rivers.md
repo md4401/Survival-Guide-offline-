@@ -21,6 +21,8 @@ related: [firstaid.drowning, firstaid.cold-water]
 mistakes:
   - "Diving into unknown water."
   - "Swimming in a flood current."
+details:
+  - "Cold water, currents and hidden objects are real risks. Check the depth and flow, swim with others and never swim after drinking alcohol."
 review:
   date: 2026-11-19
   level: draft

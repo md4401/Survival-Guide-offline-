@@ -21,6 +21,8 @@ related: [shelter.tent, shelter.tent-condensation]
 mistakes:
   - "Sobreteto frouxo tocando a parede."
   - "Colocar o sobreteto ao contrário."
+details:
+  - "Uma sobretenda esticada, com um vão acima da tenda interna, deixa a umidade sair e escorre a água. Uma sobretenda frouxa tocando a tenda interna vai pingar."
 review:
   date: 2026-11-19
   level: draft

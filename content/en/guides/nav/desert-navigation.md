@@ -21,6 +21,8 @@ related: [shelter.desert, travel.desert-driving, scenario.desert-survival]
 mistakes:
   - "Walking in the midday sun."
   - "Judging distance by eye."
+details:
+  - "Features look the same and distances deceive. Use landmarks, track your route, travel in cooler hours and keep to known water points."
 review:
   date: 2026-11-19
   level: draft

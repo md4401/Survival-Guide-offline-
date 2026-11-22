@@ -22,6 +22,8 @@ related: [shelter.tent, shelter.tarp-setups, disaster.tornado]
 mistakes:
   - "Camping on exposed ridges."
   - "Leaving the tent empty and unstaked."
+details:
+  - "Pitch behind a natural windbreak, low and with the narrow end into the wind. Check the lines often, since gusts loosen knots."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [nature.large-animals, nature.food-storage-animals]
 mistakes:
   - "Cornering the animal."
   - "Approaching piglets."
+details:
+  - "Keep your distance, never come between a mother and her young and back away slowly. Boars are most dangerous when cornered."
 review:
   date: 2026-11-19
   level: draft

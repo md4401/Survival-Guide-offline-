@@ -21,6 +21,8 @@ related: [weather.flash-flood-signs, scenario.canyon-flash-flood]
 mistakes:
   - "Esperar para ver até onde sobe."
   - "Acampar numa grota."
+details:
+  - "Vales, ravinas e leitos secos podem inundar rápido, mesmo sem chuva onde você está. Acampe e descanse em terreno alto e observe o céu a montante."
 review:
   date: 2026-11-19
   level: draft

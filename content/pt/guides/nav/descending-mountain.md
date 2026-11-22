@@ -21,6 +21,8 @@ related: [nature.steep-terrain, nav.route-planning]
 mistakes:
   - "Correr para terminar."
   - "Cortar caminho por encostas desconhecidas."
+details:
+  - "A maioria dos acidentes acontece na descida, com o cansaço. Reserve tempo, continue comendo e bebendo e tenha cuidado em terreno solto ou molhado."
 review:
   date: 2026-11-19
   level: draft

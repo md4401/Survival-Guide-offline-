@@ -49,7 +49,7 @@
   "ai.models.intro": "The assistant is optional and is NOT part of the app. Pick a model to download. It then runs on your device and summarises the app's reviewed guides.",
   "ai.models.title": "AI models",
   "ai.noModel": "No model installed: showing matching guides only.",
-  "ai.noresult": "I don't know. No reviewed guide matches your question.",
+  "ai.noresult": "I don't know. No guide matches your question.",
   "ai.note": "Models may be wrong. They never replace the reviewed guides.",
   "ai.notice": "AI-generated answer. Check the guide.",
   "ai.openguide": "Open full guide",
@@ -2051,5 +2051,9 @@
   "gm.memory.how": "Tap two cards to flip them. Matching pairs stay open. Find all 8 pairs in as few moves as you can.",
   "gm.dice.how": "Choose how many dice, then roll. Flip the coin when you need a quick yes or no.",
   "gm.tally.how": "Add a counter, then tap + or − to count anything: points, laps, glasses of water.",
-  "gm.sudoku.how": "Fill the grid so every row, column and 3×3 box has the digits 1 to 9 once. Tap a square, then a number. Red squares clash with another."
+  "gm.sudoku.how": "Fill the grid so every row, column and 3×3 box has the digits 1 to 9 once. Tap a square, then a number. Red squares clash with another.",
+  "ai.generalnote": "General answer from a small AI model, not from the guides. It can be wrong: check it before relying on it.",
+  "ai.opt.general": "Answer general questions that no guide covers (less reliable)",
+  "guide.sources": "Sources and review",
+  "guide.footnote": "General guidance for information only. It does not replace training or professional advice. In an emergency, call your local emergency number."
 }

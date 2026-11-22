@@ -1,0 +1,206 @@
+## fire.burn-injury-camp
+D: Cooling a burn with clean, cool running water soon after it happens limits the damage. Do not use ice, butter or creams, and do not pop blisters. | Esfriar a queimadura com água limpa e fresca corrente logo depois limita o dano. Não use gelo, manteiga nem cremes e não estoure bolhas.
+H: Get medical care for large burns, burns on the face, hands or joints, or any burn that looks deep or white. | Procure atendimento para queimaduras grandes, no rosto, nas mãos ou articulações, ou qualquer queimadura que pareça funda ou esbranquiçada.
+## fire.carry-embers
+D: Embers carried in a metal container with dry fuel can save a lot of effort, but they are also a fire risk. Carry them only in a closed non-flammable container, away from your pack and clothes. | Brasas levadas num recipiente metálico com combustível seco podem poupar muito esforço, mas também são risco de incêndio. Leve-as só num recipiente fechado e não inflamável, longe da mochila e das roupas.
+## fire.cooking-coals
+D: Coals give steadier heat than flames and burn food less. Spread them for low heat and pile them for high heat. | As brasas dão calor mais constante que as chamas e queimam menos a comida. Espalhe para calor baixo e junte para calor alto.
+P: Use a flat stone or a pot rack, and never cook over flames that still lick the pot. | Use uma pedra plana ou uma grade e nunca cozinhe sobre chamas que ainda lambem a panela.
+## fire.dakota-hole
+D: A Dakota hole has two openings: one for the fire and one tunnel that feeds air. It burns hot, uses little wood and hides the glow. | O buraco Dakota tem duas aberturas: uma para o fogo e um túnel que leva ar. Queima quente, gasta pouca lenha e esconde a luz.
+P: Choose firm, well drained soil, and never dig where there are roots or peat that can burn underground. | Escolha solo firme e bem drenado e nunca cave onde haja raízes ou turfa que possam queimar por baixo da terra.
+## fire.fire-ban
+D: Fire bans exist because the risk of wildfire is high. Respect them even if the ground looks wet: rules cover embers and sparks too. | As proibições de fogo existem porque o risco de incêndio é alto. Respeite-as mesmo que o chão pareça úmido: as regras cobrem brasas e faíscas.
+P: Carry cold food or a stove that the rules allow, and ask local officials which devices are permitted. | Leve comida fria ou um fogareiro permitido pelas regras e pergunte às autoridades locais quais aparelhos são aceitos.
+## fire.fire-extinguish-camp
+D: A fire is out only when the ashes are cold to the back of your hand. Drown it, stir it and drown it again. | O fogo só está apagado quando as cinzas estão frias ao dorso da mão. Molhe bastante, mexa e molhe de novo.
+P: Never bury a hot fire: it can smoulder and spread through roots. | Nunca enterre fogo quente: ele pode ficar queimando e se espalhar pelas raízes.
+## fire.fire-in-snow
+D: Snow melts under the fire and puts it out. A platform of green logs or stones keeps the flame above the wet. | A neve derrete sob o fogo e o apaga. Uma plataforma de troncos verdes ou pedras mantém a chama acima da umidade.
+P: Keep the fire away from low branches, where heat can drop snow on it. | Mantenha o fogo longe de galhos baixos, de onde o calor pode derrubar neve sobre ele.
+## fire.fire-in-wind
+D: Wind helps a fire breathe but also scatters sparks. Use a hollow, a wall of stones or a log to shield the flame, and keep the fire small. | O vento ajuda o fogo a respirar, mas também espalha faíscas. Use uma depressão, um muro de pedras ou um tronco para proteger a chama e mantenha o fogo pequeno.
+H: In strong wind in dry places, do not light a fire at all. | Com vento forte em locais secos, não acenda fogo nenhum.
+## fire.fire-starters-homemade
+D: Homemade fire starters, such as cotton wool with wax in an egg carton, burn longer than paper and light easily when damp. | Acendedores caseiros, como algodão com cera numa caixa de ovos, queimam mais tempo que papel e acendem mesmo úmidos.
+P: Store them in a sealed bag, away from heat and from children. | Guarde-os num saco fechado, longe do calor e de crianças.
+## fire.firewood-gather
+D: Dead wood that is still on the tree is drier than wood on the ground. Gather it in small pieces you can carry safely. | A lenha morta que ainda está na árvore é mais seca que a do chão. Junte em pedaços pequenos que você consiga carregar com segurança.
+P: Never cut living trees, and check dead branches overhead before you pull on them. | Nunca corte árvores vivas e confira galhos mortos acima antes de puxá-los.
+## fire.flint-and-steel
+D: Strike the steel down the flint so sparks land on very fine, dry tinder, such as char cloth or dry fibres. Practise at home before you need it. | Raspe o aço para baixo ao longo da pederneira para que as faíscas caiam em um isca muito fina e seca, como pano carbonizado ou fibras secas. Treine em casa antes de precisar.
+## fire.fuel-sizes
+D: A fire needs three sizes in order: tinder as thin as hair, kindling as thin as a pencil, then thicker fuel. Skipping a size is the most common reason fires die. | O fogo precisa de três tamanhos em ordem: isca fina como cabelo, gravetos finos como lápis e depois lenha mais grossa. Pular um tamanho é a razão mais comum de o fogo morrer.
+P: Gather more than you think you need before you strike the first spark. | Junte mais do que acha necessário antes de dar a primeira faísca.
+## fire.hobo-stove
+D: A can stove shields the flame from wind and focuses heat under a small pot. Make air holes at the bottom and a good opening at the top for the pot. | O fogareiro de lata protege a chama do vento e concentra o calor sob uma panela pequena. Faça furos de ar na base e uma boa abertura no topo para a panela.
+P: Handle cut metal with care, since edges are sharp, and use it only outdoors. | Trate o metal cortado com cuidado, pois as bordas cortam, e use só ao ar livre.
+## fire.keep-overnight
+D: Dense, large logs and a bed of coals hold heat for hours. Bank the coals with ash and add a log before you sleep. | Troncos grandes e densos e um leito de brasas seguram o calor por horas. Cubra as brasas com cinza e acrescente um tronco antes de dormir.
+H: Never sleep with a fire close to a tent or flammable gear, and keep water nearby. | Nunca durma com fogo perto da barraca ou de equipamentos inflamáveis e deixe água por perto.
+## fire.magnifying-lens
+D: A lens focuses sunlight to a tiny bright point that can ignite dark, dry tinder. It only works in strong direct sun. | Uma lente concentra a luz do sol num ponto pequeno e brilhante que pode acender isca escura e seca. Só funciona com sol forte e direto.
+H: Never look at the focused point, and keep it away from skin and eyes. | Nunca olhe para o ponto focado e mantenha-o longe da pele e dos olhos.
+## fire.matches-lighter
+D: Water ruins matches and lighters. Keep two ways to make fire in waterproof containers and in separate places. | A água estraga fósforos e isqueiros. Tenha duas formas de acender fogo em recipientes à prova d'água e em lugares separados.
+## fire.reflector-wall
+D: A wall of logs or stones behind the fire throws heat back toward you, so you stay warmer using less wood. | Uma parede de troncos ou pedras atrás do fogo devolve o calor para você, que fica mais aquecido gastando menos lenha.
+P: Use stones from dry ground: wet stones can crack and throw splinters when heated. | Use pedras de solo seco: pedras molhadas podem rachar e soltar estilhaços ao aquecer.
+## fire.stove-types
+D: Gas stoves are simple and clean, liquid fuel stoves work well in cold and altitude, and alcohol stoves are light and quiet. Pick one that suits your trip. | Fogareiros a gás são simples e limpos, os de combustível líquido funcionam bem no frio e na altitude, e os de álcool são leves e silenciosos. Escolha o que combina com sua viagem.
+H: Use stoves only outdoors with good air flow, never inside a tent, because fumes can be deadly. | Use fogareiros só ao ar livre, com boa ventilação, nunca dentro da barraca, pois os gases podem matar.
+## fire.wet-weather-fire
+D: Look for dry wood under dense trees, inside dead standing trunks and under logs. Split wet wood to reach the dry core. | Procure madeira seca sob árvores densas, dentro de troncos mortos em pé e sob troncos caídos. Racha a madeira molhada para chegar ao miolo seco.
+P: Build the fire on a platform and shelter it with a tarp that stays well above the flames. | Faça o fogo sobre uma plataforma e proteja-o com uma lona bem acima das chamas.
+## fire.wet-wood-tricks
+D: Shave thin curls off damp sticks and keep them near the fire to dry before you burn them. Feather sticks and thin splits catch more easily. | Tire fatias finas de gravetos úmidos e deixe-as perto do fogo para secar antes de queimar. Gravetos desfiados e lascas finas pegam mais fácil.
+## fire.wood-types
+D: Hardwoods such as oak burn long and make good coals. Softwoods light fast but burn quickly and spit sparks. Dry wood of any kind beats green wood. | Madeiras duras, como o carvalho, queimam por mais tempo e fazem boas brasas. As macias acendem rápido, mas queimam depressa e soltam faíscas. Madeira seca de qualquer tipo vence a verde.
+## shelter.beach-camp
+D: Camp above the high-tide line and away from dunes that can shift. Wind and sand get into everything, so face the entrance away from it. | Acampe acima da linha da maré alta e longe de dunas que podem se mover. O vento e a areia entram em tudo, então vire a entrada para o lado oposto.
+H: Check tide times and weather before you settle, and leave if surf or storms rise. | Veja os horários da maré e o tempo antes de se instalar e saia se o mar ou as tempestades aumentarem.
+## shelter.bear-country-camp
+D: Bears are drawn by food and smells. Cook away from where you sleep and store food, rubbish and toiletries in a bear-proof container or hung well away from camp. | Os ursos são atraídos por comida e cheiros. Cozinhe longe de onde dorme e guarde comida, lixo e itens de higiene num recipiente à prova de urso ou pendurado longe do acampamento.
+P: Never keep food in the tent, and follow local advice on bear spray and storage rules. | Nunca guarde comida na barraca e siga a orientação local sobre spray e regras de armazenamento.
+## shelter.bivouac
+D: An emergency bivouac needs three things: protection from wind and rain, insulation from the ground and a dry layer next to your skin. Do these before dark. | Um bivaque de emergência precisa de três coisas: proteção do vento e da chuva, isolamento do chão e uma camada seca junto à pele. Faça isso antes de escurecer.
+## shelter.bivy-bag
+D: A bivy bag adds warmth and blocks wind and rain, but breath moisture can collect inside. Open it a little to vent and keep your insulation dry. | Um saco de bivaque acrescenta calor e barra vento e chuva, mas a umidade da respiração pode se acumular dentro. Abra um pouco para ventilar e mantenha o isolamento seco.
+## shelter.camp-kitchen
+D: Keep the cooking area downwind and away from tents, with a clear safe spot for stoves and a place to wash up. A tidy kitchen attracts fewer animals and prevents burns. | Deixe a área de cozinha a favor do vento e longe das barracas, com um lugar livre e seguro para fogareiros e outro para lavar a louça. Uma cozinha organizada atrai menos animais e evita queimaduras.
+## shelter.camp-layout
+D: Place sleeping, cooking and toilet areas apart, with the toilet well away from water and the kitchen downwind of tents. Leave clear paths in the dark. | Separe as áreas de dormir, cozinhar e o banheiro, com o banheiro bem longe da água e a cozinha a favor do vento das barracas. Deixe caminhos livres no escuro.
+## shelter.cave-safety
+D: Caves can shelter you from wind and rain, but may hold animals, bad air, rockfall or rising water. Check the roof and the entrance, and never go deep alone. | Cavernas podem abrigar do vento e da chuva, mas podem ter animais, ar ruim, queda de pedras ou água subindo. Confira o teto e a entrada e nunca entre fundo sozinho.
+H: Do not light a fire in a small closed cave, because smoke and fumes can build up. | Não acenda fogo numa caverna pequena e fechada, pois a fumaça e os gases podem se acumular.
+## shelter.desert
+D: In heat, shade matters more than walls. Build a roof with a gap above it so air can pass, and rest through the hottest hours. | No calor, a sombra importa mais que paredes. Faça um teto com um vão acima para o ar passar e descanse nas horas mais quentes.
+## shelter.drainage
+D: Rain follows slopes. Pitch on slightly raised ground and cut a shallow ditch uphill of the shelter to guide water around it. | A chuva segue os declives. Monte em terreno um pouco elevado e faça uma vala rasa acima do abrigo para desviar a água.
+P: Do not camp in a dip, even a small one: it fills first. | Não acampe em depressões, mesmo pequenas: elas enchem primeiro.
+## shelter.fallen-tree
+D: A big fallen trunk gives a ready wall. Lean branches on it and cover them with leaves or bark to make a sloped roof. | Um tronco grande caído é uma parede pronta. Encoste galhos nele e cubra com folhas ou casca para fazer um telhado inclinado.
+H: Check that the trunk is stable and that there are no dead branches overhead. | Confira se o tronco está firme e se não há galhos mortos acima.
+## shelter.fire-reflector
+D: A reflector wall behind a fire sends heat into the shelter. Keep a safe gap between the fire, the wall and anything that can burn. | Uma parede refletora atrás do fogo manda calor para dentro do abrigo. Mantenha uma distância segura entre o fogo, a parede e qualquer coisa que queime.
+## shelter.fire
+D: A small fire gives warmth, light and a way to boil water. Pick bare ground away from tents, dry grass and overhanging branches, and keep water or soil at hand. | Um fogo pequeno dá calor, luz e permite ferver água. Escolha solo limpo longe de barracas, capim seco e galhos baixos e deixe água ou terra à mão.
+H: Never leave a fire unattended, and put it out completely before you sleep or leave. | Nunca deixe o fogo sozinho e apague-o por completo antes de dormir ou sair.
+## shelter.ground-insulation
+D: Lying down puts your body against the ground, and the cold pulls heat away faster than the air does. Put a thick layer of dry material under you first. | Deitar põe o corpo contra o chão, e o frio tira o calor mais rápido que o ar. Coloque primeiro uma camada grossa de material seco sob você.
+P: Pack, branches, leaves and spare clothes all help, as long as they are dry. | Mochila, galhos, folhas e roupas extras ajudam, desde que estejam secos.
+## shelter.hammock-camp
+D: Hang a hammock between two strong trees at a gentle angle, not too tight, and check that both trees are alive and sturdy. Cold air flows under you, so add insulation below. | Pendure a rede entre duas árvores fortes num ângulo suave, sem esticar demais, e confira se ambas estão vivas e firmes. O ar frio passa por baixo, então coloque isolamento abaixo de você.
+## shelter.hammock-rain
+D: A tarp above the hammock and a drip line on the ropes keep water from running into your bed. Hang the tarp wide enough to cover both ends. | Uma lona sobre a rede e um fio de gotejamento nas cordas impedem que a água escorra para a sua cama. Estenda a lona o bastante para cobrir as duas pontas.
+## shelter.keep-cool-home
+D: In a heat wave, close curtains and windows by day, open them at night when it is cooler, and stay on the lowest floor. Drink water regularly and rest. | Numa onda de calor, feche cortinas e janelas de dia, abra à noite quando esfria e fique no andar mais baixo. Beba água com regularidade e descanse.
+H: Check on older people, babies and pets, and get help if someone is confused, faint or has hot dry skin. | Veja como estão idosos, bebês e animais e peça ajuda se alguém estiver confuso, fraco ou com pele quente e seca.
+## shelter.long-term-camp
+D: If rescue may take days, set up for routine: a dry sleeping place, a fire site, a water source, a toilet away from water and a visible signal. | Se o resgate pode demorar dias, organize uma rotina: lugar seco para dormir, local do fogo, fonte de água, banheiro longe da água e um sinal visível.
+## shelter.mountain-camp
+D: Mountain weather changes fast. Camp low, out of the wind, away from gullies, rockfall and lone trees, and always keep warm and waterproof layers ready. | O tempo na montanha muda rápido. Acampe baixo, fora do vento, longe de ravinas, queda de pedras e árvores isoladas e mantenha sempre camadas quentes e impermeáveis à mão.
+## shelter.orientation
+D: Face the opening away from wind and rain, and away from slopes that carry water. In cold, morning sun on the entrance helps you warm up early. | Vire a abertura contra o vento e a chuva e longe de declives por onde a água corre. No frio, o sol da manhã na entrada ajuda a aquecer cedo.
+## shelter.pine-bough-bed
+D: A thick layer of boughs or leaves traps air and keeps the cold ground away. Lay them like shingles, with the stems down, and make the layer thicker than you expect, since it compresses. | Uma camada grossa de ramos ou folhas retém ar e afasta o frio do chão. Coloque-os como telhas, com os talos para baixo, e faça a camada mais grossa do que imagina, pois ela se comprime.
+## shelter.poncho-shelter
+D: A poncho tied between trees or poles becomes a quick roof. Slope it so water runs off and weigh down the edges. | Um poncho amarrado entre árvores ou varas vira um teto rápido. Incline-o para a água escorrer e prenda bem as bordas.
+## shelter.quinzhee
+D: A quinzhee is a mound of packed snow hollowed out after it settles. Make walls thick, add a vent hole and keep your tools inside with you. | Um quinzhee é um monte de neve compactada escavado depois de assentar. Deixe as paredes grossas, faça um respiro e mantenha suas ferramentas dentro com você.
+H: Never sleep in a sealed snow shelter, and make sure the vent is always open. | Nunca durma num abrigo de neve fechado e mantenha o respiro sempre aberto.
+## shelter.rain-camp-routine
+D: Keep one dry set of clothes for sleeping only, cook under cover and vent the tent. Order and a dry corner matter more than speed in wet weather. | Guarde um conjunto seco de roupas só para dormir, cozinhe sob cobertura e ventile a barraca. Ordem e um canto seco importam mais que rapidez em tempo molhado.
+## shelter.rain-fly
+D: A rain fly pitched taut with a gap above the inner tent lets moisture escape and sheds water. A sagging fly touching the inner tent will leak. | Uma sobretenda esticada, com um vão acima da tenda interna, deixa a umidade sair e escorre a água. Uma sobretenda frouxa tocando a tenda interna vai pingar.
+## shelter.raised-bed
+D: A bed off the ground keeps you away from damp and cold. Use poles or stacked branches with a layer of leaves or boughs on top. | Uma cama fora do chão afasta você da umidade e do frio. Use varas ou galhos empilhados com uma camada de folhas ou ramos por cima.
+## shelter.rock-overhang
+D: An overhang can shelter you fast, but check for loose rock above, animal signs and the path of runoff. Never stay under a rock that looks unstable. | Um abrigo de rocha pode proteger rápido, mas confira pedras soltas acima, sinais de animais e o caminho da água. Nunca fique sob uma rocha que pareça instável.
+## shelter.shared-warmth
+D: Sleeping close together shares body heat, especially with a layer of insulation underneath and a cover above. Keep children and the person who is coldest in the middle. | Dormir juntos divide o calor do corpo, sobretudo com isolamento por baixo e cobertura por cima. Deixe crianças e a pessoa mais gelada no meio.
+## shelter.sleeping-bag-care
+D: Air out and dry the bag every day, store it loose, never packed tight for long, and keep it in a waterproof sack. Damp insulation loses most of its warmth. | Areje e seque o saco todo dia, guarde-o solto, nunca bem comprimido por muito tempo e dentro de um saco impermeável. Isolamento úmido perde quase todo o calor.
+## shelter.sleeping-insulation
+D: Combine a pad or boughs under you, dry layers on your body and a cover over you. Put on dry clothes, eat something and keep your feet and head warm. | Combine um isolante ou ramos sob você, roupas secas no corpo e uma cobertura por cima. Vista roupas secas, coma algo e mantenha pés e cabeça aquecidos.
+## shelter.space-blanket
+D: A foil blanket reflects body heat but traps moisture. Wrap it close to your body under a windproof layer and vent it a little. | Uma manta de alumínio reflete o calor do corpo, mas retém umidade. Enrole-a perto do corpo sob uma camada corta-vento e ventile um pouco.
+## shelter.swamp-camp
+D: Wet ground brings cold, insects and rising water. Look for a raised spot, build a bed off the ground and keep fire and food away from where you sleep. | Solo molhado traz frio, insetos e água subindo. Procure um ponto elevado, faça uma cama fora do chão e mantenha fogo e comida longe de onde dorme.
+## shelter.tent-condensation
+D: Breath and wet gear fill a tent with moisture. Open vents, keep wet clothes out of the sleeping area and avoid cooking inside. | A respiração e equipamentos molhados enchem a barraca de umidade. Abra os respiros, deixe roupas molhadas fora da área de dormir e evite cozinhar dentro.
+## shelter.tent-repair
+D: Tape, cord and a needle fix many tears and broken poles. Patch both sides of a tear and use a splint of a stick for a snapped pole. | Fita, cordão e agulha consertam muitos rasgos e varas quebradas. Remende os dois lados do rasgo e use um graveto como tala para uma vara partida.
+## shelter.tent-wind-guying
+D: Stake all guy lines at an angle away from the tent, pitch the narrow end into the wind and keep the tent low. Use rocks or buried sticks if stakes will not hold. | Fixe todas as cordas em ângulo para fora da barraca, vire a ponta mais estreita para o vento e mantenha-a baixa. Use pedras ou gravetos enterrados se as estacas não segurarem.
+## shelter.tent
+D: Choose flat, dry ground cleared of sharp stones and away from water paths and dead branches. Stake the corners first, then tension the lines so the fabric is taut. | Escolha terreno plano e seco, sem pedras pontudas, longe de caminhos de água e galhos mortos. Estaque primeiro os cantos e depois estique as cordas para o tecido ficar firme.
+## shelter.tree-pit-shelter
+D: The hollow around the base of a snow-covered evergreen can shield you from wind. Check the snow for stability, since snow can drop from branches. | O vão ao redor da base de uma árvore perene coberta de neve pode proteger do vento. Verifique a estabilidade da neve, pois ela pode cair dos galhos.
+H: Beware of tree wells that are deep: you can get stuck. Never go near them alone. | Cuidado com poços de árvore fundos: você pode ficar preso. Nunca se aproxime sozinho.
+## shelter.wet-sleeping-bag
+D: Wring out what you can, hang it in the wind or near a fire at a safe distance, and put dry layers on. Wear spare clothes and share warmth while it dries. | Torça o que puder, pendure no vento ou perto do fogo a uma distância segura e vista camadas secas. Use roupas extras e divida calor enquanto ele seca.
+## shelter.windproof-camp
+D: Pitch behind a natural windbreak, low and with the narrow end into the wind. Check the lines often, since gusts loosen knots. | Monte atrás de uma barreira natural, baixo e com a ponta mais estreita contra o vento. Confira as cordas com frequência, pois as rajadas afrouxam nós.
+## shelter.winter-camp
+D: Cold costs extra insulation, extra food and extra time. Keep a routine: eat, stay dry, change out of sweaty clothes and warm your feet before you sleep. | O frio exige mais isolamento, mais comida e mais tempo. Mantenha uma rotina: coma, fique seco, troque as roupas suadas e aqueça os pés antes de dormir.
+## water.bamboo
+D: Cut hollow bamboo sections can serve as bottles and pots. Bamboo stems that hold clear water still need treating before you drink. | Seções de bambu oco servem como garrafas e panelas. Mesmo com água clara dentro, trate antes de beber.
+## water.beach-well
+D: Digging a hole in sand above the high-tide line may fill with less salty water, but it can still be unsafe. Treat it before drinking and do not rely on it. | Cavar um buraco na areia acima da linha da maré pode encher com água menos salgada, mas ainda pode ser insegura. Trate antes de beber e não dependa disso.
+## water.bottle-handling
+D: Clean water becomes unsafe again in dirty containers. Wash hands, avoid touching the opening and clean bottles often. | A água limpa volta a ser insegura em recipientes sujos. Lave as mãos, evite tocar na boca da garrafa e limpe os recipientes com frequência.
+## water.cactus-myth
+D: Cactus liquid is usually bitter and can cause stomach upset, so it can leave you worse off. Do not rely on cacti for water. | O líquido de cactos costuma ser amargo e pode causar mal-estar no estômago, deixando você pior. Não dependa de cactos para obter água.
+## water.camp-source-care
+D: Keep the water source clean: wash and toilet well away from it, and use a separate spot upstream for drinking. | Mantenha a fonte limpa: lave-se e use o banheiro bem longe dela e escolha um ponto acima para beber.
+## water.carrying
+D: Carry water low in the pack, in containers that seal well, and share the load. Plan refills so you never carry more than you need. | Leve a água na parte baixa da mochila, em recipientes bem vedados, e divida o peso. Planeje reabastecimentos para não carregar mais do que precisa.
+## water.chemical-label
+D: Treatment tablets and drops vary. Follow the label for the amount and the waiting time, and let cold or cloudy water wait longer if the label says so. | Pastilhas e gotas variam. Siga o rótulo para a quantidade e o tempo de espera e deixe a água fria ou turva esperar mais se o rótulo disser isso.
+## water.cloth-filter
+D: Straining through clean cloth removes mud and bits, but it does not remove germs. Always treat the water afterwards. | Coar em pano limpo remove barro e sujeira, mas não remove germes. Trate sempre a água depois.
+## water.condensation-bag
+D: A clear bag tied over leafy branches collects small amounts of water in the sun. It is slow, so use it as a help, not your only source. | Um saco transparente amarrado sobre galhos com folhas junta pouca água ao sol. É lento, então use como ajuda, não como fonte única.
+## water.cooking-water-reuse
+D: Water from boiling rice, pasta or vegetables can be used for drinks or washing when water is short, as long as it was heated and kept clean. | A água do cozimento de arroz, macarrão ou legumes pode ser usada para bebidas ou lavar quando falta água, desde que tenha sido aquecida e mantida limpa.
+## water.dew-collect
+D: Soak up morning dew from grass with a clean cloth and wring it into a container. It is slow work, but it helps in dry places. | Absorva o orvalho da manhã na grama com um pano limpo e torça num recipiente. É um trabalho lento, mas ajuda em locais secos.
+## water.dirty-settling
+D: Let muddy water stand in a container, then pour the clearer top slowly into another. Settling clears dirt but does not make water safe. | Deixe a água barrenta parada num recipiente e despeje devagar a parte mais clara em outro. Decantar tira a sujeira, mas não deixa a água segura.
+## water.dry-riverbed
+D: Water may lie below a dry riverbed. Dig on the outside of a bend, where water collects, and let the hole fill and settle. | Pode haver água sob um leito seco de rio. Cave na parte externa de uma curva, onde a água se acumula, e deixe o buraco encher e assentar.
+## water.filter-types
+D: Filters remove many germs but not all, and some do not remove viruses. Check what yours covers and add boiling or chemical treatment if you are unsure. | Filtros removem muitos germes, mas nem todos, e alguns não removem vírus. Veja o que o seu cobre e acrescente fervura ou tratamento químico se tiver dúvida.
+## water.find-signs
+D: Green plants, animal tracks that converge, insects and bird flight at dawn and dusk can point toward water. Low ground and the outside of river bends are good places to look. | Plantas verdes, trilhas de animais que convergem, insetos e o voo de aves ao amanhecer e ao entardecer podem indicar água. Terreno baixo e o lado externo das curvas de rios são bons lugares para procurar.
+## water.freeze-protection
+D: Keep bottles inside your jacket or sleeping bag, store them upside down so ice forms at the bottom, and insulate them. Warm water freezes more slowly. | Guarde garrafas dentro do casaco ou do saco de dormir, deixe-as de cabeça para baixo para o gelo se formar no fundo e isole-as. Água morna congela mais devagar.
+## water.hydration-signs-trek
+D: Dark urine, thirst, headache and tiredness can mean you need to drink more. Check each other in a group and drink small amounts often. | Urina escura, sede, dor de cabeça e cansaço podem indicar que você precisa beber mais. Observem uns aos outros no grupo e bebam pouco e com frequência.
+H: Confusion, fainting or very little urine is serious: rest in shade and get help. | Confusão, desmaio ou muito pouca urina é grave: descanse na sombra e peça ajuda.
+## water.iodine-caution
+D: Some people, such as those with thyroid problems or allergies, and pregnant people, should avoid certain treatment chemicals. If unsure, use boiling or a filter. | Algumas pessoas, como as com problemas de tireoide ou alergias, e gestantes, devem evitar certos produtos químicos de tratamento. Em dúvida, use fervura ou filtro.
+## water.moving-vs-still
+D: Fast, clear water is not automatically safe. Animals, farms and camps upstream can contaminate it. Treat all water you drink. | Água rápida e clara não é automaticamente segura. Animais, fazendas e acampamentos acima podem contaminá-la. Trate toda água que for beber.
+## water.plant-water
+D: Some plants hold water, but many are poisonous or bitter. Never drink from a plant unless you know exactly what it is. | Algumas plantas guardam água, mas muitas são venenosas ou amargas. Nunca beba de uma planta se não souber exatamente o que é.
+## water.purification-tablets
+D: Use tablets exactly as the label says and wait the full time. Cloudy water may need filtering first, and treated water can taste of the chemical. | Use as pastilhas exatamente como o rótulo e espere o tempo todo. Água turva pode precisar ser coada antes, e a água tratada pode ter gosto do produto.
+## water.save
+D: In a crisis, drink first, cook second, wash last. Use water more than once where it is safe and collect rain or condensation from clean surfaces. | Numa crise, primeiro beber, depois cozinhar e por último lavar. Use a água mais de uma vez onde for seguro e junte chuva ou condensação de superfícies limpas.
+## water.snow-ice-melt
+D: Melt snow slowly in a pot with a little water at the bottom so it does not scorch. Snow and ice still need treating if they may be dirty. | Derreta a neve devagar numa panela com um pouco de água no fundo para não queimar. A neve e o gelo ainda precisam de tratamento se puderem estar sujos.
+H: Do not eat snow to hydrate in the cold, because it cools your body. | Não coma neve para se hidratar no frio, pois ela esfria o corpo.
+## water.solar-bottle
+D: Clear plastic bottles left in strong sun for hours can reduce germs in clear water. It does not work on cloudy water or in weak sun. | Garrafas plásticas transparentes ao sol forte por horas podem reduzir germes em água clara. Não funciona em água turva nem com sol fraco.
+## water.tank-cleaning
+D: Empty, scrub and rinse tanks and barrels, then refill. Keep lids tight and let no light or insects in. | Esvazie, esfregue e enxágue tanques e barris e depois encha de novo. Mantenha as tampas bem fechadas e não deixe entrar luz nem insetos.
+## water.travel-safety
+D: When travelling, use sealed bottled water or treat water yourself. Avoid ice of unknown origin and wash hands before eating. | Em viagens, use água engarrafada lacrada ou trate a água você mesmo. Evite gelo de origem desconhecida e lave as mãos antes de comer.
+## water.trek-rationing
+D: Know where the next source is before you run low, start with full bottles and drink steadily instead of waiting for strong thirst. | Saiba onde fica a fonte seguinte antes de a água acabar, comece com as garrafas cheias e beba com regularidade em vez de esperar a sede forte.
+## water.valley-low-points
+D: Water runs downhill and collects in valleys, hollows and the base of cliffs. Search there first, but stay careful of flooding in narrow places. | A água corre morro abaixo e se acumula em vales, baixadas e na base de penhascos. Procure primeiro nesses lugares, mas cuidado com enchentes em locais estreitos.
+## water.well-spring
+D: Springs and wells can be clean, but also contaminated by nearby waste, animals or floods. Check the surroundings and treat the water before drinking. | Nascentes e poços podem ser limpos, mas também contaminados por dejetos, animais ou enchentes por perto. Veja os arredores e trate a água antes de beber.

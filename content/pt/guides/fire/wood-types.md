@@ -21,6 +21,8 @@ related: [fire.firewood-gather, fire.fire-lay]
 mistakes:
   - "Queimar madeira tratada."
   - "Usar madeira molhada do chão."
+details:
+  - "Madeiras duras, como o carvalho, queimam por mais tempo e fazem boas brasas. As macias acendem rápido, mas queimam depressa e soltam faíscas. Madeira seca de qualquer tipo vence a verde."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,10 @@ related: [firstaid.jellyfish-sting, nature.river-hazards]
 mistakes:
   - "Tocar em águas-vivas na areia."
   - "Nadar sozinho."
+details:
+  - "Alguns animais marinhos picam, mordem ou perfuram. Use calçado em águas rasas, olhe antes de tocar e nunca pegue criaturas desconhecidas."
+help:
+  - "Peça ajuda diante de uma picada com dor forte, falta de ar ou inchaço."
 review:
   date: 2026-11-19
   level: draft

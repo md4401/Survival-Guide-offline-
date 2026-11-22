@@ -21,6 +21,8 @@ related: [prepare.evac-bag, tools.multi-tool, comms.whistle-codes]
 mistakes:
   - "Leaving the kit in the car."
   - "Never testing the items."
+details:
+  - "A small kit of light, whistle, fire starter, cord, a knife, a blanket and basics fits a pocket. It is only useful if you have it with you."
 review:
   date: 2026-11-19
   level: draft

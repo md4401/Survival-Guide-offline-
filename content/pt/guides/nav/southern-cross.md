@@ -21,6 +21,8 @@ related: [nav.sun-stars, nav.night-navigation]
 mistakes:
   - "Confundir com a falsa cruz."
   - "Usar no hemisfério norte."
+details:
+  - "No hemisfério sul, o eixo maior do Cruzeiro do Sul aponta para o polo sul. Ache o ponto no horizonte abaixo dele para saber o sul."
 review:
   date: 2026-11-19
   level: draft

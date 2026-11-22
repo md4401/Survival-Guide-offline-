@@ -21,6 +21,8 @@ related: [water.find-signs, water.valley-low-points]
 mistakes:
   - "Seguir um só pássaro."
   - "Beber sem tratar."
+details:
+  - "Algumas aves visitam a água ao amanhecer e ao entardecer, mas muitas viajam longe. Considere o comportamento das aves só como pista e confira o terreno."
 review:
   date: 2026-11-19
   level: draft

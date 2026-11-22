@@ -22,6 +22,8 @@ related: [nav.topo-map, nav.compass]
 mistakes:
   - "Using a flat pace on steep ground."
   - "Losing count without a tally."
+details:
+  - "Count your steps over a known distance to learn your pace, then use it to estimate how far you have walked. Count again on slopes and rough ground."
 review:
   date: 2026-11-19
   level: draft

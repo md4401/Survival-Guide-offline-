@@ -21,6 +21,8 @@ related: [nature.large-animals, nature.food-storage-animals]
 mistakes:
   - "Correr ou agachar."
   - "Andar sozinho ao anoitecer."
+details:
+  - "Os grandes felinos costumam evitar pessoas. Ande em grupo, mantenha as crianças por perto, faça barulho e não corra se encontrar um."
 review:
   date: 2026-11-19
   level: draft

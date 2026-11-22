@@ -21,6 +21,8 @@ related: [water.dew-collect, water.solar-still]
 mistakes:
   - "Drinking sap from unknown vines."
   - "Using plants instead of safe water."
+details:
+  - "Some plants hold water, but many are poisonous or bitter. Never drink from a plant unless you know exactly what it is."
 review:
   date: 2026-11-19
   level: draft

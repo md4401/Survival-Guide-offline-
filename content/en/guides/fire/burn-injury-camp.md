@@ -21,6 +21,10 @@ related: [firstaid.burns, fire.safe-site]
 mistakes:
   - "Using butter or toothpaste."
   - "Using ice directly."
+details:
+  - "Cooling a burn with clean, cool running water soon after it happens limits the damage. Do not use ice, butter or creams, and do not pop blisters."
+help:
+  - "Get medical care for large burns, burns on the face, hands or joints, or any burn that looks deep or white."
 review:
   date: 2026-11-19
   level: draft

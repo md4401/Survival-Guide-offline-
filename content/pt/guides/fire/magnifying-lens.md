@@ -21,6 +21,10 @@ related: [fire.tinder, fire.ferro-rod]
 mistakes:
   - "Tentar com sol fraco."
   - "Deixar fagulhas caírem no capim seco."
+details:
+  - "Uma lente concentra a luz do sol num ponto pequeno e brilhante que pode acender isca escura e seca. Só funciona com sol forte e direto."
+help:
+  - "Nunca olhe para o ponto focado e mantenha-o longe da pele e dos olhos."
 review:
   date: 2026-11-19
   level: draft

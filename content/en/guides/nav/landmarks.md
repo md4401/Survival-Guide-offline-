@@ -22,6 +22,8 @@ related: [nav.follow-trail, nav.backtracking]
 mistakes:
   - "Picking small things that move."
   - "Never looking back."
+details:
+  - "Use big, lasting landmarks such as peaks, rivers and roads to keep your bearings, and look back now and then so you recognise the way home."
 review:
   date: 2026-11-19
   level: draft

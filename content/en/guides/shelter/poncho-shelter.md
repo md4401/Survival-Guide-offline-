@@ -21,6 +21,8 @@ related: [shelter.tarp-setups, shelter.a-frame-tarp]
 mistakes:
   - "Pitching with a flat top."
   - "Skipping a ground layer."
+details:
+  - "A poncho tied between trees or poles becomes a quick roof. Slope it so water runs off and weigh down the edges."
 review:
   date: 2026-11-19
   level: draft

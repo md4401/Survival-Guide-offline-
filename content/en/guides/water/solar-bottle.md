@@ -21,6 +21,8 @@ related: [water.disinfect, water.boil-how]
 mistakes:
   - "Using scratched or dirty bottles."
   - "Skipping the clearing step."
+details:
+  - "Clear plastic bottles left in strong sun for hours can reduce germs in clear water. It does not work on cloudy water or in weak sun."
 review:
   date: 2026-11-19
   level: draft

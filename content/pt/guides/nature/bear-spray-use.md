@@ -21,6 +21,8 @@ related: [travel.bear-safety, nature.large-animals]
 mistakes:
   - "Usar como repelente na barraca."
   - "Disparar contra o vento."
+details:
+  - "Deixe o spray de urso ao alcance, não dentro da mochila, e leia o rótulo antes da viagem. Use apenas quando o urso se aproximar, mirando logo abaixo do animal e levando o vento em conta."
 review:
   date: 2026-11-19
   level: draft

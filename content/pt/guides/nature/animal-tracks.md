@@ -21,6 +21,8 @@ related: [nature.large-animals, nature.big-cats]
 mistakes:
   - "Seguir pegadas para ver o animal."
   - "Ignorar sinais frescos."
+details:
+  - "Pegadas, fezes e plantas mordidas mostram quais animais usam um lugar e por onde passam. Sinais frescos indicam passagem recente."
 review:
   date: 2026-11-19
   level: draft

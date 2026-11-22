@@ -21,6 +21,10 @@ related: [firstaid.altitude-sickness, firstaid.snow-blindness]
 mistakes:
   - "Subir rápido para ganhar tempo."
   - "Ignorar a dor de cabeça."
+details:
+  - "Subir devagar dá tempo ao corpo para se adaptar. Beba água, coma bem e evite dormir muito acima do dia anterior."
+help:
+  - "Dor de cabeça forte, vômitos, confusão ou falta de ar em repouso são sinais de alerta. Pare de subir e desça."
 review:
   date: 2026-11-19
   level: draft

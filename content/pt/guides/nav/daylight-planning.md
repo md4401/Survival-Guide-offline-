@@ -21,6 +21,8 @@ related: [nav.route-planning, nature.night-in-woods]
 mistakes:
   - "Ignorar o horário de voltar."
   - "Subestimar o escuro da mata."
+details:
+  - "O pôr do sol chega mais cedo do que se pensa na mata. Defina um horário para voltar, comece cedo e leve uma luz caso atrase."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,10 @@ related: [food.wild-plants, firstaid.poisoning, firstaid.allergic-reaction]
 mistakes:
   - "Comer uma planta por parecer comida."
   - "Queimar plantas desconhecidas."
+details:
+  - "Muitas plantas perigosas parecem inofensivas. Evite tocar ou comer plantas desconhecidas e mantenha crianças e animais longe."
+help:
+  - "Se alguém engolir uma planta desconhecida, ligue para o centro de intoxicação ou a emergência e guarde uma amostra."
 review:
   date: 2026-11-19
   level: draft

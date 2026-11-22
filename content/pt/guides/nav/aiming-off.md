@@ -21,6 +21,8 @@ related: [nav.handrails, nav.take-bearing]
 mistakes:
   - "Mirar direto num alvo minúsculo."
   - "Esquecer qual lado escolheu."
+details:
+  - "Mire de propósito para um lado de um alvo pequeno, como uma ponte ou cabana, para saber para qual lado virar ao chegar à linha de referência."
 review:
   date: 2026-11-19
   level: draft

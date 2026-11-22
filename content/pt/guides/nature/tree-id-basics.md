@@ -21,6 +21,8 @@ related: [fire.wood-types, food.forage-rules]
 mistakes:
   - "Usar só foto de celular."
   - "Comer frutas desconhecidas."
+details:
+  - "Aprenda algumas árvores comuns da região, como as que soltam galhos com facilidade ou queimam bem. Isso ajuda com abrigo, lenha e segurança."
 review:
   date: 2026-11-19
   level: draft

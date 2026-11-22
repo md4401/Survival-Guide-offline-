@@ -21,6 +21,8 @@ related: [nav.map-reading-basics, nav.compass]
 mistakes:
   - "Reading the map facing the wrong way."
   - "Moving the map after orienting."
+details:
+  - "Turn the map until the north on it points to north on the ground, then features on the map line up with those around you."
 review:
   date: 2026-11-19
   level: draft

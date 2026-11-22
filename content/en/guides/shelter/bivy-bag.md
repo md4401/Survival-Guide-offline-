@@ -21,6 +21,8 @@ related: [shelter.bivouac, shelter.sleeping-insulation]
 mistakes:
   - "Zipping fully shut."
   - "Wearing damp clothes inside."
+details:
+  - "A bivy bag adds warmth and blocks wind and rain, but breath moisture can collect inside. Open it a little to vent and keep your insulation dry."
 review:
   date: 2026-11-19
   level: draft

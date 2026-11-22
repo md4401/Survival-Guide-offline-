@@ -21,6 +21,8 @@ related: [shelter.tarp-setups, shelter.a-frame-tarp]
 mistakes:
   - "Armar com o topo plano."
   - "Pular a camada de chão."
+details:
+  - "Um poncho amarrado entre árvores ou varas vira um teto rápido. Incline-o para a água escorrer e prenda bem as bordas."
 review:
   date: 2026-11-19
   level: draft

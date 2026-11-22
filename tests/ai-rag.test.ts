@@ -90,3 +90,27 @@ describe('model catalog', () => {
     expect(new Set(MODELS.map((m) => m.id)).size).toBe(MODELS.length);
   });
 });
+
+import { sanitize, extractiveAnswer } from '../src/ai/rag';
+describe('assistant fallbacks', () => {
+  it('adds a missing citation and drops sentences with unknown numbers', () => {
+    const e = [{ id: 'water.diy-filter', title: 'Make a water filter', text: 'Boil for 1 minute. Let it cool.' }];
+    expect(sanitize('Boil the water for 1 minute and let it cool before you drink it. It takes 99 minutes.', e)).toBe('Boil the water for 1 minute and let it cool before you drink it. [water.diy-filter]');
+    expect(sanitize('Boil for 99 minutes.', e)).toBeNull(); expect(sanitize('ok', e)).toBeNull();
+  });
+  it('builds a direct answer from the best guide only', () => {
+    const t = extractiveAnswer([{ id: 'a.b', title: 'T', text: '', summary: 'Sum.', steps: ['One', 'Two'], help: 'Call help.' }, { id: 'c.d', title: 'U', text: '' }]);
+    expect(t).toBe('Sum.\n1. One\n2. Two\n⚠ Call help. [a.b]');
+  });
+});
+
+describe('general answers', () => {
+  const base = { index, guides, locale: 'en' };
+  it('off-topic questions get a labelled general answer only when allowed and a model exists', async () => {
+    const q = 'quantum chromodynamics lagrangian';
+    expect((await ask(q, { ...base, generate: async () => 'It is a theory of the strong force.' })).kind).toBe('noresult');
+    const r = await ask(q, { ...base, general: true, generate: async () => 'It is a theory of the strong force between quarks.' }); expect(r).toMatchObject({ kind: 'answer', general: true });
+    expect((await ask(q, { ...base, general: true, generate: null })).kind).toBe('noresult');
+    expect((await ask('how many mg of aspirin', { ...base, general: true, generate: async () => 'x y z w' })).kind).toBe('blocked');
+  });
+});

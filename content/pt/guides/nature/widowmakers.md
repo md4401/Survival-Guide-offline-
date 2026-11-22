@@ -21,6 +21,8 @@ related: [nature.camp-site-choice, disaster.storm-surge, weather.wind-signs]
 mistakes:
   - "Descansar sob galhos mortos pesados."
   - "Ficar na mata fechada durante vendaval."
+details:
+  - "Galhos mortos e árvores inclinadas podem cair com vento ou tempestade. Não descanse nem acampe sob eles e olhe para cima antes de se instalar."
 review:
   date: 2026-11-19
   level: draft

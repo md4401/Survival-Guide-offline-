@@ -22,6 +22,8 @@ related: [water.store, water.chlorine-home]
 mistakes:
   - "Misturar cloro com outros produtos."
   - "Deixar a tampa aberta."
+details:
+  - "Esvazie, esfregue e enxágue tanques e barris e depois encha de novo. Mantenha as tampas bem fechadas e não deixe entrar luz nem insetos."
 review:
   date: 2026-11-19
   level: draft

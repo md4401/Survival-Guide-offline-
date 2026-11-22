@@ -21,6 +21,8 @@ related: [fire.wet-weather-fire, fire.tinder]
 mistakes:
   - "Empilhar lenha molhada sobre chama fraca."
   - "Usar solo molhado direto."
+details:
+  - "Tire fatias finas de gravetos úmidos e deixe-as perto do fogo para secar antes de queimar. Gravetos desfiados e lascas finas pegam mais fácil."
 review:
   date: 2026-11-19
   level: draft

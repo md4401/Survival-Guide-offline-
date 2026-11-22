@@ -21,6 +21,8 @@ related: [fire.wet-weather-fire, fire.tinder]
 mistakes:
   - "Piling wet wood on a weak flame."
   - "Using wet ground directly."
+details:
+  - "Shave thin curls off damp sticks and keep them near the fire to dry before you burn them. Feather sticks and thin splits catch more easily."
 review:
   date: 2026-11-19
   level: draft

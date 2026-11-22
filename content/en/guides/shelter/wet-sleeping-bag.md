@@ -21,6 +21,8 @@ related: [shelter.sleeping-bag-care, firstaid.hypothermia]
 mistakes:
   - "Putting it too close to the flame."
   - "Sleeping in wet clothes inside it."
+details:
+  - "Wring out what you can, hang it in the wind or near a fire at a safe distance, and put dry layers on. Wear spare clothes and share warmth while it dries."
 review:
   date: 2026-11-19
   level: draft

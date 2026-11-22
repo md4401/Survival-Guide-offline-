@@ -22,6 +22,8 @@ related: [nav.compass, nav.sun-stars, scenario.lost]
 mistakes:
   - "Correr no escuro."
   - "Olhar direto para uma luz forte."
+details:
+  - "Decida se é mais seguro parar. Se precisar andar, use uma luz, vá devagar, fique em caminhos conhecidos e mantenha contato com o grupo."
 review:
   date: 2026-11-19
   level: draft

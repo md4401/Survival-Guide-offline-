@@ -22,6 +22,8 @@ related: [firstaid.snakebite, nature.spiders-scorpions]
 mistakes:
   - "Cutucar uma cobra."
   - "Andar descalço no mato alto."
+details:
+  - "Olhe onde pisa e põe as mãos, use botas e calça comprida e uma luz à noite. A maioria das cobras evita pessoas e morde quando se assusta ou é manuseada."
 review:
   date: 2026-11-19
   level: draft

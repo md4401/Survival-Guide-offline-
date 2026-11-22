@@ -21,6 +21,8 @@ related: [nature.night-in-woods, nav.night-navigation]
 mistakes:
   - "Walking off-trail at night."
   - "Using a weak phone light."
+details:
+  - "Night hiking avoids heat but adds risk. Use a good light, a known route and a partner, and move slower than by day."
 review:
   date: 2026-11-19
   level: draft

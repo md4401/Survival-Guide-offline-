@@ -21,6 +21,10 @@ related: [shelter.camp-setup, shelter.river-camp-risk]
 mistakes:
   - "Camping in a hollow."
   - "Letting the trench clog."
+details:
+  - "Rain follows slopes. Pitch on slightly raised ground and cut a shallow ditch uphill of the shelter to guide water around it."
+tips:
+  - "Do not camp in a dip, even a small one: it fills first."
 review:
   date: 2026-11-19
   level: draft

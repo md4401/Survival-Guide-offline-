@@ -22,6 +22,8 @@ related: [water.store, water.chlorine-home]
 mistakes:
   - "Mixing bleach with other cleaners."
   - "Leaving the lid off."
+details:
+  - "Empty, scrub and rinse tanks and barrels, then refill. Keep lids tight and let no light or insects in."
 review:
   date: 2026-11-19
   level: draft

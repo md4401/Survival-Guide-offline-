@@ -21,6 +21,8 @@ related: [nature.river-hazards, nature.large-animals]
 mistakes:
   - "Nadar em rios desconhecidos."
   - "Lavar louça na margem."
+details:
+  - "Fique longe da beira da água em áreas com crocodilos ou jacarés, não nade ali e nunca os alimente. Acampe bem afastado da margem."
 review:
   date: 2026-11-19
   level: draft

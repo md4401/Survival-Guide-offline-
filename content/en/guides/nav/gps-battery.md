@@ -21,6 +21,8 @@ related: [comms.low-battery, nav.gps-use]
 mistakes:
   - "Leaving the screen on."
   - "Keeping the phone in the cold."
+details:
+  - "Keep your phone alive: lower brightness, use airplane mode and download maps in advance. Carry a power bank and keep the phone warm."
 review:
   date: 2026-11-19
   level: draft

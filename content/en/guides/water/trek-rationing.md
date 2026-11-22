@@ -21,6 +21,8 @@ related: [water.save, nav.route-planning, firstaid.dehydration]
 mistakes:
   - "Skimping on water early."
   - "Trusting an old map."
+details:
+  - "Know where the next source is before you run low, start with full bottles and drink steadily instead of waiting for strong thirst."
 review:
   date: 2026-11-19
   level: draft

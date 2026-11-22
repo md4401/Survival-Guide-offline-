@@ -21,6 +21,10 @@ related: [food.wild-plants, nature.poisonous-plants, firstaid.poisoning]
 mistakes:
   - "Comer porque os pássaros comem."
   - "Colher bagas para crianças sem conferir."
+details:
+  - "Muitas frutas silvestres parecem seguras, mas são tóxicas, e cozinhar não resolve. Coma só frutas que você conhece muito bem."
+help:
+  - "Se alguém comer algo duvidoso, ligue para o centro de intoxicação ou a emergência."
 review:
   date: 2026-11-19
   level: draft

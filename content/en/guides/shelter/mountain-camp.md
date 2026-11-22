@@ -21,6 +21,8 @@ related: [disaster.lightning-safety, weather.wind-signs, nature.altitude-hiking]
 mistakes:
   - "Camping on exposed high ground."
   - "Underestimating the cold."
+details:
+  - "Mountain weather changes fast. Camp low, out of the wind, away from gullies, rockfall and lone trees, and always keep warm and waterproof layers ready."
 review:
   date: 2026-11-19
   level: draft

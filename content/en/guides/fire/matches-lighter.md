@@ -21,6 +21,8 @@ related: [fire.tinder, fire.ferro-rod, fire.wet-weather-fire]
 mistakes:
   - "Keeping all matches in one pocket."
   - "Wasting matches on wet fuel."
+details:
+  - "Water ruins matches and lighters. Keep two ways to make fire in waterproof containers and in separate places."
 review:
   date: 2026-11-19
   level: draft

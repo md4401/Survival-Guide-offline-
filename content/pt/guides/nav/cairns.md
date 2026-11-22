@@ -21,6 +21,8 @@ related: [nav.follow-trail, nav.trail-markers]
 mistakes:
   - "Fazer pirâmides extras por diversão."
   - "Confiar numa sem checar o mapa."
+details:
+  - "Pedras empilhadas podem marcar uma trilha acima da linha de árvores. Siga-as com atenção e acrescente uma pedra, nunca um novo monte, para não enganar os outros."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [water.store, water.save]
 mistakes:
   - "Carrying too much in one go."
   - "Using containers that held chemicals."
+details:
+  - "Carry water low in the pack, in containers that seal well, and share the load. Plan refills so you never carry more than you need."
 review:
   date: 2026-11-19
   level: draft

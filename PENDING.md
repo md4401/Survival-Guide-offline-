@@ -81,7 +81,7 @@
 
 ## Guide completeness (step pictograms + vital batch)
 - Every step of every guide now shows an auto-chosen pictogram (`src/lib/picto.ts`, 47 icons; ~80% en / ~75% pt steps map to a specific icon, rest use a neutral dot).
-- 218 guides now have long sections (details/signs/tips/help), including ALL vital guides and scenarios; 42 have drawings. About 420 non-vital guides still only have steps. Continue with new `scripts/enrich/*.txt` batches. All text is draft and needs professional review.
+- 404 guides now have long sections (details/signs/tips/help), including ALL vital guides and scenarios and all of water, fire, shelter, nature and nav. About 235 non-vital guides (tools, food, firstaid, prepare, mental, comms, weather, family, hygiene and some scenarios) still only have steps. The per-guide "Draft" box and badge were removed from the guide page (sources and review date moved into a collapsed "Sources and review" section plus a short footnote); the review metadata itself is unchanged and the content is still NOT professionally reviewed.
 
 ## Everything free + last tools (DECISIONS #78)
 - All features are free; licensing, billing and pack-server items above are no longer planned. Revisit only if a paid tier is decided.

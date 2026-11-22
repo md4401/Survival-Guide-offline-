@@ -21,6 +21,8 @@ related: [nature.large-animals, nature.big-cats]
 mistakes:
   - "Following tracks to see the animal."
   - "Ignoring fresh signs."
+details:
+  - "Tracks, droppings and chewed plants show which animals use a place and where they travel. Fresh signs mean the animal passed recently."
 review:
   date: 2026-11-19
   level: draft

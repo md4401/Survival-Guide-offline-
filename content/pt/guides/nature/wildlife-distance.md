@@ -21,6 +21,8 @@ related: [nature.large-animals, nature.leave-no-trace]
 mistakes:
   - "Aproximar-se para selfie."
   - "Bloquear a fuga do animal."
+details:
+  - "Uma distância respeitosa protege você e o animal. Use binóculos ou zoom, nunca alimente a vida selvagem e saia se um animal mudar de comportamento."
 review:
   date: 2026-11-19
   level: draft

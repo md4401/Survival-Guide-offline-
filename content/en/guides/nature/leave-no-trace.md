@@ -21,6 +21,8 @@ related: [fire.fire-extinguish-camp, hygiene.toilet]
 mistakes:
   - "Cutting live trees for fuel."
   - "Leaving a fire unattended."
+details:
+  - "Take out what you bring in, camp on durable ground, keep fires small and respect wildlife. It protects nature and keeps routes open."
 review:
   date: 2026-11-19
   level: draft

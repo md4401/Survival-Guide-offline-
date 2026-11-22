@@ -21,6 +21,8 @@ related: [prepare.evac-bag, tools.multi-tool, comms.whistle-codes]
 mistakes:
   - "Deixar o kit no carro."
   - "Nunca testar os itens."
+details:
+  - "Um pequeno kit com luz, apito, acendedor, cordão, faca, manta e itens básicos cabe no bolso. Só serve se estiver com você."
 review:
   date: 2026-11-19
   level: draft

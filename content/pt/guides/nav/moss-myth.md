@@ -21,6 +21,8 @@ related: [myths.survival-movies, nav.sun-stars]
 mistakes:
   - "Confiar numa só árvore."
   - "Andar só pelo musgo."
+details:
+  - "O musgo cresce onde é úmido e sombreado, não sempre num lado da árvore. Não o use como bússola."
 review:
   date: 2026-11-19
   level: draft

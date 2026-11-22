@@ -21,6 +21,10 @@ related: [shelter.sleeping-insulation, firstaid.hypothermia]
 mistakes:
   - "Lying on a wet tarp only."
   - "Ignoring the ground chill."
+details:
+  - "Lying down puts your body against the ground, and the cold pulls heat away faster than the air does. Put a thick layer of dry material under you first."
+tips:
+  - "Pack, branches, leaves and spare clothes all help, as long as they are dry."
 review:
   date: 2026-11-19
   level: draft

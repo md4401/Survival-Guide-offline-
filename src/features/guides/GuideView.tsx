@@ -101,8 +101,6 @@ export function GuideView({ id }: { id: string }) {
         {g.minutes > 0 && <span>{t('common.minutes', { n: g.minutes })}</span>}{' '}
         {g.difficulty && <span>· {t('guide.level', { n: g.difficulty })}</span>}
       </p>
-      <ReviewSeal g={g} />
-      {g.status === 'draft' && <p class="danger-box">{t('guide.draft')}</p>}
       {g.warning && <div class="danger-box" role="alert"><strong>{t('guide.warning')}: </strong>{g.warning}</div>}
       <section class="card">
         <h2>{t('guide.now')}</h2>
@@ -132,6 +130,8 @@ export function GuideView({ id }: { id: string }) {
       )}
       <Terms g={g} />
       <Notes g={g} />
+      <details class="src"><summary>{t('guide.sources')}</summary><ReviewSeal g={g} /></details>
+      <p class="muted">{t('guide.footnote')}</p>
       <ReportBox g={g} />
       <p class="muted">{t('review.disclaimer')}</p>
     </main>

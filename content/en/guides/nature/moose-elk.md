@@ -21,6 +21,8 @@ related: [nature.large-animals]
 mistakes:
   - "Getting close to a calf."
   - "Running in the open."
+details:
+  - "Big deer can charge, especially in the breeding season or with young. Keep a large distance and keep a tree or rock between you and the animal."
 review:
   date: 2026-11-19
   level: draft

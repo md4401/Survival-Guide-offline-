@@ -21,6 +21,8 @@ related: [shelter.bivouac, shelter.sleeping-insulation]
 mistakes:
   - "Fechar totalmente o zíper."
   - "Usar roupa úmida dentro."
+details:
+  - "Um saco de bivaque acrescenta calor e barra vento e chuva, mas a umidade da respiração pode se acumular dentro. Abra um pouco para ventilar e mantenha o isolamento seco."
 review:
   date: 2026-11-19
   level: draft

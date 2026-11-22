@@ -22,6 +22,8 @@ related: [comms.low-battery, nav.topo-map, nav.compass]
 mistakes:
   - "Relying on mobile data for maps."
   - "Leaving the screen on all the time."
+details:
+  - "Use GPS to confirm where you are, not as your only tool. Save your route and carry a map and compass as a backup."
 review:
   date: 2026-11-19
   level: draft

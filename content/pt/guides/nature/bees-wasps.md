@@ -22,6 +22,10 @@ related: [firstaid.insect-stings, firstaid.allergic-reaction]
 mistakes:
   - "Pular na água."
   - "Apertar o ferrão."
+details:
+  - "Mantenha a calma, não bata e afaste-se com firmeza. Cubra o rosto se puder e entre num prédio ou veículo."
+help:
+  - "Peça ajuda se alguém tiver falta de ar, inchaço no rosto ou muitas picadas."
 review:
   date: 2026-11-19
   level: draft

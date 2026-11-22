@@ -21,6 +21,10 @@ related: [tools.stove-fix, energy.fuel-storage, shelter.fire-safety-shelter]
 mistakes:
   - "Using the wrong fuel."
   - "Cooking in a closed tent."
+details:
+  - "Gas stoves are simple and clean, liquid fuel stoves work well in cold and altitude, and alcohol stoves are light and quiet. Pick one that suits your trip."
+help:
+  - "Use stoves only outdoors with good air flow, never inside a tent, because fumes can be deadly."
 review:
   date: 2026-11-19
   level: draft

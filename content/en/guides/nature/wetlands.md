@@ -21,6 +21,8 @@ related: [nature.mud-and-bog, shelter.swamp-camp]
 mistakes:
   - "Wading through unknown water."
   - "Going alone."
+details:
+  - "Mud, water and insects slow travel. Follow firm ground, wear waterproof footwear, and expect it to take longer than the map suggests."
 review:
   date: 2026-11-19
   level: draft

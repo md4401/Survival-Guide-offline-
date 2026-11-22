@@ -21,6 +21,10 @@ related: [firstaid.dehydration, water.trek-rationing]
 mistakes:
   - "Ignoring dark urine."
   - "Waiting to feel very thirsty."
+details:
+  - "Dark urine, thirst, headache and tiredness can mean you need to drink more. Check each other in a group and drink small amounts often."
+help:
+  - "Confusion, fainting or very little urine is serious: rest in shade and get help."
 review:
   date: 2026-11-19
   level: draft

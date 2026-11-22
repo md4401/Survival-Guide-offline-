@@ -21,6 +21,8 @@ related: [nature.snake-avoidance, firstaid.snakebite]
 mistakes:
   - "Judging danger by colour or shape."
   - "Picking up a \"dead\" snake."
+details:
+  - "Do not rely on looks to tell dangerous snakes apart. Treat every snake as dangerous, keep your distance and never handle one."
 review:
   date: 2026-11-19
   level: draft

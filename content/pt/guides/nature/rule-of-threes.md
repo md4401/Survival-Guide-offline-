@@ -21,6 +21,8 @@ related: [nature.wilderness-priorities, water.find]
 mistakes:
   - "Tratar como cronômetro exato."
   - "Ignorar ferimento e clima."
+details:
+  - "Um guia aproximado das prioridades: abrigo e calor primeiro em tempo severo, depois água e depois comida. É uma orientação, não uma garantia, e depende das condições."
 review:
   date: 2026-11-19
   level: draft

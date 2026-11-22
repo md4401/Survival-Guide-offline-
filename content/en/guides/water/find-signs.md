@@ -22,6 +22,8 @@ related: [water.find, water.well-spring, water.disinfect]
 mistakes:
   - "Drinking from stagnant, smelly pools."
   - "Digging in the heat of the day."
+details:
+  - "Green plants, animal tracks that converge, insects and bird flight at dawn and dusk can point toward water. Low ground and the outside of river bends are good places to look."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [firstaid.insect-stings, firstaid.tick-removal]
 mistakes:
   - "Queimar uma sanguessuga."
   - "Arrancar com força."
+details:
+  - "Confira pernas e roupas com frequência. Para tirar uma sanguessuga, deslize a unha sob a boca dela e solte, depois limpe o local."
 review:
   date: 2026-11-19
   level: draft

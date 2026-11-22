@@ -24,6 +24,8 @@ related: [firstaid.heat, firstaid.dehydration, comms.signals]
 mistakes:
   - "Walking at midday."
   - "Rationing water while resting in the heat."
+details:
+  - "In heat, shade matters more than walls. Build a roof with a gap above it so air can pass, and rest through the hottest hours."
 review:
   date: 2026-11-19
   level: draft

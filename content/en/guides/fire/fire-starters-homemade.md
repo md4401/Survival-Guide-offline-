@@ -21,6 +21,10 @@ related: [fire.tinder, fire.matches-lighter]
 mistakes:
   - "Leaving them near heat."
   - "Never testing them."
+details:
+  - "Homemade fire starters, such as cotton wool with wax in an egg carton, burn longer than paper and light easily when damp."
+tips:
+  - "Store them in a sealed bag, away from heat and from children."
 review:
   date: 2026-11-19
   level: draft

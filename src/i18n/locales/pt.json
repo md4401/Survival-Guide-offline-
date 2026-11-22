@@ -49,7 +49,7 @@
   "ai.models.intro": "O assistente é opcional e NÃO faz parte do app. Escolha um modelo para baixar. Depois ele roda no seu aparelho e resume os guias revisados do app.",
   "ai.models.title": "Modelos de IA",
   "ai.noModel": "Nenhum modelo instalado: mostrando só os guias correspondentes.",
-  "ai.noresult": "Não sei. Nenhum guia revisado corresponde à sua pergunta.",
+  "ai.noresult": "Não sei. Nenhum guia corresponde à sua pergunta.",
   "ai.note": "Modelos podem errar. Eles nunca substituem os guias revisados.",
   "ai.notice": "Resposta gerada por IA. Confira o guia.",
   "ai.openguide": "Abrir guia completo",
@@ -2051,5 +2051,9 @@
   "gm.memory.how": "Toque em duas cartas para virá-las. Os pares iguais ficam abertos. Ache os 8 pares com o mínimo de jogadas.",
   "gm.dice.how": "Escolha quantos dados e role. Jogue a moeda quando precisar de um sim ou não rápido.",
   "gm.tally.how": "Crie um contador e toque em + ou − para contar qualquer coisa: pontos, voltas, copos de água.",
-  "gm.sudoku.how": "Preencha a grade para que cada linha, coluna e bloco 3×3 tenha os dígitos de 1 a 9 uma só vez. Toque num quadrado e depois num número. Quadrados vermelhos entram em conflito com outro."
+  "gm.sudoku.how": "Preencha a grade para que cada linha, coluna e bloco 3×3 tenha os dígitos de 1 a 9 uma só vez. Toque num quadrado e depois num número. Quadrados vermelhos entram em conflito com outro.",
+  "ai.generalnote": "Resposta geral de um modelo de IA pequeno, não vem dos guias. Pode estar errada: confira antes de confiar.",
+  "ai.opt.general": "Responder perguntas gerais que nenhum guia cobre (menos confiável)",
+  "guide.sources": "Fontes e revisão",
+  "guide.footnote": "Orientação geral, apenas informativa. Não substitui treinamento nem orientação profissional. Em emergência, ligue para o número de emergência local."
 }

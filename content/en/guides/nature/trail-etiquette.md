@@ -21,6 +21,8 @@ related: [nature.leave-no-trace, nature.group-hiking]
 mistakes:
   - "Cutting switchbacks."
   - "Playing loud music."
+details:
+  - "Step aside for others, keep to the trail, keep noise low and leave gates as you found them. Courtesy keeps everyone safe."
 review:
   date: 2026-11-19
   level: draft

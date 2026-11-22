@@ -21,6 +21,10 @@ related: [disaster.storm-surge, disaster.tsunami, shelter.windproof-camp]
 mistakes:
   - "Armar perto da linha d'água."
   - "Ignorar avisos de ressaca."
+details:
+  - "Acampe acima da linha da maré alta e longe de dunas que podem se mover. O vento e a areia entram em tudo, então vire a entrada para o lado oposto."
+help:
+  - "Veja os horários da maré e o tempo antes de se instalar e saia se o mar ou as tempestades aumentarem."
 review:
   date: 2026-11-19
   level: draft

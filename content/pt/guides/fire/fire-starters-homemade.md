@@ -21,6 +21,10 @@ related: [fire.tinder, fire.matches-lighter]
 mistakes:
   - "Deixar perto de calor."
   - "Nunca testar."
+details:
+  - "Acendedores caseiros, como algodão com cera numa caixa de ovos, queimam mais tempo que papel e acendem mesmo úmidos."
+tips:
+  - "Guarde-os num saco fechado, longe do calor e de crianças."
 review:
   date: 2026-11-19
   level: draft

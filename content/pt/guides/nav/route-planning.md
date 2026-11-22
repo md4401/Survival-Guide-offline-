@@ -22,6 +22,8 @@ related: [nav.topo-map, prepare.evac-bag, scenario.lost]
 mistakes:
   - "Sair sem avisar ninguém."
   - "Ignorar o limite da luz do dia."
+details:
+  - "Escolha uma rota adequada ao grupo, veja o tempo e a luz do dia, anote pontos de saída e compartilhe com alguém em casa."
 review:
   date: 2026-11-19
   level: draft

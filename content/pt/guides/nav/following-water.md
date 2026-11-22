@@ -21,6 +21,8 @@ related: [nav.handrails, nature.river-hazards, water.find]
 mistakes:
   - "Seguir um rio para dentro de um cânion."
   - "Andar dentro da água."
+details:
+  - "A água corre para baixo em direção a pessoas e estradas, mas vales podem ter penhascos e quedas. Fique em terreno seguro perto da água, não no leito."
 review:
   date: 2026-11-19
   level: draft

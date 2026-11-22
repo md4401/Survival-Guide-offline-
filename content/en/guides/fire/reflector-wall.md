@@ -21,6 +21,10 @@ related: [shelter.fire-reflector, fire.safe-site]
 mistakes:
   - "Using wet river stones."
   - "Placing the wall too close."
+details:
+  - "A wall of logs or stones behind the fire throws heat back toward you, so you stay warmer using less wood."
+tips:
+  - "Use stones from dry ground: wet stones can crack and throw splinters when heated."
 review:
   date: 2026-11-19
   level: draft

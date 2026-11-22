@@ -21,6 +21,10 @@ related: [shelter.snow, disaster.avalanche]
 mistakes:
   - "Dormir num buraco profundo de árvore."
   - "Deitar na neve nua."
+details:
+  - "O vão ao redor da base de uma árvore perene coberta de neve pode proteger do vento. Verifique a estabilidade da neve, pois ela pode cair dos galhos."
+help:
+  - "Cuidado com poços de árvore fundos: você pode ficar preso. Nunca se aproxime sozinho."
 review:
   date: 2026-11-19
   level: draft

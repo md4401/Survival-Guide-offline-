@@ -21,6 +21,8 @@ related: [shelter.camp-setup, hygiene.toilet]
 mistakes:
   - "Cooking beside the tent door."
   - "Toilet uphill from the water."
+details:
+  - "Place sleeping, cooking and toilet areas apart, with the toilet well away from water and the kitchen downwind of tents. Leave clear paths in the dark."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [shelter.sleeping-bag-care, firstaid.hypothermia]
 mistakes:
   - "Pôr perto demais da chama."
   - "Dormir com roupa molhada dentro."
+details:
+  - "Torça o que puder, pendure no vento ou perto do fogo a uma distância segura e vista camadas secas. Use roupas extras e divida calor enquanto ele seca."
 review:
   date: 2026-11-19
   level: draft

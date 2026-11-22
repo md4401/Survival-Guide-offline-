@@ -21,6 +21,8 @@ related: [firstaid.hypothermia, shelter.sleeping-insulation]
 mistakes:
   - "Leaving someone alone and cold."
   - "Skipping insulation under all."
+details:
+  - "Sleeping close together shares body heat, especially with a layer of insulation underneath and a cover above. Keep children and the person who is coldest in the middle."
 review:
   date: 2026-11-19
   level: draft

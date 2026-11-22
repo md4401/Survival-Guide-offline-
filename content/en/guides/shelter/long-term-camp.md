@@ -21,6 +21,8 @@ related: [shelter.camp-setup, comms.signals, mental.hope-purpose]
 mistakes:
   - "Letting the camp become dirty."
   - "Having no signal in the open."
+details:
+  - "If rescue may take days, set up for routine: a dry sleeping place, a fire site, a water source, a toilet away from water and a visible signal."
 review:
   date: 2026-11-19
   level: draft

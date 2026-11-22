@@ -21,6 +21,8 @@ related: [shelter.sleeping-insulation, shelter.debris-hut]
 mistakes:
   - "Usar material úmido."
   - "Fazer fina demais."
+details:
+  - "Uma camada grossa de ramos ou folhas retém ar e afasta o frio do chão. Coloque-os como telhas, com os talos para baixo, e faça a camada mais grossa do que imagina, pois ela se comprime."
 review:
   date: 2026-11-19
   level: draft

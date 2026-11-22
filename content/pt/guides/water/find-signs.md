@@ -22,6 +22,8 @@ related: [water.find, water.well-spring, water.disinfect]
 mistakes:
   - "Beber de poças paradas e com mau cheiro."
   - "Cavar no auge do calor."
+details:
+  - "Plantas verdes, trilhas de animais que convergem, insetos e o voo de aves ao amanhecer e ao entardecer podem indicar água. Terreno baixo e o lado externo das curvas de rios são bons lugares para procurar."
 review:
   date: 2026-11-19
   level: draft

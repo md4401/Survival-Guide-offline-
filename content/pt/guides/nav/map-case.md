@@ -21,6 +21,8 @@ related: [nav.map-reading-basics, nav.topo-map]
 mistakes:
   - "Guardá-lo no fundo da mochila."
   - "Usar tinta que borra."
+details:
+  - "Um mapa molhado é um mapa perdido. Guarde-o numa capa ou saco impermeável, dobre para mostrar a área necessária e leve uma cópia."
 review:
   date: 2026-11-19
   level: draft

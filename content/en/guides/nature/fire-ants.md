@@ -21,6 +21,10 @@ related: [firstaid.insect-stings, firstaid.allergic-reaction]
 mistakes:
   - "Standing near the nest."
   - "Scratching the bites."
+details:
+  - "Do not step on mounds. If you are bitten, move away quickly, brush the ants off and wash the area."
+help:
+  - "Seek care for swelling of the face or throat, trouble breathing or signs of allergy."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,10 @@ related: [scenario.heatwave, disaster.urban-heat, firstaid.heat-cramps]
 mistakes:
   - "Opening windows at midday."
   - "Using the oven."
+details:
+  - "In a heat wave, close curtains and windows by day, open them at night when it is cooler, and stay on the lowest floor. Drink water regularly and rest."
+help:
+  - "Check on older people, babies and pets, and get help if someone is confused, faint or has hot dry skin."
 review:
   date: 2026-11-19
   level: draft

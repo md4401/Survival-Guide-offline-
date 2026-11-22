@@ -21,6 +21,8 @@ related: [travel.bear-safety, nature.large-animals]
 mistakes:
   - "Using it as a repellent on tents."
   - "Spraying into the wind."
+details:
+  - "Keep bear spray in easy reach, not in the pack, and read its label before the trip. Use it only when a bear approaches, aiming just below the animal and allowing for wind."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [nature.cold-wet-woods, shelter.winter-camp]
 mistakes:
   - "Andar de algodão."
   - "Ignorar as horas de luz."
+details:
+  - "O frio prolongado, o solo molhado e poucos pontos de referência dificultam a navegação e o descanso. Mantenha-se seco, leve camadas extras e acompanhe sua rota."
 review:
   date: 2026-11-19
   level: draft

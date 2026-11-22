@@ -21,6 +21,8 @@ related: [nav.follow-trail, nav.backtracking]
 mistakes:
   - "Following a side track by mistake."
   - "Ignoring a turn marker."
+details:
+  - "Painted blazes, signs and posts show the way. If you have not seen a marker for a while, go back to the last one."
 review:
   date: 2026-11-19
   level: draft

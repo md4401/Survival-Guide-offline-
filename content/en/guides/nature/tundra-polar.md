@@ -21,6 +21,8 @@ related: [shelter.winter-camp, firstaid.frostbite, comms.emergency-beacon]
 mistakes:
   - "Going out unprepared."
   - "Skipping a beacon."
+details:
+  - "Wind, cold and no shelter make planning essential. Carry windproof layers, protect skin and eyes and keep track of the weather."
 review:
   date: 2026-11-19
   level: draft

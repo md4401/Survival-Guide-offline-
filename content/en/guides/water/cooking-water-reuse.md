@@ -21,6 +21,8 @@ related: [water.save, food.rice-beans-low-fuel]
 mistakes:
   - "Keeping it uncovered for hours."
   - "Reusing greasy water for drinking."
+details:
+  - "Water from boiling rice, pasta or vegetables can be used for drinks or washing when water is short, as long as it was heated and kept clean."
 review:
   date: 2026-11-19
   level: draft

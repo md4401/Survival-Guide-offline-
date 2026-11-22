@@ -21,6 +21,8 @@ related: [nav.river-crossing, nav.terrain-association]
 mistakes:
   - "Thrashing and kicking."
   - "Crossing alone without a stick."
+details:
+  - "Test soft ground with a pole, spread your weight and step on firm patches. If you sink, lean back, lie flat and pull your legs out slowly."
 review:
   date: 2026-11-19
   level: draft

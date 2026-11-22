@@ -21,6 +21,8 @@ related: [nature.wilderness-priorities, water.find]
 mistakes:
   - "Treating it as an exact timer."
   - "Ignoring injury and weather."
+details:
+  - "A rough guide to priorities: shelter and warmth first in harsh weather, then water, then food. It is a guide, not a promise, and depends on conditions."
 review:
   date: 2026-11-19
   level: draft

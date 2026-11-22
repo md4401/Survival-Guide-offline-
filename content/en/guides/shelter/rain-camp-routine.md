@@ -21,6 +21,8 @@ related: [shelter.tent-condensation, tools.waterproofing]
 mistakes:
   - "Bringing wet clothes into the sleeping bag."
   - "Cooking in the tent."
+details:
+  - "Keep one dry set of clothes for sleeping only, cook under cover and vent the tent. Order and a dry corner matter more than speed in wet weather."
 review:
   date: 2026-11-19
   level: draft

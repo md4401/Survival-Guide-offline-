@@ -22,6 +22,10 @@ related: [firstaid.insect-stings, firstaid.allergic-reaction]
 mistakes:
   - "Jumping into water."
   - "Squeezing the stinger."
+details:
+  - "Stay calm, do not swat, and move away steadily. Cover your face if you can and get into a building or vehicle."
+help:
+  - "Call for help if someone has trouble breathing, swelling of the face or many stings."
 review:
   date: 2026-11-19
   level: draft

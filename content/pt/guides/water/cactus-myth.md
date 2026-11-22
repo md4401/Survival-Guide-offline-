@@ -21,6 +21,8 @@ related: [myths.water-myths, water.solar-still, shelter.desert]
 mistakes:
   - "Cortar cactos por água."
   - "Confiar em mitos de filmes."
+details:
+  - "O líquido de cactos costuma ser amargo e pode causar mal-estar no estômago, deixando você pior. Não dependa de cactos para obter água."
 review:
   date: 2026-11-19
   level: draft

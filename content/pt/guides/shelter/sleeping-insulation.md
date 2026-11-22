@@ -22,6 +22,8 @@ related: [shelter.snow, firstaid.hypothermia]
 mistakes:
   - "Dormir com roupa úmida."
   - "Pular a camada do chão."
+details:
+  - "Combine um isolante ou ramos sob você, roupas secas no corpo e uma cobertura por cima. Vista roupas secas, coma algo e mantenha pés e cabeça aquecidos."
 review:
   date: 2026-11-19
   level: draft

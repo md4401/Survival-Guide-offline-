@@ -21,6 +21,10 @@ related: [food.wild-plants, nature.poisonous-plants, firstaid.poisoning]
 mistakes:
   - "Eating a fruit because birds eat it."
   - "Collecting berries for children without checking."
+details:
+  - "Many berries look like safe ones but are toxic, and cooking does not fix that. Eat only fruit you know very well."
+help:
+  - "If someone eats something doubtful, call the poison centre or emergency services."
 review:
   date: 2026-11-19
   level: draft

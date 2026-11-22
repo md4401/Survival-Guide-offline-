@@ -21,6 +21,8 @@ related: [nature.large-animals, shelter.desert, nature.heat-in-forest]
 mistakes:
   - "Aproximar-se de animais para fotos."
   - "Andar à noite."
+details:
+  - "Pastos abertos têm pouca sombra e animais selvagens grandes. Mantenha distância dos animais, fique perto de veículos ou acampamentos e leve bastante água."
 review:
   date: 2026-11-19
   level: draft

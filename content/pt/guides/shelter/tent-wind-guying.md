@@ -21,6 +21,8 @@ related: [shelter.windproof-camp, shelter.tent]
 mistakes:
   - "Pular os estais."
   - "Estacas retas na areia."
+details:
+  - "Fixe todas as cordas em ângulo para fora da barraca, vire a ponta mais estreita para o vento e mantenha-a baixa. Use pedras ou gravetos enterrados se as estacas não segurarem."
 review:
   date: 2026-11-19
   level: draft

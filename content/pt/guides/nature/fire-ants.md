@@ -21,6 +21,10 @@ related: [firstaid.insect-stings, firstaid.allergic-reaction]
 mistakes:
   - "Ficar perto do ninho."
   - "Coçar as picadas."
+details:
+  - "Não pise em formigueiros. Se for picado, afaste-se rápido, tire as formigas e lave o local."
+help:
+  - "Procure atendimento para inchaço no rosto ou na garganta, falta de ar ou sinais de alergia."
 review:
   date: 2026-11-19
   level: draft

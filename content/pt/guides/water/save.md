@@ -24,6 +24,8 @@ related: [water.store, water.rain-collect, disaster.drought]
 mistakes:
   - "Beber menos para a água durar."
   - "Deixar recipientes descobertos."
+details:
+  - "Numa crise, primeiro beber, depois cozinhar e por último lavar. Use a água mais de uma vez onde for seguro e junte chuva ou condensação de superfícies limpas."
 review:
   date: 2026-11-19
   level: draft

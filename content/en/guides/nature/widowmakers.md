@@ -21,6 +21,8 @@ related: [nature.camp-site-choice, disaster.storm-surge, weather.wind-signs]
 mistakes:
   - "Resting under heavy dead limbs."
   - "Staying in dense forest during a gale."
+details:
+  - "Dead branches and leaning trees can fall in wind or storms. Do not rest or camp beneath them, and look up before you settle."
 review:
   date: 2026-11-19
   level: draft

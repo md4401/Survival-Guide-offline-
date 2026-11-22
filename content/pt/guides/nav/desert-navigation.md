@@ -21,6 +21,8 @@ related: [shelter.desert, travel.desert-driving, scenario.desert-survival]
 mistakes:
   - "Andar sob o sol do meio-dia."
   - "Julgar distância a olho."
+details:
+  - "As formas parecem iguais e as distâncias enganam. Use pontos de referência, registre sua rota, viaje nas horas frescas e fique nos pontos de água conhecidos."
 review:
   date: 2026-11-19
   level: draft

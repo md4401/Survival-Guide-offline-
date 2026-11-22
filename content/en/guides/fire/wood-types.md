@@ -21,6 +21,8 @@ related: [fire.firewood-gather, fire.fire-lay]
 mistakes:
   - "Burning treated wood."
   - "Using wet wood from the ground."
+details:
+  - "Hardwoods such as oak burn long and make good coals. Softwoods light fast but burn quickly and spit sparks. Dry wood of any kind beats green wood."
 review:
   date: 2026-11-19
   level: draft

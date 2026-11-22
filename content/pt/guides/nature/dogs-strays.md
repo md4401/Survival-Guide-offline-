@@ -22,6 +22,10 @@ related: [firstaid.animal-bite, disaster.wild-animals]
 mistakes:
   - "Correr."
   - "Tentar acariciar um cão desconhecido."
+details:
+  - "Mantenha a calma, não corra nem encare e se afaste devagar de lado. Mantenha uma bolsa ou casaco entre você e o cão."
+help:
+  - "Após qualquer mordida, lave bem a ferida com água e sabão e procure atendimento médico."
 review:
   date: 2026-11-19
   level: draft

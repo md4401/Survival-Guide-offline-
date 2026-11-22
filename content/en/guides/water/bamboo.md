@@ -21,6 +21,8 @@ related: [tools.improvised-tools, water.find]
 mistakes:
   - "Cutting towards yourself."
   - "Drinking cloudy or smelly water."
+details:
+  - "Cut hollow bamboo sections can serve as bottles and pots. Bamboo stems that hold clear water still need treating before you drink."
 review:
   date: 2026-11-19
   level: draft

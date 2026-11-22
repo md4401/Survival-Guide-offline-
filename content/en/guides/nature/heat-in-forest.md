@@ -21,6 +21,8 @@ related: [firstaid.heat, firstaid.dehydration, disaster.urban-heat]
 mistakes:
   - "Pushing on to \"finish\"."
   - "Drinking only when thirsty."
+details:
+  - "Hot, damp forests drain you faster than you notice because sweat does not dry. Rest often, drink regularly and loosen clothing."
 review:
   date: 2026-11-19
   level: draft

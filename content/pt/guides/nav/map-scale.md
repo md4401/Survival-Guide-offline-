@@ -21,6 +21,8 @@ related: [nav.route-planning, nav.distance-estimation, nav.pace-counting]
 mistakes:
   - "Esquecer a subida."
   - "Medir só em linha reta."
+details:
+  - "A escala converte a distância do mapa em distância real. Lembre que terreno íngreme e acidentado leva mais tempo do que a distância plana sugere."
 review:
   date: 2026-11-19
   level: draft

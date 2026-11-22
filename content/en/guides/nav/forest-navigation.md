@@ -21,6 +21,8 @@ related: [nav.compass, nav.backtracking, nav.trail-marking]
 mistakes:
   - "Trusting your sense of straight."
   - "Not marking your path."
+details:
+  - "Dense forest hides landmarks and the sun. Use a compass, choose objects in line ahead and keep checking your direction."
 review:
   date: 2026-11-19
   level: draft

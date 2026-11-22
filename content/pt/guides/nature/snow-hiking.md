@@ -21,6 +21,8 @@ related: [disaster.avalanche, shelter.winter-camp]
 mistakes:
   - "Andar em encostas com perigo de avalanche."
   - "Suar com muitas camadas."
+details:
+  - "A neve atrasa você, esconde perigos e esfria. Mantenha-se seco, ventile quando suar, use proteção nos olhos e veja o risco de avalanche antes de sair."
 review:
   date: 2026-11-19
   level: draft

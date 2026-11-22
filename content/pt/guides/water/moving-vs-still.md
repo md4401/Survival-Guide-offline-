@@ -21,6 +21,8 @@ related: [water.disinfect, water.travel-safety, water.find]
 mistakes:
   - "Beber direto de riacho claro."
   - "Coletar abaixo de área de banheiro."
+details:
+  - "Água rápida e clara não é automaticamente segura. Animais, fazendas e acampamentos acima podem contaminá-la. Trate toda água que for beber."
 review:
   date: 2026-11-19
   level: draft

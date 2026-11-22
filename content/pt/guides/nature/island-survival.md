@@ -21,6 +21,8 @@ related: [water.beach-well, comms.signals, shelter.beach-camp]
 mistakes:
   - "Beber água do mar."
   - "Dormir abaixo da linha da maré."
+details:
+  - "Numa ilha, água, abrigo e sinais vêm primeiro. Procure água doce, fique acima da linha da maré e faça um grande sinal visível do mar e do ar."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [weather.fog, nav.take-bearing, nav.pace-counting]
 mistakes:
   - "Andar em círculos."
   - "Insistir perto de bordas."
+details:
+  - "Reduza o ritmo, dê passos curtos e seguros e fique perto do grupo. Se não tiver certeza do caminho, pare e espere melhorar."
 review:
   date: 2026-11-19
   level: draft

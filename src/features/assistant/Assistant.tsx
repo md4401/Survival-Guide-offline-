@@ -75,8 +75,8 @@ const toTurn = (r: Result): ChatTurn => {
     case 'vital': return { role: 'ai', at, kind: 'vital', text: '', ids: [r.guideId] };
     case 'blocked': return { role: 'ai', at, kind: 'blocked', text: t(`ai.blocked.${r.topic}`) };
     case 'noresult': return { role: 'ai', at, kind: 'noresult', text: t('ai.noresult') };
-    case 'guides': return { role: 'ai', at, kind: 'guides', text: t(r.reason === 'no-model' ? 'ai.noModel' : r.reason === 'rejected' ? 'ai.rejected' : 'ai.error'), ids: r.excerpts.map((e) => e.id) };
-    case 'answer': return { role: 'ai', at, kind: 'answer', text: r.text, ids: r.excerpts.map((e) => e.id), draft: r.draft };
+    case 'guides': return { role: 'ai', at, kind: 'guides', text: r.direct ? `${r.direct.replace(/ \[[\w.-]+\]$/, '')}${r.reason === 'no-model' ? `\n\n${t('ai.noModel')}` : ''}` : t(r.reason === 'no-model' ? 'ai.noModel' : r.reason === 'rejected' ? 'ai.rejected' : 'ai.error'), ids: r.excerpts.map((e) => e.id) };
+    case 'answer': return { role: 'ai', at, kind: 'answer', text: r.text, ids: r.excerpts.map((e) => e.id), draft: r.draft, general: r.general };
   }
 };
 
@@ -84,10 +84,10 @@ export function Assistant() {
   const s = useSettings();
   const [guides, setGuides] = useState<Guide[]>([]); const [st, setSt] = useState<AiState | null>(null); const [crisis, setCrisis] = useState(false);
   const [chat, setChat] = useState<ChatRow>(newChat()); const [chats, setChats] = useState<ChatRow[]>([]); const [showList, setShowList] = useState(false); const [renaming, setRenaming] = useState<number | null>(null); const [newTitle, setNewTitle] = useState('');
-  const [q, setQ] = useState(''); const [busy, setBusy] = useState(false); const [stream, setStream] = useState(''); const [drafts, setDrafts] = useState(true); const [short, setShort] = useState(false);
+  const [q, setQ] = useState(''); const [busy, setBusy] = useState(false); const [stream, setStream] = useState(''); const [drafts, setDrafts] = useState(true); const [short, setShort] = useState(false); const [general, setGeneral] = useState(true);
   const [inst, setInst] = useState(installState()); const stopper = useRef<{ interrupt?: () => void }>({}); const end = useRef<HTMLDivElement>(null);
   useEffect(() => { loadGuides().then((r) => setGuides(r.guides)); loadAi().then(setSt); getKV('crisis', null).then((c) => setCrisis(!!c)); }, [s.locale, s.dev]);
-  useEffect(() => { void listChats().then(setChats); void getKV('ai.drafts', true).then(setDrafts); void getKV('ai.short', false).then(setShort); return onInstall(() => setInst(installState())); }, []);
+  useEffect(() => { void listChats().then(setChats); void getKV('ai.drafts', true).then(setDrafts); void getKV('ai.short', false).then(setShort); void getKV('ai.general', true).then(setGeneral); return onInstall(() => setInst(installState())); }, []);
   useEffect(() => { end.current?.scrollIntoView?.({ block: 'end' }); }, [chat.turns.length, stream]);
   const index = useMemo(() => buildIndex(guides.filter((g) => drafts || g.status === 'published')), [guides, drafts]);
   const byId = useMemo(() => new Map(guides.map((g) => [g.id, g])), [guides]);
@@ -100,7 +100,7 @@ export function Assistant() {
     const withQ: ChatRow = { ...base, title: base.title || autoTitle(question), turns: [...base.turns, { role: 'user', text: question, at: Date.now() }] };
     setChat(withQ); setBusy(true); setStream(''); stopper.current = {};
     const r = await ask(question, {
-      index, guides, locale: getSettings().locale, includeDrafts: drafts, history, previousQuestion: prevQ,
+      index, guides, locale: getSettings().locale, includeDrafts: drafts, general, history, previousQuestion: prevQ,
       generate: model && !aiOff ? (m, tok) => generate(model, m, (x) => { setStream((a) => a + x); tok(x); }, { stopper: stopper.current, maxTokens: short ? 200 : 320 }) : null,
       noThink: !!(model as any)?.qwen3,
     });
@@ -143,7 +143,7 @@ export function Assistant() {
                   {x.kind === 'blocked' && <div class="row"><a class="btn" href={href('guides')}>{t('list.guides')}</a><a class="btn" href={href('emergency')}>{t('nav.emergency')}</a></div>}
                   {x.kind === 'noresult' && <a class="btn" href={href('search')}>{t('common.search')}</a>}
                   {links(x.ids)}
-                  {x.kind === 'answer' && <p class="danger-box">{t('ai.notice')}{x.draft ? ` ${t('ai.draftnote')}` : ''}</p>}
+                  {x.kind === 'answer' && <p class="danger-box">{x.general ? t('ai.generalnote') : t('ai.notice')}{!x.general && x.draft ? ` ${t('ai.draftnote')}` : ''}</p>}
                   {(x.kind === 'answer' || x.kind === 'guides') && <Extras q={lastUser(i)} text={x.text} ids={x.ids ?? []} guides={guides} />}
                 </>
               )}
@@ -156,6 +156,7 @@ export function Assistant() {
         <button class="btn primary" disabled={busy || !q.trim()} onClick={() => void send()}>{t('ai.ask')}</button></div>
       <section class="card stack"><h2>{t('ai.options')}</h2>
         <label class="row"><input type="checkbox" checked={drafts} onChange={async (e) => { const v = (e.target as HTMLInputElement).checked; setDrafts(v); await setKV('ai.drafts', v); }} /><span>{t('ai.opt.drafts')}</span></label>
+        <label class="row"><input type="checkbox" checked={general} onChange={async (e) => { const v = (e.target as HTMLInputElement).checked; setGeneral(v); await setKV('ai.general', v); }} /><span>{t('ai.opt.general')}</span></label>
         <label class="row"><input type="checkbox" checked={short} onChange={async (e) => { const v = (e.target as HTMLInputElement).checked; setShort(v); await setKV('ai.short', v); }} /><span>{t('ai.opt.short')}</span></label>
         <p class="muted">{t('ai.opt.hint')}</p>
       </section>

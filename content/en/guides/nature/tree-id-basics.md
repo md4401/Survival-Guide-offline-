@@ -21,6 +21,8 @@ related: [fire.wood-types, food.forage-rules]
 mistakes:
   - "Using only a phone photo."
   - "Eating unknown fruits."
+details:
+  - "Learn a few common local trees, such as the ones that shed branches easily or burn well. It helps with shelter, firewood and safety."
 review:
   date: 2026-11-19
   level: draft

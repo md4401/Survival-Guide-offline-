@@ -5,7 +5,7 @@ export interface Hist { id: string; at: number }
 export interface Counter { id?: number; name: string; start: number; type: 'up' | 'down' }
 export interface Check { key: string; done: boolean }
 /** One assistant conversation. Turns hold the question or the saved answer (text plus the guide ids it used). */
-export interface ChatTurn { role: 'user' | 'ai'; text: string; at: number; kind?: string; ids?: string[]; draft?: boolean }
+export interface ChatTurn { role: 'user' | 'ai'; text: string; at: number; kind?: string; ids?: string[]; draft?: boolean; general?: boolean }
 export interface ChatRow { id?: number; title: string; at: number; turns: ChatTurn[] }
 export interface Note { id?: number; text: string; at: number; title?: string; sketches?: string[]; images?: string[] }
 export interface PackRow { id: string; lang: string; version: string; sha256: string; bytes: number; json: string }

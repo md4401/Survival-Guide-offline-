@@ -22,6 +22,8 @@ related: [nav.compass, nav.sun-stars, scenario.lost]
 mistakes:
   - "Running in the dark."
   - "Looking straight at a bright light."
+details:
+  - "Decide whether it is safer to stop. If you must move, use a light, go slowly, stay on known paths and keep contact with your group."
 review:
   date: 2026-11-19
   level: draft

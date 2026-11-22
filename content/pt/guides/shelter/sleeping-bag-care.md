@@ -21,6 +21,8 @@ related: [shelter.sleeping-insulation, shelter.wet-sleeping-bag]
 mistakes:
   - "Guardar apertado e molhado."
   - "Dormir com meias úmidas."
+details:
+  - "Areje e seque o saco todo dia, guarde-o solto, nunca bem comprimido por muito tempo e dentro de um saco impermeável. Isolamento úmido perde quase todo o calor."
 review:
   date: 2026-11-19
   level: draft

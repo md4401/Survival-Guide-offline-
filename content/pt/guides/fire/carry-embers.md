@@ -21,6 +21,8 @@ related: [fire.keep-overnight, fire.safe-site]
 mistakes:
   - "Guardar brasas junto do equipamento."
   - "Vedar totalmente."
+details:
+  - "Brasas levadas num recipiente metálico com combustível seco podem poupar muito esforço, mas também são risco de incêndio. Leve-as só num recipiente fechado e não inflamável, longe da mochila e das roupas."
 review:
   date: 2026-11-19
   level: draft

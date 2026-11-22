@@ -21,6 +21,10 @@ related: [food.cooking-fire, food.food-safety-temps]
 mistakes:
   - "Cozinhar sobre chamas altas."
   - "Usar gravetos verdes molhados ou tóxicos."
+details:
+  - "As brasas dão calor mais constante que as chamas e queimam menos a comida. Espalhe para calor baixo e junte para calor alto."
+tips:
+  - "Use uma pedra plana ou uma grade e nunca cozinhe sobre chamas que ainda lambem a panela."
 review:
   date: 2026-11-19
   level: draft

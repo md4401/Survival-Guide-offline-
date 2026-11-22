@@ -21,6 +21,8 @@ related: [shelter.windproof-camp, weather.wind-signs]
 mistakes:
   - "Opening toward the wind."
   - "Building at the bottom of a slope."
+details:
+  - "Face the opening away from wind and rain, and away from slopes that carry water. In cold, morning sun on the entrance helps you warm up early."
 review:
   date: 2026-11-19
   level: draft

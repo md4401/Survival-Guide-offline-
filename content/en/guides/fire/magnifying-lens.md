@@ -21,6 +21,10 @@ related: [fire.tinder, fire.ferro-rod]
 mistakes:
   - "Trying in weak sun."
   - "Letting sparks fall onto dry grass."
+details:
+  - "A lens focuses sunlight to a tiny bright point that can ignite dark, dry tinder. It only works in strong direct sun."
+help:
+  - "Never look at the focused point, and keep it away from skin and eyes."
 review:
   date: 2026-11-19
   level: draft

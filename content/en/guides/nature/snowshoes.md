@@ -21,6 +21,8 @@ related: [nature.snow-hiking, disaster.avalanche]
 mistakes:
   - "Wearing them on bare rock."
   - "Tying them too loosely."
+details:
+  - "Snowshoes spread your weight on soft snow. Adjust the straps so they fit snugly, and take wider steps than you would normally."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [hygiene.toilet, water.travel-safety]
 mistakes:
   - "Lavar-se no riacho."
   - "Cavar banheiros acima."
+details:
+  - "Mantenha a fonte limpa: lave-se e use o banheiro bem longe dela e escolha um ponto acima para beber."
 review:
   date: 2026-11-19
   level: draft

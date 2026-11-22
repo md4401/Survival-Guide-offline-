@@ -21,6 +21,8 @@ related: [nature.large-animals, nature.savanna]
 mistakes:
   - "Getting close for a photo."
   - "Walking at night near water."
+details:
+  - "Keep a long distance, never come between a mother and her young and keep an escape route. Hippos are dangerous on land at night and in water."
 review:
   date: 2026-11-19
   level: draft

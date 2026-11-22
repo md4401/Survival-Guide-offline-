@@ -21,6 +21,8 @@ related: [nature.stay-or-move, nav.handrails]
 mistakes:
   - "Setting out with no water."
   - "Heading deeper into wilderness."
+details:
+  - "When you must walk out, pick a bearing that leads to a long feature such as a road, river or coast, and check it often."
 review:
   date: 2026-11-19
   level: draft

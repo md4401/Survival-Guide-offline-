@@ -21,6 +21,10 @@ related: [shelter.snow-trench, shelter.snow]
 mistakes:
   - "Making the roof too thin."
   - "Digging too soon."
+details:
+  - "A quinzhee is a mound of packed snow hollowed out after it settles. Make walls thick, add a vent hole and keep your tools inside with you."
+help:
+  - "Never sleep in a sealed snow shelter, and make sure the vent is always open."
 review:
   date: 2026-11-19
   level: draft

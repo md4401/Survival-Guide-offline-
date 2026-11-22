@@ -21,6 +21,8 @@ related: [shelter.cave-safety, shelter.fire-reflector]
 mistakes:
   - "Acender fogo grande sob teto baixo."
   - "Ignorar sinais de animais."
+details:
+  - "Um abrigo de rocha pode proteger rápido, mas confira pedras soltas acima, sinais de animais e o caminho da água. Nunca fique sob uma rocha que pareça instável."
 review:
   date: 2026-11-19
   level: draft

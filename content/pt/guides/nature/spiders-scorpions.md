@@ -22,6 +22,10 @@ related: [firstaid.snakebite, firstaid.insect-stings]
 mistakes:
   - "Cortar a picada."
   - "Ignorar uma picada dolorosa."
+details:
+  - "Sacuda botas, roupas e roupa de cama, use luvas ao mexer em lenha e pedras e observe onde coloca as mãos."
+help:
+  - "Procure atendimento após uma picada com dor forte, sintomas que se espalham ou uma aranha que você não consegue identificar."
 review:
   date: 2026-11-19
   level: draft

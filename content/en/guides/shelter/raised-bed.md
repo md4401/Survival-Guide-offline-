@@ -21,6 +21,8 @@ related: [shelter.sleeping-insulation, tools.lashing]
 mistakes:
   - "Building it too high."
   - "Leaving gaps that pinch."
+details:
+  - "A bed off the ground keeps you away from damp and cold. Use poles or stacked branches with a layer of leaves or boughs on top."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [nature.steep-terrain, tools.walking-stick]
 mistakes:
   - "Deixar as dragonas num rio."
   - "Usar bastões longos demais."
+details:
+  - "Bastões reduzem a carga nos joelhos, ajudam no equilíbrio e testam o terreno à frente. Ajuste o comprimento para os cotovelos ficarem num ângulo confortável."
 review:
   date: 2026-11-19
   level: draft

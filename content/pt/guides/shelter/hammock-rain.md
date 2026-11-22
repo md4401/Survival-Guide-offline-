@@ -21,6 +21,8 @@ related: [shelter.hammock-camp, tools.bowline]
 mistakes:
   - "Armar alta ou esticada demais."
   - "Pular o isolamento por baixo."
+details:
+  - "Uma lona sobre a rede e um fio de gotejamento nas cordas impedem que a água escorra para a sua cama. Estenda a lona o bastante para cobrir as duas pontas."
 review:
   date: 2026-11-19
   level: draft

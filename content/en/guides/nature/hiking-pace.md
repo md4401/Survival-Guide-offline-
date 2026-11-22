@@ -21,6 +21,8 @@ related: [nature.group-hiking, nav.pace-counting]
 mistakes:
   - "Starting too fast."
   - "Skipping breaks."
+details:
+  - "A steady, comfortable pace lets you keep going and enjoy the trip. Start slower than feels necessary and rest before you are tired."
 review:
   date: 2026-11-19
   level: draft

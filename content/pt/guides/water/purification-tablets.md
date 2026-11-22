@@ -22,6 +22,8 @@ related: [water.disinfect, water.chlorine-home, water.diy-filter]
 mistakes:
   - "Beber antes do fim do tempo de espera."
   - "Usar mais pastilhas que o rótulo indica."
+details:
+  - "Use as pastilhas exatamente como o rótulo e espere o tempo todo. Água turva pode precisar ser coada antes, e a água tratada pode ter gosto do produto."
 review:
   date: 2026-11-19
   level: draft

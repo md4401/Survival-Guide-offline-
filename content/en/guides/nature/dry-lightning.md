@@ -21,6 +21,8 @@ related: [disaster.wildfire, disaster.lightning-safety]
 mistakes:
   - "Trying to put out a big fire."
   - "Waiting to be sure."
+details:
+  - "Lightning without rain can start fires in dry vegetation. Avoid ridges, tall trees and open fields, and watch for smoke afterwards."
 review:
   date: 2026-11-19
   level: draft

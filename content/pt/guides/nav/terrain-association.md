@@ -22,6 +22,8 @@ related: [nav.topo-map, nav.compass, scenario.lost]
 mistakes:
   - "Forçar o mapa a combinar com o desejado."
   - "Usar só uma feição."
+details:
+  - "Combine o que vê com o mapa: morros, riachos, curvas e clareiras. Se algo no terreno não está no mapa, pare e confira de novo."
 review:
   date: 2026-11-19
   level: draft
