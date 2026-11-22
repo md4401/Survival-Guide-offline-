@@ -21,6 +21,8 @@ related: [food.forage-rules, food.wild-plants]
 mistakes:
   - "Harvesting from polluted water."
   - "Eating it raw."
+details:
+  - "Cattails grow in wetlands and several parts can be eaten, but water there may be contaminated. Be sure of the plant and avoid polluted areas."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [hygiene.laundry, food.preserve, water.disinfect]
 mistakes:
   - "Using the same board for raw meat and salad."
   - "Leaving food out in the heat."
+details:
+  - "Wash hands before cooking, keep raw and cooked food apart and clean surfaces and utensils. Most camp stomach trouble comes from dirty hands and water."
 review:
   date: 2026-11-19
   level: draft

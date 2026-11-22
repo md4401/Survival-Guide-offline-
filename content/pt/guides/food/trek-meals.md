@@ -21,6 +21,8 @@ related: [food.no-cook-meals, food.rationing, nature.day-hike-pack]
 mistakes:
   - "Pular o café da manhã num dia longo."
   - "Levar só doces."
+details:
+  - "Alimentos leves, densos e sem cozimento mantêm a energia numa caminhada. Coma pouco e com frequência e leve um pouco mais do que acha que vai precisar."
 review:
   date: 2026-11-19
   level: draft

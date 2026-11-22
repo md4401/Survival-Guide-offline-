@@ -21,6 +21,8 @@ related: [shelter.tent-wind-guying, tools.knife-safety]
 mistakes:
   - "Using brittle dead twigs."
   - "Driving it in straight."
+details:
+  - "Sticks can replace lost pegs. Cut a notch near the top, push them in at an angle away from the tent and use stones to help in loose ground."
 review:
   date: 2026-11-19
   level: draft

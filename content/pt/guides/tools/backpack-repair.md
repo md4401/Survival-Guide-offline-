@@ -21,6 +21,8 @@ related: [tools.sewing-repair, tools.zipper-fix, tools.duct-tape-repairs]
 mistakes:
   - "Sobrecarregar alça fraca."
   - "Ignorar pequenos rasgos."
+details:
+  - "Uma alça ou zíper quebrado pode ser consertado com cordão, fita ou agulha e linha. Reforce a costura ou o amarrado para não falhar de novo sob carga."
 review:
   date: 2026-11-19
   level: draft

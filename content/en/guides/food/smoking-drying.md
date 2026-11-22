@@ -21,6 +21,8 @@ related: [food.preserve, food.dehydrating]
 mistakes:
   - "Drying in damp air."
   - "Storing meat still soft."
+details:
+  - "Thin strips dried well can last longer, but poor drying lets germs grow. Keep meat clean, dry it fully and store it sealed."
 review:
   date: 2026-11-19
   level: draft

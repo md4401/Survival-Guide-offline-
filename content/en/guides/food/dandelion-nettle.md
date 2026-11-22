@@ -21,6 +21,8 @@ related: [food.forage-rules, food.wild-plants]
 mistakes:
   - "Eating a plant you cannot name."
   - "Picking from treated lawns."
+details:
+  - "Dandelion and nettle are common greens, but make sure of the plant, avoid areas with chemicals or pollution and cook nettle to remove the sting."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,10 @@ related: [firstaid.spinal-injury, firstaid.fracture, comms.phone-sos]
 mistakes:
   - "Using weak sticks."
   - "Moving someone with a neck injury."
+details:
+  - "Two poles and a jacket or blanket can carry an injured person a short way. Use it only if help cannot come, and move slowly with enough people."
+help:
+  - "If a spine injury is possible, do not move the person unless there is danger. Call emergency services."
 review:
   date: 2026-11-19
   level: draft

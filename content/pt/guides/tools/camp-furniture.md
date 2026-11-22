@@ -21,6 +21,8 @@ related: [tools.lashing, shelter.camp-layout]
 mistakes:
   - "Fazer alta demais."
   - "Pular a amarração."
+details:
+  - "Bancos e suportes simples mantêm o equipamento fora do chão úmido e deixam o acampamento mais organizado. Use madeira morta e amarre bem as juntas."
 review:
   date: 2026-11-19
   level: draft

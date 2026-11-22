@@ -21,6 +21,8 @@ related: [tools.clove-hitch, tools.bowline]
 mistakes:
   - "Tying them in opposite directions."
   - "Leaving it loose."
+details:
+  - "Two half hitches are a fast, reliable way to tie a rope to a post or ring. Pull each hitch snug and check it before you trust it."
 review:
   date: 2026-11-19
   level: draft

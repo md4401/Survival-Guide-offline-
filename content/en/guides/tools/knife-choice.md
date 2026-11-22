@@ -21,6 +21,8 @@ related: [tools.knife-safety, tools.sharpening]
 mistakes:
   - "Using a cheap knife for heavy work."
   - "Carrying it loose."
+details:
+  - "A good knife is strong, simple and kept sharp. A fixed blade with a full-length tang is more reliable than a folding one for hard work."
 review:
   date: 2026-11-19
   level: draft

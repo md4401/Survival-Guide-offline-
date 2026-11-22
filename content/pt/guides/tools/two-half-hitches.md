@@ -21,6 +21,8 @@ related: [tools.clove-hitch, tools.bowline]
 mistakes:
   - "Fazer em sentidos opostos."
   - "Deixar frouxo."
+details:
+  - "Dois nós simples são um jeito rápido e confiável de prender uma corda num poste ou argola. Aperte cada nó e confira antes de confiar."
 review:
   date: 2026-11-19
   level: draft

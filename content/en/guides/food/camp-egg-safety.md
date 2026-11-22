@@ -21,6 +21,8 @@ related: [food.food-safety-temps, food.camp-kitchen-hygiene]
 mistakes:
   - "Leaving food in the sun."
   - "Eating half-cooked meat."
+details:
+  - "Fresh food spoils faster in heat. Keep it cool and shaded, cook eggs and meat well and throw away anything that smells wrong."
 review:
   date: 2026-11-19
   level: draft

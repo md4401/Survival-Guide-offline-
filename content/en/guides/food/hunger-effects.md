@@ -21,6 +21,8 @@ related: [food.rationing, mental.group-stress, food.forage-rules]
 mistakes:
   - "Burning energy on hard hunting."
   - "Hiding food from the group."
+details:
+  - "Low food makes you slow, cold and irritable, and judgement suffers. Eat small amounts regularly and rest in a warm place."
 review:
   date: 2026-11-19
   level: draft

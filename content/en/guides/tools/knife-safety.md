@@ -22,6 +22,8 @@ related: [tools.sharpening, firstaid.wounds]
 mistakes:
   - "Cutting towards the hand."
   - "Using the knife as a screwdriver."
+details:
+  - "Cut away from your body and others, keep your free hand clear and keep the knife sharp, since dull knives slip. Pass it handle first and close it when done."
 review:
   date: 2026-11-19
   level: draft

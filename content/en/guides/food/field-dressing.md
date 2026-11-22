@@ -21,6 +21,10 @@ related: [food.food-safety-temps, food.camp-kitchen-hygiene]
 mistakes:
   - "Eating undercooked meat."
   - "Using the same knife on raw and cooked."
+details:
+  - "Clean game quickly, keep it clean and cook it fully. Wear gloves if you can and wash hands and tools well afterwards."
+help:
+  - "Do not eat game that looks diseased or smells wrong."
 review:
   date: 2026-11-19
   level: draft

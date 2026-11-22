@@ -21,6 +21,8 @@ related: [tools.sewing-repair, tools.zipper-fix, tools.duct-tape-repairs]
 mistakes:
   - "Overloading a weak strap."
   - "Ignoring small tears."
+details:
+  - "A broken strap or zip can be mended with cord, tape or a needle and thread. Reinforce the seam or lashing so it does not fail again under load."
 review:
   date: 2026-11-19
   level: draft

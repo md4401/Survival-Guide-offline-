@@ -22,6 +22,10 @@ related: [tools.square-knot, tools.rope-safety]
 mistakes:
   - "Leaving too short a tail."
   - "Trusting it without checking."
+details:
+  - "The bowline makes a fixed loop that does not slip and is easy to untie after a load. Practise it until you can do it without looking."
+help:
+  - "Do not trust a knot you cannot tie reliably for supporting a person."
 review:
   date: 2026-11-19
   level: draft

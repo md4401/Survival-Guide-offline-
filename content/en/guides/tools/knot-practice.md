@@ -21,6 +21,8 @@ related: [tools.bowline, tools.clove-hitch, tools.square-knot]
 mistakes:
   - "Learning many knots once."
   - "Never testing them."
+details:
+  - "Knots are skills of the hands. Practise with cord at home until you can tie them in the dark and with cold or wet hands."
 review:
   date: 2026-11-19
   level: draft

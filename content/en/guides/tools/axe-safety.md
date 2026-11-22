@@ -22,6 +22,8 @@ related: [tools.knife-safety, shelter.fire]
 mistakes:
   - "Chopping when tired."
   - "Splitting wood on the ground."
+details:
+  - "Clear the space around you, keep a firm stance and swing away from your legs. Use a chopping block and keep other people well back."
 review:
   date: 2026-11-19
   level: draft

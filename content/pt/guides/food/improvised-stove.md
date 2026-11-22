@@ -24,6 +24,8 @@ related: [food.cook-no-power, shelter.fire]
 mistakes:
   - "Cozinhar em ambiente fechado."
   - "Usar fogareiro em base instável."
+details:
+  - "Cozinhe ao ar livre sobre uma base firme e plana, com proteção do vento, e mantenha o combustível longe da chama. Nunca use dentro de barraca ou cômodo pequeno."
 review:
   date: 2026-11-19
   level: draft

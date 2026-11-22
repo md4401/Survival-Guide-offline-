@@ -21,6 +21,8 @@ related: [food.forage-rules, food.fishing-basics]
 mistakes:
   - "Comê-los crus."
   - "Comer insetos mortos ou podres."
+details:
+  - "Alguns insetos podem ser comidos cozidos, mas muitos são tóxicos ou carregam germes. Aprenda os locais com uma fonte confiável e evite os coloridos, peludos ou de cheiro forte."
 review:
   date: 2026-11-19
   level: draft

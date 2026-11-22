@@ -22,6 +22,8 @@ related: [food.crisis-garden, food.pantry-list]
 mistakes:
   - "Leaving water standing in the jar."
   - "Eating sprouts that smell off."
+details:
+  - "Soak seeds in a jar, rinse them with safe water and drain well. Sprouts spread germs easily, so cook them if you are unsure."
 review:
   date: 2026-11-19
   level: draft

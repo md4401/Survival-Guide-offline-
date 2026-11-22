@@ -22,6 +22,8 @@ related: [food.sprouting, water.save]
 mistakes:
   - "Regar demais."
   - "Plantar na sombra."
+details:
+  - "Plantas rápidas e fáceis em vasos, garrafas ou um canteiro pequeno podem acrescentar comida fresca. Escolha plantas para a estação e regue com água segura."
 review:
   date: 2026-11-19
   level: draft

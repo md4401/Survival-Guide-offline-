@@ -22,6 +22,8 @@ related: [food.pantry-list, food.food-safety-temps]
 mistakes:
   - "Comer de lata estufada."
   - "Deixar latas abertas na bancada."
+details:
+  - "Não consuma latas estufadas, vazando, muito amassadas ou que esguichem ao abrir. Confira a vedação e o cheiro antes de comer."
 review:
   date: 2026-11-19
   level: draft

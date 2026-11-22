@@ -24,6 +24,10 @@ related: [myths.dangerous, food.preserve]
 mistakes:
   - "Eating something that looks like a known plant."
   - "Trying a small bite to test."
+details:
+  - "Do not eat plants you cannot identify with certainty. Many edible plants have poisonous lookalikes, and a small mistake can be serious."
+help:
+  - "If someone eats something doubtful, call the poison centre or emergency services."
 review:
   date: 2026-11-19
   level: draft

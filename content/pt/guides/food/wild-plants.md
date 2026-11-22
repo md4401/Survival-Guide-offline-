@@ -24,6 +24,10 @@ related: [myths.dangerous, food.preserve]
 mistakes:
   - "Comer algo parecido com uma planta conhecida."
   - "Provar um pedacinho para testar."
+details:
+  - "Não coma plantas que não consiga identificar com certeza. Muitas plantas comestíveis têm parecidas venenosas, e um pequeno erro pode ser grave."
+help:
+  - "Se alguém comer algo duvidoso, ligue para o centro de intoxicação ou a emergência."
 review:
   date: 2026-11-19
   level: draft

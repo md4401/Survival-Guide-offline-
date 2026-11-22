@@ -22,6 +22,8 @@ related: [tools.bowline, tools.lashing]
 mistakes:
   - "Confundir e fazer um nó falso."
   - "Usá-lo com corda escorregadia."
+details:
+  - "O nó direito une duas cordas da mesma espessura, mas pode escorregar sob carga ou com corda lisa. Use para amarrar pacotes, nunca para cargas que sustentam uma pessoa."
 review:
   date: 2026-11-19
   level: draft

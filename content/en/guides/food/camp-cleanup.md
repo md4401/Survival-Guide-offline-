@@ -21,6 +21,8 @@ related: [food.camp-kitchen-hygiene, nature.food-storage-animals]
 mistakes:
   - "Leaving dishes overnight."
   - "Burying food scraps."
+details:
+  - "Wash dishes soon after eating, far from water sources, and pack out scraps and rubbish. Food smells draw animals to your camp."
 review:
   date: 2026-11-19
   level: draft

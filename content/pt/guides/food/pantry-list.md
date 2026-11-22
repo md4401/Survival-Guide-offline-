@@ -22,6 +22,8 @@ related: [food.rationing, food.preserve, prepare.home-checklist]
 mistakes:
   - "Comprar comida que você não vai comer."
   - "Esquecer o abridor de latas manual."
+details:
+  - "Tenha alimentos duráveis que exijam pouco preparo e combinem com sua casa, incluindo dietas especiais. Faça rodízio para que os mais antigos sejam consumidos primeiro."
 review:
   date: 2026-11-19
   level: draft

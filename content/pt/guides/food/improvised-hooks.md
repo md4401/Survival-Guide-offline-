@@ -21,6 +21,8 @@ related: [food.fishing-basics, food.fish-handling]
 mistakes:
   - "Lançar sem olhar o local."
   - "Ignorar leis de pesca sem estar em perigo."
+details:
+  - "Anzóis e linhas podem ser feitos com itens pequenos, como alfinetes, arame ou espinhos. Pegam menos que equipamento de verdade, então use só quando necessário."
 review:
   date: 2026-11-19
   level: draft

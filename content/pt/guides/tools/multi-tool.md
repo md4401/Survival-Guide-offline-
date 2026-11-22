@@ -22,6 +22,8 @@ related: [tools.knife-safety, tools.sharpening]
 mistakes:
   - "Usá-la como martelo."
   - "Não conhecer as ferramentas dela."
+details:
+  - "Conheça as ferramentas que leva e como usá-las. Pratique primeiro em tarefas seguras e mantenha as lâminas limpas e secas."
 review:
   date: 2026-11-19
   level: draft

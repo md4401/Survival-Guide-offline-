@@ -22,6 +22,8 @@ related: [travel.car-breakdown, tools.multi-tool]
 mistakes:
   - "Riding with poor brakes."
   - "Not checking the tyre inside."
+details:
+  - "Carry a spare tube, a pump and tyre levers. Find the cause of a puncture before you fit the new tube, or it will fail again."
 review:
   date: 2026-11-19
   level: draft

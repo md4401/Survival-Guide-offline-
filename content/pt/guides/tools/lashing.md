@@ -22,6 +22,8 @@ related: [tools.clove-hitch, shelter.lean-to]
 mistakes:
   - "Enrolar frouxo."
   - "Usar cordão fraco."
+details:
+  - "Amarre varas firmemente para fazer uma estrutura. Dê voltas bem apertadas, aperte com voltas de reforço e termine com um nó seguro."
 review:
   date: 2026-11-19
   level: draft

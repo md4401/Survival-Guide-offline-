@@ -21,6 +21,8 @@ related: [fire.ferro-rod, fire.tinder]
 mistakes:
   - "Abrir a lata quente."
   - "Usar tecido sintético."
+details:
+  - "Algodão carbonizado pega faísca com muita facilidade. Faça numa lata fechada com um pequeno respiro e guarde seco num recipiente vedado."
 review:
   date: 2026-11-19
   level: draft

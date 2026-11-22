@@ -21,6 +21,8 @@ related: [tools.cordage-uses, nature.survival-kit-pocket]
 mistakes:
   - "Using it as a climbing rope."
   - "Cutting it too short."
+details:
+  - "Paracord is strong and thin, with many camp uses. Do not use it for a fall or to support a person unless it is rated and you know how."
 review:
   date: 2026-11-19
   level: draft

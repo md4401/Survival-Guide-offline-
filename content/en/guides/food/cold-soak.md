@@ -21,6 +21,8 @@ related: [food.no-cook-meals, food.trek-meals]
 mistakes:
   - "Using untreated water."
   - "Leaving it for a day."
+details:
+  - "Soaking food in cold water in a sealed container saves fuel and time. Use safe water and eat it the same day."
 review:
   date: 2026-11-19
   level: draft

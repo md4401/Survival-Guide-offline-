@@ -21,6 +21,10 @@ related: [firstaid.spinal-injury, firstaid.fracture, comms.phone-sos]
 mistakes:
   - "Usar varas fracas."
   - "Mover alguém com lesão no pescoço."
+details:
+  - "Duas varas e um casaco ou cobertor podem carregar uma pessoa ferida por um trecho curto. Use só se a ajuda não puder chegar e vá devagar com pessoas suficientes."
+help:
+  - "Se houver possibilidade de lesão na coluna, não mova a pessoa a menos que haja perigo. Ligue para a emergência."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [tools.tarp-repair, shelter.sleeping-bag-care]
 mistakes:
   - "Trusting a pack cover alone."
   - "Packing wet items with dry ones."
+details:
+  - "Dry gear means warmth and working tools. Pack important items in sealed bags, and keep a dry set of clothes separate."
 review:
   date: 2026-11-19
   level: draft

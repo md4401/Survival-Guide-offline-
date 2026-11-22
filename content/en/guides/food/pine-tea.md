@@ -21,6 +21,8 @@ related: [food.forage-rules, firstaid.poisoning]
 mistakes:
   - "Mixing up yew with pine."
   - "Drinking large amounts."
+details:
+  - "Some conifer needles can make a warm drink, but some conifers are toxic. Be certain of the tree, and avoid it if you are pregnant."
 review:
   date: 2026-11-19
   level: draft

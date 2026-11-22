@@ -21,6 +21,8 @@ related: [tools.knife-safety, tools.sharpening]
 mistakes:
   - "Usar faca barata para trabalho pesado."
   - "Levar solta."
+details:
+  - "Uma boa faca é forte, simples e mantida afiada. Uma lâmina fixa que atravessa todo o cabo é mais confiável que uma dobrável para trabalho pesado."
 review:
   date: 2026-11-19
   level: draft

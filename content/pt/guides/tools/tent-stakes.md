@@ -21,6 +21,8 @@ related: [shelter.tent-wind-guying, tools.knife-safety]
 mistakes:
   - "Usar gravetos quebradiços."
   - "Cravar na vertical."
+details:
+  - "Gravetos podem substituir estacas perdidas. Faça um entalhe perto do topo, finque-os em ângulo para fora da barraca e use pedras para ajudar em solo solto."
 review:
   date: 2026-11-19
   level: draft

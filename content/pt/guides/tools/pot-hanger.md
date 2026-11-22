@@ -21,6 +21,8 @@ related: [food.improvised-stove, food.cooking-fire]
 mistakes:
   - "Usar vara seca que queima."
   - "Sobrecarregar a vara."
+details:
+  - "Uma estrutura simples mantém a panela acima da chama e permite ajustar o calor. Use madeira verde ou pedras para o braço e deixe-a estável."
 review:
   date: 2026-11-19
   level: draft

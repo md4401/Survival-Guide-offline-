@@ -21,6 +21,8 @@ related: [tools.bowline, tools.clove-hitch, tools.square-knot]
 mistakes:
   - "Aprender muitos nós de uma vez."
   - "Nunca testá-los."
+details:
+  - "Nós são habilidades das mãos. Treine com cordão em casa até conseguir fazer no escuro e com as mãos frias ou molhadas."
 review:
   date: 2026-11-19
   level: draft

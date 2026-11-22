@@ -24,6 +24,10 @@ related: [food.preserve, water.disinfect, shelter.fire]
 mistakes:
   - "Cozinhar com carvão dentro de casa."
   - "Comer comida com cheiro ou aspecto estragado."
+details:
+  - "Sem energia, coma primeiro os alimentos perecíveis, depois os congelados e por último os secos. Cozinhe bem e nunca use aparelho a carvão ou gás dentro de casa."
+help:
+  - "O monóxido de carbono é invisível. Cozinhe só ao ar livre, com boa ventilação."
 review:
   date: 2026-11-19
   level: draft

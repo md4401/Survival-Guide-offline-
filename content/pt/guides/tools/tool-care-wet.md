@@ -21,6 +21,8 @@ related: [tools.sharpening, tools.knife-safety]
 mistakes:
   - "Guardar lâminas molhadas na bainha."
   - "Deixar ferramentas fora à noite."
+details:
+  - "Seque e passe um pouco de óleo no metal para não enferrujar. Limpe as lâminas após o uso e guarde-as longe da umidade."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [tools.sewing-repair, tools.tarp-repair]
 mistakes:
   - "Colar sobre superfícies molhadas."
   - "Tratar como definitivo."
+details:
+  - "Fita forte conserta muita coisa rápido, de barracas rasgadas a varas quebradas. Enrole algumas voltas de fita numa garrafa de água em vez de levar um rolo inteiro."
 review:
   date: 2026-11-19
   level: draft

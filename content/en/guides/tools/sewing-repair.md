@@ -22,6 +22,8 @@ related: [hygiene.clothing-care, tools.duct-tape-repairs]
 mistakes:
   - "Using thin thread on heavy fabric."
   - "Leaving long loose stitches."
+details:
+  - "Use small, tight stitches and strong thread, and knot the end. Mend clothes, tents and bags before the damage spreads."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [food.forage-rules, food.wild-plants]
 mistakes:
   - "Colher de água poluída."
   - "Comer cru."
+details:
+  - "A taboa cresce em áreas úmidas e várias partes podem ser comidas, mas a água ali pode estar contaminada. Tenha certeza da planta e evite áreas poluídas."
 review:
   date: 2026-11-19
   level: draft

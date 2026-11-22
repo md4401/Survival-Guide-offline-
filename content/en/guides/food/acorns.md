@@ -21,6 +21,8 @@ related: [food.forage-rules, food.wild-plants]
 mistakes:
   - "Eating them raw."
   - "Skipping the water changes."
+details:
+  - "Raw acorns contain bitter compounds that can upset the stomach. They must be prepared by soaking or leaching in water first, and you should learn the method from a reliable local source."
 review:
   date: 2026-11-19
   level: draft

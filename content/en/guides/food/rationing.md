@@ -24,6 +24,8 @@ related: [food.preserve, prepare.family-plan]
 mistakes:
   - "Eating everything in the first days."
   - "Giving smaller shares to those who need more."
+details:
+  - "Count what you have and how long it must last, share it fairly and prioritise children, the sick and anyone doing hard work. Keep drinking water first."
 review:
   date: 2026-11-19
   level: draft

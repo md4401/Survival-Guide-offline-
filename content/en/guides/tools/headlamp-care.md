@@ -21,6 +21,8 @@ related: [energy.lanterns-candles, energy.battery-types]
 mistakes:
   - "Packing it switched on."
   - "Having only one light."
+details:
+  - "Light is safety. Carry spare batteries, lock the switch in the pack so it does not turn on and carry a second light as a backup."
 review:
   date: 2026-11-19
   level: draft

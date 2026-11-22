@@ -21,6 +21,8 @@ related: [health.eye-glasses-hearing, tools.duct-tape-repairs]
 mistakes:
   - "Wiping dusty lenses dry."
   - "Sitting on the glasses."
+details:
+  - "A quick fix with a bit of tape or wire keeps you able to see and navigate. Carry a spare pair if you cannot see well without them."
 review:
   date: 2026-11-19
   level: draft

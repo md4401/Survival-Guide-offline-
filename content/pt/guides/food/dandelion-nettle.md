@@ -21,6 +21,8 @@ related: [food.forage-rules, food.wild-plants]
 mistakes:
   - "Comer uma planta que não sabe nomear."
   - "Colher de gramados tratados."
+details:
+  - "Dente-de-leão e urtiga são verduras comuns, mas tenha certeza da planta, evite áreas com produtos químicos ou poluição e cozinhe a urtiga para tirar a ardência."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [food.food-safety-temps, food.camp-kitchen-hygiene]
 mistakes:
   - "Deixar comida no sol."
   - "Comer carne mal cozida."
+details:
+  - "Alimentos frescos estragam mais rápido no calor. Mantenha-os frescos e à sombra, cozinhe bem ovos e carne e jogue fora o que cheirar mal."
 review:
   date: 2026-11-19
   level: draft

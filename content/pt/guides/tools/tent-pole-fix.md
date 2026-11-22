@@ -21,6 +21,8 @@ related: [shelter.tent-repair, tools.duct-tape-repairs]
 mistakes:
   - "Deixar pontas afiadas expostas."
   - "Usar tala grossa demais."
+details:
+  - "Uma tala, como um graveto amarrado ao longo da quebra ou uma luva sobre ela, pode salvar o abrigo. Confira de novo após o vento."
 review:
   date: 2026-11-19
   level: draft

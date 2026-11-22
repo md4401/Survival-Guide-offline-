@@ -21,6 +21,8 @@ related: [nature.bees-wasps, food.forage-rules]
 mistakes:
   - "Raiding a hive for a snack."
   - "Eating bitter wild nuts."
+details:
+  - "Honey, nuts and seeds are dense in energy, but some are risky, such as for babies or people with allergies. Eat only what you know and be careful with wild ones."
 review:
   date: 2026-11-19
   level: draft

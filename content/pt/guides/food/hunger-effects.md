@@ -21,6 +21,8 @@ related: [food.rationing, mental.group-stress, food.forage-rules]
 mistakes:
   - "Gastar energia em caça difícil."
   - "Esconder comida do grupo."
+details:
+  - "Pouca comida deixa você lento, com frio e irritado, e o julgamento piora. Coma pequenas quantidades com regularidade e descanse num lugar aquecido."
 review:
   date: 2026-11-19
   level: draft

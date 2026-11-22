@@ -21,6 +21,8 @@ related: [food.fishing-basics, food.fish-handling]
 mistakes:
   - "Deixar armadilhas para trás."
   - "Colocar em correnteza forte."
+details:
+  - "Uma armadilha em funil deixa o peixe entrar, mas dificulta a saída. Veja primeiro as regras locais, pois armadilhas costumam ser restritas."
 review:
   date: 2026-11-19
   level: draft

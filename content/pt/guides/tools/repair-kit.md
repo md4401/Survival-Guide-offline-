@@ -21,6 +21,8 @@ related: [tools.toolkit-basics, tools.duct-tape-repairs, tools.multi-tool]
 mistakes:
   - "Levar itens que não sabe usar."
   - "Não conferir o kit."
+details:
+  - "Poucos itens resolvem a maioria dos problemas de equipamento: fita, cordão, agulha e linha, alfinetes de segurança e uma faca. Mantenha-os juntos e saiba onde estão."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [food.pantry-list, food.preserve]
 mistakes:
   - "Eating from swollen or leaking cans."
   - "Leaving opened food out for hours."
+details:
+  - "Foods such as nuts, bread, canned goods, dried fruit and spreads need no cooking. Combine them for a balanced meal and drink safe water."
 review:
   date: 2026-11-19
   level: draft

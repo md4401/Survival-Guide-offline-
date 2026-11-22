@@ -21,6 +21,8 @@ related: [food.forage-rules, food.wild-plants]
 mistakes:
   - "Learning only from the internet."
   - "Skipping the look-alikes."
+details:
+  - "Learn a few local plants with an expert and a good local guide well before you need them. A screen at the last minute is not enough."
 review:
   date: 2026-11-19
   level: draft

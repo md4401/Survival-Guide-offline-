@@ -21,6 +21,8 @@ related: [tools.sewing-repair, shelter.tent-repair]
 mistakes:
   - "Usar linha fraca."
   - "Perder agulhas no capim."
+details:
+  - "Uma agulha, linha forte e alguns botões consertam roupas, barracas e mochilas. Guarde numa latinha vedada."
 review:
   date: 2026-11-19
   level: draft

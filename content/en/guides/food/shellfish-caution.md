@@ -21,6 +21,10 @@ related: [food.fish-handling, firstaid.poisoning]
 mistakes:
   - "Eating them raw in the wild."
   - "Collecting in red-tide areas."
+details:
+  - "Shellfish can carry germs and toxins, especially in warm water. Do not eat them after warnings, and cook them well."
+help:
+  - "Seek care if you get numbness, tingling or trouble breathing after eating shellfish."
 review:
   date: 2026-11-19
   level: draft

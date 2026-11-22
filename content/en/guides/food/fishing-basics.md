@@ -22,6 +22,8 @@ related: [water.disinfect, food.improvised-stove]
 mistakes:
   - "Eating raw or half-cooked fish."
   - "Fishing with poison or explosives."
+details:
+  - "Simple gear can catch fish where it is allowed. Check local rules, fish at dawn and dusk and handle and cook the catch carefully."
 review:
   date: 2026-11-19
   level: draft

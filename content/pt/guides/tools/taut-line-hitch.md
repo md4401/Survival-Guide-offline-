@@ -21,6 +21,8 @@ related: [tools.bowline, tools.clove-hitch, shelter.tent-wind-guying]
 mistakes:
   - "Fazer as voltas na ordem errada."
   - "Usar em linha escorregadia."
+details:
+  - "O nó de tensão ajustável faz uma alça que se desliza para esticar as cordas da barraca e da lona e segura quando há carga."
 review:
   date: 2026-11-19
   level: draft

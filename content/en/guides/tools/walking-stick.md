@@ -21,6 +21,8 @@ related: [nature.steep-terrain, nav.river-crossing]
 mistakes:
   - "Using a green flexible branch."
   - "Leaning on a cracked stick."
+details:
+  - "A stick adds balance on slopes, helps you test ground and takes some load off your knees. Choose a straight, strong piece and check it for cracks."
 review:
   date: 2026-11-19
   level: draft

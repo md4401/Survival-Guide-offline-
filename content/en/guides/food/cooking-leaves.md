@@ -21,6 +21,8 @@ related: [fire.cooking-coals, food.cooking-fire]
 mistakes:
   - "Using plastic wrap."
   - "Opening the packet too fast."
+details:
+  - "Wrapping food in leaves or foil lets you cook without pots. Use only leaves you know are safe, and check that the food is cooked through."
 review:
   date: 2026-11-19
   level: draft

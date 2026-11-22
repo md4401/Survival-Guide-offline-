@@ -22,6 +22,8 @@ related: [shelter.tent, tools.duct-tape-repairs]
 mistakes:
   - "Ignoring a small tear."
   - "Repairing a dirty surface."
+details:
+  - "Patch tears on both sides with tape or fabric and sew or lash the edges so the tear does not spread. Close small holes before the next rain."
 review:
   date: 2026-11-19
   level: draft

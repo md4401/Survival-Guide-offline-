@@ -21,6 +21,8 @@ related: [food.rice-beans-low-fuel, food.camp-menu-plan]
 mistakes:
   - "Using too much water."
   - "Leaving food half cooked."
+details:
+  - "One pot saves fuel and washing. Start with the ingredients that take longest to cook and add the quick ones at the end."
 review:
   date: 2026-11-19
   level: draft

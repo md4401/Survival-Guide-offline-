@@ -21,6 +21,8 @@ related: [food.no-cook-meals, food.rationing, nature.day-hike-pack]
 mistakes:
   - "Skipping breakfast on a long day."
   - "Carrying only sweets."
+details:
+  - "Light, dense, no-cook foods keep energy high on a trek. Eat small amounts often and carry a little more than you expect to need."
 review:
   date: 2026-11-19
   level: draft

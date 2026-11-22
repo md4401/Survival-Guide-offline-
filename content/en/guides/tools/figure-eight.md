@@ -21,6 +21,8 @@ related: [tools.rope-safety, tools.bowline]
 mistakes:
   - "Leaving crossed strands."
   - "Relying on it for climbing without training."
+details:
+  - "The figure-eight is a stop knot that also makes a strong loop. It is easy to check by eye and stays secure."
 review:
   date: 2026-11-19
   level: draft

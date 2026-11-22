@@ -24,6 +24,8 @@ related: [food.cook-no-power, shelter.fire]
 mistakes:
   - "Cooking indoors."
   - "Using a stove on a wobbly base."
+details:
+  - "Cook outdoors on a steady, level base with a shield from wind, and keep fuel away from the flame. Never use it in a tent or small room."
 review:
   date: 2026-11-19
   level: draft

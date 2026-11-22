@@ -21,6 +21,8 @@ related: [food.preserve, food.dehydrating]
 mistakes:
   - "Secar em ar úmido."
   - "Guardar carne ainda mole."
+details:
+  - "Tiras finas bem secas duram mais, mas uma secagem ruim deixa os germes crescerem. Mantenha a carne limpa, seque por completo e guarde fechada."
 review:
   date: 2026-11-19
   level: draft

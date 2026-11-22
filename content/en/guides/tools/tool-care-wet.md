@@ -21,6 +21,8 @@ related: [tools.sharpening, tools.knife-safety]
 mistakes:
   - "Storing wet blades in sheaths."
   - "Leaving tools outside overnight."
+details:
+  - "Dry and lightly oil metal so it does not rust. Wipe blades after use and store them out of the damp."
 review:
   date: 2026-11-19
   level: draft

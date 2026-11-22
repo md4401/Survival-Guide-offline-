@@ -22,6 +22,8 @@ related: [tools.clove-hitch, shelter.lean-to]
 mistakes:
   - "Wrapping loosely."
   - "Using weak cord."
+details:
+  - "Tie poles firmly to make a frame. Wrap turns tightly, then tighten the wraps with frapping turns and finish with a secure knot."
 review:
   date: 2026-11-19
   level: draft

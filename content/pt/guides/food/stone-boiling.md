@@ -21,6 +21,8 @@ related: [food.improvised-stove, water.boil-how]
 mistakes:
   - "Usar pedras molhadas ou lascadas."
   - "Pôr pedras em garrafa plástica."
+details:
+  - "Pedras quentes jogadas na água podem aquecê-la quando não há panela. Use pedras secas e densas de um local seguro e nunca pedras de dentro da água, que podem estourar."
 review:
   date: 2026-11-19
   level: draft

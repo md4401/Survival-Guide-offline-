@@ -22,6 +22,8 @@ related: [tools.knife-safety, tools.axe-safety]
 mistakes:
   - "Mudar o ângulo ao afiar."
   - "Pressionar demais."
+details:
+  - "Uma lâmina afiada corta limpo e com segurança. Use uma pedra num ângulo constante com movimentos leves e limpe a lâmina depois."
 review:
   date: 2026-11-19
   level: draft

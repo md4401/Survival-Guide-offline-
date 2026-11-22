@@ -22,6 +22,8 @@ related: [hygiene.clothing-care, tools.duct-tape-repairs]
 mistakes:
   - "Usar linha fina em tecido pesado."
   - "Deixar pontos longos e soltos."
+details:
+  - "Use pontos pequenos e firmes com linha forte e dê um nó na ponta. Conserte roupas, barracas e mochilas antes que o dano aumente."
 review:
   date: 2026-11-19
   level: draft

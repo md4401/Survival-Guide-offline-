@@ -22,6 +22,8 @@ related: [tools.sewing-repair, tools.tarp-repair]
 mistakes:
   - "Taping over wet surfaces."
   - "Treating it as permanent."
+details:
+  - "Strong tape can fix many things quickly, from torn tents to broken poles. Wrap a few turns of tape around a water bottle instead of carrying a whole roll."
 review:
   date: 2026-11-19
   level: draft

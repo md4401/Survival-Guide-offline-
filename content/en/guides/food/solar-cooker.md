@@ -22,6 +22,8 @@ related: [food.cook-no-power, food.improvised-stove]
 mistakes:
   - "Using it on cloudy days."
   - "Looking into the reflector."
+details:
+  - "A reflective, insulated box or bowl can warm food using only sunlight. It is slow and needs strong direct sun."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [tools.bowline, tools.lashing]
 mistakes:
   - "Mixing it up and tying a granny knot."
   - "Using it with slippery rope."
+details:
+  - "The square knot joins two ropes of the same thickness, but it can slip under load or with slippery rope. Use it for bundles, never for a load that supports a person."
 review:
   date: 2026-11-19
   level: draft

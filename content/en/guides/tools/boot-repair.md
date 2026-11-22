@@ -21,6 +21,8 @@ related: [hygiene.foot-care, firstaid.blisters, tools.duct-tape-repairs]
 mistakes:
   - "Drying boots on the flame."
   - "Ignoring a hot spot."
+details:
+  - "A loose sole or broken lace can end a trip. Tie or tape it firmly, use spare cord for laces and fix it early."
 review:
   date: 2026-11-19
   level: draft

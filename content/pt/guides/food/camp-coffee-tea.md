@@ -21,6 +21,8 @@ related: [food.cooking-fire, mental.hope-purpose]
 mistakes:
   - "Deixar a panela numa pedra torta."
   - "Depender só da cafeína."
+details:
+  - "Uma bebida quente aumenta o calor e o ânimo. Ferva bem a água e mantenha bebidas quentes longe das barracas e de crianças."
 review:
   date: 2026-11-19
   level: draft

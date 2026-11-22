@@ -21,6 +21,8 @@ related: [hygiene.foot-care, firstaid.blisters, tools.duct-tape-repairs]
 mistakes:
   - "Secar botas na chama."
   - "Ignorar um ponto quente."
+details:
+  - "Uma sola solta ou cadarço rompido pode acabar com a viagem. Amarre ou prenda com fita com firmeza, use cordão de reserva como cadarço e conserte logo."
 review:
   date: 2026-11-19
   level: draft

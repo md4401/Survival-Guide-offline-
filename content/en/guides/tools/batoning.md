@@ -21,6 +21,8 @@ related: [tools.knife-safety, fire.firewood-gather]
 mistakes:
   - "Using a folding knife."
   - "Hitting the tip."
+details:
+  - "Batoning splits wood by knocking a strong, full-length knife through it with a stick. Use a strong knife, keep fingers clear and split only what you need."
 review:
   date: 2026-11-19
   level: draft

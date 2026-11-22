@@ -22,6 +22,8 @@ related: [tools.rope-safety, tools.lashing]
 mistakes:
   - "Using weak string for heavy loads."
   - "Leaving cord on the ground to trip over."
+details:
+  - "Cord has many jobs around camp: guy lines, clothes lines, lashing, repairs and snares for gear. Keep several lengths and check them for wear."
 review:
   date: 2026-11-19
   level: draft

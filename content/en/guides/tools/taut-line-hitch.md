@@ -21,6 +21,8 @@ related: [tools.bowline, tools.clove-hitch, shelter.tent-wind-guying]
 mistakes:
   - "Making the turns in the wrong order."
   - "Using it on slippery line."
+details:
+  - "The taut-line hitch makes an adjustable loop you can slide to tighten tent and tarp lines, and it grips when loaded."
 review:
   date: 2026-11-19
   level: draft

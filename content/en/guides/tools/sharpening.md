@@ -22,6 +22,8 @@ related: [tools.knife-safety, tools.axe-safety]
 mistakes:
   - "Changing angle while sharpening."
   - "Pressing too hard."
+details:
+  - "A sharp blade cuts cleanly and safely. Use a stone at a steady angle with light strokes, and wipe the blade clean afterwards."
 review:
   date: 2026-11-19
   level: draft

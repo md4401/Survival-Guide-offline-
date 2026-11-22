@@ -22,6 +22,8 @@ related: [food.improvised-stove, food.cook-no-power]
 mistakes:
   - "Cozinhar com a panela destampada."
   - "Pular o molho."
+details:
+  - "Deixe arroz e feijão de molho antes para reduzir o tempo de cozimento e cozinhe com tampa. Use uma panela que caiba na chama e cozinhe para mais de uma refeição."
 review:
   date: 2026-11-19
   level: draft

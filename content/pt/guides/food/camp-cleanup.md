@@ -21,6 +21,8 @@ related: [food.camp-kitchen-hygiene, nature.food-storage-animals]
 mistakes:
   - "Deixar louça durante a noite."
   - "Enterrar restos de comida."
+details:
+  - "Lave a louça logo depois de comer, longe de fontes de água, e leve embora sobras e lixo. O cheiro de comida atrai animais para o acampamento."
 review:
   date: 2026-11-19
   level: draft

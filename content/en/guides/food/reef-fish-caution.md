@@ -21,6 +21,8 @@ related: [food.fish-handling, firstaid.poisoning]
 mistakes:
   - "Believing cooking makes all fish safe."
   - "Skipping local advice."
+details:
+  - "Some reef fish carry toxins that cooking does not remove. Do not eat large predatory reef fish unless local people say it is safe."
 review:
   date: 2026-11-19
   level: draft

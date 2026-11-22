@@ -22,6 +22,10 @@ related: [tools.square-knot, tools.rope-safety]
 mistakes:
   - "Deixar a ponta curta demais."
   - "Confiar sem conferir."
+details:
+  - "O nó de laço fixo faz uma alça que não desliza e é fácil de desatar depois da carga. Treine até conseguir fazer sem olhar."
+help:
+  - "Não confie num nó que você não sabe fazer com segurança para sustentar uma pessoa."
 review:
   date: 2026-11-19
   level: draft

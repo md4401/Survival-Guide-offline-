@@ -21,6 +21,8 @@ related: [tools.axe-safety, tools.knife-safety]
 mistakes:
   - "Forçar a lâmina."
   - "Serrar com a madeira solta."
+details:
+  - "Uma serra dobrável corta madeira com mais segurança que um machado. Deixe a serra trabalhar com movimentos longos e suaves e mantenha a outra mão longe da lâmina."
 review:
   date: 2026-11-19
   level: draft

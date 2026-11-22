@@ -21,6 +21,8 @@ related: [tools.lashing, tools.clove-hitch]
 mistakes:
   - "Apertar demais antes de abrir."
   - "Montar em solo mole."
+details:
+  - "Três varas amarradas fazem um apoio para cozinhar ou pendurar. Abra as pernas por igual e confira se o amarrado está firme antes de pendurar carga."
 review:
   date: 2026-11-19
   level: draft

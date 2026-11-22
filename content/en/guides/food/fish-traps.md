@@ -21,6 +21,8 @@ related: [food.fishing-basics, food.fish-handling]
 mistakes:
   - "Leaving traps behind."
   - "Setting them in fast current."
+details:
+  - "A funnel trap lets fish in but makes it hard to leave. Check local rules first, since traps are often restricted."
 review:
   date: 2026-11-19
   level: draft

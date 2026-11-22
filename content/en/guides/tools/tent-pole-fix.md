@@ -21,6 +21,8 @@ related: [shelter.tent-repair, tools.duct-tape-repairs]
 mistakes:
   - "Leaving sharp ends exposed."
   - "Using too thick a splint."
+details:
+  - "A splint, such as a stick lashed along the break or a sleeve over it, can save your shelter. Check it again after wind."
 review:
   date: 2026-11-19
   level: draft
