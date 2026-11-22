@@ -82,3 +82,16 @@ export const breathPhase = (pattern: number[], t: number): { phase: 0 | 1 | 2 | 
   for (let i = 0; i < 4; i++) { if (x < pattern[i]) return { phase: i as 0 | 1 | 2 | 3, left: Math.ceil(pattern[i] - x) }; x -= pattern[i]; }
   return { phase: 0, left: pattern[0] };
 };
+
+/* ---------- Bot levels ---------- */
+export type Level = 'easy' | 'medium' | 'hard';
+export const LEVELS_ALL: Level[] = ['easy', 'medium', 'hard'];
+export function tttBot(b: Cell[], me: 'X' | 'O', level: Level, r: Rng = rng): number {
+  const free = b.map((v, i) => (v ? -1 : i)).filter((i) => i >= 0); const other = me === 'X' ? 'O' : 'X';
+  if (level === 'hard') return tttBest(b, me);
+  if (level === 'medium') {
+    for (const p of [me, other] as Cell[]) for (const i of free) { const n = b.slice(); n[i] = p; if (tttWinner(n) === p) return i; }
+    return r() < 0.3 ? tttBest(b, me) : free[Math.floor(r() * free.length)];
+  }
+  return free[Math.floor(r() * free.length)];
+}

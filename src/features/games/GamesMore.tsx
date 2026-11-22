@@ -7,9 +7,6 @@ import { plain, rng } from '../../lib/games';
 import * as H from '../../lib/games2';
 
 const Page = ({ title, children }: { title: string; children: any }) => <main class="stack"><h1>{title}</h1>{children}</main>;
-const Mode = ({ two, set }: { two: boolean; set: (b: boolean) => void }) => (
-  <div class="chips row" role="group"><button class={`chip ${!two ? 'pill-on' : ''}`} aria-pressed={!two} onClick={() => set(false)}>{t('gm.vsphone')}</button><button class={`chip ${two ? 'pill-on' : ''}`} aria-pressed={two} onClick={() => set(true)}>{t('gm.vsfriend')}</button></div>
-);
 
 /* ---------- Sudoku ---------- */
 const LEVELS: Array<[string, number]> = [['easy', 36], ['medium', 46], ['hard', 52]];
@@ -26,48 +23,6 @@ export function Sudoku() {
       <div class="gm-keys">{[1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => <button onClick={() => set(n)}>{n}</button>)}<button aria-label={t('gm.erase')} onClick={() => set(0)}>⌫</button></div>
       {won && <p class="danger-box" role="status">{t('gm.won')}</p>}
       <button class="primary" onClick={() => start(lvl)}>{t('gm.again')}</button>
-    </Page>
-  );
-}
-
-/* ---------- Connect four ---------- */
-export function ConnectFour() {
-  const [b, setB] = useState(H.c4New); const [turn, setTurn] = useState<1 | 2>(1); const [two, setTwo] = useState(false); const w = H.c4Winner(b);
-  const play = (col: number) => {
-    if (w) return; const n = H.c4Drop(b, col, turn); if (!n) return; beep(300 + col * 40, 40, 0.2);
-    if (two) { setB(n); setTurn(turn === 1 ? 2 : 1); return; }
-    if (H.c4Winner(n)) { setB(n); return; }
-    const ai = H.c4Drop(n, H.c4Best(n, 2, 5), 2)!; setB(ai);
-  };
-  return (
-    <Page title={t('gm.four')}>
-      <Mode two={two} set={(v) => { setTwo(v); setB(H.c4New()); setTurn(1); }} />
-      <p class="muted">{t('gm.four.how')}</p>{two && !w && <p>{t('gm.turn', { n: turn })}</p>}
-      <div class="gm-grid tight c7 c4board">{b.map((v, i) => <button class={`gm-cell disc d${v}`} aria-label={`${t('gm.col')} ${(i % 7) + 1}`} onClick={() => play(i % 7)} />)}</div>
-      {w ? <p class="danger-box" role="status">{w === 3 ? t('gm.draw') : two ? t('gm.winner', { n: w }) : w === 1 ? t('gm.won') : t('gm.lost')}</p> : null}
-      <button class="primary" onClick={() => { setB(H.c4New()); setTurn(1); }}>{t('gm.again')}</button>
-    </Page>
-  );
-}
-
-/* ---------- Reversi ---------- */
-export function Reversi() {
-  const [b, setB] = useState(H.rvNew); const [turn, setTurn] = useState<1 | 2>(1); const [two, setTwo] = useState(false);
-  const moves = H.rvMoves(b, turn); const other = turn === 1 ? 2 : 1; const over = !moves.length && !H.rvMoves(b, other).length; const c = H.rvCount(b);
-  useEffect(() => { // pass if no moves
-    if (over || moves.length) return; setTurn(other);
-  }, [b, turn]);
-  useEffect(() => {
-    if (two || turn !== 2 || over || !moves.length) return; const id = setTimeout(() => { const mv = H.rvBest(b, 2); if (mv >= 0) { setB(H.rvPlay(b, mv, 2)); setTurn(1); } }, 450); return () => clearTimeout(id);
-  }, [turn, b, two]);
-  const tap = (i: number) => { if (over || !moves.includes(i) || (!two && turn === 2)) return; setB(H.rvPlay(b, i, turn)); setTurn(other); buzz(15); };
-  return (
-    <Page title={t('gm.reversi')}>
-      <Mode two={two} set={(v) => { setTwo(v); setB(H.rvNew()); setTurn(1); }} />
-      <p class="muted">{t('gm.reversi.how')}</p><p>{t('gm.rv.score', { b: c.black, w: c.white })} {!over && <span>· {t('gm.turn', { n: turn })}</span>}</p>
-      <div class="gm-grid tight c8 rv">{b.map((v, i) => <button class={`gm-cell rv-c ${moves.includes(i) && (two || turn === 1) ? 'hint' : ''}`} aria-label={`${v === 1 ? t('gm.black') : v === 2 ? t('gm.white') : t('gm.empty')}`} onClick={() => tap(i)}>{v ? <span class={`stone s${v}`} /> : ''}</button>)}</div>
-      {over && <p class="danger-box" role="status">{c.black === c.white ? t('gm.draw') : (c.black > c.white) === !two ? t('gm.won') : two ? t('gm.winner', { n: c.black > c.white ? 1 : 2 }) : t('gm.lost')}</p>}
-      <button class="primary" onClick={() => { setB(H.rvNew()); setTurn(1); }}>{t('gm.again')}</button>
     </Page>
   );
 }
@@ -154,22 +109,3 @@ export function PopIt() {
   );
 }
 
-/* ---------- Mancala ---------- */
-export function Mancala() {
-  const [b, setB] = useState(H.kNew); const [turn, setTurn] = useState<0 | 1>(0); const [over, setOver] = useState(false);
-  const apply = (pit: number, p: 0 | 1) => { const r = H.kMove(b, pit, p); setB(r.board); if (r.over) setOver(true); else setTurn(r.again ? p : ((1 - p) as 0 | 1)); buzz(15); };
-  useEffect(() => { if (turn !== 1 || over) return; const id = setTimeout(() => apply(H.kBest(b, 1, 6), 1), 700); return () => clearTimeout(id); }, [turn, b, over]);
-  const mine = b[6], theirs = b[13];
-  return (
-    <Page title={t('gm.mancala')}>
-      <p class="muted">{t('gm.mancala.how')}</p><p>{t('gm.mc.score', { a: mine, b: theirs })} {!over && <span>· {turn === 0 ? t('gm.yourturn') : t('gm.thinking')}</span>}</p>
-      <div class="mc"><div class="mc-store">{theirs}</div>
-        <div class="mc-pits">
-          <div class="mc-row">{[12, 11, 10, 9, 8, 7].map((i) => <span class="mc-pit them" aria-label={String(b[i])}>{b[i]}</span>)}</div>
-          <div class="mc-row">{[0, 1, 2, 3, 4, 5].map((i) => <button class="mc-pit" disabled={turn !== 0 || over || !b[i]} aria-label={`${t('gm.pit')} ${i + 1}: ${b[i]}`} onClick={() => apply(i, 0)}>{b[i]}</button>)}</div>
-        </div><div class="mc-store me">{mine}</div></div>
-      {over && <p class="danger-box" role="status">{mine === theirs ? t('gm.draw') : mine > theirs ? t('gm.won') : t('gm.lost')}</p>}
-      <button class="primary" onClick={() => { setB(H.kNew()); setTurn(0); setOver(false); }}>{t('gm.again')}</button>
-    </Page>
-  );
-}

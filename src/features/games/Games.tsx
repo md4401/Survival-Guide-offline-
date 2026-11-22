@@ -5,7 +5,8 @@ import { getKV, setKV } from '../../db/dexie';
 import { getSettings, useSettings } from '../../db/settings';
 import { beep, buzz } from '../../lib/beep';
 import * as G from '../../lib/games';
-import { Sudoku, ConnectFour, Reversi, SlidePuzzle, SnakeGame, WordGuess, ColourSort, PopIt, Mancala } from './GamesMore';
+import { Sudoku, SlidePuzzle, SnakeGame, WordGuess, ColourSort, PopIt } from './GamesMore';
+import { Ttt, ConnectFour, Reversi, Mancala } from './GamesBoard';
 
 const Page = ({ title, children }: { title: string; children: any }) => <main class="stack"><h1>{title}</h1>{children}</main>;
 const num = (v: string) => { const n = parseInt(v, 10); return Number.isFinite(n) ? n : 0; };
@@ -51,23 +52,6 @@ function Memory() {
       <div class="gm-grid c4">{deck.map((c, i) => { const show = open.includes(i) || done.includes(i); return <button class={`gm-cell ${done.includes(i) ? 'ok' : ''}`} aria-label={show ? c.sym : t('gm.hidden')} onClick={() => flip(i)}>{show ? c.sym : '?'}</button>; })}</div>
       {won && <p class="danger-box" role="status">{t('gm.won')}</p>}
       <button class="primary" onClick={() => { setDeck(G.memoryDeck()); setOpen([]); setDone([]); setMoves(0); }}>{t('gm.again')}</button>
-    </Page>
-  );
-}
-
-function Ttt() {
-  const [b, setB] = useState<G.Cell[]>(Array(9).fill(null)); const [score, setScore] = useState({ w: 0, d: 0, l: 0 }); const w = G.tttWinner(b);
-  const play = (i: number) => {
-    if (b[i] || w) return; let n = b.slice(); n[i] = 'X'; let r = G.tttWinner(n);
-    if (!r) { n[G.tttBest(n, 'O')] = 'O'; r = G.tttWinner(n); }
-    setB(n); if (r) setScore((s) => (r === 'X' ? { ...s, w: s.w + 1 } : r === 'O' ? { ...s, l: s.l + 1 } : { ...s, d: s.d + 1 }));
-  };
-  return (
-    <Page title={t('gm.ttt')}>
-      <p class="muted">{t('gm.ttt.how')}</p><p>{t('gm.score', score)}</p>
-      <div class="gm-grid c3">{b.map((v, i) => <button class="gm-cell big" aria-label={v ?? t('gm.empty')} onClick={() => play(i)}>{v ?? ''}</button>)}</div>
-      {w && <p class="danger-box" role="status">{w === 'X' ? t('gm.won') : w === 'O' ? t('gm.lost') : t('gm.draw')}</p>}
-      <button class="primary" onClick={() => setB(Array(9).fill(null))}>{t('gm.again')}</button>
     </Page>
   );
 }

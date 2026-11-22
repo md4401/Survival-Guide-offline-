@@ -138,3 +138,28 @@ function kSearch(b: Kalah, turn: 0 | 1, depth: number, a: number, beta: number, 
 export function kBest(b: Kalah, me: 0 | 1, depth = 6): number {
   let best = -1e9, mv = kPits(b, me)[0]; for (const p of kPits(b, me)) { const r = kMove(b, p, me); const s = r.over ? (me === 0 ? r.board[6] - r.board[13] : r.board[13] - r.board[6]) : kSearch(r.board, r.again ? me : ((1 - me) as 0 | 1), depth - 1, -1e9, 1e9, me); if (s > best) { best = s; mv = p; } } return mv;
 }
+
+/* ---------- Bot levels ---------- */
+import type { Level } from './games';
+export function c4Bot(b: C4, me: 1 | 2, level: Level, r: Rng = rng): number {
+  const cols = [0, 1, 2, 3, 4, 5, 6].filter((c) => c4Drop(b, c, me));
+  if (level === 'easy') return cols[Math.floor(r() * cols.length)];
+  if (level === 'medium') { // takes a win, blocks a loss, otherwise leans on a shallow search and some randomness
+    const opp = me === 1 ? 2 : 1;
+    for (const c of cols) if (c4Winner(c4Drop(b, c, me)!) === me) return c;
+    for (const c of cols) { const n = c4Drop(b, c, opp); if (n && c4Winner(n) === opp) return c; }
+    return r() < 0.4 ? cols[Math.floor(r() * cols.length)] : c4Best(b, me, 2);
+  }
+  return c4Best(b, me, 5);
+}
+export function rvBot(b: Rv, me: 1 | 2, level: Level, r: Rng = rng): number {
+  const mv = rvMoves(b, me); if (!mv.length) return -1;
+  if (level === 'easy') return mv[Math.floor(r() * mv.length)];
+  if (level === 'medium') return mv.reduce((a, i) => (rvFlips(b, i, me).length > rvFlips(b, a, me).length ? i : a), mv[0]);
+  return rvBest(b, me);
+}
+export function kBot(b: Kalah, me: 0 | 1, level: Level, r: Rng = rng): number {
+  const pits = kPits(b, me); if (level === 'easy') return pits[Math.floor(r() * pits.length)];
+  if (level === 'medium') return r() < 0.3 ? pits[Math.floor(r() * pits.length)] : kBest(b, me, 2);
+  return kBest(b, me, 6);
+}

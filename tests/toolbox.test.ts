@@ -365,3 +365,16 @@ describe('games 2', () => {
     const end = [0, 0, 0, 0, 0, 1, 10, 3, 0, 0, 0, 0, 0, 5]; const e = H.kMove(end, 5, 0); expect(e.over).toBe(true); expect(e.board[6] + e.board[13]).toBe(19); expect(H.kBest(H.kNew(), 0, 4)).toBeGreaterThanOrEqual(0);
   });
 });
+
+import { tttBot, LEVELS_ALL } from '../src/lib/games';
+describe('bot levels', () => {
+  it('every level returns a legal move; medium takes wins and blocks; hard never loses', () => {
+    const b: G.Cell[] = ['X', 'X', null, 'O', 'O', null, null, null, null];
+    for (const l of LEVELS_ALL) { expect(b[tttBot(b, 'O', l)]).toBeNull(); expect(H.c4Drop(H.c4New(), H.c4Bot(H.c4New(), 2, l), 2)).not.toBeNull(); expect(H.rvMoves(H.rvNew(), 1)).toContain(H.rvBot(H.rvNew(), 1, l)); expect(H.kPits(H.kNew(), 1)).toContain(H.kBot(H.kNew(), 1, l)); }
+    expect(tttBot(b, 'O', 'medium')).toBe(5); expect(tttBot(['X', 'X', null, null, 'O', null, null, null, null], 'O', 'medium')).toBe(2);
+    for (let g = 0; g < 20; g++) { let x: G.Cell[] = Array(9).fill(null); let turn: 'X' | 'O' = 'X'; while (!G.tttWinner(x)) { const mv = tttBot(x, turn, turn === 'O' ? 'hard' : 'easy'); x = x.slice(); x[mv] = turn; turn = turn === 'X' ? 'O' : 'X'; } expect(G.tttWinner(x)).not.toBe('X'); }
+  });
+  it('hard beats easy at four in a row', () => {
+    let hardWins = 0; for (let g = 0; g < 4; g++) { let b = H.c4New(); let turn: 1 | 2 = 1; while (!H.c4Winner(b)) { const mv = H.c4Bot(b, turn, turn === 1 ? 'hard' : 'easy'); b = H.c4Drop(b, mv, turn)!; turn = turn === 1 ? 2 : 1; } if (H.c4Winner(b) === 1) hardWins++; } expect(hardWins).toBeGreaterThanOrEqual(3);
+  });
+});
