@@ -22,6 +22,12 @@ related: [scenario.earthquake, comms.signals]
 mistakes:
   - "Shouting for a long time."
   - "Moving large debris."
+details:
+  - "After a collapse, dust and falling debris are the main hazards. Covering your mouth and making noise helps rescuers find you."
+help:
+  - "Do not light a match or lighter: gas may be present. Wait for rescuers."
+tips:
+  - "Tap on pipes or walls and use a whistle instead of shouting, to save breath and avoid inhaling dust."
 review:
   date: 2026-11-19
   level: draft

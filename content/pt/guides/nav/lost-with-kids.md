@@ -22,6 +22,10 @@ related: [scenario.lost, comms.signals, family.children]
 mistakes:
   - "Separar-se para procurar."
   - "Deixar crianças vagarem."
+details:
+  - "Fiquem juntos e mantenha as crianças calmas. Parar cedo e ficar no lugar facilita a busca por um grupo."
+tips:
+  - "Ensine as crianças a ficar paradas e a soprar um apito se se separarem."
 review:
   date: 2026-11-19
   level: draft

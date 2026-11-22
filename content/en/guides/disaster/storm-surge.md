@@ -22,6 +22,10 @@ related: [disaster.cyclone, scenario.flood, disaster.tsunami]
 mistakes:
   - "Staying because past storms were fine."
   - "Driving through flooded coastal roads."
+details:
+  - "Storm surge is seawater pushed inland. It is often the deadliest part of a coastal storm."
+help:
+  - "Leave low coastal areas when evacuation is ordered. Never drive through flooded roads."
 review:
   date: 2026-11-19
   level: draft

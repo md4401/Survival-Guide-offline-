@@ -21,6 +21,10 @@ related: [food.fishing-basics, food.food-safety-temps]
 mistakes:
   - "Leaving fish in the sun."
   - "Eating it half cooked."
+details:
+  - "Fish spoils quickly in heat. Clean it soon after catching and cook it thoroughly."
+tips:
+  - "Keep raw fish and cooked food apart and wash hands and knife after handling."
 review:
   date: 2026-11-19
   level: draft

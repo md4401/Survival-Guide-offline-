@@ -22,6 +22,10 @@ related: [mental.calm, firstaid.shock]
 mistakes:
   - "Taking bags in an evacuation."
   - "Ignoring the briefing."
+details:
+  - "Listen to the crew and follow their instructions. Know where the nearest exits are and how to brace."
+tips:
+  - "Leave belongings behind when evacuating. They slow everyone down."
 review:
   date: 2026-11-19
   level: draft

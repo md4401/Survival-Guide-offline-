@@ -40,6 +40,8 @@ timeline:
     - "Check on neighbors."
   "30d":
     - "Repair and secure loose items before the next storm."
+details:
+  - "Go indoors and away from windows. Avoid trees, open ground and water."
 review:
   date: 2026-11-19
   level: draft

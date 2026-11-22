@@ -40,6 +40,10 @@ timeline:
     - "Secure heavy furniture."
   "30d":
     - "Review your family plan and kit."
+details:
+  - "Drop, cover and hold on. Move away from windows, shelves and heavy objects, and stay put until shaking stops."
+help:
+  - "When it stops, expect aftershocks and check for gas smells."
 review:
   date: 2026-11-19
   level: draft

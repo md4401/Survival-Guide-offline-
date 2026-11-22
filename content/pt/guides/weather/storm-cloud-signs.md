@@ -21,6 +21,8 @@ related: [weather.read-sky, weather.lightning-distance, disaster.lightning-safet
 mistakes:
   - "Esperar a primeira chuva."
   - "Ignorar trovão distante."
+details:
+  - "Nuvens escuras e altas, mudanças bruscas de vento e queda de temperatura costumam vir antes de tempestades. Abrigue-se cedo."
 review:
   date: 2026-11-19
   level: draft

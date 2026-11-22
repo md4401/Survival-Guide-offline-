@@ -27,6 +27,10 @@ timeline:
     - "Apague chamas pequenas ou evacue."
   "24h":
     - "Avise e evite a área."
+details:
+  - "Aja rápido enquanto o fogo é pequeno: remova o combustível e apague com água ou terra, mantendo-se seguro."
+help:
+  - "Se sair do controle, afaste-se e ligue para a emergência."
 review:
   date: 2026-11-19
   level: draft

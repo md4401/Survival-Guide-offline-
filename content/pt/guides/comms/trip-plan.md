@@ -21,6 +21,11 @@ related: [nav.route-planning, comms.check-in-schedule]
 mistakes:
   - "Não avisar ninguém."
   - "Esquecer de avisar que voltou."
+details:
+  - "Um plano de viagem diz a alguém aonde você vai e quando se preocupar. É a medida de segurança mais barata para qualquer saída."
+tips:
+  - "Inclua rota, veículo, pessoas do grupo, equipamento e um horário claro para dar o alarme."
+  - "Avise o contato quando voltar, para ninguém procurar à toa."
 review:
   date: 2026-11-19
   level: draft

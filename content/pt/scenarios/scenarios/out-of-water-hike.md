@@ -27,6 +27,8 @@ timeline:
     - "Descanse, veja o mapa, planeje a rota."
   "24h":
     - "Mova-se só em horas frescas."
+details:
+  - "Reduza o suor, descanse na sombra e procure água segura, tratando-a antes de beber."
 review:
   date: 2026-11-19
   level: draft

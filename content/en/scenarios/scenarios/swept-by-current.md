@@ -27,6 +27,8 @@ timeline:
     - "Float, signal and call for help."
   "24h":
     - "Treat cold and injuries."
+details:
+  - "Do not fight the current. Float, angle toward the bank and swim when you can reach it."
 review:
   date: 2026-11-19
   level: draft

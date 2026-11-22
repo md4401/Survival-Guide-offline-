@@ -40,6 +40,8 @@ timeline:
     - "Mantenha suprimentos para vários dias."
   "30d":
     - "Isole janelas e portas antes da próxima onda de frio."
+details:
+  - "Vista camadas, mantenha-se seco e proteja cabeça, mãos e pés. Visite pessoas idosas ou vulneráveis."
 review:
   date: 2026-11-19
   level: draft

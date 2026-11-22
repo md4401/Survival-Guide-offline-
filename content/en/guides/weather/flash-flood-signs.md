@@ -22,6 +22,10 @@ related: [scenario.flood, nav.river-crossing]
 mistakes:
   - "Camping in a dry riverbed."
   - "Trying to cross moving water."
+details:
+  - "Sudden rises in water, muddy colour, floating debris and a rumbling sound can signal a flash flood upstream, even under clear skies."
+help:
+  - "Move to high ground right away. Do not try to cross moving water."
 review:
   date: 2026-11-19
   level: draft

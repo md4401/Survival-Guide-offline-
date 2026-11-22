@@ -27,6 +27,8 @@ timeline:
     - "Ignition off, check, call."
   "24h":
     - "Stay warm and visible."
+details:
+  - "Check for injuries and fire risk before moving anyone. Get everyone clear of the vehicle."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,8 @@ timeline:
     - "Boie, sinalize e chame ajuda."
   "24h":
     - "Trate frio e ferimentos."
+details:
+  - "Não lute contra a corrente. Flutue, vá em ângulo para a margem e nade quando puder alcançá-la."
 review:
   date: 2026-11-19
   level: draft

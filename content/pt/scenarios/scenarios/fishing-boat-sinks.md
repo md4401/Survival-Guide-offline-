@@ -27,6 +27,8 @@ timeline:
     - "Boie, agrupe-se, sinalize."
   "24h":
     - "Racione água e aqueça-se."
+details:
+  - "Vista coletes, fique com o barco e o grupo e envie pedido de socorro. Mantenha-se aquecido e poupe energia."
 review:
   date: 2026-11-19
   level: draft

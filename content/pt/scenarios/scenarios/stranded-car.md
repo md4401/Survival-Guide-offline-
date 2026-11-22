@@ -35,6 +35,8 @@ timeline:
     - "Só saia a pé com plano seguro e claro."
   "30d":
     - "Monte um kit de carro para inverno ou calor."
+details:
+  - "Fique com o carro, ligue o motor por pouco tempo para aquecer com o escapamento livre e sinalize."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,8 @@ timeline:
     - "Ache abrigo e isole-se."
   "24h":
     - "Ao amanhecer, sinalize e desça com cuidado."
+details:
+  - "Prepare-se para ficar: isole do chão, mantenha-se seco e compartilhe calor."
 review:
   date: 2026-11-19
   level: draft

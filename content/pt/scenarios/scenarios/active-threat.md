@@ -35,6 +35,10 @@ timeline:
     - "Cuide do sono e da alimentação."
   "30d":
     - "Considere treinamento de segurança comunitária."
+details:
+  - "Seu primeiro objetivo é distância e abrigo. Deixe os pertences e ajude outros só se isso não atrasar você."
+help:
+  - "Ligue para a emergência quando for seguro e siga as ordens dos policiais quando chegarem."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [disaster.wildfire, fire.fire-extinguish-camp]
 mistakes:
   - "Acender fogo com vento forte."
   - "Deixar brasas ainda quentes."
+details:
+  - "Incêndios florestais sobem rápido encostas e seguem o vento. Mantenha uma rota de fuga e observe a direção do vento."
 review:
   date: 2026-11-19
   level: draft

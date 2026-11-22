@@ -27,6 +27,8 @@ timeline:
     - "Climb and move inland."
   "24h":
     - "Stay high until cleared."
+details:
+  - "If the ground shakes strongly or the sea pulls back, climb to high ground at once."
 review:
   date: 2026-11-19
   level: draft

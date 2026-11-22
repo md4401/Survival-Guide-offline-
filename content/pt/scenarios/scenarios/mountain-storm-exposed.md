@@ -27,6 +27,8 @@ timeline:
     - "Desça, afastem-se, agache."
   "24h":
     - "Seque-se e reveja a rota."
+details:
+  - "Saia de cristas e cumes expostos, espalhe o grupo e agache-se. Espere a tempestade passar numa área mais baixa e segura."
 review:
   date: 2026-11-19
   level: draft

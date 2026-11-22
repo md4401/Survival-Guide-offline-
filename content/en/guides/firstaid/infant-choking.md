@@ -22,6 +22,10 @@ related: [firstaid.choking, firstaid.cpr, family.pregnancy-baby]
 mistakes:
   - "Sweeping the mouth blindly."
   - "Giving abdominal thrusts to a baby."
+details:
+  - "A choking baby needs quick action using techniques made for infants, not adults. A course teaches them safely."
+help:
+  - "Call emergency services immediately if the baby cannot cry, cough or breathe."
 review:
   date: 2026-11-19
   level: draft

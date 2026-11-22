@@ -21,6 +21,10 @@ related: [comms.phone-sos, tools.stretcher, firstaid.spinal-injury]
 mistakes:
   - "Walking out on an injured ankle."
   - "Splitting the group badly."
+details:
+  - "Evacuate early when risk is rising: it is easier to turn back than to flee late. Leave if officials order it."
+tips:
+  - "Keep a bag ready and take documents, medicines, water and a charged phone."
 review:
   date: 2026-11-19
   level: draft

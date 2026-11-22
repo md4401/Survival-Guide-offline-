@@ -27,6 +27,8 @@ timeline:
     - "Safety, first aid, beacon."
   "24h":
     - "Shelter and signals."
+details:
+  - "Get away from the wreck, treat injuries and make yourselves visible. Shelter from cold and wait."
 review:
   date: 2026-11-19
   level: draft

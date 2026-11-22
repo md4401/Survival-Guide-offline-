@@ -36,6 +36,8 @@ timeline:
     - "Check on neighbours and family."
   "30d":
     - "Review your safety plan."
+details:
+  - "Avoid the area and keep calm. If you are caught, move with the flow towards the edge and away from confrontations."
 review:
   date: 2026-11-19
   level: draft

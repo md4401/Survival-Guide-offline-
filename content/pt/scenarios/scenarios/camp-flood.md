@@ -27,6 +27,8 @@ timeline:
     - "Evacue para terreno alto."
   "24h":
     - "Volte só quando a água baixar."
+details:
+  - "Vá para um terreno mais alto já, com o essencial e o grupo. Não espere para guardar tudo."
 review:
   date: 2026-11-19
   level: draft

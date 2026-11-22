@@ -27,6 +27,8 @@ timeline:
     - "Decida, planeje e prepare-se."
   "24h":
     - "Descanse de dia e ande à noite."
+details:
+  - "Ande nas horas frescas, descanse na sombra e mantenha a pele coberta. Não saia de um veículo sem um motivo forte."
 review:
   date: 2026-11-19
   level: draft

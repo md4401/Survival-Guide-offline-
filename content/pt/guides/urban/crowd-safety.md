@@ -22,6 +22,10 @@ related: [urban.subway-emergency, urban.civil-unrest]
 mistakes:
   - "Parar num gargalo."
   - "Ir contra o fluxo."
+details:
+  - "Esmagamento em multidão é perigoso. Fique perto da borda, mantenha os braços à frente do peito e acompanhe o fluxo."
+tips:
+  - "Se cair, levante-se rápido ou se encolha protegendo a cabeça."
 review:
   date: 2026-11-19
   level: draft

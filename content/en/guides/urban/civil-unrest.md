@@ -22,6 +22,8 @@ related: [urban.crowd-safety, urban.active-threat]
 mistakes:
   - "Staying to film."
   - "Joining confrontation."
+details:
+  - "Leave the area early and avoid crowds, police lines and flammable items. Stay calm and move away from the centre."
 review:
   date: 2026-11-19
   level: draft

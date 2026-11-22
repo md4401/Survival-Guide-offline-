@@ -36,6 +36,8 @@ timeline:
     - "Wash ash from skin and eyes carefully."
   "30d":
     - "Check water and air quality advice."
+details:
+  - "Ash can harm lungs and roofs. Stay indoors, seal gaps and use a mask if you must go out."
 review:
   date: 2026-11-19
   level: draft

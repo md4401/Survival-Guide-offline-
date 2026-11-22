@@ -35,6 +35,8 @@ timeline:
     - "Escoe as tubulações como orientarem."
   "30d":
     - "Limpe caixas-d'água e troque filtros."
+details:
+  - "Trate a água fervendo ou por outro método confiável antes de beber, ou use uma fonte segura conhecida."
 review:
   date: 2026-11-19
   level: draft

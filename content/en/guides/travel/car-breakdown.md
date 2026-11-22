@@ -22,6 +22,10 @@ related: [travel.flat-tire, prepare.hot-car-kit, prepare.winter-car]
 mistakes:
   - "Standing between the car and traffic."
   - "Trying repairs in a dangerous place."
+details:
+  - "Get the car off the road if you can, turn on hazard lights and keep everyone away from traffic."
+tips:
+  - "Place a warning triangle behind the car when it is safe to do so."
 review:
   date: 2026-11-19
   level: draft

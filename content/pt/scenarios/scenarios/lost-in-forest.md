@@ -32,6 +32,8 @@ timeline:
   "7d":
     - "Fique perto de área aberta e continue sinalizando."
     - "Proteja sua saúde e ânimo."
+details:
+  - "Pare e pense. Ficar no lugar e tornar-se visível costuma ser o melhor jeito de ser encontrado."
 review:
   date: 2026-11-19
   level: draft

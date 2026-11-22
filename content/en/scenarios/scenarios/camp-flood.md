@@ -27,6 +27,8 @@ timeline:
     - "Evacuate to high ground."
   "24h":
     - "Return only when water falls."
+details:
+  - "Move to higher ground right away with essentials and the group. Do not wait to pack everything."
 review:
   date: 2026-11-19
   level: draft

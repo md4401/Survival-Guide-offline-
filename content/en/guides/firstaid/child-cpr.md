@@ -22,6 +22,10 @@ related: [firstaid.cpr, firstaid.infant-choking]
 mistakes:
   - "Stopping to check too often."
   - "Pushing too gently."
+details:
+  - "Children and babies have smaller chests, so compressions are gentler and use less depth. A trained instructor can show the exact technique."
+help:
+  - "Call emergency services at once and follow the operator's instructions. Do not stop until help takes over."
 review:
   date: 2026-11-19
   level: draft

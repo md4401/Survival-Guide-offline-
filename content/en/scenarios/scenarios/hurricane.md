@@ -38,6 +38,8 @@ timeline:
     - "Check on neighbours and older people."
   "30d":
     - "Repair roofs and drains. Review your plan."
+details:
+  - "Follow evacuation orders, secure the home and stay away from windows if you shelter."
 review:
   date: 2026-11-19
   level: draft

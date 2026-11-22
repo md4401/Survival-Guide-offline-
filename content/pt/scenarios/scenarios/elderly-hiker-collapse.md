@@ -27,6 +27,8 @@ timeline:
     - "Verifique, chame, RCP se preciso."
   "24h":
     - "Apoie até a ajuda chegar."
+details:
+  - "Verifique resposta e respiração, peça ajuda e mantenha a pessoa deitada e aquecida. Inicie a RCP se não respirar."
 review:
   date: 2026-11-19
   level: draft

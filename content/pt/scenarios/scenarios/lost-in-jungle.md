@@ -29,6 +29,8 @@ timeline:
     - "Fique perto da água se seguro."
   "7d":
     - "Mantenha roupas secas e pés saudáveis."
+details:
+  - "Mantenha a calma, pare e siga a água rio abaixo só se não puder ser encontrado. Fique seco e evite perigos."
 review:
   date: 2026-11-19
   level: draft

@@ -35,6 +35,8 @@ timeline:
     - "Faça avaliação médica após soterramento."
   "30d":
     - "Faça treinamento de avalanche antes de voltar."
+details:
+  - "Saia da encosta pela lateral se for pego e proteja um espaço de ar diante do rosto."
 review:
   date: 2026-11-19
   level: draft

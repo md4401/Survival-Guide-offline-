@@ -36,6 +36,8 @@ timeline:
     - "Be careful with ash and unstable trees."
   "30d":
     - "Create defensible space around the home."
+details:
+  - "Leave early. Close windows, take essentials and follow official routes."
 review:
   date: 2026-11-19
   level: draft

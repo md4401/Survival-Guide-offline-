@@ -22,6 +22,8 @@ related: [hygiene.toilet, hygiene.laundry]
 mistakes:
   - "Rinsing without soap."
   - "Drying on a dirty cloth."
+details:
+  - "Washing with soap for about 20 seconds removes germs far better than a quick rinse. Rub palms, backs, between fingers and thumbs."
 review:
   date: 2026-11-19
   level: draft

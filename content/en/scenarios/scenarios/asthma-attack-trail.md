@@ -27,6 +27,10 @@ timeline:
     - "Sit, inhaler, calm."
   "24h":
     - "Rest and avoid triggers."
+details:
+  - "Sit upright, stay calm and help the person use their own reliever. Move away from triggers such as smoke or dust."
+help:
+  - "Call for rescue if breathing does not ease."
 review:
   date: 2026-11-19
   level: draft

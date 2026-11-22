@@ -27,6 +27,8 @@ timeline:
     - "Seja visível e espere."
   "24h":
     - "Continue sinalizando se não for visto."
+details:
+  - "Faça um sinal grande e claro num local aberto. Fique abaixado e prenda objetos soltos quando ele se aproximar."
 review:
   date: 2026-11-19
   level: draft

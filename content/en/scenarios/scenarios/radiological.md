@@ -35,6 +35,8 @@ timeline:
     - "Follow official guidance on returning home."
   "30d":
     - "Attend any recommended health checks."
+details:
+  - "Go inside, stay inside and follow official instructions. Remove outer clothing if contaminated and wash."
 review:
   date: 2026-11-19
   level: draft

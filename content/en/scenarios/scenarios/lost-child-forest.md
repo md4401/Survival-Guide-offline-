@@ -29,6 +29,10 @@ timeline:
     - "Support rescuers with information."
   "7d":
     - "Keep contact with rescue teams."
+details:
+  - "Search near the last known spot, call out and use whistles. Alert emergency services early."
+tips:
+  - "Teach children to stay put, hug a tree and blow a whistle if lost."
 review:
   date: 2026-11-19
   level: draft

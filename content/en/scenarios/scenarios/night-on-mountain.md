@@ -27,6 +27,8 @@ timeline:
     - "Find shelter and insulate."
   "24h":
     - "At daylight, signal and descend carefully."
+details:
+  - "Prepare to stay: insulate from the ground, keep dry and share warmth."
 review:
   date: 2026-11-19
   level: draft

@@ -29,6 +29,8 @@ timeline:
     - "Stay near water if safe."
   "7d":
     - "Keep clothes dry and feet healthy."
+details:
+  - "Stay calm, stop, and follow water downstream only if you cannot be found. Keep dry and avoid hazards."
 review:
   date: 2026-11-19
   level: draft

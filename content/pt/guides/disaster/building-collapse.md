@@ -22,6 +22,12 @@ related: [scenario.earthquake, comms.signals]
 mistakes:
   - "Gritar por muito tempo."
   - "Mover escombros grandes."
+details:
+  - "Depois de um desabamento, poeira e entulho caindo são os principais perigos. Cobrir a boca e fazer barulho ajuda os socorristas a achar você."
+help:
+  - "Não acenda fósforo nem isqueiro: pode haver gás. Aguarde os socorristas."
+tips:
+  - "Bata em canos ou paredes e use um apito em vez de gritar, para poupar o fôlego e evitar inalar poeira."
 review:
   date: 2026-11-19
   level: draft

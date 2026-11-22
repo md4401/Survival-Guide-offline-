@@ -22,6 +22,10 @@ related: [urban.subway-emergency, urban.civil-unrest]
 mistakes:
   - "Stopping at a bottleneck."
   - "Going against the flow."
+details:
+  - "Crowd crushes are dangerous. Stay near the edge, keep your arms up in front of your chest and move with the flow."
+tips:
+  - "If you fall, get up quickly or curl up and protect your head."
 review:
   date: 2026-11-19
   level: draft

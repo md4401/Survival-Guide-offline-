@@ -27,6 +27,10 @@ timeline:
     - "Safety and call."
   "24h":
     - "Wait for help and keep warm."
+details:
+  - "Check for danger first, then help the injured and call emergency services. Move people from the road."
+tips:
+  - "Use triage: help those not breathing or bleeding heavily first."
 review:
   date: 2026-11-19
   level: draft

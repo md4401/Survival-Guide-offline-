@@ -27,6 +27,10 @@ timeline:
     - "Recue e saia."
   "24h":
     - "Avise os guardas locais."
+details:
+  - "Mantenha a calma, fique à distância e nunca corra. Recue devagar falando em voz baixa."
+tips:
+  - "Siga a orientação local sobre spray contra ursos e armazenamento de comida."
 review:
   date: 2026-11-19
   level: draft

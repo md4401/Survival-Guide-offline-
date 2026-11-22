@@ -22,6 +22,10 @@ related: [disaster.gas-leak, firstaid.chemical-burn, firstaid.poisoning]
 mistakes:
   - "Andar para dentro da nuvem."
   - "Misturar produtos de limpeza."
+details:
+  - "Afaste-se e vá contra o vento ou de lado, e entre num local fechado se mandarem se abrigar. Nuvens químicas podem se espalhar rápido."
+help:
+  - "Siga as instruções oficiais. Ligue para a emergência e diga o que sentiu ou viu, sem voltar ao local."
 review:
   date: 2026-11-19
   level: draft

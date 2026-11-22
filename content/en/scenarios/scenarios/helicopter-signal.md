@@ -27,6 +27,8 @@ timeline:
     - "Be visible and wait."
   "24h":
     - "Keep signalling if not seen."
+details:
+  - "Make a large, clear signal in an open spot. Stay low and keep loose items secure as it approaches."
 review:
   date: 2026-11-19
   level: draft

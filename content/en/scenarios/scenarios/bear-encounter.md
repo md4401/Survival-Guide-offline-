@@ -27,6 +27,10 @@ timeline:
     - "Back off and leave."
   "24h":
     - "Report to local rangers."
+details:
+  - "Stay calm, keep your distance and never run. Back away slowly while speaking in a low voice."
+tips:
+  - "Follow local advice on bear spray and food storage."
 review:
   date: 2026-11-19
   level: draft

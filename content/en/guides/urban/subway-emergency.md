@@ -22,6 +22,10 @@ related: [urban.crowd-safety, disaster.chemical-release]
 mistakes:
   - "Pushing in a crowd."
   - "Walking onto tracks without orders."
+details:
+  - "Follow staff and signs. In smoke, stay low and move away from the fire, using the marked exits."
+help:
+  - "Do not walk on tracks unless staff tell you to."
 review:
   date: 2026-11-19
   level: draft

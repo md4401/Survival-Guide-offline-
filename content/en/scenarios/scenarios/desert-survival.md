@@ -35,6 +35,8 @@ timeline:
     - "Follow rescuer instructions."
   "30d":
     - "Carry a beacon and extra water on the following trip."
+details:
+  - "Shade and rest save water. Stay near your vehicle or in a spot searchers can see."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,8 @@ timeline:
     - "Leave and call."
   "24h":
     - "Stay in safe place and follow officials."
+details:
+  - "Leave early and on a planned route. Alert others, take essentials and keep clear of dry vegetation."
 review:
   date: 2026-11-19
   level: draft

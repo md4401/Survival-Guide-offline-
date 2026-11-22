@@ -27,6 +27,10 @@ timeline:
     - "Escape, remova os ferrões, veja alergia."
   "24h":
     - "Observe inchaço ou febre."
+details:
+  - "Cubra o rosto e a cabeça e afaste-se rápido, de preferência para um prédio ou veículo."
+help:
+  - "Ligue para a emergência diante de muitas ferroadas, falta de ar ou inchaço no rosto."
 review:
   date: 2026-11-19
   level: draft

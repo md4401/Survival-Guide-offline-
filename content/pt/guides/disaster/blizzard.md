@@ -22,6 +22,10 @@ related: [scenario.coldwave, shelter.snow, shelter.car-sleep, firstaid.frostbite
 mistakes:
   - "Sair para ver o tempo."
   - "Fazer esforço demais ao tirar neve."
+details:
+  - "Vento e neve reduzem a visibilidade e esfriam você rápido. Ficar abrigado costuma ser mais seguro que viajar."
+help:
+  - "Se estiver preso num carro, ligue o motor só por pouco tempo, com o escapamento livre de neve. Ligue para a emergência se puder."
 review:
   date: 2026-11-19
   level: draft

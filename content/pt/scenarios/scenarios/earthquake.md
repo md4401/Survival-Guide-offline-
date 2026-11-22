@@ -40,6 +40,10 @@ timeline:
     - "Fixe móveis pesados."
   "30d":
     - "Revise o plano da família e o kit."
+details:
+  - "Abaixe, proteja-se e segure firme. Afaste-se de janelas, prateleiras e objetos pesados e fique parado até o tremor passar."
+help:
+  - "Quando passar, espere réplicas e verifique cheiro de gás."
 review:
   date: 2026-11-19
   level: draft

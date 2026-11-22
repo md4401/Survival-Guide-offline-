@@ -27,6 +27,8 @@ timeline:
     - "Shade, water and signal."
   "24h":
     - "Stay in shade and ration effort."
+details:
+  - "A vehicle is easier to find than a person on foot. Stay with it, shade yourself and signal."
 review:
   date: 2026-11-19
   level: draft

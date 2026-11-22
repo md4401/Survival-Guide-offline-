@@ -35,6 +35,8 @@ timeline:
     - "Check on neighbours and report damage."
   "30d":
     - "Plan a safe room for another time."
+details:
+  - "Go to the lowest floor, into an inner room away from windows, and cover your head."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [scenario.coldwave, scenario.blackout, disaster.gas-leak]
 mistakes:
   - "Queimar carvão dentro de casa."
   - "Dormir ao lado de aquecedor ligado."
+details:
+  - "Aquecer sem energia aumenta o risco de incêndio e de monóxido de carbono. Use só equipamentos feitos para uso interno e mantenha ventilação."
 review:
   date: 2026-11-19
   level: draft

@@ -40,6 +40,8 @@ timeline:
     - "Cuidado com água contaminada e escombros."
   "30d":
     - "Revise o plano da família e a rota de fuga."
+details:
+  - "Não espere alerta depois de um terremoto forte perto da costa. Vá para o interior ou suba e fique lá."
 review:
   date: 2026-11-19
   level: draft

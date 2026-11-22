@@ -27,6 +27,8 @@ timeline:
     - "Climb at once."
   "24h":
     - "Wait for water to fall."
+details:
+  - "Canyons funnel water fast, even from distant rain. Climb to higher ground at once."
 review:
   date: 2026-11-19
   level: draft

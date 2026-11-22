@@ -35,6 +35,8 @@ timeline:
     - "Volte só quando liberarem."
   "30d":
     - "Participe dos simulados de emergência locais."
+details:
+  - "Quando o alerta vier, vá para um terreno alto imediatamente. Estradas ao longo de rios podem alagar primeiro."
 review:
   date: 2026-11-19
   level: draft

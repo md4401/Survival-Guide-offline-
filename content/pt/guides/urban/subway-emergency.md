@@ -22,6 +22,10 @@ related: [urban.crowd-safety, disaster.chemical-release]
 mistakes:
   - "Empurrar numa multidão."
   - "Pisar nos trilhos sem ordem."
+details:
+  - "Siga a equipe e as placas. Na fumaça, fique abaixado e afaste-se do fogo, usando as saídas sinalizadas."
+help:
+  - "Não ande sobre os trilhos a menos que a equipe mande."
 review:
   date: 2026-11-19
   level: draft

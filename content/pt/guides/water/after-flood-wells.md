@@ -22,6 +22,8 @@ related: [water.well-spring, disaster.flood-aftermath, food.after-flood]
 mistakes:
   - "Beber a água só porque parece limpa."
   - "Pular o teste."
+details:
+  - "Enchentes podem contaminar poços e reservatórios. Não beba a água até que seja testada ou tratada corretamente."
 review:
   date: 2026-11-19
   level: draft

@@ -35,6 +35,8 @@ timeline:
     - "Siga as instruções dos socorristas."
   "30d":
     - "Leve baliza e água extra da próxima vez."
+details:
+  - "Sombra e descanso poupam água. Fique perto do veículo ou num ponto que os socorristas vejam."
 review:
   date: 2026-11-19
   level: draft

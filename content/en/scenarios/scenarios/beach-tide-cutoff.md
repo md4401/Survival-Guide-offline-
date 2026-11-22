@@ -27,6 +27,10 @@ timeline:
     - "Climb and call."
   "24h":
     - "Wait until the tide falls."
+details:
+  - "A rising tide can close routes fast. Move to higher ground or a known exit before water reaches you."
+help:
+  - "Do not try to swim around rocks. Call emergency services if you cannot get out."
 review:
   date: 2026-11-19
   level: draft

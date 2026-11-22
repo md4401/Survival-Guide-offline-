@@ -22,6 +22,10 @@ related: [comms.radio, scenario.blackout]
 mistakes:
   - "Sair do abrigo antes de as autoridades liberarem."
   - "Espalhar boatos."
+details:
+  - "Entrar, ficar dentro e seguir as instruções oficiais por rádio ou mensagem é a orientação habitual. Distância e barreiras reduzem a exposição."
+tips:
+  - "Feche janelas e portas, desligue a ventilação que puxa ar de fora e deixe um rádio a pilha por perto."
 review:
   date: 2026-11-19
   level: draft

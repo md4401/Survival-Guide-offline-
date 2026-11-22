@@ -24,6 +24,11 @@ related: [comms.radio, comms.meeting-point, comms.signals]
 mistakes:
   - "Assistir vídeos ou jogar."
   - "Deixar a tela ligada."
+details:
+  - "Cada pedaço de bateria conta quando você pode precisar pedir ajuda. Desligue o que não precisa antes que seja tarde."
+tips:
+  - "Reduza o brilho, feche aplicativos, ative o modo avião e desligue-o só para enviar uma mensagem."
+  - "Mantenha o celular aquecido num bolso interno: o frio descarrega a bateria mais rápido."
 review:
   date: 2026-11-19
   level: draft

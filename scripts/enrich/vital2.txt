@@ -1,0 +1,132 @@
+## comms.low-battery
+D: Every bit of battery counts when you may need to call for help. Turn off what you do not need before it is too late. | Cada pedaço de bateria conta quando você pode precisar pedir ajuda. Desligue o que não precisa antes que seja tarde.
+P: Lower the screen brightness, close apps, switch to airplane mode and turn it off only to send a message. | Reduza o brilho, feche aplicativos, ative o modo avião e desligue-o só para enviar uma mensagem.
+P: Keep the phone warm in an inside pocket: cold drains batteries faster. | Mantenha o celular aquecido num bolso interno: o frio descarrega a bateria mais rápido.
+## comms.trip-plan
+D: A trip plan tells someone where you are going and when to worry. It is the cheapest safety measure for any outing. | Um plano de viagem diz a alguém aonde você vai e quando se preocupar. É a medida de segurança mais barata para qualquer saída.
+P: Include route, vehicle, group members, gear and a clear time to raise the alarm. | Inclua rota, veículo, pessoas do grupo, equipamento e um horário claro para dar o alarme.
+P: Tell the contact when you are back, so no one searches for nothing. | Avise o contato quando voltar, para ninguém procurar à toa.
+## disaster.blizzard
+D: Wind and snow cut visibility and cool you fast. Staying put in shelter is usually safer than travelling. | Vento e neve reduzem a visibilidade e esfriam você rápido. Ficar abrigado costuma ser mais seguro que viajar.
+H: If trapped in a car, run the engine only briefly with the exhaust clear of snow. Call emergency services if you can. | Se estiver preso num carro, ligue o motor só por pouco tempo, com o escapamento livre de neve. Ligue para a emergência se puder.
+## disaster.building-collapse
+D: After a collapse, dust and falling debris are the main hazards. Covering your mouth and making noise helps rescuers find you. | Depois de um desabamento, poeira e entulho caindo são os principais perigos. Cobrir a boca e fazer barulho ajuda os socorristas a achar você.
+P: Tap on pipes or walls and use a whistle instead of shouting, to save breath and avoid inhaling dust. | Bata em canos ou paredes e use um apito em vez de gritar, para poupar o fôlego e evitar inalar poeira.
+H: Do not light a match or lighter: gas may be present. Wait for rescuers. | Não acenda fósforo nem isqueiro: pode haver gás. Aguarde os socorristas.
+## disaster.chemical-release
+D: Move away and upwind or crosswind, and go indoors if told to shelter. Chemical clouds can spread quickly. | Afaste-se e vá contra o vento ou de lado, e entre num local fechado se mandarem se abrigar. Nuvens químicas podem se espalhar rápido.
+H: Follow official instructions. Call emergency services and say what you smelled or saw, without going back. | Siga as instruções oficiais. Ligue para a emergência e diga o que sentiu ou viu, sem voltar ao local.
+## disaster.cyclone
+D: Strong winds, flooding and storm surge are the biggest risks. Decide early whether to evacuate or to shelter in a strong building. | Ventos fortes, alagamentos e maré de tempestade são os maiores riscos. Decida cedo se vai evacuar ou se abrigar num prédio resistente.
+P: Fill water containers, charge devices, and move valuables and documents to a high, dry place. | Encha recipientes de água, carregue aparelhos e leve objetos de valor e documentos para um local alto e seco.
+H: The calm eye can be followed by strong winds again. Stay inside until officials say it is over. | O olho calmo pode ser seguido de ventos fortes de novo. Fique dentro até as autoridades avisarem que acabou.
+## disaster.dam-failure
+D: A dam failure can send a fast flood downstream with little warning. Move to high ground at once when told to evacuate. | A ruptura de uma barragem pode causar uma enchente rápida com pouco aviso. Vá para um terreno alto assim que mandarem evacuar.
+H: Do not wait to see the water. Leave on foot if roads are blocked and avoid river valleys. | Não espere ver a água. Saia a pé se as ruas estiverem bloqueadas e evite vales de rio.
+## disaster.radiation-emergency
+D: Getting inside, staying inside and following official radio or text instructions is the usual guidance. Distance and shielding reduce exposure. | Entrar, ficar dentro e seguir as instruções oficiais por rádio ou mensagem é a orientação habitual. Distância e barreiras reduzem a exposição.
+P: Close windows and doors, switch off ventilation that draws outside air, and keep a battery radio nearby. | Feche janelas e portas, desligue a ventilação que puxa ar de fora e deixe um rádio a pilha por perto.
+## disaster.storm-surge
+D: Storm surge is seawater pushed inland. It is often the deadliest part of a coastal storm. | A maré de tempestade é água do mar empurrada para dentro da terra. Costuma ser a parte mais letal de uma tempestade costeira.
+H: Leave low coastal areas when evacuation is ordered. Never drive through flooded roads. | Deixe áreas costeiras baixas quando houver ordem de evacuação. Nunca dirija por ruas alagadas.
+## fire.forest-safety
+D: Forest fires move fast uphill and with the wind. Keep an escape route and watch the wind direction. | Incêndios florestais sobem rápido encostas e seguem o vento. Mantenha uma rota de fuga e observe a direção do vento.
+## fire.safe-site
+D: A safe fire site is on bare ground, away from dry grass, branches and tents, and sheltered from wind. | Um local seguro para fogo é solo limpo, longe de capim seco, galhos e barracas, e protegido do vento.
+P: Clear a circle of ground and keep water or soil beside the fire. | Limpe um círculo no chão e deixe água ou terra ao lado do fogo.
+H: Put the fire fully out before you leave or sleep. Never leave it unattended. | Apague o fogo por completo antes de sair ou dormir. Nunca o deixe sozinho.
+## firstaid.bites
+D: Most bites and stings are minor, but some cause severe allergic reactions or carry disease. Clean the area and watch for changes. | A maioria das picadas é leve, mas algumas causam reações alérgicas graves ou transmitem doenças. Limpe o local e observe mudanças.
+H: Call emergency services for trouble breathing, swelling of face or throat, or a bite from a snake or unknown animal. | Ligue para a emergência diante de falta de ar, inchaço no rosto ou na garganta, ou mordida de cobra ou de animal desconhecido.
+## firstaid.child-cpr
+D: Children and babies have smaller chests, so compressions are gentler and use less depth. A trained instructor can show the exact technique. | Crianças e bebês têm o peito menor, então as compressões são mais suaves e menos profundas. Um instrutor treinado pode mostrar a técnica exata.
+H: Call emergency services at once and follow the operator's instructions. Do not stop until help takes over. | Ligue na hora para a emergência e siga as instruções do atendente. Não pare até a ajuda assumir.
+## firstaid.diarrhea-trail
+D: The main danger is losing too much fluid. Drink safe water in small, frequent sips and rest. | O principal perigo é perder líquido demais. Beba água segura em goles pequenos e frequentes e descanse.
+H: Seek medical care for blood in stool, high fever, signs of severe dehydration or symptoms lasting more than a couple of days. | Procure atendimento diante de sangue nas fezes, febre alta, sinais de desidratação grave ou sintomas que durem mais de um ou dois dias.
+## firstaid.evacuate-decision
+D: Evacuate early when risk is rising: it is easier to turn back than to flee late. Leave if officials order it. | Evacue cedo quando o risco aumenta: é mais fácil voltar do que fugir tarde. Saia se as autoridades mandarem.
+P: Keep a bag ready and take documents, medicines, water and a charged phone. | Deixe uma mochila pronta e leve documentos, remédios, água e celular carregado.
+## firstaid.infant-choking
+D: A choking baby needs quick action using techniques made for infants, not adults. A course teaches them safely. | Um bebê engasgado precisa de ação rápida com técnicas próprias para bebês, não as de adultos. Um curso as ensina com segurança.
+H: Call emergency services immediately if the baby cannot cry, cough or breathe. | Ligue imediatamente para a emergência se o bebê não conseguir chorar, tossir ou respirar.
+## firstaid.lightning-group
+D: When several people are hit, help those who are not breathing first. People struck by lightning carry no charge and are safe to touch. | Quando várias pessoas são atingidas, ajude primeiro as que não respiram. Quem foi atingido por um raio não carrega carga e é seguro tocar.
+H: Move the group away from exposed ground, call emergency services and start CPR if needed. | Leve o grupo para longe de áreas expostas, ligue para a emergência e inicie a RCP se for preciso.
+## firstaid.lightning-strike
+D: Lightning can stop the heart and breathing. Quick CPR on someone who is not breathing can save a life. | O raio pode parar o coração e a respiração. A RCP rápida em quem não respira pode salvar uma vida.
+H: Call emergency services for anyone struck, even if they seem fine. | Ligue para a emergência para qualquer pessoa atingida, mesmo que pareça bem.
+## firstaid.trail-assessment
+D: Check safety first, then breathing, bleeding and responsiveness. Write down what you see and when, so rescuers know the story. | Veja primeiro a segurança, depois respiração, sangramento e resposta. Anote o que vê e quando, para os socorristas conhecerem o caso.
+P: Keep the person warm and still, and re-check every few minutes. | Mantenha a pessoa aquecida e parada e reavalie a cada poucos minutos.
+## food.after-flood
+D: Food that touched floodwater, or that thawed after a long power cut, can make you sick. When in doubt, throw it out. | Alimento que tocou água de enchente, ou que descongelou após um corte de energia longo, pode adoecer. Na dúvida, jogue fora.
+P: Keep fridge doors closed during an outage to keep food cold longer. | Mantenha a porta da geladeira fechada durante a queda de energia para conservar o frio por mais tempo.
+## food.baby-feeding
+D: Babies need safe milk and clean bottles. Prepare feeds with safe water and wash hands first. | Bebês precisam de leite seguro e mamadeiras limpas. Prepare as mamadas com água segura e lave as mãos antes.
+H: Contact a health worker if the baby refuses feeds, vomits repeatedly or seems very drowsy. | Procure um profissional de saúde se o bebê recusar a mamada, vomitar muito ou parecer muito sonolento.
+## food.fish-handling
+D: Fish spoils quickly in heat. Clean it soon after catching and cook it thoroughly. | O peixe estraga rápido no calor. Limpe-o logo depois de pescar e cozinhe bem.
+P: Keep raw fish and cooked food apart and wash hands and knife after handling. | Mantenha o peixe cru longe do cozido e lave as mãos e a faca depois de manusear.
+## food.forage-rules
+D: Never eat a wild plant or mushroom you cannot identify with certainty. Many edible species have poisonous lookalikes. | Nunca coma planta ou cogumelo silvestre que você não consiga identificar com certeza. Muitas espécies comestíveis têm parecidas venenosas.
+H: If someone eats something doubtful, call the poison centre or emergency services and keep a sample. | Se alguém comer algo duvidoso, ligue para o centro de intoxicação ou a emergência e guarde uma amostra.
+## hygiene.handwashing-technique
+D: Washing with soap for about 20 seconds removes germs far better than a quick rinse. Rub palms, backs, between fingers and thumbs. | Lavar com sabão por cerca de 20 segundos remove os germes muito melhor que um enxágue rápido. Esfregue palmas, costas, entre os dedos e os polegares.
+## hygiene.sanitation-disease
+D: Most outbreaks come from water or food touched by waste. Safe toilets, clean water and handwashing break the chain. | A maioria dos surtos vem de água ou alimento tocado por dejetos. Banheiros seguros, água limpa e lavar as mãos quebram a cadeia.
+P: Place toilets well away from water sources and cover waste. | Instale banheiros bem longe das fontes de água e cubra os dejetos.
+## nature.fire-prevention
+D: Most wildfires start from human activity. Check local fire rules and use only permitted fire sites. | A maioria dos incêndios florestais começa por ação humana. Veja as regras locais e use só locais de fogo permitidos.
+## nature.poisonous-mushrooms
+D: Some deadly mushrooms look like edible ones and cooking does not make them safe. Do not eat wild mushrooms. | Alguns cogumelos mortais parecem comestíveis e cozinhar não os torna seguros. Não coma cogumelos silvestres.
+H: If someone may have eaten a wild mushroom, call the poison centre or emergency services even without symptoms. | Se alguém pode ter comido cogumelo silvestre, ligue para o centro de intoxicação ou a emergência mesmo sem sintomas.
+## nature.rabies-awareness
+D: Rabies can spread through bites or scratches from infected animals. Avoid contact with wild or unknown animals. | A raiva pode se espalhar por mordidas ou arranhões de animais infectados. Evite contato com animais silvestres ou desconhecidos.
+H: Wash the wound well with soap and water and seek medical care right away after any possible exposure. | Lave bem a ferida com água e sabão e procure atendimento médico na hora após qualquer possível exposição.
+## nature.wilderness-priorities
+D: Think in order: stay safe, keep warm and dry, get water, be found, then food. Food is the least urgent need. | Pense em ordem: segurança, manter-se aquecido e seco, água, ser encontrado e só depois comida. A comida é a necessidade menos urgente.
+## nav.lost-with-kids
+D: Stay together and keep children calm. Stopping early and staying put makes it easier for searchers to find a group. | Fiquem juntos e mantenha as crianças calmas. Parar cedo e ficar no lugar facilita a busca por um grupo.
+P: Teach children to stay put and blow a whistle if they get separated. | Ensine as crianças a ficar paradas e a soprar um apito se se separarem.
+## shelter.car-sleep
+D: Never run an engine in a closed space and keep a window slightly open for fresh air. Park off the road and in a safe place. | Nunca deixe o motor ligado num local fechado e mantenha uma janela levemente aberta para ventilar. Estacione fora da pista e num local seguro.
+## shelter.fire-safety-shelter
+D: Fire and fumes are real dangers inside tents and shelters. Keep flames away from fabric and never burn fuel in a sealed space. | Fogo e fumaça são perigos reais dentro de barracas e abrigos. Mantenha chamas longe do tecido e nunca queime combustível em espaço fechado.
+## shelter.home-heating-safe
+D: Heating without power raises fire and carbon monoxide risks. Use only equipment designed for indoor use and keep ventilation. | Aquecer sem energia aumenta o risco de incêndio e de monóxido de carbono. Use só equipamentos feitos para uso interno e mantenha ventilação.
+## tools.prusik-warning
+D: Rope rescue is a skill that needs training. Mistakes can cause falls and rope failure. | Resgate com corda é uma habilidade que exige treinamento. Erros podem causar quedas e rompimento da corda.
+H: If someone is stuck on a rope or cliff, call emergency services and avoid improvised rescue. | Se alguém estiver preso numa corda ou penhasco, ligue para a emergência e evite resgates improvisados.
+## travel.boat-emergency
+D: Put on life jackets first and stay with the boat if it floats: it is easier to spot than a person. | Vista os coletes salva-vidas primeiro e fique com o barco se ele flutuar: é mais fácil de ver que uma pessoa.
+H: Send a distress call with your position if you have a radio or phone. | Envie um pedido de socorro com sua posição se tiver rádio ou celular.
+## travel.car-breakdown
+D: Get the car off the road if you can, turn on hazard lights and keep everyone away from traffic. | Tire o carro da pista se puder, ligue o pisca-alerta e mantenha todos longe do tráfego.
+P: Place a warning triangle behind the car when it is safe to do so. | Coloque o triângulo de sinalização atrás do carro quando for seguro.
+## travel.plane-emergency
+D: Listen to the crew and follow their instructions. Know where the nearest exits are and how to brace. | Ouça a tripulação e siga as instruções. Saiba onde ficam as saídas mais próximas e como se proteger no impacto.
+P: Leave belongings behind when evacuating. They slow everyone down. | Deixe os pertences ao evacuar. Eles atrasam todos.
+## urban.active-threat
+D: Get away if you can, hide if you cannot, and only act as a last resort. Silence your phone and stay out of sight. | Fuja se puder, esconda-se se não puder e só reaja em último caso. Silencie o celular e fique fora de vista.
+H: Call emergency services when safe and tell them where the threat is and how many people are hurt. | Ligue para a emergência quando for seguro e diga onde está a ameaça e quantas pessoas estão feridas.
+## urban.civil-unrest
+D: Leave the area early and avoid crowds, police lines and flammable items. Stay calm and move away from the centre. | Saia cedo da região e evite multidões, cordões policiais e itens inflamáveis. Mantenha a calma e afaste-se do centro.
+## urban.crowd-safety
+D: Crowd crushes are dangerous. Stay near the edge, keep your arms up in front of your chest and move with the flow. | Esmagamento em multidão é perigoso. Fique perto da borda, mantenha os braços à frente do peito e acompanhe o fluxo.
+P: If you fall, get up quickly or curl up and protect your head. | Se cair, levante-se rápido ou se encolha protegendo a cabeça.
+## urban.high-rise-fire
+D: Use the stairs, not the lift. Stay low under smoke and close doors behind you to slow the fire. | Use a escada, não o elevador. Fique abaixado sob a fumaça e feche as portas atrás de você para retardar o fogo.
+H: If trapped, seal door gaps with wet cloth, signal at a window and call emergency services. | Se ficar preso, vede as frestas da porta com pano úmido, sinalize numa janela e ligue para a emergência.
+## urban.subway-emergency
+D: Follow staff and signs. In smoke, stay low and move away from the fire, using the marked exits. | Siga a equipe e as placas. Na fumaça, fique abaixado e afaste-se do fogo, usando as saídas sinalizadas.
+H: Do not walk on tracks unless staff tell you to. | Não ande sobre os trilhos a menos que a equipe mande.
+## water.after-flood-wells
+D: Floods can contaminate wells and storage. Do not drink the water until it is tested or properly treated. | Enchentes podem contaminar poços e reservatórios. Não beba a água até que seja testada ou tratada corretamente.
+## water.urine-myth
+D: Drinking urine does not hydrate you: it adds salts and waste that the body is trying to get rid of. | Beber urina não hidrata: acrescenta sais e resíduos que o corpo está tentando eliminar.
+## weather.flash-flood-signs
+D: Sudden rises in water, muddy colour, floating debris and a rumbling sound can signal a flash flood upstream, even under clear skies. | Subida repentina da água, cor barrenta, entulho flutuando e um ronco podem indicar uma enchente súbita a montante, mesmo com céu limpo.
+H: Move to high ground right away. Do not try to cross moving water. | Vá para um terreno alto na hora. Não tente atravessar água em movimento.
+## weather.storm-cloud-signs
+D: Towering dark clouds, sudden wind changes and a falling temperature often come before storms. Take shelter early. | Nuvens escuras e altas, mudanças bruscas de vento e queda de temperatura costumam vir antes de tempestades. Abrigue-se cedo.

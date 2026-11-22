@@ -22,6 +22,10 @@ related: [disaster.cyclone, scenario.flood, disaster.tsunami]
 mistakes:
   - "Ficar porque tempestades passadas foram leves."
   - "Dirigir por estradas costeiras alagadas."
+details:
+  - "A maré de tempestade é água do mar empurrada para dentro da terra. Costuma ser a parte mais letal de uma tempestade costeira."
+help:
+  - "Deixe áreas costeiras baixas quando houver ordem de evacuação. Nunca dirija por ruas alagadas."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,10 @@ mistakes:
   - "Cortar a picada ou sugar o veneno."
   - "Fazer torniquete apertado."
   - "Tentar capturar o animal."
+details:
+  - "A maioria das picadas é leve, mas algumas causam reações alérgicas graves ou transmitem doenças. Limpe o local e observe mudanças."
+help:
+  - "Ligue para a emergência diante de falta de ar, inchaço no rosto ou na garganta, ou mordida de cobra ou de animal desconhecido."
 review:
   date: 2026-11-19
   level: draft

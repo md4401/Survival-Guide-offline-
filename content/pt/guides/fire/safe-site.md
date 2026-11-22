@@ -21,6 +21,12 @@ related: [fire.forest-safety, fire.fire-extinguish-camp, disaster.wildfire]
 mistakes:
   - "Acender sob galhos suspensos."
   - "Fogo em dias de vento."
+details:
+  - "Um local seguro para fogo é solo limpo, longe de capim seco, galhos e barracas, e protegido do vento."
+help:
+  - "Apague o fogo por completo antes de sair ou dormir. Nunca o deixe sozinho."
+tips:
+  - "Limpe um círculo no chão e deixe água ou terra ao lado do fogo."
 review:
   date: 2026-11-19
   level: draft

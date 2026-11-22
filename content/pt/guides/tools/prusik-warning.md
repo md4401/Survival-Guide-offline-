@@ -21,6 +21,10 @@ related: [tools.rope-safety, comms.phone-sos]
 mistakes:
   - "Improvisar uma escalada para ganhar tempo."
   - "Confiar num nó aprendido ontem à noite."
+details:
+  - "Resgate com corda é uma habilidade que exige treinamento. Erros podem causar quedas e rompimento da corda."
+help:
+  - "Se alguém estiver preso numa corda ou penhasco, ligue para a emergência e evite resgates improvisados."
 review:
   date: 2026-11-19
   level: draft

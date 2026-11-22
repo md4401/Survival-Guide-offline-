@@ -35,6 +35,8 @@ timeline:
     - "Veja os vizinhos e informe danos."
   "30d":
     - "Planeje um cômodo seguro para a próxima vez."
+details:
+  - "Vá para o andar mais baixo, num cômodo interno longe de janelas, e cubra a cabeça."
 review:
   date: 2026-11-19
   level: draft

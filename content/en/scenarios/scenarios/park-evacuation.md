@@ -27,6 +27,8 @@ timeline:
     - "Gather and leave."
   "24h":
     - "Stay safe and follow updates."
+details:
+  - "Follow staff and official routes. Leave belongings and move calmly with your group."
 review:
   date: 2026-11-19
   level: draft

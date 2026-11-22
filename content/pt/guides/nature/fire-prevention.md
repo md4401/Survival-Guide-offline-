@@ -21,6 +21,8 @@ related: [fire.safe-site, fire.fire-ban, disaster.wildfire]
 mistakes:
   - "Jogar bitucas."
   - "Deixar brasas quentes."
+details:
+  - "A maioria dos incêndios florestais começa por ação humana. Veja as regras locais e use só locais de fogo permitidos."
 review:
   date: 2026-11-19
   level: draft

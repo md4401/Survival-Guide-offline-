@@ -35,6 +35,8 @@ timeline:
     - "Return only when cleared."
   "30d":
     - "Take part in local emergency drills."
+details:
+  - "When a warning comes, move to high ground immediately. Roads along rivers may flood first."
 review:
   date: 2026-11-19
   level: draft

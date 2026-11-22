@@ -27,6 +27,8 @@ timeline:
     - "Pare, agasalhe-se, abrigue-se."
   "24h":
     - "Cave ou abrigue-se e espere."
+details:
+  - "Pare, fique no lugar e espere melhorar a visibilidade. Não pise em terreno desconhecido."
 review:
   date: 2026-11-19
   level: draft

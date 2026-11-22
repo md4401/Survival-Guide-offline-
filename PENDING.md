@@ -81,4 +81,4 @@
 
 ## Guide completeness (step pictograms + vital batch)
 - Every step of every guide now shows an auto-chosen pictogram (`src/lib/picto.ts`, 47 icons; ~80% en / ~75% pt steps map to a specific icon, rest use a neutral dot).
-- 97 guides now have long sections (details/signs/tips/help); 42 have drawings. ~490 guides still only have steps. Continue with new `scripts/enrich/*.txt` batches (non-vital guides and the remaining ~125 vital/scenario ones). All text is draft and needs professional review.
+- 218 guides now have long sections (details/signs/tips/help), including ALL vital guides and scenarios; 42 have drawings. About 420 non-vital guides still only have steps. Continue with new `scripts/enrich/*.txt` batches. All text is draft and needs professional review.

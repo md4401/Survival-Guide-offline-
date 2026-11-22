@@ -40,6 +40,8 @@ timeline:
     - "Tenha água para vários dias."
   "30d":
     - "Prepare sombra e ventilação para o próximo calor."
+details:
+  - "Fique no lugar mais fresco, beba água com regularidade e evite esforço no calor do meio-dia."
 review:
   date: 2026-11-19
   level: draft

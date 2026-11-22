@@ -41,6 +41,8 @@ timeline:
   "30d":
     - "Have the electrics checked before restoring power."
     - "Report damage to claim aid."
+details:
+  - "Move to higher ground early. Do not walk or drive through flowing water."
 review:
   date: 2026-11-19
   level: draft

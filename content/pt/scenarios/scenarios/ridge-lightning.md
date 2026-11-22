@@ -27,6 +27,8 @@ timeline:
     - "Desça e agache-se."
   "24h":
     - "Veja queimaduras e problemas de audição."
+details:
+  - "Saia da crista na hora. Evite árvores isoladas e metal e agache-se com os pés juntos se for pego."
 review:
   date: 2026-11-19
   level: draft

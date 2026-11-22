@@ -36,6 +36,8 @@ timeline:
     - "Cuidado com cinzas e árvores instáveis."
   "30d":
     - "Crie uma faixa livre de vegetação em volta da casa."
+details:
+  - "Saia cedo. Feche as janelas, leve o essencial e siga as rotas oficiais."
 review:
   date: 2026-11-19
   level: draft

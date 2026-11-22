@@ -27,6 +27,8 @@ timeline:
     - "Suba e vá para o interior."
   "24h":
     - "Fique no alto até liberar."
+details:
+  - "Se o chão tremer forte ou o mar recuar, suba para um ponto alto na hora."
 review:
   date: 2026-11-19
   level: draft

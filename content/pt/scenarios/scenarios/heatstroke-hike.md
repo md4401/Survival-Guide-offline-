@@ -27,6 +27,10 @@ timeline:
     - "Resfrie e chame."
   "24h":
     - "Descanse e beba nas horas frescas."
+details:
+  - "Leve a pessoa para a sombra, resfrie-a com água e abanando e dê goles pequenos se estiver acordada."
+help:
+  - "Confusão ou desmaio é emergência: peça resgate."
 review:
   date: 2026-11-19
   level: draft

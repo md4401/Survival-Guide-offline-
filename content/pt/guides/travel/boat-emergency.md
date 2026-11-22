@@ -22,6 +22,10 @@ related: [prepare.boat-kit, firstaid.hypothermia, comms.signals]
 mistakes:
   - "Nadar até a margem distante."
   - "Tirar o colete."
+details:
+  - "Vista os coletes salva-vidas primeiro e fique com o barco se ele flutuar: é mais fácil de ver que uma pessoa."
+help:
+  - "Envie um pedido de socorro com sua posição se tiver rádio ou celular."
 review:
   date: 2026-11-19
   level: draft

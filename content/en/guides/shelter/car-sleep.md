@@ -24,6 +24,8 @@ related: [prepare.winter-car, shelter.emergency, comms.signals]
 mistakes:
   - "Leaving the car running with the exhaust blocked."
   - "Leaving the car in a storm without a clear aim."
+details:
+  - "Never run an engine in a closed space and keep a window slightly open for fresh air. Park off the road and in a safe place."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,10 @@ timeline:
     - "Alcance, puxe, aqueça."
   "24h":
     - "Verifique lesão pelo frio."
+details:
+  - "Mantenha a calma, abra os braços sobre o gelo, bata as pernas e saia rastejando deitado, depois role para longe."
+help:
+  - "Aqueça-se imediatamente e ligue para a emergência."
 review:
   date: 2026-11-19
   level: draft

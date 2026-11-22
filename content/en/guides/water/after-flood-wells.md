@@ -22,6 +22,8 @@ related: [water.well-spring, disaster.flood-aftermath, food.after-flood]
 mistakes:
   - "Drinking the water if it looks clear."
   - "Skipping the test."
+details:
+  - "Floods can contaminate wells and storage. Do not drink the water until it is tested or properly treated."
 review:
   date: 2026-11-19
   level: draft

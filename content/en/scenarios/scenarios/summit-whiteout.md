@@ -27,6 +27,8 @@ timeline:
     - "Stop, layer, shelter."
   "24h":
     - "Dig in or shelter and wait."
+details:
+  - "Stop, stay on the spot and wait for visibility. Do not step into unknown terrain."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,10 @@ related: [mental.calm, firstaid.shock]
 mistakes:
   - "Levar bagagem numa evacuação."
   - "Ignorar a instrução de segurança."
+details:
+  - "Ouça a tripulação e siga as instruções. Saiba onde ficam as saídas mais próximas e como se proteger no impacto."
+tips:
+  - "Deixe os pertences ao evacuar. Eles atrasam todos."
 review:
   date: 2026-11-19
   level: draft

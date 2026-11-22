@@ -27,6 +27,8 @@ timeline:
     - "Decide, plan and prepare."
   "24h":
     - "Rest by day, walk by night."
+details:
+  - "Walk in the cool hours, rest in shade and keep your skin covered. Do not leave a vehicle without a strong reason."
 review:
   date: 2026-11-19
   level: draft

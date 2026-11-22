@@ -22,6 +22,10 @@ related: [scenario.house-fire, comms.signals]
 mistakes:
   - "Using the lift."
   - "Going up to the roof without knowing the way."
+details:
+  - "Use the stairs, not the lift. Stay low under smoke and close doors behind you to slow the fire."
+help:
+  - "If trapped, seal door gaps with wet cloth, signal at a window and call emergency services."
 review:
   date: 2026-11-19
   level: draft

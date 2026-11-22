@@ -22,6 +22,10 @@ related: [firstaid.cpr, scenario.storm, weather.read-sky]
 mistakes:
   - "Esperar a tempestade acabar para ajudar."
   - "Mover quem pode ter lesão no pescoço."
+details:
+  - "O raio pode parar o coração e a respiração. A RCP rápida em quem não respira pode salvar uma vida."
+help:
+  - "Ligue para a emergência para qualquer pessoa atingida, mesmo que pareça bem."
 review:
   date: 2026-11-19
   level: draft

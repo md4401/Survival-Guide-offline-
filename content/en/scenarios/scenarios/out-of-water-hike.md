@@ -27,6 +27,8 @@ timeline:
     - "Rest, check map, plan route."
   "24h":
     - "Move only in cool hours."
+details:
+  - "Conserve sweat, rest in shade and look for safe water, treating it before drinking."
 review:
   date: 2026-11-19
   level: draft

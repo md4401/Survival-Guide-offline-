@@ -27,6 +27,8 @@ timeline:
     - "Segurança, primeiros socorros, chamada."
   "24h":
     - "Abrigo, água, sinais."
+details:
+  - "Afaste-se dos destroços, trate os ferimentos e crie um sinal visível. Fique perto do local, pois é mais fácil de ver."
 review:
   date: 2026-11-19
   level: draft

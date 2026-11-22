@@ -21,6 +21,10 @@ related: [firstaid.lightning-strike, disaster.lightning-safety, firstaid.cpr]
 mistakes:
   - "Esperar a tempestade passar para ajudar."
   - "Ter medo de tocar a pessoa."
+details:
+  - "Quando várias pessoas são atingidas, ajude primeiro as que não respiram. Quem foi atingido por um raio não carrega carga e é seguro tocar."
+help:
+  - "Leve o grupo para longe de áreas expostas, ligue para a emergência e inicie a RCP se for preciso."
 review:
   date: 2026-11-19
   level: draft

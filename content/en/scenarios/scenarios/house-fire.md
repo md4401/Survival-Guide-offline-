@@ -41,6 +41,10 @@ timeline:
   "30d":
     - "Install working smoke alarms."
     - "Practice an escape plan."
+details:
+  - "Get out, stay out and call emergency services from outside. Stay low under smoke and close doors behind you."
+help:
+  - "Never go back inside for belongings."
 review:
   date: 2026-11-19
   level: draft

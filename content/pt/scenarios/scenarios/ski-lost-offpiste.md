@@ -27,6 +27,8 @@ timeline:
     - "Pare, chame e agasalhe-se."
   "24h":
     - "Abrigue-se e espere a patrulha."
+details:
+  - "Pare, avalie o risco do terreno e evite encostas íngremes. Fique visível e peça resgate."
 review:
   date: 2026-11-19
   level: draft

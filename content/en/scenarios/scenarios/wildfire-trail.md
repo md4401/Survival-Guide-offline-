@@ -27,6 +27,8 @@ timeline:
     - "Move to bare ground or water."
   "24h":
     - "Stay safe and follow officials."
+details:
+  - "Move to a burnt area, water or a clearing if you cannot outpace the fire, and cover your mouth."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,8 @@ timeline:
     - "Chame, abrigue e prepare."
   "24h":
     - "Busque cuidado médico para ambos."
+details:
+  - "Ligue para a emergência, ache abrigo e mantenha a pessoa calma e aquecida. Não puxe o bebê."
 review:
   date: 2026-11-19
   level: draft

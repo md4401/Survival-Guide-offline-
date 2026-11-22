@@ -35,6 +35,8 @@ timeline:
     - "Only walk out with a clear safe plan."
   "30d":
     - "Build a winter or hot-weather car kit."
+details:
+  - "Stay with the car, run the engine briefly for warmth with the exhaust clear, and signal."
 review:
   date: 2026-11-19
   level: draft

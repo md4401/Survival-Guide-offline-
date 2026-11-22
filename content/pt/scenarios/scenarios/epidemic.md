@@ -35,6 +35,8 @@ timeline:
     - "Revise vacinas com um profissional de saúde."
   "30d":
     - "Reponha devagar e divida com justiça."
+details:
+  - "Lave as mãos, limite contatos, ventile ambientes e siga a orientação oficial de saúde."
 review:
   date: 2026-11-19
   level: draft

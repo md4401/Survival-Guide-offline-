@@ -27,6 +27,10 @@ timeline:
     - "Keep still and wait for help."
   "24h":
     - "Medical care is needed."
+details:
+  - "Move away from the snake, keep the person calm and still, and immobilise the limb. Do not cut or suck the wound."
+help:
+  - "Call emergency services at once."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,8 @@ timeline:
     - "Segurança, primeiros socorros, baliza."
   "24h":
     - "Abrigo e sinais."
+details:
+  - "Afaste-se dos destroços, trate os ferimentos e torne-se visível. Abrigue-se do frio e aguarde."
 review:
   date: 2026-11-19
   level: draft

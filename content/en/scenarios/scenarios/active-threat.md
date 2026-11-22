@@ -35,6 +35,10 @@ timeline:
     - "Take care of sleep and food."
   "30d":
     - "Consider community safety training."
+details:
+  - "Your first goal is distance and cover. Leave belongings behind and help others only if it does not slow you."
+help:
+  - "Call emergency services when safe and follow officers' instructions when they arrive."
 review:
   date: 2026-11-19
   level: draft

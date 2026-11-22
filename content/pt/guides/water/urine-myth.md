@@ -21,6 +21,8 @@ related: [myths.water-myths, firstaid.dehydration]
 mistakes:
   - "Beber urina com sede."
   - "Beber água do mar."
+details:
+  - "Beber urina não hidrata: acrescenta sais e resíduos que o corpo está tentando eliminar."
 review:
   date: 2026-11-19
   level: draft

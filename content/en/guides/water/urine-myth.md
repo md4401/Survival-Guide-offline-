@@ -21,6 +21,8 @@ related: [myths.water-myths, firstaid.dehydration]
 mistakes:
   - "Drinking urine when thirsty."
   - "Drinking sea water."
+details:
+  - "Drinking urine does not hydrate you: it adds salts and waste that the body is trying to get rid of."
 review:
   date: 2026-11-19
   level: draft

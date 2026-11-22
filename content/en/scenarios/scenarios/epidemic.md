@@ -35,6 +35,8 @@ timeline:
     - "Review vaccines with a health worker."
   "30d":
     - "Restock slowly and share fairly."
+details:
+  - "Wash hands, limit contact, ventilate indoors and follow official health advice."
 review:
   date: 2026-11-19
   level: draft

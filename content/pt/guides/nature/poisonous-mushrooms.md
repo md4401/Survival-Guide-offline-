@@ -21,6 +21,10 @@ related: [firstaid.poisoning, food.wild-plants, myths.dangerous]
 mistakes:
   - "Cozinhar para torná-los seguros."
   - "Esperar sintomas antes de ligar."
+details:
+  - "Alguns cogumelos mortais parecem comestíveis e cozinhar não os torna seguros. Não coma cogumelos silvestres."
+help:
+  - "Se alguém pode ter comido cogumelo silvestre, ligue para o centro de intoxicação ou a emergência mesmo sem sintomas."
 review:
   date: 2026-11-19
   level: draft

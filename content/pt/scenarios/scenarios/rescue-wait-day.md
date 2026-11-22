@@ -27,6 +27,8 @@ timeline:
     - "Abrigo e sinais."
   "24h":
     - "Rotina e água."
+details:
+  - "Faça abrigo, monte um sinal e poupe energia. Fique visível e mantenha a esperança: esperar também é um plano."
 review:
   date: 2026-11-19
   level: draft

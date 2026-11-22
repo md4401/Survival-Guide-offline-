@@ -35,6 +35,8 @@ timeline:
     - "Plan for longer stays and supplies."
   "30d":
     - "Update your evacuation plan and bag."
+details:
+  - "Leave when told. Take documents, medicines, water, a phone and charger, and follow official routes."
 review:
   date: 2026-11-19
   level: draft

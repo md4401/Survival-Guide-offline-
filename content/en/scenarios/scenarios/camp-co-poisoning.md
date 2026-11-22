@@ -27,6 +27,10 @@ timeline:
     - "Fresh air and call."
   "24h":
     - "Get medical checks."
+details:
+  - "Burning fuel or charcoal inside a tent can cause carbon monoxide poisoning. Get everyone into fresh air at once."
+help:
+  - "Call emergency services. Never go back to sleep in the same tent."
 review:
   date: 2026-11-19
   level: draft

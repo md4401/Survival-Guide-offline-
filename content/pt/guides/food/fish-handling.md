@@ -21,6 +21,10 @@ related: [food.fishing-basics, food.food-safety-temps]
 mistakes:
   - "Deixar peixe ao sol."
   - "Comer meio cozido."
+details:
+  - "O peixe estraga rápido no calor. Limpe-o logo depois de pescar e cozinhe bem."
+tips:
+  - "Mantenha o peixe cru longe do cozido e lave as mãos e a faca depois de manusear."
 review:
   date: 2026-11-19
   level: draft

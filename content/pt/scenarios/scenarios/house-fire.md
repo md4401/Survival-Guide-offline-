@@ -41,6 +41,10 @@ timeline:
   "30d":
     - "Instale detectores de fumaça que funcionem."
     - "Pratique um plano de fuga."
+details:
+  - "Saia, fique fora e ligue para a emergência do lado de fora. Fique abaixado sob a fumaça e feche as portas atrás de você."
+help:
+  - "Nunca volte para pegar pertences."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,10 @@ timeline:
     - "Pare e descanse, veja os sintomas."
   "24h":
     - "Desça se não houver alívio."
+details:
+  - "Dor de cabeça, náusea e cansaço numa subida rápida podem indicar mal de altitude. Pare de subir e descanse."
+help:
+  - "Se os sintomas piorarem, desça na hora. Confusão, perda de equilíbrio ou falta de ar em repouso é emergência."
 review:
   date: 2026-11-19
   level: draft

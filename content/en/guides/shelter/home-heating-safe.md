@@ -22,6 +22,8 @@ related: [scenario.coldwave, scenario.blackout, disaster.gas-leak]
 mistakes:
   - "Burning charcoal indoors."
   - "Sleeping beside a running heater."
+details:
+  - "Heating without power raises fire and carbon monoxide risks. Use only equipment designed for indoor use and keep ventilation."
 review:
   date: 2026-11-19
   level: draft

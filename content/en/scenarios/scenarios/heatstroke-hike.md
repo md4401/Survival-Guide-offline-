@@ -27,6 +27,10 @@ timeline:
     - "Cool and call."
   "24h":
     - "Rest and keep drinking in cooler hours."
+details:
+  - "Move to shade, cool the person with water and fanning, and give small sips if awake."
+help:
+  - "Confusion or collapse is an emergency: call for rescue."
 review:
   date: 2026-11-19
   level: draft

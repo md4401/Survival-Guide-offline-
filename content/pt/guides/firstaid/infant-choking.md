@@ -22,6 +22,10 @@ related: [firstaid.choking, firstaid.cpr, family.pregnancy-baby]
 mistakes:
   - "Varrer a boca às cegas."
   - "Fazer compressão abdominal em bebê."
+details:
+  - "Um bebê engasgado precisa de ação rápida com técnicas próprias para bebês, não as de adultos. Um curso as ensina com segurança."
+help:
+  - "Ligue imediatamente para a emergência se o bebê não conseguir chorar, tossir ou respirar."
 review:
   date: 2026-11-19
   level: draft

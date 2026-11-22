@@ -27,6 +27,8 @@ timeline:
     - "Leave, protect head, cover face."
   "24h":
     - "Stay away until authorities allow return."
+details:
+  - "Move away from the crater and ash, protect your breathing and eyes, and follow official routes down."
 review:
   date: 2026-11-19
   level: draft

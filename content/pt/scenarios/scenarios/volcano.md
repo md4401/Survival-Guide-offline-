@@ -36,6 +36,8 @@ timeline:
     - "Lave a cinza da pele e dos olhos com cuidado."
   "30d":
     - "Confira as orientações sobre água e ar."
+details:
+  - "As cinzas podem prejudicar os pulmões e os telhados. Fique dentro, vede frestas e use máscara se precisar sair."
 review:
   date: 2026-11-19
   level: draft

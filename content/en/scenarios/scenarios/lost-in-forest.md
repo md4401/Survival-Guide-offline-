@@ -32,6 +32,8 @@ timeline:
   "7d":
     - "Stay near an open area and keep signalling."
     - "Protect your health and mood."
+details:
+  - "Stop and think. Staying put and making yourself visible is often the best way to be found."
 review:
   date: 2026-11-19
   level: draft

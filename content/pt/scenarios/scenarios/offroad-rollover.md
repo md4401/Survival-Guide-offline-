@@ -27,6 +27,8 @@ timeline:
     - "Ignição desligada, verifique, chame."
   "24h":
     - "Mantenha-se aquecido e visível."
+details:
+  - "Verifique ferimentos e risco de fogo antes de mover alguém. Afaste todos do veículo."
 review:
   date: 2026-11-19
   level: draft

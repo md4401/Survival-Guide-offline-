@@ -21,6 +21,8 @@ related: [shelter.home-heating-safe, fire.charcoal-safety, firstaid.poisoning]
 mistakes:
   - "Using charcoal to warm a tent."
   - "Sleeping beside a stove."
+details:
+  - "Fire and fumes are real dangers inside tents and shelters. Keep flames away from fabric and never burn fuel in a sealed space."
 review:
   date: 2026-11-19
   level: draft

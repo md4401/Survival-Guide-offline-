@@ -24,6 +24,8 @@ related: [prepare.winter-car, shelter.emergency, comms.signals]
 mistakes:
   - "Deixar o carro ligado com o escapamento bloqueado."
   - "Sair do carro na tempestade sem destino claro."
+details:
+  - "Nunca deixe o motor ligado num local fechado e mantenha uma janela levemente aberta para ventilar. Estacione fora da pista e num local seguro."
 review:
   date: 2026-11-19
   level: draft

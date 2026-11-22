@@ -40,6 +40,8 @@ timeline:
     - "Veja como estão os vizinhos."
   "30d":
     - "Conserte e prenda objetos soltos antes da próxima tempestade."
+details:
+  - "Entre num local fechado e longe de janelas. Evite árvores, áreas abertas e água."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,8 @@ timeline:
     - "Saia, proteja a cabeça, cubra o rosto."
   "24h":
     - "Fique longe até as autoridades liberarem."
+details:
+  - "Afaste-se da cratera e das cinzas, proteja a respiração e os olhos e siga as rotas oficiais de descida."
 review:
   date: 2026-11-19
   level: draft

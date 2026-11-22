@@ -22,6 +22,10 @@ related: [urban.civil-unrest, mental.calm]
 mistakes:
   - "Parar para filmar."
   - "Esconder-se onde é fácil de achar."
+details:
+  - "Fuja se puder, esconda-se se não puder e só reaja em último caso. Silencie o celular e fique fora de vista."
+help:
+  - "Ligue para a emergência quando for seguro e diga onde está a ameaça e quantas pessoas estão feridas."
 review:
   date: 2026-11-19
   level: draft
