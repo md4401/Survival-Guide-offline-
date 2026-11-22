@@ -239,3 +239,7 @@ table.cal td.hol { color: var(--danger); font-weight: 700; }
 .kc { font: 700 .78rem var(--font-body); padding: .1rem .2rem; line-height: 1; } .kc.s1, .kc.s2 { color: #c4160a; } .kc.s0, .kc.s3 { color: #111; }
 
 .arc { inline-size: 100%; max-inline-size: 22rem; aspect-ratio: 2 / 3; block-size: auto; margin-inline: auto; display: block; border: 2px solid var(--border-strong); border-radius: 12px; touch-action: none; background: var(--surface); }
+
+.fc-top { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 4px; } .fc-tab, .sp-tab { gap: 2px; } .sp-tab { grid-template-columns: repeat(10, minmax(0, 1fr)); } .sp-tab .kc, .fc-tab .kc { font-size: .66rem; padding: .1rem; }
+.hr-trick { display: grid; grid-template-columns: repeat(4, 1fr); gap: .4rem; } .hr-slot { display: grid; gap: .2rem; justify-items: center; } .hr-slot .kcard { max-inline-size: 3.4rem; block-size: 4.2rem; }
+.hr-hand { display: flex; flex-wrap: wrap; gap: .25rem; } .kcard.hc { inline-size: 2.6rem; block-size: 3.6rem; } .kcard.hc.ok { box-shadow: 0 0 0 3px var(--neon); }
