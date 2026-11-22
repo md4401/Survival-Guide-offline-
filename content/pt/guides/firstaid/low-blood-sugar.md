@@ -22,6 +22,10 @@ related: [firstaid.fainting, firstaid.seizure]
 mistakes:
   - "Dar comida a quem não consegue engolir."
   - "Esperar sem conferir de novo."
+details:
+  - "A glicose baixa pode causar tremores, suor e confusão, sobretudo em pessoas com diabetes. Açúcar rápido pela boca costuma ser o primeiro passo se a pessoa está acordada e consegue engolir."
+help:
+  - "Se a pessoa está sonolenta, não consegue engolir ou não melhora, ligue para a emergência. Nunca ponha comida na boca de quem está inconsciente."
 review:
   date: 2026-11-19
   level: draft

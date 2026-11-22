@@ -24,10 +24,10 @@ try {
   // "Tap 1" = opening the app from the icon (cold load while offline).
   const t0 = Date.now();
   await page.goto(`http://localhost:${PORT}/`);
-  await page.waitForSelector('.help-btn');
+  await page.waitForSelector('.hero');
   const tOpen = Date.now() - t0;
   let taps = 1;
-  await page.click('.help-btn'); taps++;                         // 2: "I need help now"
+  await page.click('.hero'); taps++;                         // 2: "I need help now"
   await page.click('a[href="#/triage/water.diy-filter"]'); taps++; // 3: situation
   await page.waitForSelector('ol.steps li');
   const total = Date.now() - t0;
@@ -71,7 +71,7 @@ try {
   await go('compass', 'button.help-btn'); await page.click('button.help-btn');
   await page.waitForSelector('.danger-box[role=alert]', { timeout: 6000 }); check('compass explains when there is no sensor', true);
   await go('world/zones', 'section.card'); check('Köppen legend with 30 classes', (await page.$$eval('section.card li', (e) => e.length)) === 30);
-  await go('world/cmap', 'svg circle'); check('climate map plots 1000+ cities', (await page.$$eval('svg circle', (e) => e.length)) > 1000);
+  await go('world/cmap', 'svg circle'); await page.waitForFunction(() => document.querySelectorAll('main svg circle').length > 1000, null, { timeout: 15000 }).catch(() => {}); check('climate map plots 1000+ cities', (await page.$$eval('main svg circle', (e) => e.length)) > 1000);
   await go('world/numbers', 'section.card'); await page.waitForSelector('text=250 countries and territories'); check('world in numbers', true);
   await go('guide/water.diy-filter', 'ol.steps li');
   await page.click('button:has-text("Report an error")'); await page.fill('textarea', 'step 3 unclear'); await page.click('button.btn-danger');
@@ -171,8 +171,8 @@ try {
     const lp = await ctx.newPage(); const cdp = await ctx.newCDPSession(lp);
     await cdp.send('Emulation.setCPUThrottlingRate', { rate: 6 });
     const t1 = Date.now();
-    await lp.goto(`http://localhost:${PORT}/`); await lp.waitForSelector('.help-btn');
-    await lp.click('.help-btn'); await lp.click('a[href="#/triage/water.diy-filter"]'); await lp.waitForSelector('ol.steps li');
+    await lp.goto(`http://localhost:${PORT}/`); await lp.waitForSelector('.hero');
+    await lp.click('.hero'); await lp.click('a[href="#/triage/water.diy-filter"]'); await lp.waitForSelector('ol.steps li');
     const ms = Date.now() - t1;
     check('icon → first step ≤2 s with CPU 6x slower (offline)', ms <= 2000, `(${ms} ms)`);
     await lp.close();
@@ -189,6 +189,13 @@ try {
     await go('tools/foodsafe', 'button.primary'); await page.click('button.primary'); await page.waitForSelector('text=Still within the safe time'); check('food safety timer starts', true);
     await go('tools/headcount', 'input'); await page.fill('input', 'Ana'); await page.click('button.primary'); await page.click('li input[type=checkbox]'); await page.waitForSelector('text=1 / 1'); check('headcount counts who is present', true);
     await go('learn/trees/clouds', 'button'); check('cloud key opens as a question list', (await page.$$eval('button', (e) => e.length)) >= 2);
+  }
+  // Illustrated, detailed guides
+  {
+    await go('guide/firstaid.cpr', 'figure.fig'); const t = await page.textContent('main');
+    check('a guide shows its illustration with caption, details, signs, tips and when to get help', t.includes('In more detail') && t.includes('Signs to watch') && t.includes('Practical tips') && t.includes('When to get professional help') && (await page.$('figure.fig svg[role=img]')) !== null);
+    await go('guide/water.find', '.cat-art'); check('every guide has a topic banner', (await page.$('svg.cat-art')) !== null);
+    await go('figures', 'figure.fig'); check('illustration gallery lists 26 drawings', (await page.$$eval('figure.fig', (e) => e.length)) === 26);
   }
   // Structure: five tabs, Explore and More hubs, grouped scenarios
   {

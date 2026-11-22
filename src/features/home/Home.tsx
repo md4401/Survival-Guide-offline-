@@ -16,6 +16,7 @@ import { loadAi } from '../../ai/manager';
 import { dayNumber } from '../../lib/clock';
 import { season } from '../../lib/astro';
 import { suggest } from '../../lib/suggest';
+import { Picto } from '../../components/figures/Picto';
 import { SCENARIO_GUIDE, type CrisisState, type ScenarioKey } from '../../lib/crisis';
 
 export function Home() {
@@ -36,29 +37,34 @@ export function Home() {
   return (
     <main class="stack">
       <h1 class="sr-only">{t('app.name')}</h1>
-      <a class="btn search-bar" href={href('search')}>🔍 <span>{t('explore.search')}</span></a>
-      <a class="btn btn-danger btn-block help-btn" href={href('triage')}>{t('home.help')}</a>
-      <a class="btn btn-block" href={href('crisis')}>{crisis ? `${t('crisis.active')}: ${t('counter.day', { n: dayNumber(crisis.start, Date.now()) })}` : t('crisis.living')}</a>
-      {!st.onboarded && <a class="btn card" href={href('onboarding')}>{t('onb.banner')}</a>}
-      {(today > 0 || due > 0) && <div class="grid2">
-        {today > 0 && <a class="btn card" href={href('tools', 'agenda')}>🗓 {t('home.agenda', { n: today })}</a>}
-        {due > 0 && <a class="btn card" href={href('inventory')}>⏰ {t('home.due', { n: due })}</a>}
-      </div>}
-      <div class="section-head"><h2>{t('home.quick')}</h2><a href={href('tools')}>{t('home.seeall')} ›</a></div>
-      <div class="quick-row">
-        <a class="btn tool" href={href('torch')}><span class="ico" aria-hidden="true">🔦</span><span>{t('home.torch')}</span></a>
-        <a class="btn tool" href={href('whistle')}><span class="ico" aria-hidden="true">📣</span><span>{t('home.whistle')}</span></a>
-        <a class="btn tool" href={href('numbers')}><span class="ico" aria-hidden="true">📞</span><span>{t('home.numbers')}</span></a>
-        <a class="btn tool" href={href('gps')}><span class="ico" aria-hidden="true">📍</span><span>{t('home.gps')}</span></a>
-        <a class="btn tool" href={href('compass')}><span class="ico" aria-hidden="true">🧭</span><span>{t('compass.title')}</span></a>
-        <a class="btn tool" href={href('signal')}><span class="ico" aria-hidden="true">🆘</span><span>{t('home.sos')}</span></a>
-        <a class="btn tool" href={href('circles')}><span class="ico" aria-hidden="true">👪</span><span>{t('circ.title')}</span></a>
-        {hasAi ? <a class="btn tool" href={href('assistant')}><span class="ico" aria-hidden="true">🤖</span><span>{t('ai.title')}</span></a> : <a class="btn tool" href={href('prepare', 'kit', '72h')}><span class="ico" aria-hidden="true">🎒</span><span>{t('nav.prepare')}</span></a>}
+      <a class="hero" href={href('triage')}><b>{t('home.help')}</b><span>{t('home.hero.sub')}</span><Picto id="sos" size={120} /></a>
+      <div class="status-row">
+        <span class="status"><span class="dot" aria-hidden="true" />{t('home.offline')}</span>
+        <a class="status" href={href('crisis')}>{crisis ? `${t('crisis.active')}: ${t('counter.day', { n: dayNumber(crisis.start, Date.now()) })}` : t('crisis.living')}</a>
+        {today > 0 && <a class="status" href={href('tools', 'agenda')}>🗓 {t('home.agenda', { n: today })}</a>}
+        {due > 0 && <a class="status" href={href('inventory')}>⏰ {t('home.due', { n: due })}</a>}
       </div>
-      <a class="btn card hub-card" href={href('explore')}><span class="ico" aria-hidden="true">🧭</span><b>{t('home.explore')}</b><span class="muted">{t('home.tagline')}</span></a>
-      {(st.onboarded || st.loc) && <><h2>{t('suggest.title')}</h2><ul class="list">{sug.map((x) => <li><a class="btn" href={href('guide', SCENARIO_GUIDE[x.scenario as ScenarioKey])}><span style="flex:1">{t(`scenario.${x.scenario}`)}</span><span class="muted">{t('suggest.why')}: {t(x.reason)}</span></a></li>)}</ul></>}
-      {pinned.length > 0 && <><h2>{t('fav.title')}</h2><ul class="list">{pinned.map((g) => <li><a class="btn" href={href('guide', g.id)}>{g.title}</a></li>)}</ul></>}
-      <a class="btn poster" href={href('library')}>💡 {pick(factOfDay().text, getSettings().locale)}</a>
+      <a class="btn search-bar" href={href('search')}><Picto id="search" /> <span>{t('explore.search')}</span></a>
+      {!st.onboarded && <a class="btn card" href={href('onboarding')}>{t('onb.banner')}</a>}
+      <div class="section-head"><h2>{t('home.quick')}</h2><a href={href('tools')}>{t('home.seeall')} <span class="flip">›</span></a></div>
+      <div class="quick-row">
+        <a class="btn tool" style="--c:var(--neon)" href={href('torch')}><span class="ico" aria-hidden="true">🔦</span><span>{t('home.torch')}</span></a>
+        <a class="btn tool" style="--c:var(--neon)" href={href('whistle')}><span class="ico" aria-hidden="true">📣</span><span>{t('home.whistle')}</span></a>
+        <a class="btn tool" style="--c:var(--danger)" href={href('numbers')}><span class="ico" aria-hidden="true">📞</span><span>{t('home.numbers')}</span></a>
+        <a class="btn tool" style="--c:var(--sky)" href={href('gps')}><span class="ico" aria-hidden="true">📍</span><span>{t('home.gps')}</span></a>
+        <a class="btn tool" style="--c:var(--sky)" href={href('compass')}><span class="ico" aria-hidden="true">🧭</span><span>{t('compass.title')}</span></a>
+        <a class="btn tool" style="--c:var(--danger)" href={href('signal')}><span class="ico" aria-hidden="true">🆘</span><span>{t('home.sos')}</span></a>
+        <a class="btn tool" style="--c:var(--teal)" href={href('circles')}><span class="ico" aria-hidden="true">👪</span><span>{t('circ.title')}</span></a>
+        {hasAi ? <a class="btn tool" style="--c:var(--teal)" href={href('assistant')}><span class="ico" aria-hidden="true">🤖</span><span>{t('ai.title')}</span></a> : <a class="btn tool" style="--c:var(--teal)" href={href('prepare', 'kit', '72h')}><span class="ico" aria-hidden="true">🎒</span><span>{t('nav.prepare')}</span></a>}
+      </div>
+      <div class="grid2">
+        <a class="btn hub-card hub-danger" href={href('scenarios')}><span class="ico" aria-hidden="true">⚠️</span><b>{t('nav.scenarios')}</b><span class="muted">{t('explore.scenarios.sub')}</span></a>
+        <a class="btn hub-card" style="--c:var(--teal)" href={href('guides')}><span class="ico" aria-hidden="true">📖</span><b>{t('nav.guides')}</b><span class="muted">{t('explore.guides.sub')}</span></a>
+      </div>
+      {(st.onboarded || st.loc) && <><h2>{t('suggest.title')}</h2><ul class="list">{sug.map((x) => <li><a class="btn row-link" href={href('guide', SCENARIO_GUIDE[x.scenario as ScenarioKey])}><span class="grow"><b>{t(`scenario.${x.scenario}`)}</b><span class="muted">{t('suggest.why')}: {t(x.reason)}</span></span><span class="chev flip" aria-hidden="true">›</span></a></li>)}</ul></>}
+      {pinned.length > 0 && <><h2>{t('fav.title')}</h2><ul class="list">{pinned.map((g) => <li><a class="btn" href={href('guide', g.id)}>⭐ {g.title}</a></li>)}</ul></>}
+      <h2>{t('home.fact')}</h2>
+      <a class="btn poster" href={href('library')}><span class="ico" aria-hidden="true">💡</span><span>{pick(factOfDay().text, getSettings().locale)}</span></a>
     </main>
   );
 }

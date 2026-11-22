@@ -21,6 +21,7 @@ related: [nav.compass, nav.landmarks]
 mistakes:
   - "Holding the compass near a knife or phone."
   - "Tilting the compass."
+figure: compass
 review:
   date: 2026-11-19
   level: draft

@@ -24,6 +24,10 @@ related: [scenario.storm, disaster.cyclone]
 mistakes:
   - "Abrir janelas para igualar a pressão."
   - "Observar a tempestade do lado de fora."
+details:
+  - "O lugar mais seguro é o andar mais baixo de um prédio resistente, em um cômodo interno longe de janelas. Proteja a cabeça e o pescoço."
+help:
+  - "Não tente fugir de um tornado de carro se houver abrigo sólido perto. Deixe casas móveis e carros e vá para uma construção mais forte."
 review:
   date: 2026-11-19
   level: draft

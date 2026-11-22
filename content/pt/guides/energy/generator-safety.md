@@ -22,6 +22,10 @@ related: [fire.charcoal-safety, scenario.blackout]
 mistakes:
   - "Ligá-lo na garagem."
   - "Reabastecer quente."
+details:
+  - "Geradores produzem monóxido de carbono e devem funcionar do lado de fora, longe de portas, janelas e ventilações."
+tips:
+  - "Mantenha o gerador seco e deixe esfriar antes de reabastecer. Guarde o combustível longe da área de convivência."
 review:
   date: 2026-11-19
   level: draft

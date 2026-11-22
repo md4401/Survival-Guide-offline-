@@ -21,6 +21,14 @@ related: [comms.signals, comms.bright-markers]
 mistakes:
   - "Fazer símbolos pequenos."
   - "Usar cores iguais às do chão."
+figure: groundsigns
+details:
+  - "Símbolos grandes no chão ajudam aeronaves a entender o que você precisa. Faça-os o maior possível, com vários metros, numa cor que contraste com o solo, em local aberto."
+  - "Um conjunto muito usado é V para \"preciso de ajuda\", X para \"preciso de ajuda médica\", seta para a direção que você tomou e N para \"não\". Use pedras, galhos, panos ou capim pisoteado e confira se continuam visíveis."
+help:
+  - "Confira os códigos locais se puder: é uma convenção comum, não garantia de que os resgatistas vão ler."
+tips:
+  - "Acrescente movimento e luz: agite pano de cor viva, reflita um espelho ou use fumaça ao ouvir uma aeronave."
 review:
   date: 2026-11-19
   level: draft

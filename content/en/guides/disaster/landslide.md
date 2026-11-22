@@ -24,6 +24,10 @@ related: [scenario.flood, scenario.storm]
 mistakes:
   - "Staying to protect belongings."
   - "Crossing a slide area on foot."
+details:
+  - "Warning signs include new cracks, tilting trees, muddy streams and a low rumbling. Move away from the slope path, not down it."
+help:
+  - "Leave quickly and sideways from the slide path and warn others. Do not return until authorities say it is safe."
 review:
   date: 2026-11-19
   level: draft

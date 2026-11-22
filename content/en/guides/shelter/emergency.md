@@ -24,6 +24,13 @@ related: [shelter.camp-setup, firstaid.hypothermia, scenario.lost]
 mistakes:
   - "Sleeping directly on cold ground."
   - "Choosing a shelter too big to keep warm."
+details:
+  - "A shelter protects you from wind, rain and cold, which can kill faster than hunger or thirst. Aim for something quick, small and well insulated rather than large."
+  - "Use what you have: a tarp, a space blanket, a bin bag, a car or natural cover. Block the wind, keep off the wet ground with insulation under you and keep the space small so body heat warms it."
+help:
+  - "Never sleep with a fire or stove burning in a closed shelter. Carbon monoxide has no smell."
+tips:
+  - "Put on dry layers, eat and drink, and stay together. Shared body heat helps."
 review:
   date: 2026-11-19
   level: draft

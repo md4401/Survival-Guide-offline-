@@ -1,0 +1,103 @@
+## firstaid.pressure-bandage | bleeding
+D: Firm, steady pressure is the first and best answer to heavy bleeding. A pad held tightly over the wound helps blood clot. | Pressão firme e constante é a primeira e melhor resposta a um sangramento forte. Uma compressa apertada sobre a ferida ajuda o sangue a coagular.
+P: If blood soaks through, add more pads on top instead of removing the first ones. | Se o sangue atravessar, coloque mais compressas por cima em vez de tirar as primeiras.
+H: Call emergency services for heavy bleeding that does not slow, or if the person turns pale, confused or faint. | Ligue para a emergência se o sangramento forte não diminuir, ou se a pessoa ficar pálida, confusa ou fraca.
+## firstaid.spinal-injury | recovery
+D: A possible neck or back injury can worsen with movement. Keeping the head, neck and body in line protects the spinal cord until trained help arrives. | Uma possível lesão no pescoço ou nas costas pode piorar com movimento. Manter cabeça, pescoço e corpo alinhados protege a medula até a chegada de ajuda treinada.
+S: Strong neck or back pain after a fall, crash or blow. | Dor forte no pescoço ou nas costas após queda, batida ou pancada.
+S: Numbness, tingling or weakness in arms or legs. | Dormência, formigamento ou fraqueza nos braços ou pernas.
+H: Call emergency services and keep the person still. Move them only if staying put is more dangerous, such as fire or traffic. | Ligue para a emergência e mantenha a pessoa parada. Mova-a só se ficar for mais perigoso, como fogo ou trânsito.
+## firstaid.allergic-reaction
+D: A severe allergic reaction can close the airway within minutes. Swelling of the face or throat, trouble breathing and widespread hives are warning signs. | Uma reação alérgica grave pode fechar a via aérea em minutos. Inchaço no rosto ou garganta, falta de ar e urticária espalhada são sinais de alerta.
+S: Swollen lips, tongue or throat; wheezing or difficulty breathing. | Lábios, língua ou garganta inchados; chiado ou dificuldade para respirar.
+P: If the person carries their own auto-injector, help them use it as prescribed. | Se a pessoa tem seu próprio autoinjetor, ajude-a a usá-lo conforme a prescrição.
+H: Call emergency services right away for any breathing trouble or swelling of the face or throat. | Ligue já para a emergência diante de qualquer dificuldade para respirar ou inchaço no rosto ou na garganta.
+## firstaid.asthma-attack
+D: During an attack the airways narrow. Staying calm and sitting upright makes breathing easier than lying down. | Durante a crise as vias aéreas se estreitam. Manter a calma e sentar-se ereto facilita a respiração mais do que deitar.
+P: Help the person use their own prescribed reliever as directed on their plan. | Ajude a pessoa a usar o próprio remédio de alívio prescrito, conforme o plano dela.
+H: Call emergency services if breathing does not ease, the person cannot speak full sentences, or lips look blue. | Ligue para a emergência se a respiração não melhorar, a pessoa não conseguir falar frases completas ou os lábios ficarem azulados.
+## firstaid.carbon-monoxide
+D: Carbon monoxide is invisible and odourless. Fuel burned in closed spaces, generators and charcoal indoors are common causes. | O monóxido de carbono é invisível e sem cheiro. Combustível queimado em ambientes fechados, geradores e carvão dentro de casa são causas comuns.
+S: Headache, dizziness, nausea or drowsiness that eases when you go outside. | Dor de cabeça, tontura, náusea ou sonolência que melhora ao sair para o ar livre.
+H: Get everyone into fresh air first, then call emergency services. Do not go back inside. | Leve todos para o ar livre primeiro e depois ligue para a emergência. Não volte para dentro.
+## firstaid.electric-shock
+D: Touching the person while they are still in contact with the current can shock you too. Cut the power or use a dry non-metal object only if it is safe. | Tocar na pessoa enquanto ela ainda está em contato com a corrente pode eletrocutar você também. Desligue a energia ou use um objeto seco não metálico só se for seguro.
+H: Call emergency services for every electric shock, even if the person seems fine. Internal injuries and heart rhythm problems can appear later. | Ligue para a emergência em todo choque elétrico, mesmo que a pessoa pareça bem. Lesões internas e problemas no ritmo do coração podem surgir depois.
+## firstaid.poisoning
+D: Quick, calm action matters. Know what was swallowed, how much and when, so the poison centre or emergency service can advise you. | Agir rápido e com calma importa. Saiba o que foi ingerido, quanto e quando, para que o centro de intoxicação ou a emergência possa orientar.
+P: Keep the container or a photo of the label to show responders. | Guarde a embalagem ou uma foto do rótulo para mostrar aos socorristas.
+H: Do not make the person vomit unless a professional tells you to. Call the poison centre or emergency services. | Não provoque vômito a menos que um profissional mande. Ligue para o centro de intoxicação ou a emergência.
+## firstaid.low-blood-sugar
+D: Low blood sugar can cause shakiness, sweating and confusion, especially in people with diabetes. Quick sugar by mouth is the usual first step if the person is awake and can swallow. | A glicose baixa pode causar tremores, suor e confusão, sobretudo em pessoas com diabetes. Açúcar rápido pela boca costuma ser o primeiro passo se a pessoa está acordada e consegue engolir.
+H: If the person is drowsy, cannot swallow or does not improve, call emergency services. Never put food in the mouth of an unconscious person. | Se a pessoa está sonolenta, não consegue engolir ou não melhora, ligue para a emergência. Nunca ponha comida na boca de quem está inconsciente.
+## firstaid.cold-water
+D: Sudden cold water can make you gasp and lose strength in minutes. The first minute is about controlling your breathing, not swimming. | A água fria repentina pode fazer você ofegar e perder força em minutos. O primeiro minuto é para controlar a respiração, não para nadar.
+H: Get out of the water if you safely can, then warm the person gently and call emergency services. | Saia da água se puder com segurança, aqueça a pessoa com cuidado e ligue para a emergência.
+## firstaid.heat-hiking
+D: Heat illness builds up as the body cannot shed heat. Rest in shade, cool the skin and drink small, regular sips. | A doença do calor surge quando o corpo não consegue eliminar calor. Descanse na sombra, resfrie a pele e beba goles pequenos e regulares.
+S: Heavy sweating, headache, dizziness or cramps. | Suor intenso, dor de cabeça, tontura ou cãibras.
+H: Confusion, fainting or very hot dry skin is an emergency. Cool the person and call for help. | Confusão, desmaio ou pele muito quente e seca é emergência. Resfrie a pessoa e peça ajuda.
+## firstaid.crush-injury
+D: Long compression of limbs can release harmful substances once pressure is lifted. Medical teams should manage this whenever possible. | A compressão prolongada de membros pode liberar substâncias nocivas quando a pressão é retirada. Sempre que possível, equipes médicas devem conduzir isso.
+H: Call emergency services and give them the exact time of entrapment. Control bleeding and keep the person warm. | Ligue para a emergência e informe o horário exato do aprisionamento. Controle o sangramento e mantenha a pessoa aquecida.
+## firstaid.triage
+D: When several people are hurt, help those with life-threatening problems first: not breathing, heavy bleeding, unresponsive. | Quando várias pessoas estão feridas, ajude primeiro as que têm risco de vida: sem respirar, sangramento forte, sem resposta.
+P: Those who can walk and talk can usually wait a little. Re-check everyone often as conditions change. | Quem anda e fala geralmente pode esperar um pouco. Reavalie todos com frequência, pois o quadro muda.
+## disaster.earthquake-aftermath
+D: Aftershocks can follow for hours or days. Move away from damaged buildings, glass and loose objects, and check for gas smells. | Réplicas podem ocorrer por horas ou dias. Afaste-se de prédios danificados, vidros e objetos soltos e verifique cheiro de gás.
+P: Wear sturdy shoes and use text messages rather than calls to keep phone lines free. | Calce sapatos firmes e use mensagens de texto em vez de ligações para deixar as linhas livres.
+H: If you smell gas or see damage to the structure, leave and call emergency services from outside. | Se sentir cheiro de gás ou vir danos na estrutura, saia e ligue para a emergência do lado de fora.
+## disaster.flood-aftermath
+D: Floodwater can carry sewage, chemicals and sharp debris. Assume it is contaminated and avoid contact where possible. | A água da enchente pode conter esgoto, produtos químicos e entulho cortante. Considere-a contaminada e evite contato sempre que possível.
+P: Do not turn on power or gas until a qualified person confirms it is safe. | Não ligue energia nem gás até uma pessoa qualificada confirmar que é seguro.
+H: Never walk or drive through moving water. Even shallow current can knock you down. | Nunca atravesse água em movimento a pé ou de carro. Mesmo corrente rasa pode derrubar você.
+## disaster.gas-leak
+D: Gas can ignite from a spark, including a light switch or phone. Do not use anything electrical inside. | O gás pode inflamar com uma faísca, inclusive de interruptor ou celular. Não use nada elétrico lá dentro.
+H: Leave at once, leave the door open behind you, and call the gas company or emergency services from a safe distance. | Saia na hora, deixe a porta aberta e ligue para a empresa de gás ou a emergência a uma distância segura.
+## disaster.tornado
+D: The safest place is the lowest floor of a sturdy building, in an inside room away from windows. Cover your head and neck. | O lugar mais seguro é o andar mais baixo de um prédio resistente, em um cômodo interno longe de janelas. Proteja a cabeça e o pescoço.
+H: Do not try to outrun a tornado in a vehicle if solid shelter is nearby. Leave mobile homes and cars for a stronger building. | Não tente fugir de um tornado de carro se houver abrigo sólido perto. Deixe casas móveis e carros e vá para uma construção mais forte.
+## disaster.tsunami
+D: A strong or long earthquake near the coast, or a sudden sea retreat, can mean a tsunami is coming. Do not wait for an official warning. | Um terremoto forte ou longo perto da costa, ou o recuo repentino do mar, pode indicar um tsunami. Não espere um aviso oficial.
+H: Move to high ground or inland at once, on foot if you can. Stay away until officials say it is safe, since waves can repeat. | Vá para um terreno alto ou para o interior na hora, a pé se puder. Fique longe até as autoridades liberarem, pois as ondas podem se repetir.
+## disaster.avalanche
+D: If you are caught, try to move toward the edge, and make an air space around your face before the snow settles. | Se for pego, tente ir para a borda e crie um espaço de ar diante do rosto antes de a neve assentar.
+H: Companions should mark where you vanished and start searching right away. Call emergency services as soon as possible. | Os companheiros devem marcar onde você sumiu e começar a busca imediatamente. Chamem a emergência assim que possível.
+## disaster.landslide
+D: Warning signs include new cracks, tilting trees, muddy streams and a low rumbling. Move away from the slope path, not down it. | Sinais de alerta incluem rachaduras novas, árvores inclinadas, córregos barrentos e um ronco baixo. Afaste-se do caminho da encosta, não desça por ele.
+H: Leave quickly and sideways from the slide path and warn others. Do not return until authorities say it is safe. | Saia rápido e na lateral do caminho do deslizamento e avise os outros. Não volte até as autoridades liberarem.
+## disaster.power-line-down
+D: Assume any fallen line is live. Ground around it can carry current, so keep well back. | Considere que todo fio caído está energizado. O solo ao redor pode conduzir corrente, então fique bem longe.
+H: Warn others to stay away and call the power company and emergency services. Never touch a person or vehicle in contact with the line. | Avise os outros para se afastarem e ligue para a companhia de energia e a emergência. Nunca toque em pessoa ou veículo em contato com o fio.
+## fire.extinguisher-use
+D: Use an extinguisher only on a small fire, with your back to a clear exit. If it grows, leave. | Use o extintor só em fogo pequeno, com as costas voltadas para uma saída livre. Se o fogo crescer, saia.
+P: Remember PASS: pull the pin, aim at the base, squeeze the handle, sweep side to side. | Lembre de PASS: puxe o pino, mire na base, aperte o gatilho, varra de um lado a outro.
+H: Call emergency services first if the fire is more than small. Never fight a fire that blocks your way out. | Ligue primeiro para a emergência se o fogo for maior que pequeno. Nunca enfrente um fogo que bloqueie sua saída.
+## fire.charcoal-safety
+D: Burning charcoal produces carbon monoxide. Use it only outdoors in the open air, never inside a tent, car or home. | Carvão em brasa produz monóxido de carbono. Use só ao ar livre, nunca dentro de barraca, carro ou casa.
+## energy.generator-safety
+D: Generators make carbon monoxide and must run outdoors, well away from doors, windows and vents. | Geradores produzem monóxido de carbono e devem funcionar do lado de fora, longe de portas, janelas e ventilações.
+P: Keep the generator dry and let it cool before refuelling. Store fuel safely away from living space. | Mantenha o gerador seco e deixe esfriar antes de reabastecer. Guarde o combustível longe da área de convivência.
+## nav.lost-at-night
+D: Moving in the dark raises the risk of injury and of getting more lost. Staying put until daylight is usually safer. | Andar no escuro aumenta o risco de ferimentos e de se perder mais. Ficar parado até o amanhecer costuma ser mais seguro.
+P: Put on dry layers, shelter from wind, and make your location easy to find. | Vista camadas secas, abrigue-se do vento e deixe seu local fácil de encontrar.
+## nav.whiteout
+D: In a whiteout you lose sense of up, down and distance. Moving blindly can lead you off a ledge. | Numa nevasca branca você perde a noção de cima, baixo e distância. Andar às cegas pode levar você a um precipício.
+P: If you must move, test each step and stay roped or in contact with your group. | Se precisar andar, teste cada passo e fique encordado ou em contato com o grupo.
+## nature.stay-or-move
+D: Searchers usually look near where you were last expected. Staying put and being visible usually helps them find you faster. | Os socorristas costumam procurar perto de onde você deveria estar. Ficar parado e visível geralmente os ajuda a achar você mais rápido.
+H: Move only for clear danger, such as flood, fire or falling rock, or to reach a safer spot you can see. | Mova-se só diante de perigo claro, como enchente, fogo ou queda de pedras, ou para chegar a um lugar mais seguro que você consiga ver.
+## water.store
+D: Store drinking water in clean, food-safe containers with tight lids, in a cool, dark place. | Guarde água potável em recipientes limpos, próprios para alimentos, com tampa bem fechada, em local fresco e escuro.
+P: Label containers with the date and replace stored water regularly. | Etiquete os recipientes com a data e troque a água guardada com regularidade.
+## water.lake-ice-safety
+D: Ice thickness is not even and can change fast, especially near inlets, currents and in warm spells. | A espessura do gelo não é uniforme e pode mudar rápido, sobretudo perto de entradas, correntes e em períodos mais quentes.
+H: If you fall through, keep calm, kick and pull yourself out flat, and roll away. Call emergency services. | Se cair, mantenha a calma, bata as pernas e saia rastejando deitado, depois role para longe. Ligue para a emergência.
+## shelter.shelter-in-place
+D: Sheltering in place means staying inside, closing doors and windows, and following official instructions until it is safe. | Abrigar-se no local significa ficar dentro, fechar portas e janelas e seguir as instruções oficiais até ser seguro.
+P: Keep a radio, water, light and basic supplies together in one room. | Mantenha rádio, água, luz e suprimentos básicos juntos em um cômodo.
+## travel.car-in-water
+D: A car may float for a short time. Act at once: seatbelt off, window open, children first, then out. | O carro pode flutuar por pouco tempo. Aja na hora: solte o cinto, abra a janela, crianças primeiro, depois saia.
+## urban.elevator-stuck
+D: Elevators are built with safety brakes and ventilation. Waiting calmly for rescue is safer than trying to climb out. | Elevadores têm freios de segurança e ventilação. Esperar com calma o resgate é mais seguro que tentar sair por conta própria.
+P: Use the alarm button or emergency phone, and do not force the doors. | Use o botão de alarme ou o telefone de emergência e não force as portas.

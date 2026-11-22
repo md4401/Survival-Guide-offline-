@@ -1,33 +1,33 @@
-/* Design tokens. Palette from the moodboard: Pantone 13-0663 "Sun Glare" neon (#EDFF00), black and graphite greys.
-   Rules: text on neon is always black; red stays for danger/SOS only; every text/background pair is checked in tests/contrast.test.ts. */
+/* Design tokens — "Field kit" palette: deep slate night, warm amber signal colour, pine teal, and red reserved for danger/SOS.
+   Rules: text on amber is always dark; red is for danger only; every text/background pair is checked in tests/contrast.test.ts. */
 :root {
   --font-scale: 1;
-  --neon: #edff00; --on-neon: #0a0a0a;
-  --bg: #0a0a0a; --surface: #141414; --surface-2: #1f1f1d; --text: #f4f4ee; --muted: #b6b6ae;
-  --accent: #edff00; --danger: #ff3b30; --on-danger: #0a0a0a; --danger-bg: #2b0f0d; --ok: #b6f500;
-  --border: #34342f; --border-strong: #70706a;
-  /* Glass: translucent surface + blur. Contrast is tested on the surface composited over --bg. */
-  --glass-bg: rgba(255, 255, 255, .09); --glass-border: rgba(255, 255, 255, .26); --glass-hi: rgba(255, 255, 255, .38); --glass-shadow: 0 8px 22px rgba(0, 0, 0, .4); --bar-bg: rgba(10, 10, 10, .74); --blur: 16px;
-  --glow-a: rgba(237, 255, 0, .16); --glow-b: rgba(237, 255, 0, .07);
-  --tap: 48px; --radius: 10px; --gap: 12px;
-  --font-display: 'Anton', 'Arial Narrow', Impact, system-ui, sans-serif;
+  --neon: #ffad33; --on-neon: #1c1100;
+  --bg: #0c1115; --surface: #141b21; --surface-2: #1b242c; --surface-3: #232e37; --text: #eef2f5; --muted: #a3b1bb;
+  --accent: #ffbe5c; --teal: #3fd3ae; --sky: #6cb8ff; --danger: #d6342a; --on-danger: #ffffff; --danger-bg: #2a1210; --ok: #4fd68a;
+  --border: #26313a; --border-strong: #6a7a86;
+  /* Glass: subtle translucent surface. Contrast is tested on the surface composited over --bg. */
+  --glass-bg: rgba(255, 255, 255, .045); --glass-border: rgba(255, 255, 255, .09); --glass-hi: rgba(255, 255, 255, .06); --glass-shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .25); --bar-bg: rgba(12, 17, 21, .86); --blur: 14px;
+  --glow-a: rgba(255, 173, 51, .07); --glow-b: rgba(63, 211, 174, .045);
+  --tap: 48px; --radius: 16px; --radius-sm: 10px; --gap: 12px;
+  --font-body: 'Inter Variable', Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Barlow Condensed', 'Arial Narrow', system-ui, sans-serif;
   --fs: calc(1rem * var(--font-scale));
   color-scheme: dark;
 }
 :root[data-theme='light'] {
-  --bg: #f2f2ec; --surface: #ffffff; --surface-2: #e6e6de; --text: #0a0a0a; --muted: #4a4a44;
-  --accent: #3f4d00; --danger: #c4160a; --on-danger: #ffffff; --danger-bg: #ffe3e0; --ok: #2f6b00;
-  --border: #bdbdb2; --border-strong: #6c6c62; color-scheme: light;
-  --glass-bg: rgba(255, 255, 255, .62); --glass-border: rgba(10, 10, 10, .22); --glass-hi: rgba(255, 255, 255, .95); --glass-shadow: 0 8px 22px rgba(10, 10, 10, .14); --bar-bg: rgba(242, 242, 236, .8);
-  --glow-a: rgba(237, 255, 0, .55); --glow-b: rgba(237, 255, 0, .25);
+  --bg: #f4f1ea; --surface: #ffffff; --surface-2: #ece7dd; --surface-3: #e2dccf; --text: #141a1f; --muted: #515d66;
+  --neon: #f29a12; --on-neon: #1c1100; --accent: #8a4800; --teal: #0d7a62; --sky: #1f62b5; --danger: #c3281f; --on-danger: #ffffff; --danger-bg: #fde4e1; --ok: #1d7a45;
+  --border: #ddd6c8; --border-strong: #6f7a82; color-scheme: light;
+  --glass-bg: rgba(255, 255, 255, .7); --glass-border: rgba(20, 26, 31, .1); --glass-hi: rgba(255, 255, 255, .9); --glass-shadow: 0 1px 2px rgba(20, 26, 31, .06), 0 6px 18px rgba(20, 26, 31, .07); --bar-bg: rgba(244, 241, 234, .9);
+  --glow-a: rgba(242, 154, 18, .1); --glow-b: rgba(13, 122, 98, .06);
 }
 /* Night-vision theme: red only. */
 :root[data-theme='red'] {
-  --bg: #000; --surface: #1a0000; --surface-2: #2a0000; --text: #ff4a4a; --muted: #f05555;
-  --neon: #ff4a4a; --on-neon: #000; --accent: #ff6a6a; --danger: #ff4a4a; --on-danger: #000; --danger-bg: #2a0000; --ok: #ff4a4a;
+  --bg: #000; --surface: #1a0000; --surface-2: #2a0000; --surface-3: #330000; --text: #ff4a4a; --muted: #f05555;
+  --neon: #ff4a4a; --on-neon: #000; --accent: #ff6a6a; --teal: #ff6a6a; --sky: #ff6a6a; --danger: #ff4a4a; --on-danger: #000; --danger-bg: #2a0000; --ok: #ff4a4a;
   --border: #550000; --border-strong: #b80000;
-  --glass-bg: rgba(48, 0, 0, .7); --glass-border: rgba(255, 74, 74, .45); --glass-hi: rgba(255, 74, 74, .5); --glass-shadow: none; --bar-bg: rgba(0, 0, 0, .88); --glow-a: transparent; --glow-b: transparent;
+  --glass-bg: rgba(48, 0, 0, .7); --glass-border: rgba(255, 74, 74, .45); --glass-hi: rgba(255, 74, 74, .2); --glass-shadow: none; --bar-bg: rgba(0, 0, 0, .9); --glow-a: transparent; --glow-b: transparent;
 }
-/* Less transparency/blur when the system asks for it, in battery mode, or where backdrop-filter is missing. */
 @media (prefers-reduced-transparency: reduce) { :root { --blur: 0px; --glass-bg: var(--surface-2); --bar-bg: var(--bg); } }
 :root[data-battery='1'] { --blur: 0px; --glass-bg: var(--surface-2); --bar-bg: var(--bg); --glow-a: transparent; --glow-b: transparent; }

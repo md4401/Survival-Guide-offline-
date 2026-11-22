@@ -24,6 +24,13 @@ related: [water.disinfect, firstaid.heat]
 mistakes:
   - "Drinking a lot very fast."
   - "Waiting until you are very thirsty."
+details:
+  - "The body loses water through sweat, breath and urine, and illness such as vomiting or diarrhoea speeds it up. Mild dehydration is common and easy to treat; severe dehydration is dangerous."
+  - "Rest in the shade and drink small sips often rather than a lot at once. Oral rehydration salts help when there is vomiting or diarrhoea. Urine that is pale means you are doing well."
+signs:
+  - "Thirst, dark urine, dry mouth, headache, dizziness and tiredness. Very little urine, a fast pulse, confusion or fainting are serious."
+help:
+  - "Get medical help for confusion, fainting, no urine for many hours, or if a child or older person cannot keep fluids down."
 review:
   date: 2026-11-19
   level: draft

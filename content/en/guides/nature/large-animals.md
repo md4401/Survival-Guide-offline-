@@ -21,6 +21,13 @@ related: [travel.bear-safety, disaster.wild-animals]
 mistakes:
   - "Running from a predator."
   - "Feeding wild animals."
+details:
+  - "Large wild animals usually avoid people, and most meetings end without harm if you stay calm and give them space. Most attacks happen when an animal is surprised, guarding young or cornered."
+  - "Make noise while you walk, keep dogs on a lead and store food away from your camp. If you meet an animal, stop, speak calmly, make yourself look larger and back away slowly without turning your back."
+signs:
+  - "Raised hair, a stare, huffing, stamping or a bluff charge are warnings: back off and leave."
+help:
+  - "Never run, never approach for a photo and never come between an animal and its young. Report aggressive animals to local rangers."
 review:
   date: 2026-11-19
   level: draft

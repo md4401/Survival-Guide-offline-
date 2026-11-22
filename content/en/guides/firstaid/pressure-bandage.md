@@ -21,6 +21,13 @@ related: [firstaid.bleeding, firstaid.wounds]
 mistakes:
   - "Removing the cloth to look."
   - "Wrapping so tight that the limb turns blue."
+figure: bleeding
+details:
+  - "Firm, steady pressure is the first and best answer to heavy bleeding. A pad held tightly over the wound helps blood clot."
+help:
+  - "Call emergency services for heavy bleeding that does not slow, or if the person turns pale, confused or faint."
+tips:
+  - "If blood soaks through, add more pads on top instead of removing the first ones."
 review:
   date: 2026-11-19
   level: draft

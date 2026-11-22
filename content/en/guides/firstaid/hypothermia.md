@@ -22,6 +22,15 @@ mistakes:
   - "Rubbing the skin."
   - "Giving alcohol."
   - "Using very hot water or direct heat."
+details:
+  - "Hypothermia happens when the body loses heat faster than it makes it. Cold, wet, wind and exhaustion all add up, and it can start in temperatures well above freezing."
+  - "Move the person out of the wind and wet, replace wet clothes with dry ones, insulate from the ground and wrap in blankets with the head covered. Give warm sweet drinks only if the person is fully awake and can swallow."
+signs:
+  - "Shivering, clumsy hands, slurred speech and confusion. When shivering stops and the person gets drowsy, it is more serious."
+help:
+  - "Call emergency services for confusion, drowsiness or shivering that stops. Do not rub the limbs or give alcohol."
+tips:
+  - "Handle a very cold person gently and keep them horizontal. Warm the chest and trunk first."
 review:
   date: 2026-11-19
   level: draft

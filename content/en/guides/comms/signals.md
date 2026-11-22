@@ -24,6 +24,7 @@ related: [scenario.lost, shelter.fire]
 mistakes:
   - "Wasting the battery on games or video."
   - "Leaving the area without leaving a sign."
+figure: groundsigns
 review:
   date: 2026-11-19
   level: draft

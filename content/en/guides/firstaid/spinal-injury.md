@@ -22,6 +22,14 @@ related: [firstaid.head-injury, firstaid.fracture]
 mistakes:
   - "Sitting the person up."
   - "Removing a helmet without training."
+figure: recovery
+details:
+  - "A possible neck or back injury can worsen with movement. Keeping the head, neck and body in line protects the spinal cord until trained help arrives."
+signs:
+  - "Strong neck or back pain after a fall, crash or blow."
+  - "Numbness, tingling or weakness in arms or legs."
+help:
+  - "Call emergency services and keep the person still. Move them only if staying put is more dangerous, such as fire or traffic."
 review:
   date: 2026-11-19
   level: draft

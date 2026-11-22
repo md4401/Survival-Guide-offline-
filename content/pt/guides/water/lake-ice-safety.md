@@ -21,6 +21,10 @@ related: [firstaid.hypothermia, water.snow-ice-melt, disaster.ice-storm]
 mistakes:
   - "Ir ajudar sem plano."
   - "Ficar em pé em gelo fino."
+details:
+  - "A espessura do gelo não é uniforme e pode mudar rápido, sobretudo perto de entradas, correntes e em períodos mais quentes."
+help:
+  - "Se cair, mantenha a calma, bata as pernas e saia rastejando deitado, depois role para longe. Ligue para a emergência."
 review:
   date: 2026-11-19
   level: draft

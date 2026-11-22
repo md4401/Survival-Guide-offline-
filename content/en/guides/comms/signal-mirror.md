@@ -22,6 +22,11 @@ related: [comms.signals, comms.whistle-codes]
 mistakes:
   - "Using it only once."
   - "Aiming without a sighting hole or V."
+details:
+  - "A mirror flash can be seen from many kilometres away in sunshine, much farther than a shout or a fire. Aim it at aircraft, boats or distant people."
+  - "Hold the mirror near your face, make a V with two fingers around the target, and tilt the mirror so the flash lands on your fingers. Sweep slowly across the target. Without a mirror, use any shiny surface."
+help:
+  - "Never flash at a pilot's eyes for long, and do not use it near a vehicle that is driving."
 review:
   date: 2026-11-19
   level: draft

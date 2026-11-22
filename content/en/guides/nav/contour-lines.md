@@ -21,6 +21,12 @@ related: [nav.topo-map, nav.terrain-association]
 mistakes:
   - "Ignoring a cliff where lines touch."
   - "Mixing up hills and pits."
+figure: contours
+details:
+  - "Contour lines join points of equal height. The closer they are, the steeper the ground. Rings show hills or pits, and V shapes pointing uphill show valleys with streams."
+  - "Read the number on the thick lines to know the height, and the interval between lines on the map legend. Lines that touch or nearly merge mean a cliff."
+tips:
+  - "Plan routes along ridges or gentle slopes and avoid crossing many lines in a short distance."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,7 @@ timeline:
     - "Saia, aqueça-se e chame."
   "24h":
     - "Seque o equipamento e veja ferimentos."
+figure: rivercross
 review:
   date: 2026-11-19
   level: draft

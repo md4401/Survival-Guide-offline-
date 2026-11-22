@@ -24,6 +24,10 @@ related: [firstaid.hypothermia, shelter.emergency]
 mistakes:
   - "Going out without checking the report."
   - "Leaving a buried companion to find help first."
+details:
+  - "If you are caught, try to move toward the edge, and make an air space around your face before the snow settles."
+help:
+  - "Companions should mark where you vanished and start searching right away. Call emergency services as soon as possible."
 review:
   date: 2026-11-19
   level: draft

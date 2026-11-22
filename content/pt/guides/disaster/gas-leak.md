@@ -24,6 +24,10 @@ related: [scenario.house-fire, firstaid.poisoning]
 mistakes:
   - "Ligar uma luz para conferir."
   - "Voltar para buscar pertences."
+details:
+  - "O gás pode inflamar com uma faísca, inclusive de interruptor ou celular. Não use nada elétrico lá dentro."
+help:
+  - "Saia na hora, deixe a porta aberta e ligue para a empresa de gás ou a emergência a uma distância segura."
 review:
   date: 2026-11-19
   level: draft

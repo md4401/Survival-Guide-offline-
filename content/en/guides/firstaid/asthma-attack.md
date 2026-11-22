@@ -22,6 +22,12 @@ related: [firstaid.allergic-reaction, firstaid.cpr]
 mistakes:
   - "Making the person lie flat."
   - "Leaving them alone."
+details:
+  - "During an attack the airways narrow. Staying calm and sitting upright makes breathing easier than lying down."
+help:
+  - "Call emergency services if breathing does not ease, the person cannot speak full sentences, or lips look blue."
+tips:
+  - "Help the person use their own prescribed reliever as directed on their plan."
 review:
   date: 2026-11-19
   level: draft

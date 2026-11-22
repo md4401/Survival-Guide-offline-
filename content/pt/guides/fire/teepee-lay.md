@@ -21,6 +21,7 @@ related: [fire.fire-lay, fire.fuel-sizes]
 mistakes:
   - "Apertar demais os gravetos."
   - "Soprar com força demais."
+figure: firelays
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,10 @@ related: [firstaid.electric-shock, scenario.storm]
 mistakes:
   - "Moving a line with a stick."
   - "Walking normally near the line."
+details:
+  - "Assume any fallen line is live. Ground around it can carry current, so keep well back."
+help:
+  - "Warn others to stay away and call the power company and emergency services. Never touch a person or vehicle in contact with the line."
 review:
   date: 2026-11-19
   level: draft

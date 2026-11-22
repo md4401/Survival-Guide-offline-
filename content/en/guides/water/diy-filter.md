@@ -29,6 +29,14 @@ mistakes:
   - Using dirty containers and cloth.
   - Reversing the layers or pouring too fast.
   - Using the filter too long without replacing the layers.
+figure: sandfilter
+details:
+  - "A homemade filter clears mud and debris, but it does not remove germs. Always boil, chemically treat or otherwise disinfect the water after filtering."
+  - "Cut the bottom off a plastic bottle and turn it upside down. From the neck up put cloth, charcoal, fine sand and gravel in layers. Rinse the filter with clean water first, then pour the dirty water slowly and collect it in a clean cup."
+signs:
+  - "Cloudy, smelly or coloured water after filtering still needs treatment."
+tips:
+  - "Use charcoal from a wood fire, not from burnt plastic or treated wood."
 review:
   date: 2026-11-18
   level: draft

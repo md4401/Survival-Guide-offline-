@@ -21,6 +21,10 @@ related: [firstaid.hypothermia, firstaid.drowning, water.lake-ice-safety]
 mistakes:
   - "Esfregar a pele com força."
   - "Dar álcool."
+details:
+  - "A água fria repentina pode fazer você ofegar e perder força em minutos. O primeiro minuto é para controlar a respiração, não para nadar."
+help:
+  - "Saia da água se puder com segurança, aqueça a pessoa com cuidado e ligue para a emergência."
 review:
   date: 2026-11-19
   level: draft

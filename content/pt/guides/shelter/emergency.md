@@ -24,6 +24,13 @@ related: [shelter.camp-setup, firstaid.hypothermia, scenario.lost]
 mistakes:
   - "Dormir direto no chão frio."
   - "Escolher um abrigo grande demais para manter quente."
+details:
+  - "O abrigo protege do vento, chuva e frio, que podem matar mais rápido que a fome ou a sede. Busque algo rápido, pequeno e bem isolado em vez de grande."
+  - "Use o que tem: lona, manta térmica, saco de lixo, carro ou abrigo natural. Bloqueie o vento, isole do chão molhado e mantenha o espaço pequeno para o calor do corpo aquecer."
+help:
+  - "Nunca durma com fogo ou fogareiro aceso em abrigo fechado. O monóxido de carbono não tem cheiro."
+tips:
+  - "Vista camadas secas, coma, beba e fiquem juntos. O calor compartilhado ajuda."
 review:
   date: 2026-11-19
   level: draft

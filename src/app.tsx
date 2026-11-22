@@ -74,6 +74,7 @@ import { processQueue } from './lib/sms';
 import { resumeBle } from './lib/mesh/bleRuntime';
 import { CprMetronome, Lightning, Daylight, Incident, Ration, FoodSafe } from './features/tools/Field1';
 import { Chlorine, EvacTimer, HikePlan, Headcount, Shifts, Inclinometer, CoordConv, Autonomy, Vitals, Hydration, Meds, HouseMap, Daily, SosSms } from './features/tools/Field2';
+import { FIGURES, Figure } from './components/figures/Figures';
 import { t } from './i18n';
 
 const TOOL: Record<string, any> = { cpr: CprMetronome, lightning: Lightning, daylight: Daylight, incident: Incident, ration: Ration, foodsafe: FoodSafe, chlorine: Chlorine, evac: EvacTimer, hike: HikePlan, headcount: Headcount, shifts: Shifts, inclinometer: Inclinometer, coords: CoordConv, autonomy: Autonomy, vitals: Vitals, hydration: Hydration, meds: Meds, housemap: HouseMap, daily: Daily, sms: SosSms };
@@ -108,6 +109,7 @@ export function App() {
     case 'scenarios': view = <ListPage kind="scenario" titleKey="list.scenarios" />; break;
     case 'guides': view = <ListPage kind="guide" titleKey="list.guides" initialCat={arg ?? ''} key={arg ?? ''} />; break;
     case 'circles': view = arg ? <CircleView id={arg} key={arg} /> : <CirclesHub />; break;
+    case 'figures': view = <main class="stack"><h1>{t('fig.gallery')}</h1>{Object.keys(FIGURES).map((k) => <Figure id={k} />)}</main>; break;
     case 'explore': view = <ExploreHub />; break;
     case 'more': view = <MoreHub />; break;
     case 'prepare': view = arg === 'kit' ? <Kit kit={arg2 ?? '72h'} /> : arg === 'family' ? <Family /> : arg === 'water' ? <Water /> : arg === 'stock' ? <Stock /> : arg === 'energy' ? <Energy /> : arg === 'docs' ? <Documents /> : arg === 'plan72' ? <Plan72 /> : arg === 'score' ? <Readiness /> : <Prepare />; break;

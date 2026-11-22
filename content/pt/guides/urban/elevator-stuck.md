@@ -22,6 +22,10 @@ related: [mental.calm, comms.phone-sos]
 mistakes:
   - "Subir pelo teto."
   - "Forçar as portas."
+details:
+  - "Elevadores têm freios de segurança e ventilação. Esperar com calma o resgate é mais seguro que tentar sair por conta própria."
+tips:
+  - "Use o botão de alarme ou o telefone de emergência e não force as portas."
 review:
   date: 2026-11-19
   level: draft

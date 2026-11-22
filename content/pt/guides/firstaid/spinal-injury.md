@@ -22,6 +22,14 @@ related: [firstaid.head-injury, firstaid.fracture]
 mistakes:
   - "Sentar a pessoa."
   - "Retirar o capacete sem treino."
+figure: recovery
+details:
+  - "Uma possível lesão no pescoço ou nas costas pode piorar com movimento. Manter cabeça, pescoço e corpo alinhados protege a medula até a chegada de ajuda treinada."
+signs:
+  - "Dor forte no pescoço ou nas costas após queda, batida ou pancada."
+  - "Dormência, formigamento ou fraqueza nos braços ou pernas."
+help:
+  - "Ligue para a emergência e mantenha a pessoa parada. Mova-a só se ficar for mais perigoso, como fogo ou trânsito."
 review:
   date: 2026-11-19
   level: draft

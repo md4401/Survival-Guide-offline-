@@ -24,6 +24,10 @@ related: [firstaid.bleeding, firstaid.cpr, firstaid.shock]
 mistakes:
   - "Gastar muito tempo com uma pessoa enquanto outras pioram."
   - "Mover quem pode ter lesão no pescoço ou na coluna."
+details:
+  - "Quando várias pessoas estão feridas, ajude primeiro as que têm risco de vida: sem respirar, sangramento forte, sem resposta."
+tips:
+  - "Quem anda e fala geralmente pode esperar um pouco. Reavalie todos com frequência, pois o quadro muda."
 review:
   date: 2026-11-19
   level: draft

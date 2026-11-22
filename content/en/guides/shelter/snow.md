@@ -24,6 +24,7 @@ related: [firstaid.hypothermia, shelter.emergency, disaster.avalanche]
 mistakes:
   - "Sealing a shelter with no air."
   - "Sweating in layers that then get wet."
+figure: snowtrench
 review:
   date: 2026-11-19
   level: draft

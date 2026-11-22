@@ -21,6 +21,12 @@ related: [shelter.fire-safety-shelter, firstaid.cpr, firstaid.poisoning]
 mistakes:
   - "Staying inside to wait for symptoms."
   - "Using the stove again."
+details:
+  - "Carbon monoxide is invisible and odourless. Fuel burned in closed spaces, generators and charcoal indoors are common causes."
+signs:
+  - "Headache, dizziness, nausea or drowsiness that eases when you go outside."
+help:
+  - "Get everyone into fresh air first, then call emergency services. Do not go back inside."
 review:
   date: 2026-11-19
   level: draft

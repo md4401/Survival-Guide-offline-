@@ -24,6 +24,10 @@ related: [scenario.house-fire, firstaid.poisoning]
 mistakes:
   - "Switching on a light to check."
   - "Going back for belongings."
+details:
+  - "Gas can ignite from a spark, including a light switch or phone. Do not use anything electrical inside."
+help:
+  - "Leave at once, leave the door open behind you, and call the gas company or emergency services from a safe distance."
 review:
   date: 2026-11-19
   level: draft

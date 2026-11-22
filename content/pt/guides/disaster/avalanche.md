@@ -24,6 +24,10 @@ related: [firstaid.hypothermia, shelter.emergency]
 mistakes:
   - "Sair sem ver o boletim."
   - "Deixar um companheiro soterrado para buscar ajuda primeiro."
+details:
+  - "Se for pego, tente ir para a borda e crie um espaço de ar diante do rosto antes de a neve assentar."
+help:
+  - "Os companheiros devem marcar onde você sumiu e começar a busca imediatamente. Chamem a emergência assim que possível."
 review:
   date: 2026-11-19
   level: draft

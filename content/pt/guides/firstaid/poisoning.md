@@ -24,6 +24,12 @@ related: [firstaid.cpr, firstaid.triage]
 mistakes:
   - "Forçar o vômito."
   - "Esperar para ver se aparecem sintomas."
+details:
+  - "Agir rápido e com calma importa. Saiba o que foi ingerido, quanto e quando, para que o centro de intoxicação ou a emergência possa orientar."
+help:
+  - "Não provoque vômito a menos que um profissional mande. Ligue para o centro de intoxicação ou a emergência."
+tips:
+  - "Guarde a embalagem ou uma foto do rótulo para mostrar aos socorristas."
 review:
   date: 2026-11-19
   level: draft

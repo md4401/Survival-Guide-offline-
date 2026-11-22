@@ -24,6 +24,12 @@ related: [firstaid.cpr, firstaid.triage]
 mistakes:
   - "Forcing vomiting."
   - "Waiting to see whether symptoms appear."
+details:
+  - "Quick, calm action matters. Know what was swallowed, how much and when, so the poison centre or emergency service can advise you."
+help:
+  - "Do not make the person vomit unless a professional tells you to. Call the poison centre or emergency services."
+tips:
+  - "Keep the container or a photo of the label to show responders."
 review:
   date: 2026-11-19
   level: draft

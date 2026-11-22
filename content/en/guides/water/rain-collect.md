@@ -24,6 +24,7 @@ related: [water.disinfect, water.store]
 mistakes:
   - "Collecting from dirty roofs."
   - "Drinking without treating."
+figure: raintarp
 review:
   date: 2026-11-19
   level: draft

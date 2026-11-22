@@ -31,6 +31,7 @@ mistakes:
   - Pitching in a dry riverbed.
   - Leaving a fire unattended.
   - Not agreeing a meeting point and emergency signal with the group.
+figure: campsite
 review:
   date: 2026-11-18
   level: draft

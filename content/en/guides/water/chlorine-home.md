@@ -24,6 +24,13 @@ related: [water.disinfect, water.store]
 mistakes:
   - "Guessing the amount."
   - "Mixing chlorine with soap or other cleaners."
+details:
+  - "Plain unscented household chlorine bleach can disinfect water when used carefully. Always follow the label of your product, because strengths differ."
+  - "Strain cloudy water first, add the amount the guide or label gives for the volume, stir, and wait at least 30 minutes before drinking. Cold or cloudy water may need more time."
+signs:
+  - "A slight smell of chlorine afterwards is normal and means some disinfectant is left."
+help:
+  - "Do not use scented, colour-safe or cleaning products with other additives. Keep chemicals away from children."
 review:
   date: 2026-11-19
   level: draft

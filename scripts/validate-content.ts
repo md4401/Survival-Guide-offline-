@@ -1,3 +1,4 @@
+import { FIGURE_IDS } from '../src/data/figureIds';
 import { loadRaw, LANGS, MACHINE_LANGS, ROOT } from './lib/content';
 
 export interface Issue { file: string; msg: string }
@@ -36,6 +37,12 @@ export function validateAll(langs: readonly string[] = LANGS): Issue[] {
         const n = wordCount(String(s), lang);
         if (n > MAX_WORDS) bad(`step ${i + 1} has ${n} words (max ${MAX_WORDS}): "${s}"`);
       });
+      if (raw.figure && !(FIGURE_IDS as readonly string[]).includes(raw.figure)) bad(`unknown figure: ${raw.figure}`);
+      for (const k of ['details', 'signs', 'help', 'tips'] as const) {
+        const list: unknown = raw[k]; if (list === undefined) continue;
+        if (!Array.isArray(list) || list.length > 10) bad(`"${k}" must be a list of at most 10 items`);
+        else list.forEach((x, i) => { const n = wordCount(String(x), lang); if (n > 70) bad(`${k} ${i + 1} has ${n} words (max 70)`); });
+      }
       for (const [stage, list] of Object.entries<string[]>(raw.timeline ?? {})) {
         if (!['10min', '1h', '24h', '72h', '7d', '30d'].includes(stage)) bad(`invalid timeline stage: ${stage}`);
         (list ?? []).forEach((s, i) => {

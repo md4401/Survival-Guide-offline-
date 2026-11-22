@@ -24,6 +24,7 @@ related: [firstaid.hypothermia, shelter.emergency, disaster.avalanche]
 mistakes:
   - "Vedar o abrigo sem entrada de ar."
   - "Suar com camadas que depois ficam molhadas."
+figure: snowtrench
 review:
   date: 2026-11-19
   level: draft

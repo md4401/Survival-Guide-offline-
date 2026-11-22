@@ -21,6 +21,12 @@ related: [shelter.camp-setup, travel.camping-safety, disaster.lightning-safety]
 mistakes:
   - "Camping in a low hollow that floods."
   - "Pitching under a lone tall tree."
+figure: campsite
+details:
+  - "A good campsite is flat, dry, a little raised and sheltered from wind, with a safe exit. Many outdoor accidents start with a poorly chosen spot."
+  - "Look up for dead branches, around for flood marks and loose rocks, and down at drainage. Stay well above and away from rivers, and do not camp in dry riverbeds, hollows, on animal paths or under a lone tall tree."
+tips:
+  - "Keep food and cooking away from where you sleep and set the fire downwind of tents."
 review:
   date: 2026-11-19
   level: draft

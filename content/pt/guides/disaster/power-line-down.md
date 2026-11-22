@@ -22,6 +22,10 @@ related: [firstaid.electric-shock, scenario.storm]
 mistakes:
   - "Mover o fio com um pau."
   - "Andar normalmente perto do fio."
+details:
+  - "Considere que todo fio caído está energizado. O solo ao redor pode conduzir corrente, então fique bem longe."
+help:
+  - "Avise os outros para se afastarem e ligue para a companhia de energia e a emergência. Nunca toque em pessoa ou veículo em contato com o fio."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,7 @@ related: [disaster.lightning-safety, weather.read-sky]
 mistakes:
   - "Ficar fora por achar que está longe."
   - "Parar de contar cedo demais."
+figure: lightning
 review:
   date: 2026-11-19
   level: draft

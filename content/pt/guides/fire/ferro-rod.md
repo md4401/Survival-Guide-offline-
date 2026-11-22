@@ -22,6 +22,11 @@ related: [fire.tinder, fire.fire-lay]
 mistakes:
   - "Mover a barra em vez do raspador."
   - "Usar isca úmida."
+details:
+  - "A pederneira lança faíscas muito quentes quando raspada com força por uma borda de aço. Funciona com tempo úmido e em altitude, mas só se as faíscas caírem em isca fina e seca."
+  - "Segure a barra perto da isca, apoie o raspador na barra e puxe a barra para trás, não o raspador para a frente, para as faíscas ficarem no ninho. Use movimentos longos, firmes e rápidos."
+tips:
+  - "Pratique em casa. Raspe antes o revestimento fosco de uma barra nova."
 review:
   date: 2026-11-19
   level: draft

@@ -24,6 +24,7 @@ related: [scenario.lost, comms.signals]
 mistakes:
   - "Trusting moss to find north."
   - "Walking on without a fixed landmark."
+figure: shadow
 review:
   date: 2026-11-19
   level: draft

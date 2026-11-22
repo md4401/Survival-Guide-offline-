@@ -24,6 +24,13 @@ related: [water.disinfect, water.store]
 mistakes:
   - "Chutar a quantidade."
   - "Misturar cloro com sabão ou outros produtos de limpeza."
+details:
+  - "A água sanitária comum, sem perfume, pode desinfetar água se usada com cuidado. Siga sempre o rótulo do seu produto, pois as concentrações variam."
+  - "Coe antes a água turva, acrescente a quantidade que o guia ou rótulo indica para o volume, misture e espere pelo menos 30 minutos antes de beber. Água fria ou turva pode precisar de mais tempo."
+signs:
+  - "Um leve cheiro de cloro depois é normal e indica que sobrou desinfetante."
+help:
+  - "Não use produtos perfumados, para tecidos coloridos ou de limpeza com outros aditivos. Mantenha os produtos químicos longe de crianças."
 review:
   date: 2026-11-19
   level: draft

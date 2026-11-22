@@ -22,6 +22,8 @@ related: [shelter.home-heating-safe, firstaid.poisoning, disaster.gas-leak]
 mistakes:
   - "Heating a room with a grill."
   - "Ignoring headaches while heating."
+details:
+  - "Burning charcoal produces carbon monoxide. Use it only outdoors in the open air, never inside a tent, car or home."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,14 @@ related: [firstaid.insect-stings, firstaid.cpr, firstaid.shock]
 mistakes:
   - "Waiting to see if it gets better."
   - "Giving food or drink."
+details:
+  - "A severe allergic reaction can close the airway within minutes. Swelling of the face or throat, trouble breathing and widespread hives are warning signs."
+signs:
+  - "Swollen lips, tongue or throat; wheezing or difficulty breathing."
+help:
+  - "Call emergency services right away for any breathing trouble or swelling of the face or throat."
+tips:
+  - "If the person carries their own auto-injector, help them use it as prescribed."
 review:
   date: 2026-11-19
   level: draft

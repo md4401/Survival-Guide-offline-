@@ -21,6 +21,7 @@ related: [firstaid.fracture, tools.stretcher]
 mistakes:
   - "Forcing the limb straight."
   - "Tying too tightly."
+figure: splint
 review:
   date: 2026-11-19
   level: draft

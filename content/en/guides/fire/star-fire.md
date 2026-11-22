@@ -21,6 +21,7 @@ related: [fire.fire-lay, fire.keep-overnight]
 mistakes:
   - "Using one huge log."
   - "Letting loose logs roll."
+figure: firelays
 review:
   date: 2026-11-19
   level: draft

@@ -24,6 +24,14 @@ related: [nav.topo-map, scenario.lost]
 mistakes:
   - "Ler perto de carro ou celular."
   - "Seguir a agulha sem referência."
+figure: compass
+details:
+  - "A agulha da bússola aponta ao norte magnético. Para seguir uma direção, aponte a seta de direção ao alvo, gire o limbo até a marca do norte alinhar com a agulha e leia o rumo."
+  - "Segure a bússola plana e nivelada, longe de metal, celulares e ímãs, e à mesma distância do corpo a cada leitura. Escolha uma referência no rumo, ande até ela e repita."
+signs:
+  - "Agulha que emperra, vaga ou aponta errado perto de metal: não confie até se afastar ou testar de novo."
+tips:
+  - "Pratique antes num lugar conhecido. A declinação (diferença entre norte magnético e verdadeiro) importa em rotas longas: veja no seu mapa."
 review:
   date: 2026-11-19
   level: draft

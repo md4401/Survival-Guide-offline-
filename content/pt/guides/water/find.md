@@ -22,6 +22,13 @@ mistakes:
   - "Beber água clara sem tratar."
   - "Beber água do mar."
   - "Usar água perto de esgoto ou de lavoura."
+details:
+  - "A água é a necessidade mais urgente depois do abrigo. Observe o terreno: a água escorre morro abaixo e se acumula em vales, então terreno baixo com plantas verdes e solo úmido é bom sinal."
+  - "Riachos e nascentes são melhores que poças paradas. Chuva, orvalho e neve também podem ser coletados. Seja qual for a fonte, trate antes de beber e nunca beba água do mar nem urina."
+help:
+  - "Se não achar água e sentir confusão ou muita fraqueza, sinalize por ajuda e poupe energia."
+tips:
+  - "Colete água ao amanhecer e entardecer, descanse na sombra e mova-se menos para perder menos água."
 review:
   date: 2026-11-19
   level: draft

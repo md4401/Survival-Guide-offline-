@@ -22,6 +22,13 @@ mistakes:
   - "Dar comida ou bebida."
   - "Mover a pessoa sem necessidade."
   - "Deixá-la sozinha."
+details:
+  - "O choque significa que os órgãos vitais não recebem sangue suficiente, por exemplo após sangramento intenso, queimadura grave ou reação alérgica. Pode piorar rápido."
+  - "Trate primeiro a causa (pare o sangramento, resfrie a queimadura). Deite a pessoa, mantenha-a aquecida e quieta e tranquilize-a. Eleve um pouco as pernas se não houver lesão na cabeça, pescoço, costas ou pernas."
+signs:
+  - "Pele pálida, fria e úmida, pulso rápido e fraco, respiração rápida, ansiedade, sonolência ou desmaio."
+help:
+  - "Chame a emergência. Não dê nada de comer ou beber e observe a respiração de perto."
 review:
   date: 2026-11-19
   level: draft

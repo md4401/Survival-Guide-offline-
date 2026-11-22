@@ -24,6 +24,13 @@ export interface Guide {
   related: string[];
   mistakes: string[];
   understand: string[];
+  /** id of a technique illustration (see src/components/figures) */
+  figure?: string;
+  /** longer explanations, warning signs, when to get professional help, and practical tips */
+  details?: string[];
+  signs?: string[];
+  help?: string[];
+  tips?: string[];
   /** optional action timeline per stage (10min,1h,24h,72h,7d,30d) */
   timeline?: Partial<Record<'10min' | '1h' | '24h' | '72h' | '7d' | '30d', string[]>>;
   review: Review;

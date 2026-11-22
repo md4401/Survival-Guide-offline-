@@ -22,6 +22,12 @@ related: [scenario.flood, food.after-flood, water.disinfect]
 mistakes:
   - "Wading through floodwater."
   - "Running gas or petrol machines indoors."
+details:
+  - "Floodwater can carry sewage, chemicals and sharp debris. Assume it is contaminated and avoid contact where possible."
+help:
+  - "Never walk or drive through moving water. Even shallow current can knock you down."
+tips:
+  - "Do not turn on power or gas until a qualified person confirms it is safe."
 review:
   date: 2026-11-19
   level: draft

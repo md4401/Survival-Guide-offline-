@@ -22,6 +22,11 @@ related: [comms.signals, comms.whistle-codes]
 mistakes:
   - "Usar só uma vez."
   - "Mirar sem furo de mira ou V."
+details:
+  - "O reflexo de um espelho pode ser visto a muitos quilômetros ao sol, bem mais longe que um grito ou um fogo. Aponte para aeronaves, barcos ou pessoas distantes."
+  - "Segure o espelho perto do rosto, faça um V com dois dedos em volta do alvo e incline o espelho para o reflexo cair nos dedos. Varra devagar o alvo. Sem espelho, use qualquer superfície brilhante."
+help:
+  - "Nunca aponte por muito tempo para os olhos de um piloto nem use perto de veículo em movimento."
 review:
   date: 2026-11-19
   level: draft

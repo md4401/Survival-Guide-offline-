@@ -24,6 +24,13 @@ related: [firstaid.triage, firstaid.cpr, firstaid.bleeding]
 mistakes:
   - "Mexer o pescoço sem necessidade."
   - "Deixar a pessoa dirigir ou dormir sem vigilância."
+details:
+  - "A maioria das pancadas na cabeça é leve, mas algumas causam sangramento ou inchaço ao redor do cérebro, e os sinais podem surgir horas depois. Observe a pessoa de perto no dia seguinte."
+  - "Mantenha a pessoa quieta e calma, aplique compressa fria no galo e pressione com delicadeza uma ferida sangrando no couro cabeludo com pano limpo. Se houver chance de lesão no pescoço, mantenha cabeça, pescoço e costas alinhados e não mova a pessoa."
+signs:
+  - "Perda de consciência, vômitos repetidos, dor de cabeça forte, confusão, sonolência, convulsão, pupilas diferentes ou líquido claro saindo do nariz ou ouvidos."
+help:
+  - "Chame a emergência diante de qualquer sinal acima. Não deixe a pessoa sozinha nem dê álcool."
 review:
   date: 2026-11-19
   level: draft

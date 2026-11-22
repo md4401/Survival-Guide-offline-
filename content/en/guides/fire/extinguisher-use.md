@@ -22,6 +22,12 @@ related: [scenario.house-fire, prepare.home-checklist]
 mistakes:
   - "Fighting a large fire."
   - "Using water on an oil or electrical fire."
+details:
+  - "Use an extinguisher only on a small fire, with your back to a clear exit. If it grows, leave."
+help:
+  - "Call emergency services first if the fire is more than small. Never fight a fire that blocks your way out."
+tips:
+  - "Remember PASS: pull the pin, aim at the base, squeeze the handle, sweep side to side."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,13 @@ mistakes:
   - "Skipping disinfection after filtering."
   - "Using scented or additive bleach."
   - "Not waiting the full contact time."
+details:
+  - "Water can look clear and still carry bacteria, viruses and parasites. Disinfect water from any wild or uncertain source before drinking."
+  - "Boiling is the most reliable method. Filters and chemical treatment work too, and combining methods is safest. Strain cloudy water first, because dirt reduces how well chemicals and sunlight work."
+help:
+  - "If you or others get diarrhoea or vomiting after drinking, rest, drink treated water and seek medical help if it lasts or is severe."
+tips:
+  - "Store treated water in a clean, covered container and do not touch the inside with your hands."
 review:
   date: 2026-11-19
   level: draft

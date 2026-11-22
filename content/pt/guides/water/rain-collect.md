@@ -24,6 +24,7 @@ related: [water.disinfect, water.store]
 mistakes:
   - "Coletar de telhados sujos."
   - "Beber sem tratar."
+figure: raintarp
 review:
   date: 2026-11-19
   level: draft

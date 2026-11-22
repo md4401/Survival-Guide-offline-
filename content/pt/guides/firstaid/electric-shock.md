@@ -22,6 +22,10 @@ related: [firstaid.cpr, firstaid.burns]
 mistakes:
   - "Agarrar a pessoa com as mãos nuas."
   - "Achar que choques pequenos nunca importam."
+details:
+  - "Tocar na pessoa enquanto ela ainda está em contato com a corrente pode eletrocutar você também. Desligue a energia ou use um objeto seco não metálico só se for seguro."
+help:
+  - "Ligue para a emergência em todo choque elétrico, mesmo que a pessoa pareça bem. Lesões internas e problemas no ritmo do coração podem surgir depois."
 review:
   date: 2026-11-19
   level: draft

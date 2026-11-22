@@ -22,6 +22,17 @@ mistakes:
   - "Using ice, butter or toothpaste."
   - "Popping blisters."
   - "Pulling off clothing stuck to the skin."
+figure: burn
+details:
+  - "Cooling stops the burn from going deeper and eases pain. Hold the burn under clean, cool running water for about 10 minutes, as soon as possible."
+  - "Remove rings, watches and tight clothing near the burn before it swells, unless they are stuck to the skin. Cover the burn loosely with a clean non-stick dressing or cling film."
+signs:
+  - "Large blisters, white or charred skin, or a burn that does not hurt are signs of a deep burn."
+help:
+  - "Get urgent medical help for burns larger than the person's palm, on the face, hands, feet, genitals or joints, electrical or chemical burns, and any burn in a child or older adult."
+tips:
+  - "Do not use ice, butter, toothpaste or oils. Do not burst blisters."
+  - "Keep the rest of the body warm while you cool the burn, especially children."
 review:
   date: 2026-11-19
   level: draft

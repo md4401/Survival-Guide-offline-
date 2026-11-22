@@ -22,6 +22,16 @@ related: [firstaid.animal-bite, hygiene.pests]
 mistakes:
   - "Usar gasolina, fósforo ou esmalte."
   - "Deixá-lo preso por dias."
+figure: tick
+details:
+  - "Carrapatos podem transmitir infecções, e o risco cresce quanto mais tempo ficam presos. Retire-os assim que achar, com pinça de ponta fina."
+  - "Segure o carrapato o mais rente à pele possível e puxe reto para cima, com pressão constante. Não torça, esmague nem queime. Lave a pele e as mãos e anote a data."
+signs:
+  - "Mancha vermelha que aumenta em volta da picada, febre, dor de cabeça, dores musculares ou erupção nos dias ou semanas seguintes."
+help:
+  - "Procure um médico se partes do carrapato ficarem na pele ou se surgir algum dos sinais acima."
+tips:
+  - "Examine o corpo todo após andar no mato, inclusive atrás dos joelhos, cintura e raiz do cabelo."
 review:
   date: 2026-11-19
   level: draft

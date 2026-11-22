@@ -24,6 +24,7 @@ related: [scenario.lost, comms.signals]
 mistakes:
   - "Confiar no musgo para achar o norte."
   - "Andar sem um ponto de referência fixo."
+figure: shadow
 review:
   date: 2026-11-19
   level: draft

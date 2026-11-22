@@ -24,6 +24,10 @@ related: [firstaid.bleeding, firstaid.cpr, firstaid.shock]
 mistakes:
   - "Spending long on one person while others get worse."
   - "Moving someone with a possible neck or spine injury."
+details:
+  - "When several people are hurt, help those with life-threatening problems first: not breathing, heavy bleeding, unresponsive."
+tips:
+  - "Those who can walk and talk can usually wait a little. Re-check everyone often as conditions change."
 review:
   date: 2026-11-19
   level: draft
