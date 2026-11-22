@@ -12,7 +12,7 @@ const count = (p: string) => FEATURES.filter((f) => f.plan === p).length;
 let md = `# Premium plan: what is Free and what is Premium
 
 > Generated from \`src/data/plans.ts\` by \`npm run plans\`. Edit the data file, not this document.
-> **Status:** Premium is **not on sale yet** (\`FLAGS.premium = false\`). Prices below are hypotheses to validate, not decisions.
+> **Status:** everything is **free** (DECISIONS #78). No Premium plan is on sale.
 
 ## 1. Principles (from the product spec §1-2 and §11)
 1. **Whatever protects life is always free**, in every language: triage, emergency numbers, flashlight/SOS, first aid essentials, water, shelter, evacuation, nearby messaging for SOS. The code enforces it (\`canAccess()\`, the validator, and a test that fails if any \`vital\` feature is not free).

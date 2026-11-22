@@ -21,6 +21,8 @@ related: [shelter.home-heating-safe, fire.charcoal-safety, firstaid.poisoning]
 mistakes:
   - "Usar carvão para aquecer a barraca."
   - "Dormir ao lado de um fogareiro."
+details:
+  - "Fogo e fumaça são perigos reais dentro de barracas e abrigos. Mantenha chamas longe do tecido e nunca queime combustível em espaço fechado."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,10 @@ related: [firstaid.lightning-strike, disaster.lightning-safety, firstaid.cpr]
 mistakes:
   - "Waiting for the storm to end before helping."
   - "Fearing to touch the person."
+details:
+  - "When several people are hit, help those who are not breathing first. People struck by lightning carry no charge and are safe to touch."
+help:
+  - "Move the group away from exposed ground, call emergency services and start CPR if needed."
 review:
   date: 2026-11-19
   level: draft

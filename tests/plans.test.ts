@@ -7,6 +7,7 @@ describe('plan matrix', () => {
     expect(new Set(FEATURES.map((f) => f.id)).size).toBe(FEATURES.length);
     for (const f of FEATURES) expect(['free', 'premium', 'both']).toContain(f.plan);
   });
+  it('every feature is free', () => { for (const f of FEATURES) expect(f.plan, f.id).toBe('free'); });
   it('anything vital is free (spec §2: nothing that protects life is paywalled)', () => {
     for (const f of vitalFeatures()) expect(f.plan, f.id).toBe('free');
   });
@@ -20,6 +21,6 @@ describe('plan matrix', () => {
   it('premium limits are never lower than free limits; free values apply while premium is off', () => {
     for (const [k, v] of Object.entries(LIMITS_BY_PLAN)) expect(v.premium, k).toBeGreaterThanOrEqual(v.free);
     expect(FLAGS.premium).toBe(false);
-    expect(limit('privateChannels')).toBe(3); expect(limit('privateChannels', true)).toBe(Infinity); expect(limit('livePeers')).toBe(1);
+    expect(limit('privateChannels')).toBe(Infinity); expect(limit('livePeers')).toBe(5); expect(limit('messageDays')).toBe(30);
   });
 });

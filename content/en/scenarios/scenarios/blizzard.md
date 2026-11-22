@@ -36,6 +36,8 @@ timeline:
     - "Clear snow in small amounts; rest often."
   "30d":
     - "Replace winter supplies and check the roof."
+details:
+  - "Stay sheltered, conserve heat and ration supplies. Do not travel in a whiteout."
 review:
   date: 2026-11-19
   level: draft

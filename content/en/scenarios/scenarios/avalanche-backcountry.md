@@ -27,6 +27,10 @@ timeline:
     - "Call and search safely."
   "24h":
     - "Rescue teams continue the search."
+details:
+  - "Companions are the best chance of a quick rescue. Mark where the person vanished and search at once."
+help:
+  - "Call emergency services early, even while searching."
 review:
   date: 2026-11-19
   level: draft

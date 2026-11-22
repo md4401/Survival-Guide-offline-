@@ -21,6 +21,10 @@ related: [firstaid.triage, firstaid.bleeding, comms.phone-sos]
 mistakes:
   - "Mover a pessoa sem avaliar."
   - "Entrar às pressas num local perigoso."
+details:
+  - "Veja primeiro a segurança, depois respiração, sangramento e resposta. Anote o que vê e quando, para os socorristas conhecerem o caso."
+tips:
+  - "Mantenha a pessoa aquecida e parada e reavalie a cada poucos minutos."
 review:
   date: 2026-11-19
   level: draft

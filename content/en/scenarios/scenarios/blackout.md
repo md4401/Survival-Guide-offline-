@@ -41,6 +41,10 @@ timeline:
   "30d":
     - "Use community or official supply points."
     - "Plan water treatment for the long term."
+details:
+  - "Think about water, food, light, heat and communication. Conserve phone battery and avoid candles near flammable items."
+tips:
+  - "Unplug appliances so a power surge does not damage them when it returns."
 review:
   date: 2026-11-19
   level: draft

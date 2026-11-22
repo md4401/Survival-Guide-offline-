@@ -21,6 +21,10 @@ related: [firstaid.dehydration, hygiene.sanitation-disease, water.boil-how]
 mistakes:
   - "Não beber para evitar ir ao banheiro."
   - "Usar o riacho como banheiro."
+details:
+  - "O principal perigo é perder líquido demais. Beba água segura em goles pequenos e frequentes e descanse."
+help:
+  - "Procure atendimento diante de sangue nas fezes, febre alta, sinais de desidratação grave ou sintomas que durem mais de um ou dois dias."
 review:
   date: 2026-11-19
   level: draft

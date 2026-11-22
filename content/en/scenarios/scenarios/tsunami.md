@@ -40,6 +40,8 @@ timeline:
     - "Beware of contaminated water and debris."
   "30d":
     - "Review your family plan and evacuation route."
+details:
+  - "Do not wait for an alert after a strong earthquake near the coast. Move inland or uphill and stay there."
 review:
   date: 2026-11-19
   level: draft

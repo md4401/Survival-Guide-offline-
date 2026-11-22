@@ -27,6 +27,10 @@ timeline:
     - "Sente, bombinha, calma."
   "24h":
     - "Descanse e evite gatilhos."
+details:
+  - "Sente-se ereto, mantenha a calma e ajude a pessoa a usar o próprio remédio de alívio. Afaste-se de gatilhos como fumaça ou poeira."
+help:
+  - "Peça resgate se a respiração não melhorar."
 review:
   date: 2026-11-19
   level: draft

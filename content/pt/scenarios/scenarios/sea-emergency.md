@@ -35,6 +35,8 @@ timeline:
     - "Racione água doce e descanse."
   "30d":
     - "Revise a segurança no mar antes da próxima viagem."
+details:
+  - "Vista um colete, envie um pedido de socorro e fique com a embarcação ou o bote."
 review:
   date: 2026-11-19
   level: draft

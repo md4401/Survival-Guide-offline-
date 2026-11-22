@@ -27,6 +27,8 @@ timeline:
     - "Suba na hora."
   "24h":
     - "Espere a água baixar."
+details:
+  - "Cânions canalizam a água rápido, mesmo de chuva distante. Suba para um ponto alto na hora."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,10 @@ related: [scenario.flood, prepare.evac-bag, disaster.landslide]
 mistakes:
   - "Perder tempo com pertences."
   - "Esperar um segundo alarme."
+details:
+  - "A ruptura de uma barragem pode causar uma enchente rápida com pouco aviso. Vá para um terreno alto assim que mandarem evacuar."
+help:
+  - "Não espere ver a água. Saia a pé se as ruas estiverem bloqueadas e evite vales de rio."
 review:
   date: 2026-11-19
   level: draft

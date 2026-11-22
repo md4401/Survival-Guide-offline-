@@ -24,6 +24,11 @@ related: [comms.radio, comms.meeting-point, comms.signals]
 mistakes:
   - "Playing videos or games."
   - "Leaving the screen on."
+details:
+  - "Every bit of battery counts when you may need to call for help. Turn off what you do not need before it is too late."
+tips:
+  - "Lower the screen brightness, close apps, switch to airplane mode and turn it off only to send a message."
+  - "Keep the phone warm in an inside pocket: cold drains batteries faster."
 review:
   date: 2026-11-19
   level: draft

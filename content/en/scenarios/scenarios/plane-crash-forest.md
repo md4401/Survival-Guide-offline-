@@ -27,6 +27,8 @@ timeline:
     - "Safety, first aid, call."
   "24h":
     - "Shelter, water, signals."
+details:
+  - "Get clear of the wreckage, treat injuries and create a visible signal. Stay near the site, since it is easier to spot."
 review:
   date: 2026-11-19
   level: draft

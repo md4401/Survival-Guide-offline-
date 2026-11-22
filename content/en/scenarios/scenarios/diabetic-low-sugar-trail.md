@@ -27,6 +27,10 @@ timeline:
     - "Sugar, rest and recheck."
   "24h":
     - "Review plan with a doctor."
+details:
+  - "If the person is awake, give quick sugar by mouth and let them rest. Do not delay."
+help:
+  - "If drowsy or unresponsive, do not give food and call for rescue."
 review:
   date: 2026-11-19
   level: draft

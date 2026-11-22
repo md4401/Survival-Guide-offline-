@@ -35,6 +35,8 @@ timeline:
     - "Ration fresh water and rest."
   "30d":
     - "Review sea safety before the following trip."
+details:
+  - "Put on a life jacket, send a distress call and stay with the vessel or raft."
 review:
   date: 2026-11-19
   level: draft

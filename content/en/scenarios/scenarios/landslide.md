@@ -37,6 +37,8 @@ timeline:
     - "Wait for a specialist to check the slope."
   "30d":
     - "Learn the signs and escape routes for another time."
+details:
+  - "Move away from the path, uphill or to the side. Listen for rumbling and watch for moving debris."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [fire.safe-site, fire.fire-ban, disaster.wildfire]
 mistakes:
   - "Tossing cigarette butts."
   - "Leaving embers warm."
+details:
+  - "Most wildfires start from human activity. Check local fire rules and use only permitted fire sites."
 review:
   date: 2026-11-19
   level: draft

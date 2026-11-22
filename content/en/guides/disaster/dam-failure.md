@@ -22,6 +22,10 @@ related: [scenario.flood, prepare.evac-bag, disaster.landslide]
 mistakes:
   - "Taking time for belongings."
   - "Waiting for a second alarm."
+details:
+  - "A dam failure can send a fast flood downstream with little warning. Move to high ground at once when told to evacuate."
+help:
+  - "Do not wait to see the water. Leave on foot if roads are blocked and avoid river valleys."
 review:
   date: 2026-11-19
   level: draft

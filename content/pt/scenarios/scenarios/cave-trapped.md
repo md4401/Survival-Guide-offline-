@@ -27,6 +27,10 @@ timeline:
     - "Pare, poupe luz e mantenha-se aquecido."
   "24h":
     - "Racione comida e água e sinalize em horários."
+details:
+  - "Fique onde está, poupe luz e conserve calor. Mover-se pode causar quedas ou mais problemas."
+help:
+  - "Quem conhece seu plano dará o alarme. O plano de viagem importa."
 review:
   date: 2026-11-19
   level: draft

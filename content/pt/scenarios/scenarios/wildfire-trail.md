@@ -27,6 +27,8 @@ timeline:
     - "Vá para solo nu ou água."
   "24h":
     - "Fique seguro e siga as autoridades."
+details:
+  - "Vá para uma área já queimada, água ou clareira se não puder superar o fogo, e cubra a boca."
 review:
   date: 2026-11-19
   level: draft

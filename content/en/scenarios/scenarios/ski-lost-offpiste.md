@@ -27,6 +27,8 @@ timeline:
     - "Stop, call, layer up."
   "24h":
     - "Shelter and wait for patrol."
+details:
+  - "Stop, assess terrain risk and avoid steep slopes. Stay visible and call for rescue."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,10 @@ related: [scenario.coldwave, shelter.snow, shelter.car-sleep, firstaid.frostbite
 mistakes:
   - "Going outside to check the weather."
   - "Overexerting while shovelling."
+details:
+  - "Wind and snow cut visibility and cool you fast. Staying put in shelter is usually safer than travelling."
+help:
+  - "If trapped in a car, run the engine only briefly with the exhaust clear of snow. Call emergency services if you can."
 review:
   date: 2026-11-19
   level: draft

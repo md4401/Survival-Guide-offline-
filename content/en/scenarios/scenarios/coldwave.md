@@ -40,6 +40,8 @@ timeline:
     - "Keep supplies for several days."
   "30d":
     - "Insulate windows and doors before the next cold wave."
+details:
+  - "Dress in layers, keep dry and protect the head, hands and feet. Check on older or vulnerable people."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,10 @@ related: [scenario.lost, comms.signals, family.children]
 mistakes:
   - "Splitting up to search."
   - "Letting children wander."
+details:
+  - "Stay together and keep children calm. Stopping early and staying put makes it easier for searchers to find a group."
+tips:
+  - "Teach children to stay put and blow a whistle if they get separated."
 review:
   date: 2026-11-19
   level: draft

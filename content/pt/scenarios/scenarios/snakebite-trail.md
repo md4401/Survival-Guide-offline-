@@ -27,6 +27,10 @@ timeline:
     - "Fique parado e espere ajuda."
   "24h":
     - "É necessário atendimento médico."
+details:
+  - "Afaste-se da cobra, mantenha a pessoa calma e parada e imobilize o membro. Não corte nem chupe a ferida."
+help:
+  - "Ligue na hora para a emergência."
 review:
   date: 2026-11-19
   level: draft

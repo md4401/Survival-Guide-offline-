@@ -27,6 +27,8 @@ timeline:
     - "Float, swim to the bank."
   "24h":
     - "Check for injuries and cold."
+details:
+  - "Float on your back with feet downstream, avoid rocks and swim to the nearest bank."
 review:
   date: 2026-11-19
   level: draft

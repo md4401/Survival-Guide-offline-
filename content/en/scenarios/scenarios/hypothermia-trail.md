@@ -27,6 +27,10 @@ timeline:
     - "Shelter, dry and insulate."
   "24h":
     - "Keep warm and watch for relapse."
+details:
+  - "Get out of wind and rain, replace wet clothes and insulate from the ground. Warm drinks help if the person is awake."
+help:
+  - "Call for rescue if shivering stops or the person becomes confused."
 review:
   date: 2026-11-19
   level: draft

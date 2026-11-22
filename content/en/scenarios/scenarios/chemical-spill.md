@@ -35,6 +35,8 @@ timeline:
     - "Wash clothes and surfaces that were exposed."
   "30d":
     - "Learn local alert signals and routes."
+details:
+  - "Get away and upwind, avoid the cloud and warn others. Go inside and seal gaps if told to shelter."
 review:
   date: 2026-11-19
   level: draft

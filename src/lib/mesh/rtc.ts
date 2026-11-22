@@ -5,6 +5,8 @@ import { Session, type Frame, type MeshNode } from './sync';
 
 const P = { raw: 'SGMR0.', zip: 'SGMR1.' };
 const CFG: RTCConfiguration = { iceServers: [] };
+/** Optional: a public STUN server so two phones on different networks can find each other. Used only when the user turns Online on. */
+const CFG_ONLINE: RTCConfiguration = { iceServers: [{ urls: 'stun:stun.l.google.com:19302' }] };
 export const rtcSupported = () => typeof RTCPeerConnection !== 'undefined';
 
 function gathered(pc: RTCPeerConnection, ms = 5000): Promise<void> {
@@ -18,15 +20,15 @@ function gathered(pc: RTCPeerConnection, ms = 5000): Promise<void> {
 const pack = (d: RTCSessionDescription | null) => packText({ type: d!.type, sdp: d!.sdp }, P);
 
 /** Host: creates the offer code to show to the other device. */
-export async function createOffer(): Promise<{ pc: RTCPeerConnection; dc: RTCDataChannel; code: string }> {
-  const pc = new RTCPeerConnection(CFG); const dc = pc.createDataChannel('mesh', { ordered: true });
+export async function createOffer(o: { online?: boolean; label?: string } = {}): Promise<{ pc: RTCPeerConnection; dc: RTCDataChannel; code: string }> {
+  const pc = new RTCPeerConnection(o.online ? CFG_ONLINE : CFG); const dc = pc.createDataChannel(o.label ?? 'mesh', { ordered: true });
   await pc.setLocalDescription(await pc.createOffer()); await gathered(pc);
   return { pc, dc, code: await pack(pc.localDescription) };
 }
 /** Guest: takes the host's code and returns the answer code to show back. The data channel arrives through `opened`. */
-export async function acceptOffer(code: string): Promise<{ pc: RTCPeerConnection; answer: string; opened: Promise<RTCDataChannel> }> {
+export async function acceptOffer(code: string, online = false): Promise<{ pc: RTCPeerConnection; answer: string; opened: Promise<RTCDataChannel> }> {
   const offer: any = await unpackText(code, P); if (offer?.type !== 'offer' || typeof offer.sdp !== 'string') throw new Error('bad-offer');
-  const pc = new RTCPeerConnection(CFG);
+  const pc = new RTCPeerConnection(online ? CFG_ONLINE : CFG);
   const opened = new Promise<RTCDataChannel>((res) => { pc.ondatachannel = (e) => res(e.channel); });
   await pc.setRemoteDescription(offer); await pc.setLocalDescription(await pc.createAnswer()); await gathered(pc);
   return { pc, answer: await pack(pc.localDescription), opened };

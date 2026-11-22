@@ -35,6 +35,8 @@ timeline:
     - "Planeje estadias maiores e suprimentos."
   "30d":
     - "Atualize seu plano de evacuação e a mochila."
+details:
+  - "Saia quando mandarem. Leve documentos, remédios, água, celular e carregador e siga as rotas oficiais."
 review:
   date: 2026-11-19
   level: draft

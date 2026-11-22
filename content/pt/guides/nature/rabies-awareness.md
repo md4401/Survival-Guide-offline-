@@ -21,6 +21,10 @@ related: [firstaid.animal-bite, firstaid.animal-attack-aftermath]
 mistakes:
   - "Esperar sintomas."
   - "Ignorar um arranhão pequeno."
+details:
+  - "A raiva pode se espalhar por mordidas ou arranhões de animais infectados. Evite contato com animais silvestres ou desconhecidos."
+help:
+  - "Lave bem a ferida com água e sabão e procure atendimento médico na hora após qualquer possível exposição."
 review:
   date: 2026-11-19
   level: draft

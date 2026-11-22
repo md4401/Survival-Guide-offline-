@@ -27,6 +27,8 @@ timeline:
     - "Check, call, CPR if needed."
   "24h":
     - "Support them until help arrives."
+details:
+  - "Check responsiveness and breathing, call for help and keep the person lying down and warm. Start CPR if they are not breathing."
 review:
   date: 2026-11-19
   level: draft

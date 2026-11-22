@@ -27,6 +27,8 @@ timeline:
     - "Reúna-se e saia."
   "24h":
     - "Fique seguro e acompanhe as atualizações."
+details:
+  - "Siga a equipe e as rotas oficiais. Deixe os pertences e saia com calma com seu grupo."
 review:
   date: 2026-11-19
   level: draft

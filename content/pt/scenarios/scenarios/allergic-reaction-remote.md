@@ -27,6 +27,10 @@ timeline:
     - "Injetor, chamada, posição."
   "24h":
     - "Avaliação no hospital."
+details:
+  - "Longe de ajuda, o tempo pesa mais. Use na hora qualquer autoinjetor prescrito, peça resgate e mantenha a pessoa deitada."
+help:
+  - "Mesmo após melhorar, a pessoa deve chegar a atendimento médico, pois os sintomas podem voltar."
 review:
   date: 2026-11-19
   level: draft

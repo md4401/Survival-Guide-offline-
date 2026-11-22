@@ -35,6 +35,8 @@ timeline:
     - "Flush pipes as officials advise."
   "30d":
     - "Clean tanks and replace filters."
+details:
+  - "Treat water by boiling or another reliable method before drinking, or use a known safe supply."
 review:
   date: 2026-11-19
   level: draft

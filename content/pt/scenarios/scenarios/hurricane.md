@@ -38,6 +38,8 @@ timeline:
     - "Veja como estão vizinhos e idosos."
   "30d":
     - "Conserte telhados e ralos. Revise seu plano."
+details:
+  - "Siga as ordens de evacuação, proteja a casa e fique longe de janelas se se abrigar."
 review:
   date: 2026-11-19
   level: draft

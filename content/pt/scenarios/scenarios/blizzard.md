@@ -36,6 +36,8 @@ timeline:
     - "Tire neve aos poucos; descanse com frequência."
   "30d":
     - "Reponha suprimentos de inverno e confira o telhado."
+details:
+  - "Fique abrigado, conserve calor e racione suprimentos. Não viaje com visibilidade zero."
 review:
   date: 2026-11-19
   level: draft

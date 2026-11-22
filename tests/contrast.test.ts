@@ -16,15 +16,15 @@ const hex = (h: string) => { let f = h.replace('#', ''); if (f.length === 3) f =
 const over = (glass: string, bg: string) => { const g = rgba(glass), b = hex(bg); const mix = (x: number, y: number) => Math.round(x * g.a + y * (1 - g.a)); return '#' + [mix(g.r, b.r), mix(g.g, b.g), mix(g.b, b.b)].map((n) => n.toString(16).padStart(2, '0')).join(''); };
 const PAIRS: Array<[string, string, number]> = [['text', 'bg', 4.5], ['text', 'surface', 4.5], ['text', 'surface-2', 4.5], ['muted', 'bg', 4.5], ['muted', 'surface', 4.5], ['accent', 'bg', 4.5], ['accent', 'surface', 4.5], ['on-neon', 'neon', 4.5], ['on-danger', 'danger', 4.5], ['danger', 'bg', 3], ['text', 'danger-bg', 4.5], ['border-strong', 'bg', 3]];
 describe('design tokens meet WCAG AA', () => {
-  for (const th of ['dark', 'light', 'red']) for (const [fg, bg, min] of PAIRS) {
+  for (const th of ['dark', 'amber', 'ocean', 'orange', 'violet', 'light', 'red']) for (const [fg, bg, min] of PAIRS) {
     if (th === 'red' && fg === 'danger') continue;
     it(`${th}: ${fg} on ${bg} ≥ ${min}`, () => { const t = theme(th); expect(t[fg] && t[bg], `${fg}/${bg}`).toBeTruthy(); expect(ratio(t[fg], t[bg])).toBeGreaterThanOrEqual(min); });
   }
-  for (const th of ['dark', 'light', 'red']) for (const fg of ['text', 'muted']) {
+  for (const th of ['dark', 'amber', 'ocean', 'orange', 'violet', 'light', 'red']) for (const fg of ['text', 'muted']) {
     it(`${th}: ${fg} on glass buttons, even over the brightest background glow, ≥ 4.5`, () => {
       const tk = theme(th); const base = tk['glow-a'].startsWith('rgba') ? over(tk['glow-a'], tk.bg) : tk.bg;
       expect(ratio(tk[fg], over(tk['glass-bg'], base))).toBeGreaterThanOrEqual(4.5);
     });
   }
-  it('uses the field-kit amber', () => { expect(theme('dark').neon).toBe('#ffad33'); });
+  it('default palette is Forest', () => { expect(theme('dark').neon).toBe('#b6e24b'); });
 });

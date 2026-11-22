@@ -21,6 +21,10 @@ related: [firstaid.animal-bite, firstaid.animal-attack-aftermath]
 mistakes:
   - "Waiting for symptoms."
   - "Treating a small scratch lightly."
+details:
+  - "Rabies can spread through bites or scratches from infected animals. Avoid contact with wild or unknown animals."
+help:
+  - "Wash the wound well with soap and water and seek medical care right away after any possible exposure."
 review:
   date: 2026-11-19
   level: draft

@@ -29,6 +29,10 @@ timeline:
     - "Apoie os resgatistas com informações."
   "7d":
     - "Mantenha contato com as equipes de resgate."
+details:
+  - "Procure perto do último ponto conhecido, chame e use apitos. Avise a emergência cedo."
+tips:
+  - "Ensine crianças a ficar paradas, abraçar uma árvore e soprar o apito se se perderem."
 review:
   date: 2026-11-19
   level: draft

@@ -37,6 +37,8 @@ timeline:
     - "Espere um engenheiro avaliar a encosta."
   "30d":
     - "Aprenda os sinais e rotas de fuga para a próxima vez."
+details:
+  - "Afaste-se do caminho, para cima ou para o lado. Ouça ronco e observe entulho em movimento."
 review:
   date: 2026-11-19
   level: draft

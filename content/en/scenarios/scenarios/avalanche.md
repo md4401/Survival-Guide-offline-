@@ -35,6 +35,8 @@ timeline:
     - "Seek medical checks after burial."
   "30d":
     - "Take avalanche training before going again."
+details:
+  - "Get off the slope sideways if caught, and protect an air space around your face."
 review:
   date: 2026-11-19
   level: draft

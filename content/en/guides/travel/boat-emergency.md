@@ -22,6 +22,10 @@ related: [prepare.boat-kit, firstaid.hypothermia, comms.signals]
 mistakes:
   - "Swimming for shore far away."
   - "Removing the lifejacket."
+details:
+  - "Put on life jackets first and stay with the boat if it floats: it is easier to spot than a person."
+help:
+  - "Send a distress call with your position if you have a radio or phone."
 review:
   date: 2026-11-19
   level: draft

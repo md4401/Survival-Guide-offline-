@@ -27,6 +27,10 @@ timeline:
     - "Stop and rest, check symptoms."
   "24h":
     - "Go down if not better."
+details:
+  - "Headache, nausea and fatigue on a fast climb can signal altitude illness. Stop climbing and rest."
+help:
+  - "If symptoms get worse, go down at once. Confusion, loss of balance or breathlessness at rest is an emergency."
 review:
   date: 2026-11-19
   level: draft

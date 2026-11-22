@@ -24,6 +24,12 @@ related: [scenario.storm, scenario.flood, prepare.family-plan]
 mistakes:
   - "Sair durante o centro calmo."
   - "Dirigir por água de enchente."
+details:
+  - "Ventos fortes, alagamentos e maré de tempestade são os maiores riscos. Decida cedo se vai evacuar ou se abrigar num prédio resistente."
+help:
+  - "O olho calmo pode ser seguido de ventos fortes de novo. Fique dentro até as autoridades avisarem que acabou."
+tips:
+  - "Encha recipientes de água, carregue aparelhos e leve objetos de valor e documentos para um local alto e seco."
 review:
   date: 2026-11-19
   level: draft

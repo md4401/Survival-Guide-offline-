@@ -27,6 +27,8 @@ timeline:
     - "Float, group, signal."
   "24h":
     - "Ration water and keep warm."
+details:
+  - "Put on life jackets, stay with the boat and group, and send a distress call. Keep warm and conserve energy."
 review:
   date: 2026-11-19
   level: draft

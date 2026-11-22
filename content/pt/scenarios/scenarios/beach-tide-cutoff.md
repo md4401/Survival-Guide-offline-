@@ -27,6 +27,10 @@ timeline:
     - "Suba e chame."
   "24h":
     - "Espere a maré baixar."
+details:
+  - "A maré subindo pode fechar rotas rápido. Vá para terreno mais alto ou uma saída conhecida antes que a água chegue."
+help:
+  - "Não tente contornar rochas a nado. Ligue para a emergência se não conseguir sair."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [hygiene.toilet, hygiene.laundry]
 mistakes:
   - "Enxaguar sem sabão."
   - "Secar em pano sujo."
+details:
+  - "Lavar com sabão por cerca de 20 segundos remove os germes muito melhor que um enxágue rápido. Esfregue palmas, costas, entre os dedos e os polegares."
 review:
   date: 2026-11-19
   level: draft

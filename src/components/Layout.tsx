@@ -11,7 +11,7 @@ const TABS: Array<[string, string, string]> = [
 ];
 /** Which tab stays highlighted for each route. */
 const TAB_OF: Record<string, string> = {
-  guide: 'explore', guides: 'explore', scenarios: 'explore', search: 'explore', library: 'explore', learn: 'explore', assistant: 'explore',
+  guide: 'explore', guides: 'explore', games: 'explore', scenarios: 'explore', search: 'explore', library: 'explore', learn: 'explore', assistant: 'explore',
   compass: 'tools', gps: 'tools', torch: 'tools', whistle: 'tools', numbers: 'tools', signal: 'tools', trail: 'tools', medcard: 'tools', silent: 'tools',
   inventory: 'prepare', crisis: 'prepare',
   world: 'more', circles: 'more', messages: 'more', settings: 'more', system: 'more', plans: 'more', about: 'more', legal: 'more',

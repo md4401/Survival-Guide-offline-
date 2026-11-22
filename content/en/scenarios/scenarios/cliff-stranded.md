@@ -27,6 +27,10 @@ timeline:
     - "Secure yourself and call."
   "24h":
     - "Keep warm and conserve energy."
+details:
+  - "Do not attempt to climb or descend an unsafe ledge. Stay still, keep warm and signal for help."
+help:
+  - "Call emergency services and share your position."
 review:
   date: 2026-11-19
   level: draft

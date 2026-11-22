@@ -27,6 +27,10 @@ timeline:
     - "Escape, remove stingers, check for allergy."
   "24h":
     - "Watch for swelling or fever."
+details:
+  - "Cover your face and head and move away quickly, ideally into a building or vehicle."
+help:
+  - "Call emergency services for many stings, trouble breathing or swelling of the face."
 review:
   date: 2026-11-19
   level: draft

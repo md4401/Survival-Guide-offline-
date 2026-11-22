@@ -22,6 +22,10 @@ related: [scenario.house-fire, comms.signals]
 mistakes:
   - "Usar o elevador."
   - "Subir ao telhado sem conhecer o caminho."
+details:
+  - "Use a escada, não o elevador. Fique abaixado sob a fumaça e feche as portas atrás de você para retardar o fogo."
+help:
+  - "Se ficar preso, vede as frestas da porta com pano úmido, sinalize numa janela e ligue para a emergência."
 review:
   date: 2026-11-19
   level: draft

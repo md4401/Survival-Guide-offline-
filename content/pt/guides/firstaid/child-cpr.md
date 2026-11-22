@@ -22,6 +22,10 @@ related: [firstaid.cpr, firstaid.infant-choking]
 mistakes:
   - "Parar para checar com muita frequência."
   - "Comprimir com pouca força."
+details:
+  - "Crianças e bebês têm o peito menor, então as compressões são mais suaves e menos profundas. Um instrutor treinado pode mostrar a técnica exata."
+help:
+  - "Ligue na hora para a emergência e siga as instruções do atendente. Não pare até a ajuda assumir."
 review:
   date: 2026-11-19
   level: draft

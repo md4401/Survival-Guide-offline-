@@ -35,6 +35,8 @@ timeline:
     - "Seek medical and emotional support."
   "30d":
     - "Join checks on building safety in your area."
+details:
+  - "Protect your airway from dust and signal with sound instead of shouting. Stay where you are unless it is unsafe."
 review:
   date: 2026-11-19
   level: draft

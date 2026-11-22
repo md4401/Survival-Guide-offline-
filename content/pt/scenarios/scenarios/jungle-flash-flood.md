@@ -27,6 +27,8 @@ timeline:
     - "Suba e conte as pessoas."
   "24h":
     - "Fique no alto até a água baixar."
+details:
+  - "Riachos sobem rápido com chuva a montante. Vá para um terreno alto e evite leitos secos de rio."
 review:
   date: 2026-11-19
   level: draft

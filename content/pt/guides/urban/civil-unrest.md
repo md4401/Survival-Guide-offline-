@@ -22,6 +22,8 @@ related: [urban.crowd-safety, urban.active-threat]
 mistakes:
   - "Ficar para filmar."
   - "Entrar em confronto."
+details:
+  - "Saia cedo da região e evite multidões, cordões policiais e itens inflamáveis. Mantenha a calma e afaste-se do centro."
 review:
   date: 2026-11-19
   level: draft

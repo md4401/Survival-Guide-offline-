@@ -21,6 +21,10 @@ related: [food.wild-plants, nature.poisonous-mushrooms, nature.berries-caution]
 mistakes:
   - "Confiar em testes populares."
   - "Imitar o que os animais comem."
+details:
+  - "Nunca coma planta ou cogumelo silvestre que você não consiga identificar com certeza. Muitas espécies comestíveis têm parecidas venenosas."
+help:
+  - "Se alguém comer algo duvidoso, ligue para o centro de intoxicação ou a emergência e guarde uma amostra."
 review:
   date: 2026-11-19
   level: draft

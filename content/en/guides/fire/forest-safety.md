@@ -22,6 +22,8 @@ related: [disaster.wildfire, fire.fire-extinguish-camp]
 mistakes:
   - "Lighting fires in strong wind."
   - "Leaving embers that are still hot."
+details:
+  - "Forest fires move fast uphill and with the wind. Keep an escape route and watch the wind direction."
 review:
   date: 2026-11-19
   level: draft

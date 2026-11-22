@@ -24,6 +24,12 @@ related: [scenario.storm, scenario.flood, prepare.family-plan]
 mistakes:
   - "Going outside in the calm centre."
   - "Driving through floodwater."
+details:
+  - "Strong winds, flooding and storm surge are the biggest risks. Decide early whether to evacuate or to shelter in a strong building."
+help:
+  - "The calm eye can be followed by strong winds again. Stay inside until officials say it is over."
+tips:
+  - "Fill water containers, charge devices, and move valuables and documents to a high, dry place."
 review:
   date: 2026-11-19
   level: draft

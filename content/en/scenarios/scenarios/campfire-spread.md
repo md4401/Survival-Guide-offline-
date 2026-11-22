@@ -27,6 +27,10 @@ timeline:
     - "Put out small flames or evacuate."
   "24h":
     - "Report and avoid the area."
+details:
+  - "Act fast while the fire is small: remove fuel and douse it with water or soil, while keeping yourself safe."
+help:
+  - "If it grows beyond control, leave and call emergency services."
 review:
   date: 2026-11-19
   level: draft

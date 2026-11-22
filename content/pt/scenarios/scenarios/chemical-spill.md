@@ -35,6 +35,8 @@ timeline:
     - "Lave roupas e superfícies expostas."
   "30d":
     - "Aprenda os sinais de alerta e rotas locais."
+details:
+  - "Afaste-se contra o vento, evite a nuvem e avise os outros. Entre e vede frestas se mandarem se abrigar."
 review:
   date: 2026-11-19
   level: draft

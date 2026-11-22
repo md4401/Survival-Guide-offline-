@@ -21,6 +21,10 @@ related: [tools.rope-safety, comms.phone-sos]
 mistakes:
   - "Improvising a climb to save time."
   - "Trusting a knot you learned last night."
+details:
+  - "Rope rescue is a skill that needs training. Mistakes can cause falls and rope failure."
+help:
+  - "If someone is stuck on a rope or cliff, call emergency services and avoid improvised rescue."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,12 @@ related: [fire.forest-safety, fire.fire-extinguish-camp, disaster.wildfire]
 mistakes:
   - "Lighting under overhanging branches."
   - "Fires on windy days."
+details:
+  - "A safe fire site is on bare ground, away from dry grass, branches and tents, and sheltered from wind."
+help:
+  - "Put the fire fully out before you leave or sleep. Never leave it unattended."
+tips:
+  - "Clear a circle of ground and keep water or soil beside the fire."
 review:
   date: 2026-11-19
   level: draft

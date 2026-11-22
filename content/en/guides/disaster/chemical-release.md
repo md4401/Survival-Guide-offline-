@@ -22,6 +22,10 @@ related: [disaster.gas-leak, firstaid.chemical-burn, firstaid.poisoning]
 mistakes:
   - "Walking into the cloud."
   - "Mixing cleaning products."
+details:
+  - "Move away and upwind or crosswind, and go indoors if told to shelter. Chemical clouds can spread quickly."
+help:
+  - "Follow official instructions. Call emergency services and say what you smelled or saw, without going back."
 review:
   date: 2026-11-19
   level: draft

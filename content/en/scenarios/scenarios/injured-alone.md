@@ -27,6 +27,8 @@ timeline:
     - "Treat bleeding and call for help."
   "24h":
     - "Stay warm and visible near the path."
+details:
+  - "Stop, assess and protect yourself from cold and further harm. Signal and stay visible."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,8 @@ timeline:
     - "Descend and crouch low."
   "24h":
     - "Check for burns and hearing problems."
+details:
+  - "Leave the ridge at once. Avoid lone trees and metal, and crouch low with feet together if caught."
 review:
   date: 2026-11-19
   level: draft

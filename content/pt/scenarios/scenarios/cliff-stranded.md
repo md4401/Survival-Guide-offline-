@@ -27,6 +27,10 @@ timeline:
     - "Segure-se e chame."
   "24h":
     - "Mantenha-se aquecido e poupe energia."
+details:
+  - "Não tente subir nem descer uma saliência insegura. Fique parado, aquecido e sinalize por ajuda."
+help:
+  - "Ligue para a emergência e informe sua posição."
 review:
   date: 2026-11-19
   level: draft

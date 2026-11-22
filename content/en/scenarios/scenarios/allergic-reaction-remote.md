@@ -27,6 +27,10 @@ timeline:
     - "Injector, call, position."
   "24h":
     - "Hospital check."
+details:
+  - "Far from help, time matters more. Use any prescribed auto-injector at once, call for rescue and keep the person lying down."
+help:
+  - "Even after improving, the person must reach medical care, since symptoms can return."
 review:
   date: 2026-11-19
   level: draft

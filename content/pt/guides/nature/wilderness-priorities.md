@@ -21,6 +21,8 @@ related: [shelter.emergency, water.find, comms.signals]
 mistakes:
   - "Caçar antes de abrigar-se."
   - "Beber água insegura por sede."
+details:
+  - "Pense em ordem: segurança, manter-se aquecido e seco, água, ser encontrado e só depois comida. A comida é a necessidade menos urgente."
 review:
   date: 2026-11-19
   level: draft

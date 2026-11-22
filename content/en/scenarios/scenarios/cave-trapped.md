@@ -27,6 +27,10 @@ timeline:
     - "Stop, conserve light, keep warm."
   "24h":
     - "Ration food and water, signal at set times."
+details:
+  - "Stay where you are, save light and conserve warmth. Moving can lead to falls or deeper trouble."
+help:
+  - "Whoever knows your plan will raise the alarm. A trip plan matters."
 review:
   date: 2026-11-19
   level: draft

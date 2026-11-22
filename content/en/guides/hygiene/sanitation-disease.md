@@ -22,6 +22,10 @@ related: [firstaid.dehydration, hygiene.toilet, water.disinfect]
 mistakes:
   - "Using the same water for drinking and washing."
   - "Ignoring dehydration."
+details:
+  - "Most outbreaks come from water or food touched by waste. Safe toilets, clean water and handwashing break the chain."
+tips:
+  - "Place toilets well away from water sources and cover waste."
 review:
   date: 2026-11-19
   level: draft

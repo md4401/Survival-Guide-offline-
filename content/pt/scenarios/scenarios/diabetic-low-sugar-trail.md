@@ -27,6 +27,10 @@ timeline:
     - "Açúcar, repouso e reveja."
   "24h":
     - "Reveja o plano com um médico."
+details:
+  - "Se a pessoa está acordada, dê açúcar rápido pela boca e deixe-a descansar. Não demore."
+help:
+  - "Se estiver sonolenta ou sem resposta, não dê comida e peça resgate."
 review:
   date: 2026-11-19
   level: draft

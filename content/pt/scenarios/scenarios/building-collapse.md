@@ -35,6 +35,8 @@ timeline:
     - "Busque apoio médico e emocional."
   "30d":
     - "Participe de avaliações de segurança de prédios na região."
+details:
+  - "Proteja as vias aéreas da poeira e sinalize com som em vez de gritar. Fique onde está, a menos que seja inseguro."
 review:
   date: 2026-11-19
   level: draft

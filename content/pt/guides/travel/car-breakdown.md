@@ -22,6 +22,10 @@ related: [travel.flat-tire, prepare.hot-car-kit, prepare.winter-car]
 mistakes:
   - "Ficar entre o carro e o tráfego."
   - "Tentar consertar num local perigoso."
+details:
+  - "Tire o carro da pista se puder, ligue o pisca-alerta e mantenha todos longe do tráfego."
+tips:
+  - "Coloque o triângulo de sinalização atrás do carro quando for seguro."
 review:
   date: 2026-11-19
   level: draft

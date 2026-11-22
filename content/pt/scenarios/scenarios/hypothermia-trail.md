@@ -27,6 +27,10 @@ timeline:
     - "Abrigue, seque e isole."
   "24h":
     - "Mantenha aquecido e observe recaídas."
+details:
+  - "Saia do vento e da chuva, troque as roupas molhadas e isole do chão. Bebidas quentes ajudam se a pessoa estiver acordada."
+help:
+  - "Peça resgate se os tremores pararem ou a pessoa ficar confusa."
 review:
   date: 2026-11-19
   level: draft

@@ -35,6 +35,8 @@ timeline:
     - "Siga a orientação oficial para voltar para casa."
   "30d":
     - "Faça os exames de saúde recomendados."
+details:
+  - "Entre, fique dentro e siga as instruções oficiais. Retire a roupa externa se contaminada e lave-se."
 review:
   date: 2026-11-19
   level: draft

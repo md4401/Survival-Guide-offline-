@@ -29,6 +29,8 @@ timeline:
     - "At first light, mark a clear signal."
   "7d":
     - "If not found, set up a longer camp near water."
+details:
+  - "Do not wander in the dark. Stop, shelter, stay warm and wait for daylight."
 review:
   date: 2026-11-19
   level: draft

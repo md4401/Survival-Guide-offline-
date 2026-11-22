@@ -21,6 +21,10 @@ related: [firstaid.poisoning, food.wild-plants, myths.dangerous]
 mistakes:
   - "Cooking them to make them safe."
   - "Waiting for symptoms before calling."
+details:
+  - "Some deadly mushrooms look like edible ones and cooking does not make them safe. Do not eat wild mushrooms."
+help:
+  - "If someone may have eaten a wild mushroom, call the poison centre or emergency services even without symptoms."
 review:
   date: 2026-11-19
   level: draft

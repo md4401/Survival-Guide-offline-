@@ -24,6 +24,10 @@ related: [scenario.flood, food.preserve, water.disinfect]
 mistakes:
   - "Keeping food because it looks fine."
   - "Washing food with floodwater."
+details:
+  - "Food that touched floodwater, or that thawed after a long power cut, can make you sick. When in doubt, throw it out."
+tips:
+  - "Keep fridge doors closed during an outage to keep food cold longer."
 review:
   date: 2026-11-19
   level: draft

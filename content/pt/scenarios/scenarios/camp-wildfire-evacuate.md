@@ -27,6 +27,8 @@ timeline:
     - "Saia e chame."
   "24h":
     - "Fique em local seguro e siga as autoridades."
+details:
+  - "Saia cedo e por uma rota planejada. Avise os outros, leve o essencial e mantenha-se longe de vegetação seca."
 review:
   date: 2026-11-19
   level: draft

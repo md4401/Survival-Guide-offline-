@@ -27,6 +27,10 @@ timeline:
     - "Ar livre e chame."
   "24h":
     - "Faça avaliação médica."
+details:
+  - "Queimar combustível ou carvão dentro de uma barraca pode causar intoxicação por monóxido de carbono. Leve todos para o ar livre na hora."
+help:
+  - "Ligue para a emergência. Nunca volte a dormir na mesma barraca."
 review:
   date: 2026-11-19
   level: draft

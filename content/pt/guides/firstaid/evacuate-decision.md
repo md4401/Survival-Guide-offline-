@@ -21,6 +21,10 @@ related: [comms.phone-sos, tools.stretcher, firstaid.spinal-injury]
 mistakes:
   - "Sair andando com tornozelo ferido."
   - "Dividir mal o grupo."
+details:
+  - "Evacue cedo quando o risco aumenta: é mais fácil voltar do que fugir tarde. Saia se as autoridades mandarem."
+tips:
+  - "Deixe uma mochila pronta e leve documentos, remédios, água e celular carregado."
 review:
   date: 2026-11-19
   level: draft

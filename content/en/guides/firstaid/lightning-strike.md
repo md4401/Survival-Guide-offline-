@@ -22,6 +22,10 @@ related: [firstaid.cpr, scenario.storm, weather.read-sky]
 mistakes:
   - "Waiting for the storm to end before helping."
   - "Moving someone who may have a neck injury."
+details:
+  - "Lightning can stop the heart and breathing. Quick CPR on someone who is not breathing can save a life."
+help:
+  - "Call emergency services for anyone struck, even if they seem fine."
 review:
   date: 2026-11-19
   level: draft

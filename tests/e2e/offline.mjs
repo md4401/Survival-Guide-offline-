@@ -74,7 +74,7 @@ try {
   await go('world/cmap', 'svg circle'); await page.waitForFunction(() => document.querySelectorAll('main svg circle').length > 1000, null, { timeout: 15000 }).catch(() => {}); check('climate map plots 1000+ cities', (await page.$$eval('main svg circle', (e) => e.length)) > 1000);
   await go('world/numbers', 'section.card'); await page.waitForSelector('text=250 countries and territories'); check('world in numbers', true);
   await go('guide/water.diy-filter', 'ol.steps li');
-  await page.click('button:has-text("Report an error")'); await page.fill('textarea', 'step 3 unclear'); await page.click('button.btn-danger');
+  await page.click('button:has-text("Report an error")'); await page.fill('textarea[placeholder="What is wrong or unclear?"]', 'step 3 unclear'); await page.click('main button.btn-danger');
   await page.waitForSelector('[role=status]:has-text("Saved on this device")'); check('error report saved offline', true);
   await go('settings', 'input[type=password]');
   await page.waitForSelector('text=Saved error reports (1)'); check('report listed in settings', true);
@@ -129,7 +129,7 @@ try {
     await go('library/scales', 'main'); check('heat index calculator works', (await page.textContent('main')).includes('°C'));
     await go('learn/quiz', 'main'); await page.click('main section button >> nth=0'); check('quiz gives feedback', (await page.textContent('main')).length > 40);
     const gated = ['trail', 'medcard', 'silent', 'inventory', 'learn/drill'];
-    for (const h of gated) { await go(h, 'main'); check(`#/${h} is gated for normal users`, (await page.textContent('main')).includes('not available yet')); }
+    for (const h of gated) { await go(h, 'main'); check(`#/${h} is free for everyone`, !(await page.textContent('main')).includes('not available yet')); }
     await go('settings', 'select'); await page.check('input[type=checkbox] >> nth=2');
     for (const h of ['guide/comms.signals', 'guide/firstaid.triage', 'guide/shelter.fire']) { await go(h, 'ol.steps li'); check(`${h} (draft) renders in Developer mode`, true); }
     for (const h of gated) { await go(h, 'main'); check(`#/${h} opens in Developer mode`, !(await page.textContent('main')).includes('not available yet')); }
@@ -184,6 +184,11 @@ try {
     await page.click('button.btn-danger'); check('CPR metronome stops', true);
     await go('tools/lightning', 'button.primary'); await page.click('button.primary'); await wait(1200); await page.click('button.btn-danger'); await page.waitForSelector('text=Close: take shelter now'); check('lightning meter warns when thunder is close', true);
     await go('tools/ration', 'input'); await page.waitForSelector('text=per person per day'); check('ration plan shows days and per-person amounts', (await page.textContent('main')).includes('per person per day'));
+    await go('tools', '.tool-wrap'); await page.fill('input[type=search]', 'compass'); check('tools search filters', (await page.$$eval('.tool', (e) => e.length)) >= 1 && (await page.$$eval('.tool', (e) => e.length)) < 5);
+    await page.fill('input[type=search]', ''); await page.click('.tool-wrap .fav >> nth=0'); check('tool favourite appears at the top', (await page.textContent('main')).includes('Favourites'));
+    await go('tools/trip', 'ul.list li'); check('trip checklist generates items', (await page.$$eval('ul.list li', (e) => e.length)) > 10);
+    await go('tools/stars', 'svg[role=img]'); check('star map renders', !!(await page.$('svg[role=img]')));
+    await go('tools/contractions', 'button.help-btn'); await page.click('button.help-btn'); check('contraction timer starts', !!(await page.$('[role=timer]')));
     await go('tools/incident', 'button:has-text("Tourniquet applied")'); await page.click('button:has-text("Tourniquet applied")'); await page.waitForSelector('text=Tourniquet time'); check('incident log stamps a tourniquet time', true);
     await go('tools/coords', 'input'); await page.fill('input >> nth=0', '37.4220'); await page.fill('input >> nth=1', '-122.0841'); await page.waitForSelector('text=849VCWC8+R'); check('coordinate converter shows UTM and Plus Code', true);
     await go('tools/foodsafe', 'button.primary'); await page.click('button.primary'); await page.waitForSelector('text=Still within the safe time'); check('food safety timer starts', true);
@@ -197,11 +202,37 @@ try {
     await go('guide/water.find', '.cat-art'); check('every guide has a topic banner', (await page.$('svg.cat-art')) !== null);
     await go('figures', 'figure.fig'); check('illustration gallery lists 26 drawings', (await page.$$eval('figure.fig', (e) => e.length)) === 26);
   }
+  // Games
+  {
+    await go('games', '.game-card'); check('games hub lists 36 games', (await page.$$eval('.game-card', (e) => e.length)) === 36);
+    await go('games/memory', '.gm-cell'); await page.click('.gm-cell >> nth=0'); await page.click('.gm-cell >> nth=1'); check('memory flips cards', (await page.$$eval('.gm-cell', (e) => e.length)) === 16);
+    await go('games/ttt', 'button:has-text("Start")'); check('tic-tac-toe offers bot, same phone and other phone', (await page.$$eval('button.chip', (e) => e.length)) === 3 && (await page.textContent('main')).includes('Friend on another phone')); await page.click('button:has-text("Start") >> nth=0'); await page.waitForSelector('.gm-cell'); await page.click('.gm-cell >> nth=4'); await page.waitForFunction(() => [...document.querySelectorAll('.gm-cell')].filter((c) => c.textContent).length === 2, null, { timeout: 5000 }); check('tic-tac-toe bot answers', true);
+    await go('games/g2048', '.tile'); check('2048 renders 16 tiles', (await page.$$eval('.tile', (e) => e.length)) === 16);
+    await go('games/sudoku', '.sdk-c'); check('sudoku renders 81 cells with givens', (await page.$$eval('.sdk-c', (e) => e.length)) === 81 && (await page.$$eval('.sdk-c.given', (e) => e.length)) > 30);
+    await go('games/four', 'button:has-text("Start")'); await page.click('button:has-text("Start") >> nth=1'); await page.waitForSelector('.disc'); await page.click('.disc >> nth=3'); await page.click('.disc >> nth=4'); check('four in a row: same phone alternates colours', (await page.$$eval('.disc.d1, .disc.d2', (e) => e.length)) === 2);
+    await go('games/reversi', 'button:has-text("Start")'); await page.click('button:has-text("Start") >> nth=0'); await page.waitForSelector('.rv-c'); check('reversi shows 4 starting stones', (await page.$$eval('.stone', (e) => e.length)) === 4);
+    await go('games/snake', '.sn'); check('snake grid renders', (await page.$$eval('.sn', (e) => e.length)) === 196);
+    await go('games/wordle', 'input'); await page.fill('input', 'water'); await page.click('button.primary'); check('word guess accepts a guess', (await page.$$eval('.wd-c.hit, .wd-c.near, .wd-c.miss', (e) => e.length)) === 5);
+    await go('games/mancala', 'button:has-text("Start")'); await page.click('button:has-text("Start") >> nth=0'); await page.waitForSelector('.mc-pit'); await page.click('.mc-pit:not(.them) >> nth=2'); check('mancala sows seeds', (await page.textContent('main')).includes('You 1'));
+    await go('games/chess', 'button:has-text("Start")'); await page.click('button:has-text("Start") >> nth=0'); await page.waitForSelector('.bd'); await page.click('.bd >> nth=52'); await page.click('.bd >> nth=36'); await page.waitForFunction(() => document.querySelectorAll('.bd')[36].textContent !== '', null, { timeout: 5000 }); await page.waitForFunction(() => document.querySelector('main').textContent.includes('Your turn'), null, { timeout: 10000 }); check('chess: e4 is accepted and the phone answers', (await page.$$eval('.bd', (e) => e.filter((b) => b.querySelector('.cp')?.textContent).length)) === 32);
+    await go('games/checkers', 'button:has-text("Start")'); await page.click('button:has-text("Start") >> nth=1'); await page.waitForSelector('.bd'); check('checkers shows 24 pieces', (await page.$$eval('.ck', (e) => e.length)) === 24);
+    await go('games/dots', 'button:has-text("Start")'); await page.click('button:has-text("Start") >> nth=1'); await page.waitForSelector('.dg-e'); check('dots and boxes draws 40 lines', (await page.$$eval('.dg-e', (e) => e.length)) === 40);
+    await go('games/solitaire', '.kl-tab'); check('solitaire deals 28 tableau cards', (await page.$$eval('.kl-col .kcard', (e) => e.length)) === 28);
+    await go('games/flow', '.fl-c'); check('flow grid renders', (await page.$$eval('.fl-c', (e) => e.length)) === 25);
+    await go('games/blocks', '.bp-c'); check('block puzzle renders', (await page.$$eval('.bp-c', (e) => e.length)) === 64 && (await page.$$eval('.bp-piece', (e) => e.length)) === 3);
+    await go('games/wsearch', '.ws-c'); check('word search renders 81 letters', (await page.$$eval('.ws-c', (e) => e.length)) === 81);
+    await go('games/yatzy', 'button.primary'); await page.click('button.primary'); check('yatzy rolls dice', (await page.$$eval('.gm-die', (e) => e.length)) === 5);
+    await go('games/tower', 'canvas.arc'); await page.click('button.primary'); await page.waitForTimeout(300); await page.click('button.primary'); check('tower: second tap drops a block', (await page.textContent('main')).includes('Points: 1') || (await page.textContent('main')).includes('Game over'));
+    await go('games/flappy', 'canvas.arc'); await page.click('button.primary'); await page.waitForTimeout(500); check('flappy runs without errors', true);
+    await go('games/darts', 'svg[role=img]'); await page.click('button.primary'); await page.click('button.primary'); check('darts records a throw', (await page.textContent('main')).includes('Darts left: 8'));
+    await go('games/pong', 'button:has-text("Start")'); await page.click('button:has-text("Start") >> nth=0'); await page.waitForSelector('canvas.arc'); check('pong canvas renders', true);
+    await go('games/mines', '.gm-cell'); await page.click('.gm-cell >> nth=14'); check('minesweeper opens a square', (await page.$$eval('.gm-cell.open', (e) => e.length)) >= 1);
+  }
   // Structure: five tabs, Explore and More hubs, grouped scenarios
   {
     await go('', '.tabbar'); const tabs = await page.$$eval('.tabbar a', (e) => e.length); check('tab bar has 5 tabs', tabs === 5, `(${tabs})`);
     await go('explore', '.cat-tile'); const cards = await page.$$eval('.hub-card', (e) => e.length); const tiles = await page.$$eval('.cat-tile', (e) => e.length);
-    check('explore hub has 4 cards and topic tiles', cards === 4 && tiles >= 10, `(${cards}, ${tiles})`);
+    check('explore hub has 5 cards and topic tiles', cards === 5 && tiles >= 10, `(${cards}, ${tiles})`);
     check('explore keeps its own tab highlighted', (await page.$eval('.tabbar a[aria-current=page]', (e) => e.getAttribute('href'))) === '#/explore');
     await go('guides/nature', 'h2'); check('a topic tile opens that topic', (await page.$$eval('button.primary', (e) => e.length)) >= 1);
     await go('more', '.row-link'); check('more hub lists 8 entries', (await page.$$eval('.row-link', (e) => e.length)) === 8);

@@ -22,6 +22,10 @@ related: [comms.radio, scenario.blackout]
 mistakes:
   - "Leaving shelter before officials say so."
   - "Spreading rumours."
+details:
+  - "Getting inside, staying inside and following official radio or text instructions is the usual guidance. Distance and shielding reduce exposure."
+tips:
+  - "Close windows and doors, switch off ventilation that draws outside air, and keep a battery radio nearby."
 review:
   date: 2026-11-19
   level: draft

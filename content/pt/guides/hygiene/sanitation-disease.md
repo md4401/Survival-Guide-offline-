@@ -22,6 +22,10 @@ related: [firstaid.dehydration, hygiene.toilet, water.disinfect]
 mistakes:
   - "Usar a mesma água para beber e lavar."
   - "Ignorar a desidratação."
+details:
+  - "A maioria dos surtos vem de água ou alimento tocado por dejetos. Banheiros seguros, água limpa e lavar as mãos quebram a cadeia."
+tips:
+  - "Instale banheiros bem longe das fontes de água e cubra os dejetos."
 review:
   date: 2026-11-19
   level: draft

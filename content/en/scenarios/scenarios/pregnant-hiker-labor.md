@@ -27,6 +27,8 @@ timeline:
     - "Call, shelter and prepare."
   "24h":
     - "Get medical care for both."
+details:
+  - "Call emergency services, find shelter and keep the person calm and warm. Do not pull on the baby."
 review:
   date: 2026-11-19
   level: draft

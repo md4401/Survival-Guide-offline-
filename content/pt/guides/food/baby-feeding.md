@@ -22,6 +22,10 @@ related: [family.pregnancy-baby, water.disinfect, family.children]
 mistakes:
   - "Diluir a fórmula para durar mais."
   - "Usar água sem tratar."
+details:
+  - "Bebês precisam de leite seguro e mamadeiras limpas. Prepare as mamadas com água segura e lave as mãos antes."
+help:
+  - "Procure um profissional de saúde se o bebê recusar a mamada, vomitar muito ou parecer muito sonolento."
 review:
   date: 2026-11-19
   level: draft

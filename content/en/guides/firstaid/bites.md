@@ -22,6 +22,10 @@ mistakes:
   - "Cutting the bite or sucking venom."
   - "Applying a tight tourniquet."
   - "Trying to catch the animal."
+details:
+  - "Most bites and stings are minor, but some cause severe allergic reactions or carry disease. Clean the area and watch for changes."
+help:
+  - "Call emergency services for trouble breathing, swelling of face or throat, or a bite from a snake or unknown animal."
 review:
   date: 2026-11-19
   level: draft

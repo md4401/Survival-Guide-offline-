@@ -36,6 +36,8 @@ timeline:
     - "Veja vizinhos e familiares."
   "30d":
     - "Revise seu plano de segurança."
+details:
+  - "Evite a região e mantenha a calma. Se for pego, acompanhe o fluxo em direção à borda, longe de confrontos."
 review:
   date: 2026-11-19
   level: draft

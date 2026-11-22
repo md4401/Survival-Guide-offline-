@@ -27,6 +27,8 @@ timeline:
     - "Sombra, água e sinal."
   "24h":
     - "Fique na sombra e poupe esforço."
+details:
+  - "Um veículo é mais fácil de achar do que uma pessoa a pé. Fique com ele, faça sombra e sinalize."
 review:
   date: 2026-11-19
   level: draft

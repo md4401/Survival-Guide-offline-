@@ -27,6 +27,10 @@ timeline:
     - "Segurança e chamada."
   "24h":
     - "Espere ajuda e mantenha-se aquecido."
+details:
+  - "Verifique primeiro o perigo, depois ajude os feridos e ligue para a emergência. Tire as pessoas da via."
+tips:
+  - "Use triagem: ajude primeiro quem não respira ou sangra muito."
 review:
   date: 2026-11-19
   level: draft

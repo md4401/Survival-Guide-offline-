@@ -41,6 +41,10 @@ timeline:
   "30d":
     - "Use pontos de apoio comunitários ou oficiais."
     - "Planeje o tratamento de água a longo prazo."
+details:
+  - "Pense em água, comida, luz, calor e comunicação. Poupe a bateria do celular e evite velas perto de objetos inflamáveis."
+tips:
+  - "Desligue aparelhos da tomada para que um pico de energia não os danifique na volta."
 review:
   date: 2026-11-19
   level: draft

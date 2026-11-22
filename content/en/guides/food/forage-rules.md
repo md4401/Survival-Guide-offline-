@@ -21,6 +21,10 @@ related: [food.wild-plants, nature.poisonous-mushrooms, nature.berries-caution]
 mistakes:
   - "Trusting folk tests."
   - "Copying what animals eat."
+details:
+  - "Never eat a wild plant or mushroom you cannot identify with certainty. Many edible species have poisonous lookalikes."
+help:
+  - "If someone eats something doubtful, call the poison centre or emergency services and keep a sample."
 review:
   date: 2026-11-19
   level: draft

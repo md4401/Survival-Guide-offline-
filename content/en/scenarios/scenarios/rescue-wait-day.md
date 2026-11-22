@@ -27,6 +27,8 @@ timeline:
     - "Shelter and signals."
   "24h":
     - "Routine and water."
+details:
+  - "Make shelter, set a signal and ration energy. Stay visible and keep hope: waiting is a plan."
 review:
   date: 2026-11-19
   level: draft

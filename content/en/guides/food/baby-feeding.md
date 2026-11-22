@@ -22,6 +22,10 @@ related: [family.pregnancy-baby, water.disinfect, family.children]
 mistakes:
   - "Diluting formula to make it last."
   - "Using untreated water."
+details:
+  - "Babies need safe milk and clean bottles. Prepare feeds with safe water and wash hands first."
+help:
+  - "Contact a health worker if the baby refuses feeds, vomits repeatedly or seems very drowsy."
 review:
   date: 2026-11-19
   level: draft

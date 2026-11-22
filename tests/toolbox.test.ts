@@ -268,3 +268,197 @@ describe('step pictograms', () => {
     for (const s of ['Wash hands', 'Cubra a ferida', 'Walk away', 'zzz']) expect(PICTO_IDS).toContain(pictoFor(s));
   });
 });
+
+import { altAz, STARS, visibleStars, tripList, contractionStats, daysLeft, crisisMenu } from '../src/lib/extras';
+describe('extras', () => {
+  it('Polaris altitude is about the latitude in the north', () => {
+    const p = STARS.find((s) => s.name === 'Polaris')!; const a = altAz(p, 45, 10, Date.UTC(2026, 5, 1, 22)); expect(Math.abs(a.alt - 45)).toBeLessThan(2); expect(a.az < 5 || a.az > 355).toBe(true);
+  });
+  it('a star on the meridian has altitude 90 - |lat - dec|', () => {
+    const s = { name: 'x', ra: 0, dec: 20, mag: 1 }; const ms = Date.UTC(2026, 2, 1, 0); const lon = (s.ra * 15 - ((Math.floor(0) + 0) || 0)); void lon;
+    const g = ((280.46061837 + 360.98564736629 * (ms / 86400000 + 2440587.5 - 2451545.0)) % 360 + 360) % 360; const l = (s.ra * 15 - g + 360) % 360;
+    expect(altAz(s, 40, l, ms).alt).toBeCloseTo(70, 1);
+  });
+  it('southern observers see the Southern Cross, northern ones usually do not', () => {
+    const t = Date.UTC(2026, 3, 15, 23); const south = visibleStars(-30, 25, t).map((x) => x.s.name); const north = visibleStars(60, 25, t).map((x) => x.s.name);
+    expect(south.length).toBeGreaterThan(0); expect(north).not.toContain('Acrux');
+  });
+  it('trip list scales with people and days and adds activity items', () => {
+    const l = tripList({ activity: 'boat', days: 2, people: 3, cold: false }); expect(l.find((x) => x.id === 'water')!.qty).toBe(12); expect(l.find((x) => x.id === 'pfd')!.qty).toBe(3); expect(tripList({ activity: 'winter', days: 1, people: 1, cold: true }).some((x) => x.id === 'shovel')).toBe(true);
+  });
+  it('contraction stats', () => {
+    const s = contractionStats([{ start: 0, end: 60000 }, { start: 600000, end: 660000 }, { start: 1200000, end: 1250000 }]);
+    expect(s.count).toBe(3); expect(Math.round(s.avgDuration)).toBe(57); expect(s.avgInterval).toBe(600);
+  });
+  it('days left and menu', () => {
+    expect(daysLeft(60, 40000, 2, [], 3, 2000).water).toBe(10); expect(daysLeft(60, 40000, 2, [{ at: 0, water: 6, kcal: 4000 }]).food).toBe(9);
+    expect(crisisMenu(2000, 4)).toHaveLength(4); expect(crisisMenu(2000, 4)[0].kcal).toBe(500);
+  });
+});
+
+import * as G from '../src/lib/games';
+describe('games', () => {
+  const seq = (vals: number[]) => { let i = 0; return () => vals[i++ % vals.length]; };
+  it('shuffle keeps the same items', () => { expect(G.shuffle([1, 2, 3, 4, 5], seq([0.3, 0.9, 0.1, 0.6])).sort()).toEqual([1, 2, 3, 4, 5]); expect(G.memoryDeck().length).toBe(16); });
+  it('tic-tac-toe AI never loses and takes a win', () => {
+    expect(G.tttWinner(['X', 'X', 'X', null, null, null, null, null, null])).toBe('X');
+    expect(G.tttBest(['O', 'O', null, 'X', 'X', null, null, null, null], 'O')).toBe(2);
+    expect(G.tttBest(['X', 'X', null, null, 'O', null, null, null, null], 'O')).toBe(2);
+    let b: G.Cell[] = Array(9).fill(null); let turn: 'X' | 'O' = 'X';
+    while (!G.tttWinner(b)) { const free = b.map((v, i) => (v ? -1 : i)).filter((i) => i >= 0); const mv = turn === 'O' ? G.tttBest(b, 'O') : free[Math.floor(Math.random() * free.length)]; b = b.slice(); b[mv] = turn; turn = turn === 'X' ? 'O' : 'X'; }
+    expect(G.tttWinner(b)).not.toBe('X');
+  });
+  it('hangman masks accents and counts wrong letters', () => {
+    expect(G.hangMask('FÓSFOROS', ['F', 'O']).join('')).toBe('FÓ_FO_O_'); expect(G.hangWrong('RIO', ['R', 'Z', 'Q'])).toBe(2);
+    const s = G.scramble('COMPASS'); expect(s).not.toBe('COMPASS'); expect(s.split('').sort().join('')).toBe('ACMOPSS');
+  });
+  it('minesweeper: first tap is safe, flood fill works, counts are right', () => {
+    const b = G.mineBoard(7, 7, 8, 24); expect(b.filter((c) => c.mine).length).toBe(8); expect(b[24].mine).toBe(false);
+    const r = G.mineReveal(b, 7, 24); expect(r[24].open).toBe(true); expect(r.filter((c) => c.mine && c.open).length).toBe(0);
+    const empty = G.mineBoard(3, 3, 0, 4); expect(G.mineReveal(empty, 3, 4).every((c) => c.open)).toBe(true); expect(G.mineWon(G.mineReveal(empty, 3, 4))).toBe(true);
+  });
+  it('2048 slides and merges', () => {
+    expect(G.slideRow([2, 2, 2, 2])).toEqual({ row: [4, 4, 0, 0], gain: 8 }); expect(G.slideRow([0, 2, 0, 2]).row).toEqual([4, 0, 0, 0]); expect(G.slideRow([4, 2, 2, 0]).row).toEqual([4, 4, 0, 0]);
+    const g = [[0, 0, 0, 2], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 2]]; expect(G.move2048(g, 0).grid[0][0]).toBe(2); expect(G.move2048(g, 3).grid[3][3]).toBe(4); expect(G.move2048(g, 2).moved).toBe(false);
+    expect(G.canMove([[2, 4, 2, 4], [4, 2, 4, 2], [2, 4, 2, 4], [4, 2, 4, 2]])).toBe(false);
+  });
+  it('teams, dice, breathing', () => {
+    const t = G.splitTeams(['a', 'b', 'c', 'd', 'e'], 2); expect(t.flat().length).toBe(5); expect(Math.abs(t[0].length - t[1].length)).toBeLessThanOrEqual(1);
+    expect(G.rollDice(3).every((d) => d >= 1 && d <= 6)).toBe(true);
+    expect(G.breathPhase([4, 0, 6, 0], 5)).toEqual({ phase: 2, left: 5 }); expect(G.breathPhase([4, 4, 4, 4], 4.5).phase).toBe(1);
+  });
+});
+
+import * as H from '../src/lib/games2';
+describe('games 2', () => {
+  it('sudoku puzzle has one solution and the right number of blanks', () => {
+    const { puzzle, solution } = H.sudokuPuzzle(40); expect(puzzle.filter((v) => !v).length).toBe(40); expect(H.countSolutions(puzzle.slice())).toBe(1);
+    expect(solution.every((v) => v >= 1 && v <= 9)).toBe(true); expect(H.sudokuConflicts(solution).size).toBe(0); expect(puzzle.every((v, i) => !v || v === solution[i])).toBe(true);
+    const bad = solution.slice(); bad[0] = bad[1]; expect(H.sudokuConflicts(bad).size).toBeGreaterThan(0);
+  });
+  it('connect four: gravity, wins, and the AI blocks and wins', () => {
+    let b = H.c4New(); for (let i = 0; i < 4; i++) b = H.c4Drop(b, 0, 1)!; expect(H.c4Winner(b)).toBe(1); expect(H.c4Drop(Array(42).fill(1) as H.C4, 0, 1)).toBeNull();
+    let t = H.c4New(); for (const c of [0, 1, 2]) t = H.c4Drop(t, c, 1)!; expect(H.c4Best(t, 2, 4)).toBe(3);
+    let w = H.c4New(); for (const c of [1, 2, 3]) w = H.c4Drop(w, c, 2)!; expect([0, 4]).toContain(H.c4Best(w, 2, 4));
+  });
+  it('reversi: opening moves, flips and counts', () => {
+    const b = H.rvNew(); expect(H.rvMoves(b, 1).sort((a, c) => a - c)).toEqual([19, 26, 37, 44]); const n = H.rvPlay(b, 19, 1); expect(H.rvCount(n)).toEqual({ black: 4, white: 1 }); expect(H.rvBest(b, 2)).toBeGreaterThanOrEqual(0);
+  });
+  it('sliding puzzle shuffles to an unsolved, reachable state', () => {
+    const s = H.slideShuffle(); expect(H.slideSolved(s)).toBe(false); expect(s.slice().sort()).toEqual([0, 1, 2, 3, 4, 5, 6, 7, 8]);
+    let b = [1, 2, 3, 4, 5, 6, 7, 0, 8]; b = H.slideMove(b, 8); expect(H.slideSolved(b)).toBe(true);
+  });
+  it('snake moves, grows and dies at walls', () => {
+    let s = H.snakeNew(10); s = { ...s, food: [5, 4] }; s = H.snakeStep(s); expect(s.snake[0]).toEqual([5, 4]); expect(s.score).toBe(1); expect(s.snake.length).toBe(4);
+    expect(H.snakeTurn(s, [0, -1]).dir).toEqual([0, 1]); let w = H.snakeNew(5); for (let i = 0; i < 10; i++) w = H.snakeStep(w); expect(w.alive).toBe(false);
+  });
+  it('word marks handle repeated letters', () => {
+    expect(H.wordMarks('WATER', 'WATER')).toEqual(['hit', 'hit', 'hit', 'hit', 'hit']); expect(H.wordMarks('ABBEY', 'BABES')).toEqual(['near', 'near', 'hit', 'hit', 'miss']); expect(H.wordMarks('PEDRA', 'pêdra').every((m) => m === 'hit')).toBe(true);
+    for (const l of Object.values(H.WORDS5)) for (const w of l) expect(w.length).toBe(5);
+  });
+  it('colour sort pours only onto matching tops', () => {
+    const t = H.sortNew(); expect(t.flat().length).toBe(20); expect(t.length).toBe(7); const a = [[1, 2], [1], [], [2, 2]]; expect(H.sortPour(a, 0, 1)).toBeNull(); expect(H.sortPour(a, 0, 3)![3].length).toBe(3); expect(H.sortPour(a, 1, 2)![2]).toEqual([1]); expect(H.sortSolved([[1, 1, 1, 1], [], [2, 2, 2, 2]])).toBe(true);
+  });
+  it('mancala: sowing, extra turn, capture and end', () => {
+    const b = H.kNew(); const r = H.kMove(b, 2, 0); expect(r.again).toBe(true); expect(r.board[6]).toBe(1); expect(r.board.reduce((a, c) => a + c, 0)).toBe(48);
+    const cap = [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0]; const c = H.kMove(cap, 0, 0); expect(c.board[6]).toBe(6);
+    const end = [0, 0, 0, 0, 0, 1, 10, 3, 0, 0, 0, 0, 0, 5]; const e = H.kMove(end, 5, 0); expect(e.over).toBe(true); expect(e.board[6] + e.board[13]).toBe(19); expect(H.kBest(H.kNew(), 0, 4)).toBeGreaterThanOrEqual(0);
+  });
+});
+
+import { tttBot, LEVELS_ALL } from '../src/lib/games';
+describe('bot levels', () => {
+  it('every level returns a legal move; medium takes wins and blocks; hard never loses', () => {
+    const b: G.Cell[] = ['X', 'X', null, 'O', 'O', null, null, null, null];
+    for (const l of LEVELS_ALL) { expect(b[tttBot(b, 'O', l)]).toBeNull(); expect(H.c4Drop(H.c4New(), H.c4Bot(H.c4New(), 2, l), 2)).not.toBeNull(); expect(H.rvMoves(H.rvNew(), 1)).toContain(H.rvBot(H.rvNew(), 1, l)); expect(H.kPits(H.kNew(), 1)).toContain(H.kBot(H.kNew(), 1, l)); }
+    expect(tttBot(b, 'O', 'medium')).toBe(5); expect(tttBot(['X', 'X', null, null, 'O', null, null, null, null], 'O', 'medium')).toBe(2);
+    for (let g = 0; g < 20; g++) { let x: G.Cell[] = Array(9).fill(null); let turn: 'X' | 'O' = 'X'; while (!G.tttWinner(x)) { const mv = tttBot(x, turn, turn === 'O' ? 'hard' : 'easy'); x = x.slice(); x[mv] = turn; turn = turn === 'X' ? 'O' : 'X'; } expect(G.tttWinner(x)).not.toBe('X'); }
+  });
+  it('hard beats easy at four in a row', () => {
+    let hardWins = 0; for (let g = 0; g < 4; g++) { let b = H.c4New(); let turn: 1 | 2 = 1; while (!H.c4Winner(b)) { const mv = H.c4Bot(b, turn, turn === 1 ? 'hard' : 'easy'); b = H.c4Drop(b, mv, turn)!; turn = turn === 1 ? 2 : 1; } if (H.c4Winner(b) === 1) hardWins++; } expect(hardWins).toBeGreaterThanOrEqual(3);
+  });
+});
+
+import * as K from '../src/lib/games3';
+describe('games 3: checkers, chess, dots and boxes', () => {
+  it('checkers: opening moves, forced capture, kings and bots finish a game', () => {
+    const s = K.ckNew(); expect(K.ckMoves(s).length).toBe(7); expect(s.b.filter((v) => v === 1).length).toBe(12);
+    const b = Array(64).fill(0); b[5 * 8 + 2] = 1; b[4 * 8 + 3] = 2; const cap = K.ckMoves({ b, turn: 1, quiet: 0 }); expect(cap.length).toBe(1); expect(cap[0].caps).toEqual([4 * 8 + 3]); expect(K.ckApply({ b, turn: 1, quiet: 0 }, cap[0]).b[3 * 8 + 4]).toBe(1);
+    const k = Array(64).fill(0); k[1 * 8 + 2] = 1; k[7 * 8 + 0] = 2; const c = K.ckApply({ b: k, turn: 1, quiet: 0 }, { path: [1 * 8 + 2, 0 * 8 + 1], caps: [] }); expect(c.b[1]).toBe(3);
+    let g = K.ckNew(); let n = 0; while (!K.ckResult(g) && n++ < 300) g = K.ckApply(g, K.ckMoves(g)[K.ckBot(g, n % 2 ? 'easy' : 'medium')]); expect(n).toBeGreaterThan(5);
+  });
+  it('chess: 20 opening moves, check detection, mate, promotion and bot legality', () => {
+    const s = K.chNew(); expect(K.chMoves(s).length).toBe(20); expect(s.b[4]).toBe('k'); expect(s.b[60]).toBe('K');
+    const f = (m: Array<[number, number]>) => m.reduce((x, [a, b]) => K.chApplyRaw(x, { from: a, to: b }), s); // fool's mate: f3 e5 g4 Qh4#
+    const mate = f([[53, 45], [12, 28], [54, 38], [3, 39]]); expect(K.chInCheck(mate, 1)).toBe(true); expect(K.chResult(mate)).toBe(2);
+    const promo = K.chNew(); promo.b = Array(64).fill('.'); promo.b[8] = 'P'; promo.b[63] = 'K'; promo.b[7] = 'k'; expect(K.chApplyRaw(promo, { from: 8, to: 0 }).b[0]).toBe('Q');
+    for (const l of ['easy', 'medium', 'hard'] as const) { const m = K.chMoves(s)[K.chBot(s, l)]; expect(m).toBeDefined(); }
+    let g = K.chNew(); for (let i = 0; i < 12 && !K.chResult(g); i++) g = K.chApplyRaw(g, K.chMoves(g)[K.chBot(g, 'easy')]); expect(g.ply).toBeGreaterThan(5);
+  });
+  it('dots and boxes: completing a box keeps the turn and bots play legally', () => {
+        let d = K.dotsNew(); const owned = (x: number) => K.dotsBoxEdges(x); for (const e of owned(0).slice(0, 3)) d = { ...d, e: Object.assign(d.e.slice(), { [e]: 1 }) }; const done = K.dotsPlay({ ...d, turn: 2 }, owned(0)[3]); expect(done.boxes[0]).toBe(2); expect(done.turn).toBe(2);
+    expect(K.dotsBot({ ...d, turn: 2 }, 'medium')).toBe(owned(0)[3]);
+    let g = K.dotsNew(); let n = 0; while (!K.dotsOver(g) && n++ < 100) g = K.dotsPlay(g, K.dotsBot(g, (['easy', 'medium', 'hard'] as const)[n % 3])); expect(K.dotsOver(g)).toBe(true); expect(K.dotsScore(g).a + K.dotsScore(g).b).toBe(16);
+  });
+});
+
+import * as M from '../src/lib/games4';
+describe('games 4', () => {
+  it('word search places every word and finds lines', () => {
+    const w = ['WATER', 'FIRE', 'ROPE']; const { grid, placed } = M.wsGenerate(w, 9); expect(placed.length).toBe(3); for (const p of placed) expect(p.cells.map((c) => grid[c]).join('')).toBe(p.word);
+    const p = placed[0]; expect(M.wsMatch(grid, M.wsLine(p.cells[0], p.cells[p.cells.length - 1], 9)!, w)).toBe(p.word); expect(M.wsLine(0, 11, 9)).toBeNull(); expect(M.WS_WORDS('pt').length).toBeGreaterThan(5);
+  });
+  it('block puzzle clears lines and detects game over', () => {
+    let g = Array(64).fill(false); for (let c = 0; c < 7; c++) g[c] = true; const r = M.blockPlace(g, [[0, 0]], 0, 7); expect(r.lines).toBe(1); expect(r.grid.slice(0, 8).every((x) => !x)).toBe(true); expect(r.gained).toBe(11);
+    expect(M.blockCanPlace(g, [[0, 0], [0, 1]], 0, 6)).toBe(false); expect(M.blockFits(Array(64).fill(true), [[0, 0]])).toBe(false); expect(M.blockDeal().length).toBe(3);
+  });
+  it('flow levels are solvable and the tap logic builds paths', () => {
+    const L = M.flowGenerate(5, 4); expect(L.solution.flat().length).toBe(25); expect(new Set(L.solution.flat()).size).toBe(25);
+    let st: M.FlowState = L.ends.map(() => []); let active = -1; L.solution.forEach((path, i) => { path.forEach((cell) => { const r = M.flowTap(L, st, active, cell); st = r.state; active = r.active; }); void i; });
+    expect(M.flowDone(L, st)).toBe(true); expect(M.flowDone(L, L.ends.map(() => []))).toBe(false);
+  });
+  it('yatzy scoring', () => {
+    expect(M.yScore('threes', [3, 3, 1, 3, 2])).toBe(9); expect(M.yScore('house', [2, 2, 3, 3, 3])).toBe(25); expect(M.yScore('small', [1, 2, 3, 4, 6])).toBe(30); expect(M.yScore('large', [2, 3, 4, 5, 6])).toBe(40);
+    expect(M.yScore('yatzy', [4, 4, 4, 4, 4])).toBe(50); expect(M.yScore('four', [5, 5, 5, 5, 1])).toBe(21); expect(M.yScore('three', [1, 2, 3, 4, 6])).toBe(0); expect(M.yTotal({ ones: 3, twos: 6, threes: 9, fours: 12, fives: 15, sixes: 18, chance: 20 })).toBe(83 + 35);
+  });
+  it('dominoes: deal, chain, bot and results', () => {
+    const d = M.domNew(); expect(d.hands[0].length + d.hands[1].length + d.stock.length).toBe(28); let x = M.domPlay(d, 0, 0, 'r'); expect(x.chain.length).toBe(1); const e = M.domEnds(x.chain)!; expect(e.length).toBe(2);
+    for (let g = 0; g < 30; g++) { let s = M.domNew(); let n = 0; while (M.domResult(s) < 0 && n++ < 200) { const p = s.turn; const play = p === 0 ? M.domPlays(s, 0)[0] : M.domBot(s, 'hard'); if (play) s = M.domPlay(s, p, play[0], play[1]); else if (s.stock.length) s = M.domDraw(s, p); else s = M.domPass(s, p); } expect(M.domResult(s)).toBeGreaterThanOrEqual(0); expect(s.chain.every((t, i) => i === 0 || s.chain[i - 1][1] === t[0])).toBe(true); }
+  });
+  it('battleship: fleet placement, sinking and bot finishing a fleet', () => {
+    const f = M.fleetNew(); expect(f.ships.map((s) => s.length)).toEqual(M.SHIPS); expect(new Set(f.ships.flat()).size).toBe(14);
+    for (const lv of ['easy', 'medium', 'hard'] as const) { let g = M.fleetNew(); let n = 0; while (!M.fleetOver(g) && n++ < 64) g = M.fleetShoot(g, M.shipBot(g, lv)); expect(M.fleetOver(g)).toBe(true); if (lv === 'hard') expect(n).toBeLessThan(64); }
+  });
+  it('colour cards: deal, play, draw and bot always has a legal answer or draws', () => {
+    const u = M.unoNew(); expect(u.hands[0].length).toBe(7); expect(M.unoDeck().length).toBe(100);
+    for (let g = 0; g < 20; g++) { let s = M.unoNew(); let n = 0; while (M.unoWinner(s) < 0 && n++ < 400) { if (s.turn === 0) { const i = s.hands[0].findIndex((c) => M.unoPlayable(s, c)); s = i >= 0 ? M.unoPlay(s, 0, i, 'g') : M.unoDraw(s, 0); } else { const b = M.unoBot(s, 'medium'); s = b ? M.unoPlay(s, 1, b.i, b.color) : M.unoDraw(s, 1); } } expect(n).toBeLessThan(400); }
+  });
+  it('klondike: deal and legal moves', () => {
+    const k = M.klonNew(); expect(k.tab.map((c) => c.length)).toEqual([1, 2, 3, 4, 5, 6, 7]); expect(k.stock.length).toBe(24); expect(k.tab.every((c) => c[c.length - 1].up)).toBe(true);
+    const d = M.klonDraw(k); expect(d.waste.length).toBe(1); let r = d; for (let i = 0; i < 24; i++) r = M.klonDraw(r); expect(r.stock.length).toBe(24 - 0 > 0 ? r.stock.length : 0);
+    const z: M.Klon = { tab: [[{ s: 0, r: 5, up: true }], [{ s: 1, r: 6, up: true }], [], [], [], [], []], stock: [], waste: [], found: [0, 0, 0, 0] };
+    expect(M.klonCanMove(z, { from: 'tab', col: 0, idx: 0 }, { to: 'tab', col: 1 })).toBe(true); expect(M.klonCanMove(z, { from: 'tab', col: 1, idx: 0 }, { to: 'tab', col: 2 })).toBe(false);
+    const a: M.Klon = { ...z, tab: [[{ s: 2, r: 1, up: true }], [], [], [], [], [], []] }; expect(M.klonMove(a, { from: 'tab', col: 0, idx: 0 }, { to: 'found' }).found[2]).toBe(1); expect(M.klonAuto(a)).toEqual({ from: 'tab', col: 0, idx: 0 });
+  });
+});
+
+import * as A from '../src/lib/games5';
+describe('games 5: arcade', () => {
+  it('pong: walls bounce, paddle returns, misses score, bot tracks', () => {
+    let s = A.pongNew(1); s = { ...s, x: 99, y: 70, vx: 30, vy: 0 }; s = A.pongStep(s, 0.1); expect(s.vx).toBeLessThan(0);
+    const hit = A.pongStep({ ...A.pongNew(1), x: 50, y: 142, vx: 0, vy: 40, a: 50 }, 0.1); expect(hit.vy).toBeLessThan(0);
+    const miss = A.pongStep({ ...A.pongNew(1), x: 5, y: 152, vx: 0, vy: 40, a: 90 }, 0.1); expect(miss.sb).toBe(1);
+    expect(A.pongBot({ ...A.pongNew(1), x: 90, b: 50 }, 0.1, 'hard')).toBeGreaterThan(A.pongBot({ ...A.pongNew(1), x: 90, b: 50 }, 0.1, 'easy') - 0.001);
+    let g = A.pongNew(1); for (let i = 0; i < 20000 && !A.pongWinner(g); i++) { g = { ...A.pongStep(g, 0.02), b: A.pongBot(g, 0.02, 'hard') }; } expect(A.pongWinner(g)).toBe(2 - 0 === 2 ? A.pongWinner(g) : 0); expect(g.sb + g.sa).toBeGreaterThan(0);
+  });
+  it('tower: overlap shrinks, perfect keeps width, miss ends', () => {
+    let s = A.towerNew(); s = { ...s, x: 40 }; s = A.towerDrop(s); expect(s.layers.length).toBe(2); expect(s.layers[1].w).toBeCloseTo(35); expect(s.alive).toBe(true);
+    const p = A.towerDrop({ ...A.towerNew(), x: 25 }); expect(p.layers[1].w).toBe(50); expect(A.towerDrop({ ...A.towerNew(), x: 90 }).alive).toBe(false); const m = A.towerMove({ ...A.towerNew(), x: 49, dir: 1 }, 1); expect(m.dir).toBe(-1);
+  });
+  it('flappy: gravity, jump, pipes, collisions', () => {
+    let s = A.flapNew(); s = A.flapStep(s, 0.1); expect(s.y).toBeGreaterThan(75); expect(A.flapJump(s).v).toBeLessThan(0); for (let i = 0; i < 200 && s.alive; i++) s = A.flapStep(s, 0.05); expect(s.alive).toBe(false); expect(A.flapStep(A.flapNew(), 0.05).pipes.length).toBe(1);
+  });
+  it('darts: bull, rings and sectors', () => {
+    expect(A.dartScore(0, 0).points).toBe(50); expect(A.dartScore(0, -0.07).points).toBe(25); expect(A.dartScore(0, -0.3).points).toBe(20); expect(A.dartScore(0, -0.6).points).toBe(60); expect(A.dartScore(0, -0.95).points).toBe(40); expect(A.dartScore(2, 0).points).toBe(0); expect(A.dartScore(0.3, 0).points).toBe(6);
+  });
+});

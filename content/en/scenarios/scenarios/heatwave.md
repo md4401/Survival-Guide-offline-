@@ -40,6 +40,8 @@ timeline:
     - "Keep a water supply for several days."
   "30d":
     - "Prepare shade and ventilation for the next heat."
+details:
+  - "Stay in the coolest place, drink water regularly and avoid hard activity in midday heat."
 review:
   date: 2026-11-19
   level: draft

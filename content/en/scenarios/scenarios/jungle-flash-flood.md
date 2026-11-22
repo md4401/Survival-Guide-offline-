@@ -27,6 +27,8 @@ timeline:
     - "Climb and count people."
   "24h":
     - "Stay high until water drops."
+details:
+  - "Streams rise fast after rain upstream. Move to higher ground and avoid dry riverbeds."
 review:
   date: 2026-11-19
   level: draft

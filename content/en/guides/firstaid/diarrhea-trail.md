@@ -21,6 +21,10 @@ related: [firstaid.dehydration, hygiene.sanitation-disease, water.boil-how]
 mistakes:
   - "Not drinking to avoid the toilet."
   - "Using the stream as a toilet."
+details:
+  - "The main danger is losing too much fluid. Drink safe water in small, frequent sips and rest."
+help:
+  - "Seek medical care for blood in stool, high fever, signs of severe dehydration or symptoms lasting more than a couple of days."
 review:
   date: 2026-11-19
   level: draft

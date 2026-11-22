@@ -27,6 +27,8 @@ timeline:
     - "Descend, spread out, crouch."
   "24h":
     - "Dry out and re-check the route."
+details:
+  - "Get off exposed ridges and summits, spread out the group and crouch low. Wait out the storm in a lower, safer area."
 review:
   date: 2026-11-19
   level: draft

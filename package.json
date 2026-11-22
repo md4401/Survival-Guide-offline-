@@ -15,7 +15,7 @@
     "typecheck": "tsc --noEmit",
     "test:e2e": "node tests/e2e/offline.mjs",
     "check:css": "tsx scripts/check-css.ts",
-    "verify": "npm run build && npm test && npm run eval:ai && npm run size && npm run test:e2e && npm run test:e2e:messages && npm run test:a11y",
+    "verify": "npm run build && npm test && npm run eval:ai && npm run size && npm run test:e2e && npm run test:e2e:messages && npm run test:e2e:games && npm run test:a11y",
     "cap:sync": "npm run build && cap sync",
     "icons": "node scripts/gen-icons.mjs",
     "eval:ai": "tsx scripts/eval-ai.ts",
@@ -24,7 +24,8 @@
     "test:a11y": "node tests/e2e/a11y.mjs",
     "plans": "tsx scripts/gen-plans-doc.ts",
     "android:sync": "npm run build && cap sync android",
-    "android:debug": "cd android && ./gradlew assembleDebug"
+    "android:debug": "cd android && ./gradlew assembleDebug",
+    "test:e2e:games": "node tests/e2e/games-link.mjs"
   },
   "dependencies": {
     "@capacitor/app": "^8.1.2",

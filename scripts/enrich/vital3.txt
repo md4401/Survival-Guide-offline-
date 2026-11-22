@@ -1,0 +1,172 @@
+## scenario.active-threat
+D: Your first goal is distance and cover. Leave belongings behind and help others only if it does not slow you. | Seu primeiro objetivo é distância e abrigo. Deixe os pertences e ajude outros só se isso não atrasar você.
+H: Call emergency services when safe and follow officers' instructions when they arrive. | Ligue para a emergência quando for seguro e siga as ordens dos policiais quando chegarem.
+## scenario.allergic-reaction-remote
+D: Far from help, time matters more. Use any prescribed auto-injector at once, call for rescue and keep the person lying down. | Longe de ajuda, o tempo pesa mais. Use na hora qualquer autoinjetor prescrito, peça resgate e mantenha a pessoa deitada.
+H: Even after improving, the person must reach medical care, since symptoms can return. | Mesmo após melhorar, a pessoa deve chegar a atendimento médico, pois os sintomas podem voltar.
+## scenario.altitude-sickness-ascent
+D: Headache, nausea and fatigue on a fast climb can signal altitude illness. Stop climbing and rest. | Dor de cabeça, náusea e cansaço numa subida rápida podem indicar mal de altitude. Pare de subir e descanse.
+H: If symptoms get worse, go down at once. Confusion, loss of balance or breathlessness at rest is an emergency. | Se os sintomas piorarem, desça na hora. Confusão, perda de equilíbrio ou falta de ar em repouso é emergência.
+## scenario.asthma-attack-trail
+D: Sit upright, stay calm and help the person use their own reliever. Move away from triggers such as smoke or dust. | Sente-se ereto, mantenha a calma e ajude a pessoa a usar o próprio remédio de alívio. Afaste-se de gatilhos como fumaça ou poeira.
+H: Call for rescue if breathing does not ease. | Peça resgate se a respiração não melhorar.
+## scenario.avalanche-backcountry
+D: Companions are the best chance of a quick rescue. Mark where the person vanished and search at once. | Os companheiros são a melhor chance de um resgate rápido. Marque onde a pessoa sumiu e comece a busca já.
+H: Call emergency services early, even while searching. | Chame a emergência cedo, mesmo durante a busca.
+## scenario.avalanche
+D: Get off the slope sideways if caught, and protect an air space around your face. | Saia da encosta pela lateral se for pego e proteja um espaço de ar diante do rosto.
+## scenario.beach-tide-cutoff
+D: A rising tide can close routes fast. Move to higher ground or a known exit before water reaches you. | A maré subindo pode fechar rotas rápido. Vá para terreno mais alto ou uma saída conhecida antes que a água chegue.
+H: Do not try to swim around rocks. Call emergency services if you cannot get out. | Não tente contornar rochas a nado. Ligue para a emergência se não conseguir sair.
+## scenario.bear-encounter
+D: Stay calm, keep your distance and never run. Back away slowly while speaking in a low voice. | Mantenha a calma, fique à distância e nunca corra. Recue devagar falando em voz baixa.
+P: Follow local advice on bear spray and food storage. | Siga a orientação local sobre spray contra ursos e armazenamento de comida.
+## scenario.bee-swarm
+D: Cover your face and head and move away quickly, ideally into a building or vehicle. | Cubra o rosto e a cabeça e afaste-se rápido, de preferência para um prédio ou veículo.
+H: Call emergency services for many stings, trouble breathing or swelling of the face. | Ligue para a emergência diante de muitas ferroadas, falta de ar ou inchaço no rosto.
+## scenario.blackout
+D: Think about water, food, light, heat and communication. Conserve phone battery and avoid candles near flammable items. | Pense em água, comida, luz, calor e comunicação. Poupe a bateria do celular e evite velas perto de objetos inflamáveis.
+P: Unplug appliances so a power surge does not damage them when it returns. | Desligue aparelhos da tomada para que um pico de energia não os danifique na volta.
+## scenario.blizzard
+D: Stay sheltered, conserve heat and ration supplies. Do not travel in a whiteout. | Fique abrigado, conserve calor e racione suprimentos. Não viaje com visibilidade zero.
+## scenario.building-collapse
+D: Protect your airway from dust and signal with sound instead of shouting. Stay where you are unless it is unsafe. | Proteja as vias aéreas da poeira e sinalize com som em vez de gritar. Fique onde está, a menos que seja inseguro.
+## scenario.bus-accident-remote
+D: Check for danger first, then help the injured and call emergency services. Move people from the road. | Verifique primeiro o perigo, depois ajude os feridos e ligue para a emergência. Tire as pessoas da via.
+P: Use triage: help those not breathing or bleeding heavily first. | Use triagem: ajude primeiro quem não respira ou sangra muito.
+## scenario.camp-co-poisoning
+D: Burning fuel or charcoal inside a tent can cause carbon monoxide poisoning. Get everyone into fresh air at once. | Queimar combustível ou carvão dentro de uma barraca pode causar intoxicação por monóxido de carbono. Leve todos para o ar livre na hora.
+H: Call emergency services. Never go back to sleep in the same tent. | Ligue para a emergência. Nunca volte a dormir na mesma barraca.
+## scenario.camp-flood
+D: Move to higher ground right away with essentials and the group. Do not wait to pack everything. | Vá para um terreno mais alto já, com o essencial e o grupo. Não espere para guardar tudo.
+## scenario.camp-wildfire-evacuate
+D: Leave early and on a planned route. Alert others, take essentials and keep clear of dry vegetation. | Saia cedo e por uma rota planejada. Avise os outros, leve o essencial e mantenha-se longe de vegetação seca.
+## scenario.campfire-spread
+D: Act fast while the fire is small: remove fuel and douse it with water or soil, while keeping yourself safe. | Aja rápido enquanto o fogo é pequeno: remova o combustível e apague com água ou terra, mantendo-se seguro.
+H: If it grows beyond control, leave and call emergency services. | Se sair do controle, afaste-se e ligue para a emergência.
+## scenario.canyon-flash-flood
+D: Canyons funnel water fast, even from distant rain. Climb to higher ground at once. | Cânions canalizam a água rápido, mesmo de chuva distante. Suba para um ponto alto na hora.
+## scenario.cave-trapped
+D: Stay where you are, save light and conserve warmth. Moving can lead to falls or deeper trouble. | Fique onde está, poupe luz e conserve calor. Mover-se pode causar quedas ou mais problemas.
+H: Whoever knows your plan will raise the alarm. A trip plan matters. | Quem conhece seu plano dará o alarme. O plano de viagem importa.
+## scenario.chemical-spill
+D: Get away and upwind, avoid the cloud and warn others. Go inside and seal gaps if told to shelter. | Afaste-se contra o vento, evite a nuvem e avise os outros. Entre e vede frestas se mandarem se abrigar.
+## scenario.civil-unrest
+D: Avoid the area and keep calm. If you are caught, move with the flow towards the edge and away from confrontations. | Evite a região e mantenha a calma. Se for pego, acompanhe o fluxo em direção à borda, longe de confrontos.
+## scenario.cliff-stranded
+D: Do not attempt to climb or descend an unsafe ledge. Stay still, keep warm and signal for help. | Não tente subir nem descer uma saliência insegura. Fique parado, aquecido e sinalize por ajuda.
+H: Call emergency services and share your position. | Ligue para a emergência e informe sua posição.
+## scenario.coldwave
+D: Dress in layers, keep dry and protect the head, hands and feet. Check on older or vulnerable people. | Vista camadas, mantenha-se seco e proteja cabeça, mãos e pés. Visite pessoas idosas ou vulneráveis.
+## scenario.dam-failure
+D: When a warning comes, move to high ground immediately. Roads along rivers may flood first. | Quando o alerta vier, vá para um terreno alto imediatamente. Estradas ao longo de rios podem alagar primeiro.
+## scenario.desert-heat-walk
+D: Walk in the cool hours, rest in shade and keep your skin covered. Do not leave a vehicle without a strong reason. | Ande nas horas frescas, descanse na sombra e mantenha a pele coberta. Não saia de um veículo sem um motivo forte.
+## scenario.desert-survival
+D: Shade and rest save water. Stay near your vehicle or in a spot searchers can see. | Sombra e descanso poupam água. Fique perto do veículo ou num ponto que os socorristas vejam.
+## scenario.desert-vehicle-stuck
+D: A vehicle is easier to find than a person on foot. Stay with it, shade yourself and signal. | Um veículo é mais fácil de achar do que uma pessoa a pé. Fique com ele, faça sombra e sinalize.
+## scenario.diabetic-low-sugar-trail
+D: If the person is awake, give quick sugar by mouth and let them rest. Do not delay. | Se a pessoa está acordada, dê açúcar rápido pela boca e deixe-a descansar. Não demore.
+H: If drowsy or unresponsive, do not give food and call for rescue. | Se estiver sonolenta ou sem resposta, não dê comida e peça resgate.
+## scenario.earthquake
+D: Drop, cover and hold on. Move away from windows, shelves and heavy objects, and stay put until shaking stops. | Abaixe, proteja-se e segure firme. Afaste-se de janelas, prateleiras e objetos pesados e fique parado até o tremor passar.
+H: When it stops, expect aftershocks and check for gas smells. | Quando passar, espere réplicas e verifique cheiro de gás.
+## scenario.elderly-hiker-collapse
+D: Check responsiveness and breathing, call for help and keep the person lying down and warm. Start CPR if they are not breathing. | Verifique resposta e respiração, peça ajuda e mantenha a pessoa deitada e aquecida. Inicie a RCP se não respirar.
+## scenario.epidemic
+D: Wash hands, limit contact, ventilate indoors and follow official health advice. | Lave as mãos, limite contatos, ventile ambientes e siga a orientação oficial de saúde.
+## scenario.evacuation-order
+D: Leave when told. Take documents, medicines, water, a phone and charger, and follow official routes. | Saia quando mandarem. Leve documentos, remédios, água, celular e carregador e siga as rotas oficiais.
+## scenario.fishing-boat-sinks
+D: Put on life jackets, stay with the boat and group, and send a distress call. Keep warm and conserve energy. | Vista coletes, fique com o barco e o grupo e envie pedido de socorro. Mantenha-se aquecido e poupe energia.
+## scenario.flood
+D: Move to higher ground early. Do not walk or drive through flowing water. | Vá cedo para um terreno alto. Não ande nem dirija por água em movimento.
+## scenario.heatstroke-hike
+D: Move to shade, cool the person with water and fanning, and give small sips if awake. | Leve a pessoa para a sombra, resfrie-a com água e abanando e dê goles pequenos se estiver acordada.
+H: Confusion or collapse is an emergency: call for rescue. | Confusão ou desmaio é emergência: peça resgate.
+## scenario.heatwave
+D: Stay in the coolest place, drink water regularly and avoid hard activity in midday heat. | Fique no lugar mais fresco, beba água com regularidade e evite esforço no calor do meio-dia.
+## scenario.helicopter-down-mountain
+D: Get away from the wreck, treat injuries and make yourselves visible. Shelter from cold and wait. | Afaste-se dos destroços, trate os ferimentos e torne-se visível. Abrigue-se do frio e aguarde.
+## scenario.helicopter-signal
+D: Make a large, clear signal in an open spot. Stay low and keep loose items secure as it approaches. | Faça um sinal grande e claro num local aberto. Fique abaixado e prenda objetos soltos quando ele se aproximar.
+## scenario.house-fire
+D: Get out, stay out and call emergency services from outside. Stay low under smoke and close doors behind you. | Saia, fique fora e ligue para a emergência do lado de fora. Fique abaixado sob a fumaça e feche as portas atrás de você.
+H: Never go back inside for belongings. | Nunca volte para pegar pertences.
+## scenario.hurricane
+D: Follow evacuation orders, secure the home and stay away from windows if you shelter. | Siga as ordens de evacuação, proteja a casa e fique longe de janelas se se abrigar.
+## scenario.hypothermia-trail
+D: Get out of wind and rain, replace wet clothes and insulate from the ground. Warm drinks help if the person is awake. | Saia do vento e da chuva, troque as roupas molhadas e isole do chão. Bebidas quentes ajudam se a pessoa estiver acordada.
+H: Call for rescue if shivering stops or the person becomes confused. | Peça resgate se os tremores pararem ou a pessoa ficar confusa.
+## scenario.injured-alone
+D: Stop, assess and protect yourself from cold and further harm. Signal and stay visible. | Pare, avalie e proteja-se do frio e de mais danos. Sinalize e fique visível.
+## scenario.jungle-flash-flood
+D: Streams rise fast after rain upstream. Move to higher ground and avoid dry riverbeds. | Riachos sobem rápido com chuva a montante. Vá para um terreno alto e evite leitos secos de rio.
+## scenario.lake-ice-fall
+D: Keep calm, spread your arms on the ice, kick and crawl out flat, then roll away. | Mantenha a calma, abra os braços sobre o gelo, bata as pernas e saia rastejando deitado, depois role para longe.
+H: Warm up immediately and call emergency services. | Aqueça-se imediatamente e ligue para a emergência.
+## scenario.landslide
+D: Move away from the path, uphill or to the side. Listen for rumbling and watch for moving debris. | Afaste-se do caminho, para cima ou para o lado. Ouça ronco e observe entulho em movimento.
+## scenario.lost-at-night-forest
+D: Do not wander in the dark. Stop, shelter, stay warm and wait for daylight. | Não ande às cegas no escuro. Pare, abrigue-se, mantenha-se aquecido e espere o dia.
+## scenario.lost-child-forest
+D: Search near the last known spot, call out and use whistles. Alert emergency services early. | Procure perto do último ponto conhecido, chame e use apitos. Avise a emergência cedo.
+P: Teach children to stay put, hug a tree and blow a whistle if lost. | Ensine crianças a ficar paradas, abraçar uma árvore e soprar o apito se se perderem.
+## scenario.lost-in-forest
+D: Stop and think. Staying put and making yourself visible is often the best way to be found. | Pare e pense. Ficar no lugar e tornar-se visível costuma ser o melhor jeito de ser encontrado.
+## scenario.lost-in-jungle
+D: Stay calm, stop, and follow water downstream only if you cannot be found. Keep dry and avoid hazards. | Mantenha a calma, pare e siga a água rio abaixo só se não puder ser encontrado. Fique seco e evite perigos.
+## scenario.mountain-storm-exposed
+D: Get off exposed ridges and summits, spread out the group and crouch low. Wait out the storm in a lower, safer area. | Saia de cristas e cumes expostos, espalhe o grupo e agache-se. Espere a tempestade passar numa área mais baixa e segura.
+## scenario.night-on-mountain
+D: Prepare to stay: insulate from the ground, keep dry and share warmth. | Prepare-se para ficar: isole do chão, mantenha-se seco e compartilhe calor.
+## scenario.offroad-rollover
+D: Check for injuries and fire risk before moving anyone. Get everyone clear of the vehicle. | Verifique ferimentos e risco de fogo antes de mover alguém. Afaste todos do veículo.
+## scenario.out-of-water-hike
+D: Conserve sweat, rest in shade and look for safe water, treating it before drinking. | Reduza o suor, descanse na sombra e procure água segura, tratando-a antes de beber.
+## scenario.park-evacuation
+D: Follow staff and official routes. Leave belongings and move calmly with your group. | Siga a equipe e as rotas oficiais. Deixe os pertences e saia com calma com seu grupo.
+## scenario.plane-crash-forest
+D: Get clear of the wreckage, treat injuries and create a visible signal. Stay near the site, since it is easier to spot. | Afaste-se dos destroços, trate os ferimentos e crie um sinal visível. Fique perto do local, pois é mais fácil de ver.
+## scenario.pregnant-hiker-labor
+D: Call emergency services, find shelter and keep the person calm and warm. Do not pull on the baby. | Ligue para a emergência, ache abrigo e mantenha a pessoa calma e aquecida. Não puxe o bebê.
+## scenario.radiological
+D: Go inside, stay inside and follow official instructions. Remove outer clothing if contaminated and wash. | Entre, fique dentro e siga as instruções oficiais. Retire a roupa externa se contaminada e lave-se.
+## scenario.rafting-flip
+D: Float on your back with feet downstream, avoid rocks and swim to the nearest bank. | Flutue de costas com os pés rio abaixo, evite pedras e nade para a margem mais próxima.
+## scenario.rescue-wait-day
+D: Make shelter, set a signal and ration energy. Stay visible and keep hope: waiting is a plan. | Faça abrigo, monte um sinal e poupe energia. Fique visível e mantenha a esperança: esperar também é um plano.
+## scenario.ridge-lightning
+D: Leave the ridge at once. Avoid lone trees and metal, and crouch low with feet together if caught. | Saia da crista na hora. Evite árvores isoladas e metal e agache-se com os pés juntos se for pego.
+## scenario.sea-emergency
+D: Put on a life jacket, send a distress call and stay with the vessel or raft. | Vista um colete, envie um pedido de socorro e fique com a embarcação ou o bote.
+## scenario.ski-lost-offpiste
+D: Stop, assess terrain risk and avoid steep slopes. Stay visible and call for rescue. | Pare, avalie o risco do terreno e evite encostas íngremes. Fique visível e peça resgate.
+## scenario.snakebite-trail
+D: Move away from the snake, keep the person calm and still, and immobilise the limb. Do not cut or suck the wound. | Afaste-se da cobra, mantenha a pessoa calma e parada e imobilize o membro. Não corte nem chupe a ferida.
+H: Call emergency services at once. | Ligue na hora para a emergência.
+## scenario.storm
+D: Go indoors and away from windows. Avoid trees, open ground and water. | Entre num local fechado e longe de janelas. Evite árvores, áreas abertas e água.
+## scenario.stranded-car
+D: Stay with the car, run the engine briefly for warmth with the exhaust clear, and signal. | Fique com o carro, ligue o motor por pouco tempo para aquecer com o escapamento livre e sinalize.
+## scenario.summit-whiteout
+D: Stop, stay on the spot and wait for visibility. Do not step into unknown terrain. | Pare, fique no lugar e espere melhorar a visibilidade. Não pise em terreno desconhecido.
+## scenario.swept-by-current
+D: Do not fight the current. Float, angle toward the bank and swim when you can reach it. | Não lute contra a corrente. Flutue, vá em ângulo para a margem e nade quando puder alcançá-la.
+## scenario.tornado
+D: Go to the lowest floor, into an inner room away from windows, and cover your head. | Vá para o andar mais baixo, num cômodo interno longe de janelas, e cubra a cabeça.
+## scenario.tsunami-beach-hike
+D: If the ground shakes strongly or the sea pulls back, climb to high ground at once. | Se o chão tremer forte ou o mar recuar, suba para um ponto alto na hora.
+## scenario.tsunami
+D: Do not wait for an alert after a strong earthquake near the coast. Move inland or uphill and stay there. | Não espere alerta depois de um terremoto forte perto da costa. Vá para o interior ou suba e fique lá.
+## scenario.volcano-hike
+D: Move away from the crater and ash, protect your breathing and eyes, and follow official routes down. | Afaste-se da cratera e das cinzas, proteja a respiração e os olhos e siga as rotas oficiais de descida.
+## scenario.volcano
+D: Ash can harm lungs and roofs. Stay indoors, seal gaps and use a mask if you must go out. | As cinzas podem prejudicar os pulmões e os telhados. Fique dentro, vede frestas e use máscara se precisar sair.
+## scenario.water-contamination
+D: Treat water by boiling or another reliable method before drinking, or use a known safe supply. | Trate a água fervendo ou por outro método confiável antes de beber, ou use uma fonte segura conhecida.
+## scenario.wildfire-trail
+D: Move to a burnt area, water or a clearing if you cannot outpace the fire, and cover your mouth. | Vá para uma área já queimada, água ou clareira se não puder superar o fogo, e cubra a boca.
+## scenario.wildfire
+D: Leave early. Close windows, take essentials and follow official routes. | Saia cedo. Feche as janelas, leve o essencial e siga as rotas oficiais.

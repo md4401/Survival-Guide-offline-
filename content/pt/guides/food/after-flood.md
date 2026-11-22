@@ -24,6 +24,10 @@ related: [scenario.flood, food.preserve, water.disinfect]
 mistakes:
   - "Guardar comida porque parece boa."
   - "Lavar comida com água de enchente."
+details:
+  - "Alimento que tocou água de enchente, ou que descongelou após um corte de energia longo, pode adoecer. Na dúvida, jogue fora."
+tips:
+  - "Mantenha a porta da geladeira fechada durante a queda de energia para conservar o frio por mais tempo."
 review:
   date: 2026-11-19
   level: draft

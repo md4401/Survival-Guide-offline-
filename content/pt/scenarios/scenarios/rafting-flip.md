@@ -27,6 +27,8 @@ timeline:
     - "Boie, nade à margem."
   "24h":
     - "Verifique ferimentos e frio."
+details:
+  - "Flutue de costas com os pés rio abaixo, evite pedras e nade para a margem mais próxima."
 review:
   date: 2026-11-19
   level: draft

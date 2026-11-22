@@ -27,6 +27,10 @@ timeline:
     - "Reach, pull, warm."
   "24h":
     - "Check for cold injury."
+details:
+  - "Keep calm, spread your arms on the ice, kick and crawl out flat, then roll away."
+help:
+  - "Warm up immediately and call emergency services."
 review:
   date: 2026-11-19
   level: draft

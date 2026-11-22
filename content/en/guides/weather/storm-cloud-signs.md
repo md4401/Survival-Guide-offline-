@@ -21,6 +21,8 @@ related: [weather.read-sky, weather.lightning-distance, disaster.lightning-safet
 mistakes:
   - "Waiting for the first rain."
   - "Ignoring distant thunder."
+details:
+  - "Towering dark clouds, sudden wind changes and a falling temperature often come before storms. Take shelter early."
 review:
   date: 2026-11-19
   level: draft

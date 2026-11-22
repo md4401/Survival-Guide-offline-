@@ -27,6 +27,10 @@ timeline:
     - "Chame e busque com segurança."
   "24h":
     - "Equipes de resgate continuam a busca."
+details:
+  - "Os companheiros são a melhor chance de um resgate rápido. Marque onde a pessoa sumiu e comece a busca já."
+help:
+  - "Chame a emergência cedo, mesmo durante a busca."
 review:
   date: 2026-11-19
   level: draft

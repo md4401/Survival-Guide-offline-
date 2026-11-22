@@ -41,6 +41,8 @@ timeline:
   "30d":
     - "Peça revisão elétrica antes de religar a energia."
     - "Registre os danos para pedir ajuda."
+details:
+  - "Vá cedo para um terreno alto. Não ande nem dirija por água em movimento."
 review:
   date: 2026-11-19
   level: draft

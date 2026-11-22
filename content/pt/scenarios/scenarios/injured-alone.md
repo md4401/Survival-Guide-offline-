@@ -27,6 +27,8 @@ timeline:
     - "Trate o sangramento e peça ajuda."
   "24h":
     - "Fique aquecido e visível perto da trilha."
+details:
+  - "Pare, avalie e proteja-se do frio e de mais danos. Sinalize e fique visível."
 review:
   date: 2026-11-19
   level: draft

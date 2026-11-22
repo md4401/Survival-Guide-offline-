@@ -21,6 +21,8 @@ related: [shelter.emergency, water.find, comms.signals]
 mistakes:
   - "Hunting before sheltering."
   - "Drinking unsafe water out of thirst."
+details:
+  - "Think in order: stay safe, keep warm and dry, get water, be found, then food. Food is the least urgent need."
 review:
   date: 2026-11-19
   level: draft

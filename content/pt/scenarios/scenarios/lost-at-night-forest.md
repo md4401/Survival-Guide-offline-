@@ -29,6 +29,8 @@ timeline:
     - "Ao amanhecer, faça um sinal claro."
   "7d":
     - "Se não for achado, monte acampamento longo perto de água."
+details:
+  - "Não ande às cegas no escuro. Pare, abrigue-se, mantenha-se aquecido e espere o dia."
 review:
   date: 2026-11-19
   level: draft
