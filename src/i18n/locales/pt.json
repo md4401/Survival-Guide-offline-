@@ -2038,5 +2038,18 @@
   "gm.archery.how": "A mira se move. Toque para atirar; o vento empurra a flecha para longe de onde você mirou. 6 flechas, até 10 pontos cada.",
   "gm.archery.left": "Flechas restantes: {n}",
   "gm.archery.wind": "Vento",
-  "gm.archery.shoot": "Atirar"
+  "gm.archery.shoot": "Atirar",
+  "gm.help": "Como jogar",
+  "gm.tut.how": "Como jogar",
+  "gm.tut.dont": "Não mostrar tutoriais de novo",
+  "gm.tut.go": "Vamos jogar!",
+  "gm.tut.show": "Mostrar um tutorial rápido antes de cada jogo",
+  "gm.wins": "{n} vitória(s)",
+  "gm.played": "{n} de {m} jogados",
+  "gm.tip.modes": "Em seguida você escolhe o modo: contra o celular (fácil, médio ou difícil), dois jogadores neste celular ou um amigo em outro celular.",
+  "gm.tip.levels": "Em seguida você escolhe o nível do celular: fácil, médio ou difícil.",
+  "gm.memory.how": "Toque em duas cartas para virá-las. Os pares iguais ficam abertos. Ache os 8 pares com o mínimo de jogadas.",
+  "gm.dice.how": "Escolha quantos dados e role. Jogue a moeda quando precisar de um sim ou não rápido.",
+  "gm.tally.how": "Crie um contador e toque em + ou − para contar qualquer coisa: pontos, voltas, copos de água.",
+  "gm.sudoku.how": "Preencha a grade para que cada linha, coluna e bloco 3×3 tenha os dígitos de 1 a 9 uma só vez. Toque num quadrado e depois num número. Quadrados vermelhos entram em conflito com outro."
 }

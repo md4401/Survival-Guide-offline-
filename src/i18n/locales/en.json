@@ -2038,5 +2038,18 @@
   "gm.archery.how": "The aim drifts. Tap to shoot; the wind pushes the arrow away from where you aimed. 6 arrows, up to 10 points each.",
   "gm.archery.left": "Arrows left: {n}",
   "gm.archery.wind": "Wind",
-  "gm.archery.shoot": "Shoot"
+  "gm.archery.shoot": "Shoot",
+  "gm.help": "How to play",
+  "gm.tut.how": "How to play",
+  "gm.tut.dont": "Do not show tutorials again",
+  "gm.tut.go": "Let's play!",
+  "gm.tut.show": "Show a short tutorial before each game",
+  "gm.wins": "{n} win(s)",
+  "gm.played": "{n} of {m} played",
+  "gm.tip.modes": "Next you pick a mode: against the phone (easy, medium or hard), two players on this phone, or a friend on another phone.",
+  "gm.tip.levels": "Next you pick the phone's level: easy, medium or hard.",
+  "gm.memory.how": "Tap two cards to flip them. Matching pairs stay open. Find all 8 pairs in as few moves as you can.",
+  "gm.dice.how": "Choose how many dice, then roll. Flip the coin when you need a quick yes or no.",
+  "gm.tally.how": "Add a counter, then tap + or − to count anything: points, laps, glasses of water.",
+  "gm.sudoku.how": "Fill the grid so every row, column and 3×3 box has the digits 1 to 9 once. Tap a square, then a number. Red squares clash with another."
 }

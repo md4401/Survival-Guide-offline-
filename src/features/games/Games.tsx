@@ -9,6 +9,7 @@ import { Sudoku, SlidePuzzle, SnakeGame, WordGuess, ColourSort, PopIt } from './
 import { Ttt, ConnectFour, Reversi, Mancala } from './GamesBoard';
 import { Checkers, Chess, DotsBoxes } from './GamesBoard2';
 import { FreeCell, Spider, Hearts, Ludo, Archery } from './GamesCards2';
+import { GameFrame, tutorialsOn, recordWin } from './GameFrame';
 import { Pong, Tower, Flappy, Darts } from './GamesArcade';
 import { WordSearch, BlockPuzzle, Flow, Yatzy, Dominoes, Battleship, ColourCards, Solitaire } from './GamesSolo';
 
@@ -39,11 +40,16 @@ export const GAMES: Array<[string, string, string, string, string, string, strin
 const CATS = ['puzzle', 'board', 'cards', 'words', 'arcade', 'tools'];
 
 export function GamesHub() {
+  const [wins, setWins] = useState<Record<string, number>>({}); const [tut, setTut] = useState(true);
+  useEffect(() => { getKV<Record<string, number>>('games.wins', {}).then(setWins); void tutorialsOn().then(setTut); }, []);
+  const total = Object.values(wins).reduce((a, b) => a + b, 0);
   return (
     <Page title={t('gm.title')}>
       <p class="muted">{t('gm.intro')}</p>
+      <div class="gm-stats"><span class="badge">🏆 {t('gm.wins', { n: total })}</span><span class="badge">🎮 {t('gm.played', { n: Object.keys(wins).length, m: GAMES.length })}</span></div>
+      <label class="row"><input type="checkbox" checked={tut} onChange={() => { const v = !tut; setTut(v); void setKV('games.tut.off', !v); }} /><span>{t('gm.tut.show')}</span></label>
       {CATS.map((c) => <section class="stack"><h2>{t(`gm.cat.${c}`)}</h2>
-        <div class="grid2">{GAMES.filter((g) => g[4] === c).map(([id, i, k, sub, , a, b]) => <a class="btn game-card" style={`--g1:${a};--g2:${b}`} href={href('games', id)}><span class="gc-ico" aria-hidden="true">{i}</span><b>{t(k)}</b><span>{t(sub)}</span></a>)}</div></section>)}
+        <div class="grid2">{GAMES.filter((g) => g[4] === c).map(([id, i, k, sub, , a, b]) => <a class="btn game-card" style={`--g1:${a};--g2:${b}`} href={href('games', id)}><span class="gc-ico" aria-hidden="true">{i}</span>{wins[id] ? <span class="gc-star" aria-label={t('gm.wins', { n: wins[id] })}>★ {wins[id]}</span> : null}<b>{t(k)}</b><span>{t(sub)}</span></a>)}</div></section>)}
     </Page>
   );
 }
@@ -220,4 +226,7 @@ function Tally() {
 }
 
 const VIEWS: Record<string, any> = { freecell: FreeCell, spider: Spider, hearts: Hearts, ludo: Ludo, archery: Archery, pong: Pong, tower: Tower, flappy: Flappy, darts: Darts, wsearch: WordSearch, blocks: BlockPuzzle, flow: Flow, yatzy: Yatzy, dominoes: Dominoes, ships: Battleship, cards: ColourCards, solitaire: Solitaire, checkers: Checkers, chess: Chess, dots: DotsBoxes, sudoku: Sudoku, four: ConnectFour, reversi: Reversi, slide: SlidePuzzle, snake: SnakeGame, wordle: WordGuess, sort: ColourSort, popit: PopIt, mancala: Mancala, memory: Memory, ttt: Ttt, hangman: Hangman, scramble: Scramble, mines: Mines, g2048: G2048, simon: Simon, dice: Dice, picker: Picker, teams: Teams, breathe: Breathe, tally: Tally };
-export function Games({ id }: { id?: string }) { const V = id ? VIEWS[id] : null; void getSettings; return V ? <V /> : <GamesHub />; }
+export function Games({ id }: { id?: string }) {
+  const V = id ? VIEWS[id] : null; void getSettings; const g = id ? GAMES.find((x) => x[0] === id) : undefined;
+  return V && g ? <GameFrame meta={{ id: g[0], icon: g[1], title: g[2], cat: g[4], from: g[5], to: g[6] }}><V /></GameFrame> : <GamesHub />;
+}

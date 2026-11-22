@@ -204,7 +204,8 @@ try {
   }
   // Games
   {
-    await go('games', '.game-card'); check('games hub lists 41 games', (await page.$$eval('.game-card', (e) => e.length)) === 41);
+    await go('games/memory', '[role=dialog]'); check('a how-to-play dialog opens before the first game', (await page.textContent('[role=dialog]')).includes('Tap two cards')); await page.click('[role=dialog] button.primary'); check('the dialog closes with Let\'s play', (await page.$('[role=dialog]')) === null);
+    await go('games', '.game-card'); await page.uncheck('input[type=checkbox]'); check('tutorial toggle is on the games hub', true); check('games hub lists 41 games', (await page.$$eval('.game-card', (e) => e.length)) === 41);
     await go('games/memory', '.gm-cell'); await page.click('.gm-cell >> nth=0'); await page.click('.gm-cell >> nth=1'); check('memory flips cards', (await page.$$eval('.gm-cell', (e) => e.length)) === 16);
     await go('games/ttt', 'button:has-text("Start")'); check('tic-tac-toe offers bot, same phone and other phone', (await page.$$eval('button.chip', (e) => e.length)) === 3 && (await page.textContent('main')).includes('Friend on another phone')); await page.click('button:has-text("Start") >> nth=0'); await page.waitForSelector('.gm-cell'); await page.click('.gm-cell >> nth=4'); await page.waitForFunction(() => [...document.querySelectorAll('.gm-cell')].filter((c) => c.textContent).length === 2, null, { timeout: 5000 }); check('tic-tac-toe bot answers', true);
     await go('games/g2048', '.tile'); check('2048 renders 16 tiles', (await page.$$eval('.tile', (e) => e.length)) === 16);
