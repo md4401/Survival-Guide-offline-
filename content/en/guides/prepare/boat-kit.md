@@ -22,6 +22,8 @@ related: [firstaid.drowning, travel.boat-emergency]
 mistakes:
   - "Going out without lifejackets."
   - "Ignoring the weather."
+details:
+  - "Carry the basics for water emergencies: life jackets, a signalling device, a radio or phone in a waterproof case, a bailer and a first aid kit."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [prepare.medicines, health.insulin-cooling]
 mistakes:
   - "Running out of medicines before reordering."
   - "Stopping medicines on your own."
+details:
+  - "Keep a list of your conditions, medicines and doctor contacts, and carry a spare supply. Plan ahead so a crisis does not interrupt your care."
 review:
   date: 2026-11-19
   level: draft

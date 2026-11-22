@@ -22,6 +22,8 @@ related: [food.sprouting, water.save]
 mistakes:
   - "Overwatering."
   - "Planting in shade."
+details:
+  - "Fast, easy plants in pots, bottles or a small plot can add fresh food. Choose plants that suit the season and water them with safe water."
 review:
   date: 2026-11-19
   level: draft

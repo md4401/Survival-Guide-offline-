@@ -21,6 +21,8 @@ related: [food.forage-rules, firstaid.poisoning]
 mistakes:
   - "Confundir teixo com pinheiro."
   - "Beber em grande quantidade."
+details:
+  - "Algumas agulhas de coníferas podem fazer uma bebida quente, mas algumas coníferas são tóxicas. Tenha certeza da árvore e evite se estiver grávida."
 review:
   date: 2026-11-19
   level: draft

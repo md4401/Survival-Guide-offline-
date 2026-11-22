@@ -24,6 +24,8 @@ related: [firstaid.bites, firstaid.snakebite]
 mistakes:
   - "Correr de um predador."
   - "Tentar fotografar de perto."
+details:
+  - "Evite encontros mantendo distância e reaja com calma se acontecer: não corra, recue e dê ao animal uma saída."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [nature.steep-terrain, nature.loose-rock]
 mistakes:
   - "Climbing up what you cannot climb down."
   - "Using loose holds."
+details:
+  - "Scrambling uses hands on easy rock. Test holds before trusting them, keep three points of contact and know how you will come down."
 review:
   date: 2026-11-19
   level: draft

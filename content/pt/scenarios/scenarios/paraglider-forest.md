@@ -27,6 +27,8 @@ timeline:
     - "Parado, chame, veja ferimentos."
   "24h":
     - "Mantenha-se aquecido e visível."
+details:
+  - "Um piloto preso nas árvores deve ficar parado até a ajuda chegar. Não escale nem corte linhas sem treinamento. Ligue para a emergência."
 review:
   date: 2026-11-19
   level: draft

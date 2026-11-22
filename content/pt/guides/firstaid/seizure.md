@@ -24,6 +24,10 @@ related: [firstaid.triage, firstaid.cpr]
 mistakes:
   - "Pôr dedos ou objetos na boca."
   - "Dar comida ou bebida antes de acordar por completo."
+details:
+  - "Mantenha a pessoa segura: afaste objetos duros, apoie a cabeça e não a segure nem ponha nada na boca. Quando acabar, deite-a de lado."
+help:
+  - "Ligue para a emergência se durar muito, se repetir ou se a pessoa estiver ferida, grávida ou não se recuperar."
 review:
   date: 2026-11-19
   level: draft

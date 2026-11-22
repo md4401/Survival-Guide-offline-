@@ -21,6 +21,8 @@ related: [tools.taut-line-hitch, shelter.a-frame-tarp]
 mistakes:
   - "Esticar demais num ponto fraco."
   - "Esquecer de travar o nó."
+details:
+  - "O nó de caminhoneiro dá uma tração forte para esticar uma carga ou a corda da cumeeira. Faça uma alça na corda e passe a ponta em volta do ponto fixo e de volta por ela."
 review:
   date: 2026-11-19
   level: draft

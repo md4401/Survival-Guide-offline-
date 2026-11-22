@@ -22,6 +22,8 @@ related: [security.home-security, urban.civil-unrest]
 mistakes:
   - "Walking alone at night."
   - "Showing cash or expensive items."
+details:
+  - "Reduce your risk of crime and harm when things are unsettled: stay with others, avoid risky places and trust your instincts."
 review:
   date: 2026-11-19
   level: draft

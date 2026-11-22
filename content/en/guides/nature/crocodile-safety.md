@@ -21,6 +21,8 @@ related: [nature.river-hazards, nature.large-animals]
 mistakes:
   - "Swimming in unknown rivers."
   - "Washing dishes at the bank."
+details:
+  - "Stay away from the water's edge in areas with crocodiles or alligators, do not swim there and never feed them. Camp well back from the bank."
 review:
   date: 2026-11-19
   level: draft

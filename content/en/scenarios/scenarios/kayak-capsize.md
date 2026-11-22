@@ -27,6 +27,8 @@ timeline:
     - "Stay with the boat, signal, move to shore."
   "24h":
     - "Rewarm and check gear."
+details:
+  - "Hold on to your boat, get to shore or stay with it if help is near. In cold water, get out as fast as you can and warm up."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,8 @@ timeline:
     - "Ligue e dê detalhes."
   "24h":
     - "Apoie a equipe de busca."
+details:
+  - "Se alguém que você conhece não voltou, ligue cedo para a emergência e diga onde e quando viu a pessoa pela última vez. Não procure sozinho à noite."
 review:
   date: 2026-11-19
   level: draft

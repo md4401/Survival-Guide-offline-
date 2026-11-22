@@ -24,6 +24,10 @@ related: [firstaid.seizure, firstaid.heat]
 mistakes:
   - "Dar remédio sem orientação."
   - "Usar banho frio ou álcool na pele."
+details:
+  - "Console a criança, ofereça líquidos, vista com roupa leve e deixe descansar. A febre é um sinal, não uma doença em si."
+help:
+  - "Procure atendimento para bebê com febre ou criança muito sonolenta, com pescoço rígido, manchas que não somem ou falta de ar."
 review:
   date: 2026-11-19
   level: draft

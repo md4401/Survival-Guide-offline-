@@ -27,6 +27,8 @@ timeline:
     - "Afaste, abafe, trate queimaduras."
   "24h":
     - "Cheque equipamento e busque cuidado para queimaduras."
+details:
+  - "Se um fogareiro ou combustível pegar fogo perto da barraca, afaste primeiro as pessoas. Abafe chamas pequenas com tampa ou terra e nunca use água em fogo de combustível."
 review:
   date: 2026-11-19
   level: draft

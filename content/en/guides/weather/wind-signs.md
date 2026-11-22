@@ -22,6 +22,8 @@ related: [disaster.tornado, shelter.windproof-camp]
 mistakes:
   - "Camping on exposed ridges in wind."
   - "Ignoring a sudden change."
+details:
+  - "Notice wind shifts that warn of a front or storm. A steady change in direction or a sudden calm can mean weather is on the way."
 review:
   date: 2026-11-19
   level: draft

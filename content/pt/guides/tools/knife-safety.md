@@ -22,6 +22,8 @@ related: [tools.sharpening, firstaid.wounds]
 mistakes:
   - "Cortar em direção à mão."
   - "Usar a faca como chave de fenda."
+details:
+  - "Corte para longe do corpo e dos outros, mantenha a outra mão livre e a faca afiada, pois facas cegas escorregam. Passe-a com o cabo à frente e guarde quando terminar."
 review:
   date: 2026-11-19
   level: draft

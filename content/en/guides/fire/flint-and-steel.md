@@ -21,6 +21,8 @@ related: [fire.ferro-rod, fire.tinder]
 mistakes:
   - "Striking too slowly."
   - "Using damp tinder."
+details:
+  - "Strike the steel down the flint so sparks land on very fine, dry tinder, such as char cloth or dry fibres. Practise at home before you need it."
 review:
   date: 2026-11-19
   level: draft

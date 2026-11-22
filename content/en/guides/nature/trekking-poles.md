@@ -21,6 +21,8 @@ related: [nature.steep-terrain, tools.walking-stick]
 mistakes:
   - "Leaving straps on in a river."
   - "Using poles too long."
+details:
+  - "Poles reduce knee strain, help balance and test ground ahead. Adjust their length so your elbows are at a comfortable angle."
 review:
   date: 2026-11-19
   level: draft

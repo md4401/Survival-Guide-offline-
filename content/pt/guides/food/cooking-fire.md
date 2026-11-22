@@ -22,6 +22,8 @@ related: [shelter.fire, food.improvised-stove]
 mistakes:
   - "Cozinhar nas chamas em vez de nas brasas."
   - "Deixar o fogo cozinhando sozinho."
+details:
+  - "Cozinhe sobre brasas em vez de chamas, mantenha cabelos longos e roupas soltas afastados e crianças bem longe. Use um apoio estável para a panela."
 review:
   date: 2026-11-19
   level: draft

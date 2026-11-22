@@ -21,6 +21,8 @@ related: [nature.bees-wasps, nature.mosquito-protection, firstaid.insect-stings]
 mistakes:
   - "Scratching bites until they open."
   - "Ignoring a fever after a bite."
+details:
+  - "Cover skin, use repellent as the label says and check yourself after walks. Do not scratch, because it can lead to infection."
 review:
   date: 2026-11-19
   level: draft

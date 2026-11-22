@@ -22,6 +22,8 @@ related: [food.preserve, scenario.blackout]
 mistakes:
   - "Provar a comida para testar."
   - "Manter comida morna por horas."
+details:
+  - "Sem geladeira, coma primeiro o que é perecível e mantenha o resto frio e coberto. Na dúvida, jogue fora."
 review:
   date: 2026-11-19
   level: draft

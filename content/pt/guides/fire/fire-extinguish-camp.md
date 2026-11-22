@@ -22,6 +22,10 @@ related: [fire.forest-safety, shelter.fire]
 mistakes:
   - "Enterrar brasas quentes."
   - "Sair quando só parece apagado."
+details:
+  - "O fogo só está apagado quando as cinzas estão frias ao dorso da mão. Molhe bastante, mexa e molhe de novo."
+tips:
+  - "Nunca enterre fogo quente: ele pode ficar queimando e se espalhar pelas raízes."
 review:
   date: 2026-11-19
   level: draft

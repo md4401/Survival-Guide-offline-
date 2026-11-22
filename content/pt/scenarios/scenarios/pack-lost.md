@@ -27,6 +27,8 @@ timeline:
     - "Pare, agasalhe-se, reveja opções."
   "24h":
     - "Abrigo, água e sinais."
+details:
+  - "Quando a mochila com comida, água e abrigo some, procure-a, mantenha-se aquecido e faça abrigo com o que tem. Sinalize por ajuda."
 review:
   date: 2026-11-19
   level: draft

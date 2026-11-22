@@ -27,6 +27,8 @@ timeline:
     - "Make noise and stay inside."
   "24h":
     - "Move camp and report."
+details:
+  - "If an animal raids your food at night, stay inside, make noise from the tent and do not go out to confront it. Secure food afterwards."
 review:
   date: 2026-11-19
   level: draft

@@ -25,6 +25,10 @@ mistakes:
   - "Acender fogo dentro de barraca ou ambiente fechado."
   - "Deixar brasas ainda quentes."
   - "Usar combustível ou álcool para acelerar o fogo."
+details:
+  - "Um fogo pequeno dá calor, luz e permite ferver água. Escolha solo limpo longe de barracas, capim seco e galhos baixos e deixe água ou terra à mão."
+help:
+  - "Nunca deixe o fogo sozinho e apague-o por completo antes de dormir ou sair."
 review:
   date: 2026-11-19
   level: draft

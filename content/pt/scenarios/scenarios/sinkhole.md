@@ -35,6 +35,8 @@ timeline:
     - "Espere a avaliação do solo."
   "30d":
     - "Aprenda os sinais de alerta da sua região."
+details:
+  - "Quando o chão afunda, racha ou se abre, afaste-se na hora, avise os outros e ligue para a emergência. Não chegue perto da borda."
 review:
   date: 2026-11-19
   level: draft

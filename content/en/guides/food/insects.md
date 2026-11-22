@@ -21,6 +21,8 @@ related: [food.forage-rules, food.fishing-basics]
 mistakes:
   - "Eating them raw."
   - "Eating dead or rotten insects."
+details:
+  - "Some insects can be eaten when cooked, but many are toxic or carry germs. Learn the local ones from a reliable source and avoid bright, hairy or strong-smelling ones."
 review:
   date: 2026-11-19
   level: draft

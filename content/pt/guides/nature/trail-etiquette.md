@@ -21,6 +21,8 @@ related: [nature.leave-no-trace, nature.group-hiking]
 mistakes:
   - "Cortar zigue-zagues."
   - "Tocar música alta."
+details:
+  - "Dê passagem aos outros, fique na trilha, mantenha o barulho baixo e deixe porteiras como encontrou. A cortesia mantém todos seguros."
 review:
   date: 2026-11-19
   level: draft

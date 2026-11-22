@@ -21,6 +21,8 @@ related: [firstaid.shock, firstaid.recovery-position, firstaid.trail-assessment]
 mistakes:
   - "Deixar a pessoa sozinha."
   - "Esquecer de anotar horários."
+details:
+  - "Confira a pessoa com regularidade: respiração, cor, estado de alerta e dor, e anote as mudanças com horários. Isso ajuda a perceber se ela piora."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [food.baby-feeding, hygiene.diapers, firstaid.child-fever]
 mistakes:
   - "Sleeping with the baby on a sofa."
   - "Giving honey or medicine without advice."
+details:
+  - "Keep a baby warm, clean and fed, wash hands before every feed and prepare feeds with safe water. Skin-to-skin contact keeps a baby warm."
 review:
   date: 2026-11-19
   level: draft

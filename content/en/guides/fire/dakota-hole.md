@@ -21,6 +21,10 @@ related: [fire.safe-site, fire.fire-extinguish-camp]
 mistakes:
   - "Digging on peat or roots."
   - "Leaving embers in the hole."
+details:
+  - "A Dakota hole has two openings: one for the fire and one tunnel that feeds air. It burns hot, uses little wood and hides the glow."
+tips:
+  - "Choose firm, well drained soil, and never dig where there are roots or peat that can burn underground."
 review:
   date: 2026-11-19
   level: draft

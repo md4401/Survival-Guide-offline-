@@ -21,6 +21,8 @@ related: [fire.ferro-rod, fire.tinder]
 mistakes:
   - "Raspar devagar demais."
   - "Usar isca úmida."
+details:
+  - "Raspe o aço para baixo ao longo da pederneira para que as faíscas caiam em um isca muito fina e seca, como pano carbonizado ou fibras secas. Treine em casa antes de precisar."
 review:
   date: 2026-11-19
   level: draft

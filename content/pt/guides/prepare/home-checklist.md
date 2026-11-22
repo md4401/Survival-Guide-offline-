@@ -24,6 +24,8 @@ related: [scenario.house-fire, disaster.gas-leak, prepare.family-plan]
 mistakes:
   - "Não saber onde fica o registro geral."
   - "Bloquear saídas com móveis."
+details:
+  - "Saiba onde cortar gás, energia e água e corrija riscos comuns como prateleiras soltas, saídas bloqueadas e fiação velha."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,8 @@ timeline:
     - "Acalme-se e escute."
   "24h":
     - "Defina papéis e regras."
+details:
+  - "Estresse, fome e medo levam a brigas. Faça uma pausa, divida tarefas com justiça e ouça cada pessoa."
 review:
   date: 2026-11-19
   level: draft

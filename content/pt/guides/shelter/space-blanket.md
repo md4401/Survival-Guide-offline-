@@ -21,6 +21,8 @@ related: [firstaid.hypothermia, shelter.emergency]
 mistakes:
   - "Usar só sobre roupa molhada."
   - "Rasgar com bordas afiadas."
+details:
+  - "Uma manta de alumínio reflete o calor do corpo, mas retém umidade. Enrole-a perto do corpo sob uma camada corta-vento e ventile um pouco."
 review:
   date: 2026-11-19
   level: draft

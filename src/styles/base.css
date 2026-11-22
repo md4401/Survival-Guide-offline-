@@ -239,3 +239,46 @@ table.cal td.hol { color: var(--danger); font-weight: 700; }
 .kc { font: 700 .78rem var(--font-body); padding: .1rem .2rem; line-height: 1; } .kc.s1, .kc.s2 { color: #c4160a; } .kc.s0, .kc.s3 { color: #111; }
 
 .arc { inline-size: 100%; max-inline-size: 22rem; aspect-ratio: 2 / 3; block-size: auto; margin-inline: auto; display: block; border: 2px solid var(--border-strong); border-radius: 12px; touch-action: none; background: var(--surface); }
+
+.fc-top { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 4px; } .fc-tab, .sp-tab { gap: 2px; } .sp-tab { grid-template-columns: repeat(10, minmax(0, 1fr)); } .sp-tab .kc, .fc-tab .kc { font-size: .66rem; padding: .1rem; }
+.hr-trick { display: grid; grid-template-columns: repeat(4, 1fr); gap: .4rem; } .hr-slot { display: grid; gap: .2rem; justify-items: center; } .hr-slot .kcard { max-inline-size: 3.4rem; block-size: 4.2rem; }
+.hr-hand { display: flex; flex-wrap: wrap; gap: .25rem; } .kcard.hc { inline-size: 2.6rem; block-size: 3.6rem; } .kcard.hc.ok { box-shadow: 0 0 0 3px var(--neon); }
+
+/* ============ Games: banner, tutorial, juice ============ */
+.game-frame { position: relative; }
+.game-banner { display: flex; align-items: center; gap: .7rem; max-inline-size: 46rem; margin-inline: auto; margin-block-start: .6rem; margin-inline: 1rem; padding: .55rem .6rem .55rem .9rem; border-radius: 18px; background: radial-gradient(120% 140% at 90% 0%, rgba(255, 255, 255, .2), transparent 60%), linear-gradient(135deg, var(--g1), var(--g2)); color: #fff; box-shadow: 0 8px 22px rgba(0, 0, 0, .3); }
+@media (min-width: 780px) { .game-banner { margin-inline: auto; } }
+.game-banner .gb-ico { font-size: 1.7rem; animation: bob 2.6s ease-in-out infinite; } .game-banner b { flex: 1; font: 700 1.25em var(--font-display); color: #fff; }
+.game-banner .gb-help { inline-size: var(--tap); background: rgba(255, 255, 255, .18); border-color: rgba(255, 255, 255, .35); color: #fff; font-weight: 800; border-radius: 50%; }
+.game-frame > main { padding-block-start: .6rem; }
+.modal-back { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 1rem; background: rgba(0, 0, 0, .6); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); animation: fadein .2s ease-out; }
+.modal { inline-size: 100%; max-inline-size: 24rem; max-block-size: 92dvh; overflow: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 24px; padding: 0 1.2rem 1.2rem; box-shadow: 0 24px 60px rgba(0, 0, 0, .5); display: grid; gap: .7rem; animation: popin .35s cubic-bezier(.2, 1.4, .4, 1); }
+.tut-hero { margin-inline: -1.2rem; padding: 1.4rem 1rem; display: grid; place-items: center; background: radial-gradient(100% 120% at 80% 0%, rgba(255, 255, 255, .25), transparent 60%), linear-gradient(135deg, var(--g1), var(--g2)); border-radius: 24px 24px 0 0; } .tut-hero span { font-size: 4rem; line-height: 1; filter: drop-shadow(0 8px 12px rgba(0, 0, 0, .4)); animation: bob 2.2s ease-in-out infinite; }
+.tut-title { margin-block: .2rem 0; display: block; } .tut-title::before { display: none; } .modal h3 { margin-block: .2rem; color: var(--muted); font-size: .95em; text-transform: uppercase; letter-spacing: .06em; } .modal p { margin: 0; }
+.tut-tip { background: var(--surface-2); border-radius: 12px; padding: .6rem .8rem; font-size: .92em; }
+.gm-stats { display: flex; gap: .5rem; flex-wrap: wrap; } .gm-stats .badge { font-size: .9em; padding: .3rem .8rem; }
+.game-card { transition: transform .15s, box-shadow .15s; box-shadow: 0 10px 24px rgba(0, 0, 0, .28), inset 0 1px 0 rgba(255, 255, 255, .25); } .game-card:hover { transform: translateY(-3px) rotate(-.4deg); box-shadow: 0 16px 30px rgba(0, 0, 0, .38), inset 0 1px 0 rgba(255, 255, 255, .3); } .game-card:hover .gc-ico { animation: bob 1s ease-in-out infinite; }
+.gc-star { position: absolute; inset-block-start: .6rem; inset-inline-start: .7rem; background: rgba(0, 0, 0, .45); color: #ffd23f; border-radius: 999px; padding: .05rem .5rem; font-weight: 800; font-size: .8em; }
+.gm-cell { background: linear-gradient(180deg, color-mix(in srgb, var(--surface-3) 92%, #fff), var(--surface-2)); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08), 0 2px 0 rgba(0, 0, 0, .25); transition: transform .1s, background .15s, box-shadow .15s; } .gm-cell:active { transform: scale(.92); }
+.gm-grid.tight .gm-cell { box-shadow: none; }
+.fx-win .game-banner { animation: glow 1.2s ease-out 2; } .fx-lose > main, .fx-lose .game-banner { animation: shake .5s ease-in-out; }
+.confetti { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 70; } .confetti i { position: absolute; inset-block-start: -5vh; inset-inline-start: var(--x); inline-size: var(--s); block-size: calc(var(--s) * 1.6); border-radius: 2px; opacity: 0; animation: fall var(--d) cubic-bezier(.3, .6, .5, 1) forwards; }
+.game-frame .danger-box[role='status'] { animation: popin .4s cubic-bezier(.2, 1.4, .4, 1); font-weight: 700; font-size: 1.1em; text-align: center; border-inline-start-width: 1px; background: linear-gradient(135deg, color-mix(in srgb, var(--neon) 28%, var(--surface)), var(--surface)); border-color: color-mix(in srgb, var(--neon) 55%, var(--border)); }
+.game-frame .primary { animation: pulse 2.4s ease-in-out infinite; }
+/* things that appear are animated in: stones, pieces, discs, tiles, blocks, cards, tokens */
+.stone, .ck, .cp, .blk[style], .fl-dot, .dom, .ucard, .kc, .gm-die, .big-num[role='status'] { animation: popin .28s cubic-bezier(.2, 1.4, .4, 1); }
+.disc.d1, .disc.d2 { animation: drop .45s cubic-bezier(.3, 0, .6, 1.3); } .gm-cell.ok { animation: popin .3s; } .bubble-b.popped { animation: squish .2s ease-out; }
+.sn.food { animation: pulse 1s ease-in-out infinite; } .sn.head { box-shadow: 0 0 8px var(--neon); } .sea-c.hit { animation: boom .4s ease-out; } .wd-c.hit, .wd-c.near, .wd-c.miss { animation: flip .5s ease-in-out; } .ws-c.found { animation: popin .35s; } .tile { animation: popin .22s; }
+.kcard { animation: deal .25s ease-out; } .bp-c.on { animation: popin .22s; } .hr-slot .kcard:not(.empty) { animation: popin .3s; }
+@keyframes popin { 0% { transform: scale(.4); opacity: 0; } 70% { transform: scale(1.08); opacity: 1; } 100% { transform: scale(1); } }
+@keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
+@keyframes bob { 0%, 100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-4px) rotate(3deg); } }
+@keyframes pulse { 0%, 100% { box-shadow: 0 6px 18px color-mix(in srgb, var(--neon) 28%, transparent); } 50% { box-shadow: 0 8px 26px color-mix(in srgb, var(--neon) 60%, transparent); } }
+@keyframes shake { 0%, 100% { transform: translateX(0); } 20% { transform: translateX(-8px); } 40% { transform: translateX(7px); } 60% { transform: translateX(-5px); } 80% { transform: translateX(3px); } }
+@keyframes glow { 0% { box-shadow: 0 0 0 rgba(255, 210, 63, 0); } 50% { box-shadow: 0 0 34px rgba(255, 210, 63, .9); } 100% { box-shadow: 0 8px 22px rgba(0, 0, 0, .3); } }
+@keyframes fall { 0% { transform: translate(0, 0) rotate(0); opacity: 1; } 100% { transform: translate(var(--dx), 108vh) rotate(var(--r)); opacity: 1; } }
+@keyframes drop { 0% { transform: translateY(-260%); } 60% { transform: translateY(8%); } 80% { transform: translateY(-4%); } 100% { transform: translateY(0); } }
+@keyframes squish { 0% { transform: scale(1); } 50% { transform: scale(.82, .7); } 100% { transform: scale(1); } }
+@keyframes boom { 0% { transform: scale(1.8); filter: brightness(2); } 100% { transform: scale(1); filter: none; } }
+@keyframes flip { 0% { transform: rotateX(90deg); } 100% { transform: rotateX(0); } }
+@keyframes deal { from { transform: translateY(-8px) scale(.9); opacity: 0; } to { transform: none; opacity: 1; } }

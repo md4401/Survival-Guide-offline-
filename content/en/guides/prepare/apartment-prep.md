@@ -22,6 +22,8 @@ related: [prepare.home-checklist, urban.elevator-stuck]
 mistakes:
   - "Relying on the lift."
   - "Blocking the stairs with items."
+details:
+  - "Prepare when you have little space and many neighbours: know the exits and stairs, keep a kit by the door and agree with neighbours how to help."
 review:
   date: 2026-11-19
   level: draft

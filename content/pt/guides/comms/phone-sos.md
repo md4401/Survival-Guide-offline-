@@ -22,6 +22,8 @@ related: [comms.low-battery, comms.meeting-point]
 mistakes:
   - "Esconder a ficha médica."
   - "Fazer chamadas de teste aos números de emergência."
+details:
+  - "Configure o celular para ajudar numa emergência: contatos de emergência, informações médicas, compartilhamento de localização e o atalho de chamada de emergência."
 review:
   date: 2026-11-19
   level: draft

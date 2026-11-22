@@ -22,6 +22,8 @@ related: [water.save, hygiene.laundry]
 mistakes:
   - "Staying in sweaty clothes."
   - "Skipping the feet and groin."
+details:
+  - "Wash the key areas with a cloth, a little soap and warm water, and dry well. Wash from cleaner to dirtier areas."
 review:
   date: 2026-11-19
   level: draft

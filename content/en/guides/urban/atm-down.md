@@ -22,6 +22,8 @@ related: [prepare.cash-documents, security.scams-crisis]
 mistakes:
   - "Showing a lot of cash."
   - "Believing offers of quick help for a fee."
+details:
+  - "Manage money when payments do not work: keep some cash, make a list of essentials and shop calmly."
 review:
   date: 2026-11-19
   level: draft

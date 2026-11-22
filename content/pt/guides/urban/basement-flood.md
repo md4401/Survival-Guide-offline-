@@ -22,6 +22,8 @@ related: [disaster.flood-aftermath, firstaid.electric-shock]
 mistakes:
   - "Entrar na água com a energia ligada."
   - "Bombear rápido demais."
+details:
+  - "Lide com um porão alagado sem risco de choque: não entre se a água cobrir tomadas ou aparelhos e desligue a energia de um lugar seco se for seguro."
 review:
   date: 2026-11-19
   level: draft

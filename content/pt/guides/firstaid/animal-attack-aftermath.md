@@ -21,6 +21,10 @@ related: [firstaid.animal-bite, nature.large-animals]
 mistakes:
   - "Adiar o atendimento."
   - "Perseguir o animal."
+details:
+  - "Vá primeiro para um lugar seguro, depois controle o sangramento com pressão firme e limpe a ferida com água limpa. Cubra e procure atendimento."
+help:
+  - "Qualquer mordida precisa de orientação médica, por causa de infecção e doenças como a raiva."
 review:
   date: 2026-11-19
   level: draft

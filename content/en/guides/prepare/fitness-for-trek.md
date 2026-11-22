@@ -21,6 +21,8 @@ related: [prepare.skill-checklist, hygiene.foot-care]
 mistakes:
   - "Starting without preparation."
   - "New boots on day one."
+details:
+  - "Fitness reduces accidents and tiredness. Build up walking with a loaded pack gradually before the trip."
 review:
   date: 2026-11-19
   level: draft

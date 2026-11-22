@@ -21,6 +21,10 @@ related: [firstaid.jellyfish-sting, nature.river-hazards]
 mistakes:
   - "Touching jellyfish on the shore."
   - "Swimming alone."
+details:
+  - "Some sea animals sting, bite or pierce. Wear footwear in shallow water, look before you touch and never handle unknown creatures."
+help:
+  - "Get help for a sting with severe pain, trouble breathing or swelling."
 review:
   date: 2026-11-19
   level: draft

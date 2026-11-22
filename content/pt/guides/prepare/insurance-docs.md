@@ -22,6 +22,8 @@ related: [prepare.cash-documents, disaster.flood-aftermath]
 mistakes:
   - "Guardar todas as cópias num só lugar."
   - "Pular as fotos dos pertences."
+details:
+  - "Guarde cópias de papéis de que precisará após um desastre, como seguros, escrituras e documentos, num saco impermeável e em local seguro ou com alguém de confiança."
 review:
   date: 2026-11-19
   level: draft

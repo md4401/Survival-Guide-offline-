@@ -21,6 +21,8 @@ related: [shelter.sleeping-insulation, shelter.wet-sleeping-bag]
 mistakes:
   - "Packing it tight and wet."
   - "Wearing damp socks to bed."
+details:
+  - "Air out and dry the bag every day, store it loose, never packed tight for long, and keep it in a waterproof sack. Damp insulation loses most of its warmth."
 review:
   date: 2026-11-19
   level: draft

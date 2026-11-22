@@ -22,6 +22,8 @@ related: [prepare.power-outage-kit, scenario.blackout]
 mistakes:
   - "Falling asleep with a candle lit."
   - "Using a candle in a bedroom."
+details:
+  - "Light your home safely during a power cut. Prefer battery lanterns, and if you use candles keep them on stable holders away from anything that burns."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [disaster.wild-animals, travel.camping-safety]
 mistakes:
   - "Correr."
   - "Tirar foto de perto."
+details:
+  - "Evite encontros ruins com animais selvagens grandes: faça barulho, mantenha comida vedada e dê espaço aos animais."
 review:
   date: 2026-11-19
   level: draft

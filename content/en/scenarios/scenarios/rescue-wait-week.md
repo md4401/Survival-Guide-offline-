@@ -27,6 +27,8 @@ timeline:
     - "Daily check of signals."
   "7d":
     - "Keep routine and morale high."
+details:
+  - "When rescue takes longer than expected, keep a routine, ration supplies, stay visible and keep morale up."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [nature.large-animals, shelter.desert, nature.heat-in-forest]
 mistakes:
   - "Approaching animals for photos."
   - "Walking at night."
+details:
+  - "Open grassland has little shade and large wild animals. Keep distance from animals, stay near vehicles or camps and carry plenty of water."
 review:
   date: 2026-11-19
   level: draft

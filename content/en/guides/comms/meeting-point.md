@@ -24,6 +24,8 @@ related: [prepare.family-plan, comms.radio]
 mistakes:
   - "Calling for long and blocking the network."
   - "Moving without telling anyone."
+details:
+  - "Agree on a meeting point and a check-in plan so you can find each other and report you are safe when networks fail."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,10 @@ timeline:
     - "Stop water, boil, give fluids."
   "24h":
     - "Watch for dehydration."
+details:
+  - "Several people with stomach illness after drinking bad water need fluids and rest. Separate them, wash hands often and use safe water only."
+help:
+  - "Get help if there is blood, high fever, severe dehydration or children and older adults are affected."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [myths.dangerous, firstaid.burns, firstaid.nosebleed]
 mistakes:
   - "Seguir conselhos de posts em redes sociais."
   - "Confiar num remédio por ser antigo."
+details:
+  - "Faça o certo em vez de velhos hábitos, como passar manteiga em queimaduras ou inclinar a cabeça para trás no sangramento do nariz."
 review:
   date: 2026-11-19
   level: draft

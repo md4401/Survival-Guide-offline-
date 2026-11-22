@@ -22,6 +22,8 @@ related: [scenario.storm, disaster.lightning-safety]
 mistakes:
   - "Standing in the open to look."
   - "Driving through heavy hail."
+details:
+  - "Protect yourself from hail by covering your head and getting under solid shelter. In a car, stop away from trees and cover your face from windows."
 review:
   date: 2026-11-19
   level: draft

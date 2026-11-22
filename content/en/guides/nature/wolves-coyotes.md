@@ -21,6 +21,8 @@ related: [nature.large-animals, nature.food-storage-animals]
 mistakes:
   - "Feeding them."
   - "Letting a dog run free."
+details:
+  - "These animals usually avoid people. Keep dogs close, store food well and make yourself look large and speak firmly if one approaches."
 review:
   date: 2026-11-19
   level: draft

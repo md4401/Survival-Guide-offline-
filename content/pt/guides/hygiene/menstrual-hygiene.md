@@ -22,6 +22,8 @@ related: [hygiene.toilet, hygiene.laundry]
 mistakes:
   - "Deixar o tampão tempo demais."
   - "Usar pano sujo."
+details:
+  - "Troque absorventes ou panos com frequência, lave as mãos e o corpo e seque bem o pano reutilizável. Tenha suprimentos extras e mantenha a privacidade."
 review:
   date: 2026-11-19
   level: draft

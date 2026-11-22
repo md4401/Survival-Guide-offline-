@@ -22,6 +22,8 @@ related: [family.children, prepare.contact-card]
 mistakes:
   - "Deixar telefones só de cabeça."
   - "Não avisar sobre alergias."
+details:
+  - "Deixe números de emergência, alergias, remédios, ponto de encontro e onde você está para quem cuida do seu filho."
 review:
   date: 2026-11-19
   level: draft

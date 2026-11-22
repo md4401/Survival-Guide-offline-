@@ -22,6 +22,8 @@ related: [prepare.cash-documents, security.scams-crisis]
 mistakes:
   - "Mostrar muito dinheiro."
   - "Acreditar em ofertas de ajuda rápida mediante taxa."
+details:
+  - "Administre o dinheiro quando os pagamentos não funcionam: tenha algum dinheiro vivo, faça lista do essencial e compre com calma."
 review:
   date: 2026-11-19
   level: draft

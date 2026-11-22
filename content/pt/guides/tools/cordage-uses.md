@@ -22,6 +22,8 @@ related: [tools.rope-safety, tools.lashing]
 mistakes:
   - "Usar barbante fraco para cargas pesadas."
   - "Deixar corda no chão para tropeçar."
+details:
+  - "A corda tem muitas funções no acampamento: cordas de barraca, varais, amarrações e reparos. Tenha vários comprimentos e confira o desgaste."
 review:
   date: 2026-11-19
   level: draft

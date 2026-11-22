@@ -27,6 +27,8 @@ timeline:
     - "Shade, water, cool down."
   "24h":
     - "Plan activities for cool hours."
+details:
+  - "High temperatures and little shade call for rest in the hottest hours, plenty of water and a shelter that lets air through."
 review:
   date: 2026-11-19
   level: draft

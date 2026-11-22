@@ -24,6 +24,8 @@ related: [prepare.family-plan, prepare.medicines]
 mistakes:
   - "Assuming they can manage alone."
   - "Forgetting medical device power."
+details:
+  - "Plan help, medicines and exits for people who need more time. Check on them often and agree in advance who helps."
 review:
   date: 2026-11-19
   level: draft

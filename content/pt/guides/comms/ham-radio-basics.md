@@ -22,6 +22,8 @@ related: [comms.radio, comms.meeting-point]
 mistakes:
   - "Falar por cima dos outros."
   - "Deixar o rádio transmitindo."
+details:
+  - "O rádio de duas vias permite falar com pessoas próximas quando os telefones não funcionam. Veja as regras da sua região e aprenda a pedir ajuda no canal certo."
 review:
   date: 2026-11-19
   level: draft

@@ -12,7 +12,7 @@ try {
   const device = async () => { const ctx = await browser.newContext({ viewport: { width: 360, height: 740 } }); const p = await ctx.newPage(); await p.goto(BASE); await p.waitForSelector('main'); return p; };
   const go = async (p, h, sel = 'main') => { await p.goto(`${BASE}#/${h}`); await p.waitForSelector(sel); };
   const C = await device(), D = await device();
-  await go(C, 'games/ttt'); await go(D, 'games/ttt');
+  await go(C, 'games/ttt', '[role=dialog]'); await go(D, 'games/ttt', '[role=dialog]'); await C.click('[role=dialog] button.primary'); await D.click('[role=dialog] button.primary');
   await C.click('button:has-text("Nearby (no internet)")'); await C.click('button:has-text("I create the game")');
   await C.waitForFunction(() => document.querySelector('textarea[aria-label="1. Show this code to the other device."]')?.value?.startsWith('SGMR'), null, { timeout: 15000 });
   const offer = await C.inputValue('textarea[aria-label="1. Show this code to the other device."]');

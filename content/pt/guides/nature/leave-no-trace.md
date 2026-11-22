@@ -21,6 +21,8 @@ related: [fire.fire-extinguish-camp, hygiene.toilet]
 mistakes:
   - "Cortar árvores vivas para lenha."
   - "Deixar o fogo sem vigilância."
+details:
+  - "Leve de volta o que levou, acampe em solo resistente, mantenha fogos pequenos e respeite os animais. Isso protege a natureza e mantém as trilhas abertas."
 review:
   date: 2026-11-19
   level: draft

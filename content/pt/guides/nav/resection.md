@@ -21,6 +21,8 @@ related: [nav.take-bearing, nav.landmarks, nav.topo-map]
 mistakes:
   - "Usar referências muito próximas entre si."
   - "Esquecer de inverter o rumo."
+details:
+  - "Tome rumos para dois ou três pontos conhecidos, trace-os no mapa e veja onde as linhas se cruzam. Quanto mais pontos, mais confiável o resultado."
 review:
   date: 2026-11-19
   level: draft

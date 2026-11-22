@@ -22,6 +22,8 @@ related: [security.personal-safety, prepare.community-plan]
 mistakes:
   - "Blocking exits with furniture."
   - "Posting travel plans online."
+details:
+  - "Make your home harder to break into during a crisis: lock doors and windows, light entrances and know your neighbours."
 review:
   date: 2026-11-19
   level: draft

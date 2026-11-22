@@ -21,6 +21,8 @@ related: [firstaid.heat-cramps, firstaid.dehydration]
 mistakes:
   - "Pushing through a cramp."
   - "Drinking only water for hours in heat."
+details:
+  - "Stop, gently stretch and massage the muscle, and drink. Cramps often come with effort, heat and loss of fluid."
 review:
   date: 2026-11-19
   level: draft

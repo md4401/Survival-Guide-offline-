@@ -21,6 +21,8 @@ related: [shelter.sleeping-insulation, shelter.debris-hut]
 mistakes:
   - "Using damp material."
   - "Making it too thin."
+details:
+  - "A thick layer of boughs or leaves traps air and keeps the cold ground away. Lay them like shingles, with the stems down, and make the layer thicker than you expect, since it compresses."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [tools.cordage-uses, nature.survival-kit-pocket]
 mistakes:
   - "Usar como corda de escalada."
   - "Cortar curto demais."
+details:
+  - "A paracord é forte e fina, com muitos usos no acampamento. Não a use para queda nem para sustentar uma pessoa a menos que tenha classificação para isso e você saiba como."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [disaster.cyclone, disaster.flood-aftermath, water.disinfect]
 mistakes:
   - "Sightseeing in damaged areas."
   - "Using candles near leaking gas."
+details:
+  - "After a hurricane or cyclone, stay safe from damage, floods and power lines. Do not drive through water and treat all fallen lines as live."
 review:
   date: 2026-11-19
   level: draft

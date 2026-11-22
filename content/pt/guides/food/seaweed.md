@@ -21,6 +21,8 @@ related: [food.forage-rules, food.shellfish-caution]
 mistakes:
   - "Colher alga da areia."
   - "Comer muito."
+details:
+  - "Algumas algas são comida, mas podem absorver poluição. Colha em água limpa, aprenda quais são seguras com uma fonte local e coma pouco no início."
 review:
   date: 2026-11-19
   level: draft

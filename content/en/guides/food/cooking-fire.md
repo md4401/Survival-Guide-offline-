@@ -22,6 +22,8 @@ related: [shelter.fire, food.improvised-stove]
 mistakes:
   - "Cooking over flames instead of coals."
   - "Leaving the fire to cook."
+details:
+  - "Cook over coals rather than flames, keep long hair and loose clothing away, and keep children well back. Use a stable pot support."
 review:
   date: 2026-11-19
   level: draft

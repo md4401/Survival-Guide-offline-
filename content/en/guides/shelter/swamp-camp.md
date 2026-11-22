@@ -21,6 +21,8 @@ related: [nature.mud-and-bog, nature.mosquito-protection]
 mistakes:
   - "Camping beside slow water."
   - "Leaving gear on the ground."
+details:
+  - "Wet ground brings cold, insects and rising water. Look for a raised spot, build a bed off the ground and keep fire and food away from where you sleep."
 review:
   date: 2026-11-19
   level: draft

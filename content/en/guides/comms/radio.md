@@ -24,6 +24,8 @@ related: [comms.signals, prepare.family-plan]
 mistakes:
   - "Spreading unconfirmed rumours."
   - "Letting the phone drain on social media."
+details:
+  - "A battery or crank radio brings official information when networks fail. Keep spare batteries and tune to the local emergency channel."
 review:
   date: 2026-11-19
   level: draft

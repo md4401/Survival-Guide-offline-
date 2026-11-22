@@ -22,6 +22,8 @@ related: [shelter.snow, firstaid.hypothermia]
 mistakes:
   - "Sleeping in damp clothes."
   - "Skipping the ground layer."
+details:
+  - "Combine a pad or boughs under you, dry layers on your body and a cover over you. Put on dry clothes, eat something and keep your feet and head warm."
 review:
   date: 2026-11-19
   level: draft

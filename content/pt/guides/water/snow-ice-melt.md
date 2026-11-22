@@ -22,6 +22,10 @@ related: [water.disinfect, shelter.snow, food.improvised-stove]
 mistakes:
   - "Comer neve para matar a sede."
   - "Derreter neve sem água na panela."
+details:
+  - "Derreta a neve devagar numa panela com um pouco de água no fundo para não queimar. A neve e o gelo ainda precisam de tratamento se puderem estar sujos."
+help:
+  - "Não coma neve para se hidratar no frio, pois ela esfria o corpo."
 review:
   date: 2026-11-19
   level: draft

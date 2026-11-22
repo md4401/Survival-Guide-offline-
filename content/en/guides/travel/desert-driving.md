@@ -22,6 +22,8 @@ related: [shelter.desert, comms.emergency-beacon, comms.signal-mirror]
 mistakes:
   - "Walking away from the vehicle."
   - "Going without telling anyone."
+details:
+  - "Prepare for a breakdown far from help: carry extra water, tell someone your route and stay with the vehicle if you break down."
 review:
   date: 2026-11-19
   level: draft

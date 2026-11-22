@@ -21,6 +21,8 @@ related: [water.save, food.rice-beans-low-fuel]
 mistakes:
   - "Deixar descoberta por horas."
   - "Reusar água gordurosa para beber."
+details:
+  - "A água do cozimento de arroz, macarrão ou legumes pode ser usada para bebidas ou lavar quando falta água, desde que tenha sido aquecida e mantida limpa."
 review:
   date: 2026-11-19
   level: draft

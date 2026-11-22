@@ -22,6 +22,8 @@ related: [mental.calm, mental.group-stress]
 mistakes:
   - "Gritar na frente das crianças."
   - "Guardar tudo para si."
+details:
+  - "Afaste-se, respire devagar e beba água antes que o estresse vire conflito. Dê nome ao que sente e fale com calma."
 review:
   date: 2026-11-19
   level: draft

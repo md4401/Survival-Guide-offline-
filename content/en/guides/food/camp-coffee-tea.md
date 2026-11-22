@@ -21,6 +21,8 @@ related: [food.cooking-fire, mental.hope-purpose]
 mistakes:
   - "Leaving the pot on an uneven stone."
   - "Relying only on caffeine."
+details:
+  - "A hot drink raises warmth and morale. Boil water properly, and keep hot drinks away from tents and from children."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [fire.tinder, fire.ferro-rod, fire.wet-weather-fire]
 mistakes:
   - "Guardar todos os fósforos no mesmo bolso."
   - "Gastar fósforos em lenha molhada."
+details:
+  - "A água estraga fósforos e isqueiros. Tenha duas formas de acender fogo em recipientes à prova d'água e em lugares separados."
 review:
   date: 2026-11-19
   level: draft

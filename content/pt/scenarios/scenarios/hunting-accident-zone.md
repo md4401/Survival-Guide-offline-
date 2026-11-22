@@ -27,6 +27,8 @@ timeline:
     - "Seja visível e saia."
   "24h":
     - "Planeje a nova viagem longe de áreas de caça."
+details:
+  - "Ao ouvir tiros ou ver caçadores, use cores vivas, faça-se notar falando alto e evite áreas onde a caça é permitida."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,10 @@ related: [firstaid.insect-stings, firstaid.allergic-reaction]
 mistakes:
   - "Rubbing the area."
   - "Rinsing with fresh water at first."
+details:
+  - "Get out of the water, rinse the area and follow local advice for the species, as treatment differs. Do not rub with sand."
+help:
+  - "Trouble breathing, chest pain or a large sting area needs emergency help."
 review:
   date: 2026-11-19
   level: draft

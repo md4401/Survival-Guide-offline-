@@ -22,6 +22,8 @@ related: [water.disinfect, food.improvised-stove]
 mistakes:
   - "Comer peixe cru ou mal cozido."
   - "Pescar com veneno ou explosivos."
+details:
+  - "Equipamento simples pode pescar onde é permitido. Veja as regras locais, pesque ao amanhecer e ao entardecer e manuseie e cozinhe a pesca com cuidado."
 review:
   date: 2026-11-19
   level: draft

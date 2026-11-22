@@ -21,6 +21,8 @@ related: [nav.compass, nav.take-bearing, nav.declination]
 mistakes:
   - "Guardar perto do celular."
   - "Confiar numa bússola rachada."
+details:
+  - "Mantenha a bússola longe de ímãs, celulares e metal e confira se a agulha se move livremente. Uma bússola danificada ou errada pode desviar você."
 review:
   date: 2026-11-19
   level: draft

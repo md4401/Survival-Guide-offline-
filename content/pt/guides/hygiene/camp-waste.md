@@ -21,6 +21,8 @@ related: [nature.leave-no-trace, nature.food-storage-animals]
 mistakes:
   - "Enterrar lixo."
   - "Queimar plástico."
+details:
+  - "O lixo atrai animais e estraga a natureza. Leve de volta o que levou e guarde restos num saco fechado."
 review:
   date: 2026-11-19
   level: draft

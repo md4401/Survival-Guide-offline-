@@ -21,6 +21,8 @@ related: [water.find, water.find-signs]
 mistakes:
   - "Subir a encosta atrás de água."
   - "Beber de poças paradas."
+details:
+  - "A água corre morro abaixo e se acumula em vales, baixadas e na base de penhascos. Procure primeiro nesses lugares, mas cuidado com enchentes em locais estreitos."
 review:
   date: 2026-11-19
   level: draft

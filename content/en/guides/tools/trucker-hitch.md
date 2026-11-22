@@ -21,6 +21,8 @@ related: [tools.taut-line-hitch, shelter.a-frame-tarp]
 mistakes:
   - "Over-tightening on a weak anchor."
   - "Forgetting to lock the knot."
+details:
+  - "The trucker's hitch gives a strong pull to tighten a load or a ridge line. Make a loop in the line and pass the end around the anchor and back through it."
 review:
   date: 2026-11-19
   level: draft

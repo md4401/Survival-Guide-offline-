@@ -21,6 +21,8 @@ related: [food.no-cook-meals, food.trek-meals]
 mistakes:
   - "Bringing too much heavy food."
   - "Forgetting allergies."
+details:
+  - "Write a simple menu, count meals per day and per person and add a little extra for delays. A simple list avoids waste and shortage."
 review:
   date: 2026-11-19
   level: draft

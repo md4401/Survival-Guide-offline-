@@ -35,6 +35,8 @@ timeline:
     - "Mantenha cópias de contatos em papel."
   "30d":
     - "Revise seu plano de comunicação offline."
+details:
+  - "Quando as redes caem e você não consegue ligar nem mandar mensagem, use rádio, pontos de encontro combinados e vizinhos e tente de novo de um lugar alto."
 review:
   date: 2026-11-19
   level: draft

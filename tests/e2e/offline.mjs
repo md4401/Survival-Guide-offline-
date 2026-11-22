@@ -204,7 +204,8 @@ try {
   }
   // Games
   {
-    await go('games', '.game-card'); check('games hub lists 36 games', (await page.$$eval('.game-card', (e) => e.length)) === 36);
+    await go('games/memory', '[role=dialog]'); check('a how-to-play dialog opens before the first game', (await page.textContent('[role=dialog]')).includes('Tap two cards')); await page.click('[role=dialog] button.primary'); check('the dialog closes with Let\'s play', (await page.$('[role=dialog]')) === null);
+    await go('games', '.game-card'); await page.uncheck('input[type=checkbox]'); check('tutorial toggle is on the games hub', true); check('games hub lists 41 games', (await page.$$eval('.game-card', (e) => e.length)) === 41);
     await go('games/memory', '.gm-cell'); await page.click('.gm-cell >> nth=0'); await page.click('.gm-cell >> nth=1'); check('memory flips cards', (await page.$$eval('.gm-cell', (e) => e.length)) === 16);
     await go('games/ttt', 'button:has-text("Start")'); check('tic-tac-toe offers bot, same phone and other phone', (await page.$$eval('button.chip', (e) => e.length)) === 3 && (await page.textContent('main')).includes('Friend on another phone')); await page.click('button:has-text("Start") >> nth=0'); await page.waitForSelector('.gm-cell'); await page.click('.gm-cell >> nth=4'); await page.waitForFunction(() => [...document.querySelectorAll('.gm-cell')].filter((c) => c.textContent).length === 2, null, { timeout: 5000 }); check('tic-tac-toe bot answers', true);
     await go('games/g2048', '.tile'); check('2048 renders 16 tiles', (await page.$$eval('.tile', (e) => e.length)) === 16);
@@ -226,6 +227,11 @@ try {
     await go('games/flappy', 'canvas.arc'); await page.click('button.primary'); await page.waitForTimeout(500); check('flappy runs without errors', true);
     await go('games/darts', 'svg[role=img]'); await page.click('button.primary'); await page.click('button.primary'); check('darts records a throw', (await page.textContent('main')).includes('Darts left: 8'));
     await go('games/pong', 'button:has-text("Start")'); await page.click('button:has-text("Start") >> nth=0'); await page.waitForSelector('canvas.arc'); check('pong canvas renders', true);
+    await go('games/freecell', '.fc-tab'); check('freecell deals 52 cards', (await page.$$eval('.fc-tab .kcard', (e) => e.length)) === 52);
+    await go('games/spider', '.sp-tab'); check('spider deals 54 cards', (await page.$$eval('.sp-tab .kcard', (e) => e.length)) === 54);
+    await go('games/hearts', 'button:has-text("Start")'); await page.click('button:has-text("Start") >> nth=0'); await page.waitForSelector('.hr-hand'); check('hearts deals 13 cards', (await page.$$eval('.hr-hand .kcard', (e) => e.length)) === 13);
+    await go('games/ludo', 'button:has-text("Start")'); await page.click('button:has-text("Start") >> nth=0'); await page.waitForSelector('svg[aria-label=Ludo]'); await page.click('button.primary >> nth=0'); check('ludo rolls the die', (await page.$$eval('.gm-die', (e) => e.length)) === 1);
+    await go('games/archery', 'svg[role=img]'); await page.click('button.primary'); check('archery records a shot', (await page.textContent('main')).includes('Arrows left: 5'));
     await go('games/mines', '.gm-cell'); await page.click('.gm-cell >> nth=14'); check('minesweeper opens a square', (await page.$$eval('.gm-cell.open', (e) => e.length)) >= 1);
   }
   // Structure: five tabs, Explore and More hubs, grouped scenarios

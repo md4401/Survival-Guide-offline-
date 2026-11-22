@@ -27,6 +27,8 @@ timeline:
     - "Confira os sinais diariamente."
   "7d":
     - "Mantenha rotina e moral elevados."
+details:
+  - "Quando o resgate demora mais que o esperado, mantenha uma rotina, racione suprimentos, fique visível e mantenha o ânimo."
 review:
   date: 2026-11-19
   level: draft

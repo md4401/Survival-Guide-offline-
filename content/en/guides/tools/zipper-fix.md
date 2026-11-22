@@ -22,6 +22,8 @@ related: [tools.sewing-repair, tools.multi-tool]
 mistakes:
   - "Pulling hard on a stuck zip."
   - "Crushing the slider."
+details:
+  - "Rescue a stuck or broken zipper by freeing the fabric, rubbing the teeth with a pencil or soap and pinching the slider gently to realign it."
 review:
   date: 2026-11-19
   level: draft

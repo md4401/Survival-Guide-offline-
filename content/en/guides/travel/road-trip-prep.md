@@ -22,6 +22,8 @@ related: [prepare.hot-car-kit, prepare.winter-car, travel.car-breakdown]
 mistakes:
   - "Driving when sleepy."
   - "Skipping vehicle checks."
+details:
+  - "Check the car, route and kit before you leave: tyres, fluids, lights, a spare, water and a charger."
 review:
   date: 2026-11-19
   level: draft

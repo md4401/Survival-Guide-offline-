@@ -24,6 +24,8 @@ related: [nav.compass, nav.sun-stars, scenario.lost]
 mistakes:
   - "Walking without checking the map."
   - "Ignoring the scale."
+details:
+  - "Contour lines show the height of the land: lines close together mean steep ground, wide apart mean gentle. Read the scale and legend first."
 review:
   date: 2026-11-19
   level: draft

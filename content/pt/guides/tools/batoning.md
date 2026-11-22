@@ -21,6 +21,8 @@ related: [tools.knife-safety, fire.firewood-gather]
 mistakes:
   - "Usar faca dobrável."
   - "Bater na ponta."
+details:
+  - "Batonar racha madeira batendo uma faca forte e inteiriça com um graveto. Use uma faca resistente, mantenha os dedos longe e racha só o necessário."
 review:
   date: 2026-11-19
   level: draft

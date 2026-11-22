@@ -22,6 +22,8 @@ related: [comms.low-battery, prepare.power-outage-kit]
 mistakes:
   - "Charging a phone directly in hot sun."
   - "Leaving the panel in shade."
+details:
+  - "Charge phones and lights from sunlight. Point the panel at the sun, keep it clean and charge a power bank first so you have energy at night."
 review:
   date: 2026-11-19
   level: draft

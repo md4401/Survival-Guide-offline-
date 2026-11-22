@@ -21,6 +21,8 @@ related: [comms.low-battery, nav.gps-use]
 mistakes:
   - "Deixar a tela ligada."
   - "Deixar o celular no frio."
+details:
+  - "Mantenha o celular vivo: reduza o brilho, use modo avião e baixe mapas antes. Leve um carregador portátil e mantenha o aparelho aquecido."
 review:
   date: 2026-11-19
   level: draft

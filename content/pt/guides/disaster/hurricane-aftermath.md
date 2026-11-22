@@ -22,6 +22,8 @@ related: [disaster.cyclone, disaster.flood-aftermath, water.disinfect]
 mistakes:
   - "Passear por áreas danificadas."
   - "Usar velas perto de vazamento de gás."
+details:
+  - "Depois de um furacão ou ciclone, mantenha-se longe de danos, enchentes e fios. Não dirija na água e trate todo fio caído como energizado."
 review:
   date: 2026-11-19
   level: draft

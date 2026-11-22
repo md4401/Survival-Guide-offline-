@@ -22,6 +22,8 @@ related: [mental.isolation, mental.calm]
 mistakes:
   - "Dwelling only on worst cases."
   - "Giving up on routine."
+details:
+  - "Stay motivated when waiting is long by setting small daily goals, keeping routines and remembering who is waiting for you."
 review:
   date: 2026-11-19
   level: draft

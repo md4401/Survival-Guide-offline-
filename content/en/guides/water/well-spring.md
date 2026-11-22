@@ -24,6 +24,8 @@ related: [water.find, water.disinfect, water.diy-filter]
 mistakes:
   - "Drinking spring water without treatment."
   - "Using a well beside a latrine."
+details:
+  - "Springs and wells can be clean, but also contaminated by nearby waste, animals or floods. Check the surroundings and treat the water before drinking."
 review:
   date: 2026-11-19
   level: draft

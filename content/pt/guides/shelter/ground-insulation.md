@@ -21,6 +21,10 @@ related: [shelter.sleeping-insulation, firstaid.hypothermia]
 mistakes:
   - "Deitar só numa lona molhada."
   - "Ignorar o frio do chão."
+details:
+  - "Deitar põe o corpo contra o chão, e o frio tira o calor mais rápido que o ar. Coloque primeiro uma camada grossa de material seco sob você."
+tips:
+  - "Mochila, galhos, folhas e roupas extras ajudam, desde que estejam secos."
 review:
   date: 2026-11-19
   level: draft

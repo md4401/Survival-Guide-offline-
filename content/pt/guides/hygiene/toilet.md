@@ -24,6 +24,8 @@ related: [water.disinfect, water.store]
 mistakes:
   - "Cavar latrina acima da água que você bebe."
   - "Deixar de lavar as mãos porque falta água."
+details:
+  - "Quando a água ou o esgoto param, use um balde com saco, cubra os dejetos, lave bem as mãos e mantenha longe de comida e água."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [nav.compass, nav.backtracking, nav.trail-marking]
 mistakes:
   - "Confiar na sensação de linha reta."
   - "Não marcar o caminho."
+details:
+  - "Floresta densa esconde pontos de referência e o sol. Use bússola, escolha objetos em linha à frente e confira sempre a direção."
 review:
   date: 2026-11-19
   level: draft

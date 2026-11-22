@@ -21,6 +21,8 @@ related: [nav.sun-stars, nav.shadow-stick]
 mistakes:
   - "Confiar no horário de verão."
   - "Usar perto do equador."
+details:
+  - "Com um relógio analógico, aponte o ponteiro das horas para o sol e o meio entre ele e o 12 dá uma linha norte-sul aproximada. É só uma orientação aproximada."
 review:
   date: 2026-11-19
   level: draft

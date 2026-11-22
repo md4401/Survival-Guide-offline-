@@ -22,6 +22,8 @@ related: [prepare.home-checklist, urban.elevator-stuck]
 mistakes:
   - "Contar com o elevador."
   - "Bloquear a escada com objetos."
+details:
+  - "Prepare-se quando há pouco espaço e muitos vizinhos: saiba as saídas e escadas, deixe um kit perto da porta e combine com os vizinhos como ajudar."
 review:
   date: 2026-11-19
   level: draft

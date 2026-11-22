@@ -21,6 +21,8 @@ related: [water.snow-ice-melt, shelter.winter-camp]
 mistakes:
   - "Deixar garrafas fora."
   - "Comer neve para se hidratar."
+details:
+  - "Guarde garrafas dentro do casaco ou do saco de dormir, deixe-as de cabeça para baixo para o gelo se formar no fundo e isole-as. Água morna congela mais devagar."
 review:
   date: 2026-11-19
   level: draft

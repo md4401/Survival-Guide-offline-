@@ -24,6 +24,8 @@ related: [firstaid.heat, firstaid.dehydration, comms.signals]
 mistakes:
   - "Andar ao meio-dia."
   - "Economizar água enquanto descansa no calor."
+details:
+  - "No calor, a sombra importa mais que paredes. Faça um teto com um vão acima para o ar passar e descanse nas horas mais quentes."
 review:
   date: 2026-11-19
   level: draft

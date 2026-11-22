@@ -21,6 +21,8 @@ related: [travel.hiking-safety, prepare.first-aid-kit, nav.compass]
 mistakes:
   - "Confiar só no sinal do celular."
   - "Roupa de algodão em dias frios e molhados."
+details:
+  - "Leve água, comida, mapa, luz, apito, camadas extras, proteção solar e celular carregado, para que um atraso não vire emergência."
 review:
   date: 2026-11-19
   level: draft

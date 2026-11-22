@@ -25,6 +25,8 @@ materials: []
 related: [myths.dangerous]
 mistakes:
  []
+details:
+  - "Fatos curtos sobre o planeta, o clima e a navegação tornam aprender fácil e divertido. Use-os para puxar conversa e treinar a observação."
 review:
   date: 2026-11-19
   level: draft

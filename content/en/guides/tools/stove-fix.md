@@ -21,6 +21,10 @@ related: [energy.fuel-storage, shelter.fire-safety-shelter]
 mistakes:
   - "Using a leaking stove."
   - "Cooking inside a tent."
+details:
+  - "A clogged or leaking stove is a fire and poison risk. Fix it outdoors, away from flames, and test it with care."
+help:
+  - "If you smell gas, stop, put out all flames and move away before you try again."
 review:
   date: 2026-11-19
   level: draft

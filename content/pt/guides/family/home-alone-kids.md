@@ -22,6 +22,8 @@ related: [family.children, prepare.school-kit]
 mistakes:
   - "Não praticar o plano."
   - "Deixá-los sem meio de ligar."
+details:
+  - "Prepare as crianças que ficam sozinhas às vezes: ensine o número de emergência, regras da porta e a quem ligar e pratiquem."
 review:
   date: 2026-11-19
   level: draft

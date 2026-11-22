@@ -21,6 +21,8 @@ related: [health.eye-glasses-hearing, tools.duct-tape-repairs]
 mistakes:
   - "Limpar lentes empoeiradas a seco."
   - "Sentar sobre os óculos."
+details:
+  - "Um conserto rápido com um pouco de fita ou arame mantém você enxergando e se orientando. Leve um par reserva se não enxerga bem sem eles."
 review:
   date: 2026-11-19
   level: draft

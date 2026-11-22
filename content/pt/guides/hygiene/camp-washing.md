@@ -21,6 +21,8 @@ related: [hygiene.shower-alternatives, hygiene.foot-care]
 mistakes:
   - "Lavar-se no riacho."
   - "Usar meias úmidas."
+details:
+  - "Lave as mãos antes de comer e depois do banheiro e lave o corpo com pouca água e sabão longe de riachos. Ficar limpo previne infecções."
 review:
   date: 2026-11-19
   level: draft

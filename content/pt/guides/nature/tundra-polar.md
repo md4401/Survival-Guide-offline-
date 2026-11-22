@@ -21,6 +21,8 @@ related: [shelter.winter-camp, firstaid.frostbite, comms.emergency-beacon]
 mistakes:
   - "Sair despreparado."
   - "Dispensar a baliza."
+details:
+  - "Vento, frio e ausência de abrigo tornam o preparo essencial. Leve camadas corta-vento, proteja a pele e os olhos e acompanhe o tempo."
 review:
   date: 2026-11-19
   level: draft

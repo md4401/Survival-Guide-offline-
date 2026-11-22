@@ -22,6 +22,8 @@ related: [family.children, prepare.family-plan]
 mistakes:
   - "Not updating contacts."
   - "Telling the child to leave school alone."
+details:
+  - "Prepare children and school for an emergency: contacts, pickup rules, a small kit and practice drills."
 review:
   date: 2026-11-19
   level: draft

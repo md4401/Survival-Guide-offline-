@@ -21,6 +21,8 @@ related: [firstaid.heat, firstaid.dehydration, disaster.urban-heat]
 mistakes:
   - "Insistir para \"terminar\"."
   - "Beber só com sede."
+details:
+  - "Florestas quentes e úmidas esgotam você mais rápido do que se nota, pois o suor não seca. Descanse com frequência, beba com regularidade e afrouxe a roupa."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [water.rain-collect, water.disinfect]
 mistakes:
   - "Collecting from sprayed or dirty plants."
   - "Drinking it untreated."
+details:
+  - "Soak up morning dew from grass with a clean cloth and wring it into a container. It is slow work, but it helps in dry places."
 review:
   date: 2026-11-19
   level: draft

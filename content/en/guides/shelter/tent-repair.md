@@ -21,6 +21,8 @@ related: [tools.tarp-repair, tools.duct-tape-repairs, tools.sewing-repair]
 mistakes:
   - "Tape on wet fabric."
   - "Ignoring a small tear."
+details:
+  - "Tape, cord and a needle fix many tears and broken poles. Patch both sides of a tear and use a splint of a stick for a snapped pole."
 review:
   date: 2026-11-19
   level: draft

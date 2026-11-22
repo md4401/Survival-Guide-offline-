@@ -27,6 +27,8 @@ timeline:
     - "Verifique, sangramento, chamada."
   "24h":
     - "Avaliação médica mesmo se estiver bem."
+details:
+  - "Confira respiração, sangramento e dor no pescoço do ciclista antes de movê-lo e peça ajuda. Fique com ele e mantenha-o aquecido."
 review:
   date: 2026-11-19
   level: draft

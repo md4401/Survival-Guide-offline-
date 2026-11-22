@@ -27,6 +27,8 @@ timeline:
     - "Drop, cover, move to open ground."
   "24h":
     - "Avoid slopes; watch for aftershocks."
+details:
+  - "On a slope or in woods, move away from steep slopes, cliffs and trees if you can, drop low and protect your head until shaking stops."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [comms.text-first, comms.phone-sos, comms.low-battery]
 mistakes:
   - "Wandering for bars."
   - "Leaving the phone on all night searching."
+details:
+  - "Height and open views often help. Move to a high point with a clear view, hold the phone up and try a text message, which needs less signal than a call."
 review:
   date: 2026-11-19
   level: draft

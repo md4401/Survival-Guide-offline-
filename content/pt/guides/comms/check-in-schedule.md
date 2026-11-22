@@ -21,6 +21,8 @@ related: [comms.trip-plan, comms.text-first]
 mistakes:
   - "Pular um contato."
   - "Não definir um horário de alarme."
+details:
+  - "Horários combinados de contato avisam aos outros que você está bem. Diga quando vai falar com eles e quando devem dar o alarme."
 review:
   date: 2026-11-19
   level: draft

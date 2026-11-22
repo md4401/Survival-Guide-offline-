@@ -21,6 +21,8 @@ related: [food.camp-kitchen-hygiene, fire.safe-site]
 mistakes:
   - "Cozinhar na porta da barraca."
   - "Deixar o fogareiro sozinho."
+details:
+  - "Deixe a área de cozinha a favor do vento e longe das barracas, com um lugar livre e seguro para fogareiros e outro para lavar a louça. Uma cozinha organizada atrai menos animais e evita queimaduras."
 review:
   date: 2026-11-19
   level: draft

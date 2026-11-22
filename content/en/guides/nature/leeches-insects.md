@@ -22,6 +22,8 @@ related: [firstaid.insect-stings, firstaid.tick-removal]
 mistakes:
   - "Burning a leech."
   - "Pulling it off hard."
+details:
+  - "Check legs and clothing often. To remove a leech, slide a fingernail under its mouth and flick it off, then clean the spot."
 review:
   date: 2026-11-19
   level: draft

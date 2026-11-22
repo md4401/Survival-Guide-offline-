@@ -24,6 +24,8 @@ related: [prepare.family-plan, comms.radio]
 mistakes:
   - "Ligar por muito tempo e congestionar a rede."
   - "Mudar de local sem avisar ninguém."
+details:
+  - "Combine um ponto de encontro e um jeito de avisar para se encontrarem e informarem que estão bem quando as redes falham."
 review:
   date: 2026-11-19
   level: draft

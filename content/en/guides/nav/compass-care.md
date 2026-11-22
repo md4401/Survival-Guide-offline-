@@ -21,6 +21,8 @@ related: [nav.compass, nav.take-bearing, nav.declination]
 mistakes:
   - "Storing it near a phone."
   - "Trusting a cracked compass."
+details:
+  - "Keep a compass away from magnets, phones and metal, and check the needle moves freely. A damaged or wrong compass can lead you astray."
 review:
   date: 2026-11-19
   level: draft

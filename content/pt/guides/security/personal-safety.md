@@ -22,6 +22,8 @@ related: [security.home-security, urban.civil-unrest]
 mistakes:
   - "Andar sozinho à noite."
   - "Exibir dinheiro ou itens caros."
+details:
+  - "Reduza o risco de crimes e danos quando as coisas estão instáveis: fique com outras pessoas, evite lugares arriscados e confie nos seus instintos."
 review:
   date: 2026-11-19
   level: draft

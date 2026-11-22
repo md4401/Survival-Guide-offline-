@@ -22,6 +22,8 @@ related: [hygiene.laundry, tools.sewing-repair]
 mistakes:
   - "Sleeping in wet clothes."
   - "Ignoring small tears."
+details:
+  - "Keep clothes dry, clean and in good repair. Change out of wet or sweaty clothes and air them each day."
 review:
   date: 2026-11-19
   level: draft

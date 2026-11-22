@@ -22,6 +22,8 @@ related: [comms.emergency-beacon, comms.low-battery]
 mistakes:
   - "Never testing it."
   - "Using it as a toy."
+details:
+  - "A satellite messenger sends messages and an SOS from places with no phone signal. Test it before the trip and keep it with a clear view of the sky."
 review:
   date: 2026-11-19
   level: draft

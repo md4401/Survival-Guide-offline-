@@ -22,6 +22,8 @@ related: [prepare.cash-documents, prepare.insurance-docs]
 mistakes:
   - "Guardar tudo num só lugar."
   - "Contar a todos onde estão os objetos caros."
+details:
+  - "Mantenha itens importantes protegidos de roubo, perda e dano: cópias de documentos, um lugar pequeno e seguro e uma lista do que você tem."
 review:
   date: 2026-11-19
   level: draft

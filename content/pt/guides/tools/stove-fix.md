@@ -21,6 +21,10 @@ related: [energy.fuel-storage, shelter.fire-safety-shelter]
 mistakes:
   - "Usar fogareiro com vazamento."
   - "Cozinhar dentro da barraca."
+details:
+  - "Um fogareiro entupido ou vazando é risco de incêndio e intoxicação. Conserte ao ar livre, longe de chamas, e teste com cuidado."
+help:
+  - "Se sentir cheiro de gás, pare, apague todas as chamas e afaste-se antes de tentar de novo."
 review:
   date: 2026-11-19
   level: draft

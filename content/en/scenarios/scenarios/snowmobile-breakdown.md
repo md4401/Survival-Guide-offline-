@@ -27,6 +27,8 @@ timeline:
     - "Stay, shelter and call."
   "24h":
     - "Keep warm and signal."
+details:
+  - "Stranded in snow far from help: stay with the machine, make shelter, keep warm and signal. Do not leave unless you are sure of the way."
 review:
   date: 2026-11-19
   level: draft

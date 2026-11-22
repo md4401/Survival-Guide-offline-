@@ -27,6 +27,8 @@ timeline:
     - "Distance, smother, treat burns."
   "24h":
     - "Check gear and seek care for burns."
+details:
+  - "If a stove or fuel is on fire near the tent, get people away first. Smother small flames with a lid or soil, and never use water on a fuel fire."
 review:
   date: 2026-11-19
   level: draft

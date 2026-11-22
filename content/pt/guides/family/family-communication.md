@@ -22,6 +22,8 @@ related: [family.children, mental.calm]
 mistakes:
   - "Esconder informação de todos."
   - "Discutir na frente das crianças."
+details:
+  - "Mantenha todos informados, ouvidos e calmos. Combine como se comunicar e um lugar para se encontrar."
 review:
   date: 2026-11-19
   level: draft

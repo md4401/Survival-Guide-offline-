@@ -27,6 +27,8 @@ timeline:
     - "Check, bleeding, call."
   "24h":
     - "Medical check even if feeling fine."
+details:
+  - "Check the rider for breathing, bleeding and neck pain before moving them, and call for help. Stay with them and keep them warm."
 review:
   date: 2026-11-19
   level: draft

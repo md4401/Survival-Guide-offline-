@@ -21,6 +21,8 @@ related: [comms.signals, tools.headlamp-care]
 mistakes:
   - "Gastar luz num céu vazio."
   - "Deixar a lanterna acesa."
+details:
+  - "Uma luz pode ser vista de muito longe no escuro. Pisque em grupos de três e aponte o feixe para onde a ajuda pode estar."
 review:
   date: 2026-11-19
   level: draft

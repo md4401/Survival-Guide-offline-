@@ -22,6 +22,10 @@ related: [hygiene.pests, weather.monsoon-season]
 mistakes:
   - "Deixar poças perto de casa."
   - "Pular o mosquiteiro."
+details:
+  - "Cubra a pele, use repelente conforme o rótulo, evite o fim do dia e o amanhecer perto de água parada e durma sob mosquiteiro onde houver doenças."
+help:
+  - "Procure atendimento diante de febre alta após viagem a área com doenças transmitidas por mosquitos."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,10 @@ related: [shelter.emergency, comms.signals]
 mistakes:
   - "Explorar fundo sozinho."
   - "Acender fogueira grande em caverna fechada."
+details:
+  - "Cavernas podem abrigar do vento e da chuva, mas podem ter animais, ar ruim, queda de pedras ou água subindo. Confira o teto e a entrada e nunca entre fundo sozinho."
+help:
+  - "Não acenda fogo numa caverna pequena e fechada, pois a fumaça e os gases podem se acumular."
 review:
   date: 2026-11-19
   level: draft

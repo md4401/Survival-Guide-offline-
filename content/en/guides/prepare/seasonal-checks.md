@@ -22,6 +22,8 @@ related: [prepare.home-checklist, prepare.drill]
 mistakes:
   - "Waiting until the storm is near."
   - "Skipping alarm tests."
+details:
+  - "Prepare your home and kit for the weather that is coming: check heating, drains, roofs and supplies when the season changes."
 review:
   date: 2026-11-19
   level: draft

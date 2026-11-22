@@ -27,6 +27,8 @@ timeline:
     - "Faça barulho e fique dentro."
   "24h":
     - "Mude o acampamento e avise."
+details:
+  - "Se um animal atacar sua comida à noite, fique dentro, faça barulho da barraca e não saia para enfrentá-lo. Proteja a comida depois."
 review:
   date: 2026-11-19
   level: draft

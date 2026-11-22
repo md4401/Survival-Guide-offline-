@@ -21,6 +21,8 @@ related: [tools.rope-safety, tools.bowline]
 mistakes:
   - "Deixar cordões cruzados."
   - "Usar para escalada sem treino."
+details:
+  - "O nó oito é um nó de parada que também faz uma alça forte. É fácil de conferir a olho e fica seguro."
 review:
   date: 2026-11-19
   level: draft

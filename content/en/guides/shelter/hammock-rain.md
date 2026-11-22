@@ -21,6 +21,8 @@ related: [shelter.hammock-camp, tools.bowline]
 mistakes:
   - "Hanging too high or too tight."
   - "Skipping insulation underneath."
+details:
+  - "A tarp above the hammock and a drip line on the ropes keep water from running into your bed. Hang the tarp wide enough to cover both ends."
 review:
   date: 2026-11-19
   level: draft

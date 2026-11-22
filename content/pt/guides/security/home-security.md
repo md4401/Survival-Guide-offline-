@@ -22,6 +22,8 @@ related: [security.personal-safety, prepare.community-plan]
 mistakes:
   - "Bloquear saídas com móveis."
   - "Postar planos de viagem na internet."
+details:
+  - "Dificulte a invasão da casa numa crise: tranque portas e janelas, ilumine as entradas e conheça os vizinhos."
 review:
   date: 2026-11-19
   level: draft

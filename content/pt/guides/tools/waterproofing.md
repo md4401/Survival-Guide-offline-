@@ -21,6 +21,8 @@ related: [tools.tarp-repair, shelter.sleeping-bag-care]
 mistakes:
   - "Confiar só na capa da mochila."
   - "Guardar molhados com secos."
+details:
+  - "Equipamento seco significa calor e ferramentas funcionando. Guarde os itens importantes em sacos vedados e mantenha um conjunto de roupas secas separado."
 review:
   date: 2026-11-19
   level: draft

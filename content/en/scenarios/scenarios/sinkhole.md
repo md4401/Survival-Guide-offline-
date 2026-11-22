@@ -35,6 +35,8 @@ timeline:
     - "Wait for a ground survey."
   "30d":
     - "Learn the warning signs in your area."
+details:
+  - "When the ground sags, cracks or opens, move back at once, warn others and call emergency services. Do not go near the edge."
 review:
   date: 2026-11-19
   level: draft

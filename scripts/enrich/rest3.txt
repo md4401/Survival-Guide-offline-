@@ -1,0 +1,186 @@
+## food.acorns
+D: Raw acorns contain bitter compounds that can upset the stomach. They must be prepared by soaking or leaching in water first, and you should learn the method from a reliable local source. | As bolotas cruas têm compostos amargos que podem irritar o estômago. Devem ser preparadas com imersão ou lavagem em água antes, e você deve aprender o método com uma fonte local confiável.
+## food.camp-cleanup
+D: Wash dishes soon after eating, far from water sources, and pack out scraps and rubbish. Food smells draw animals to your camp. | Lave a louça logo depois de comer, longe de fontes de água, e leve embora sobras e lixo. O cheiro de comida atrai animais para o acampamento.
+## food.camp-coffee-tea
+D: A hot drink raises warmth and morale. Boil water properly, and keep hot drinks away from tents and from children. | Uma bebida quente aumenta o calor e o ânimo. Ferva bem a água e mantenha bebidas quentes longe das barracas e de crianças.
+## food.camp-egg-safety
+D: Fresh food spoils faster in heat. Keep it cool and shaded, cook eggs and meat well and throw away anything that smells wrong. | Alimentos frescos estragam mais rápido no calor. Mantenha-os frescos e à sombra, cozinhe bem ovos e carne e jogue fora o que cheirar mal.
+## food.camp-kitchen-hygiene
+D: Wash hands before cooking, keep raw and cooked food apart and clean surfaces and utensils. Most camp stomach trouble comes from dirty hands and water. | Lave as mãos antes de cozinhar, separe alimentos crus e cozidos e limpe superfícies e utensílios. A maioria dos problemas de estômago no acampamento vem de mãos e água sujas.
+## food.camp-menu-plan
+D: Write a simple menu, count meals per day and per person and add a little extra for delays. A simple list avoids waste and shortage. | Escreva um cardápio simples, conte as refeições por dia e por pessoa e acrescente um pouco para imprevistos. Uma lista simples evita desperdício e falta.
+## food.canned-food-safety
+D: Do not eat from cans that are bulging, leaking, deeply dented or that spurt when opened. Check the seal and the smell before you eat. | Não consuma latas estufadas, vazando, muito amassadas ou que esguichem ao abrir. Confira a vedação e o cheiro antes de comer.
+## food.cattail
+D: Cattails grow in wetlands and several parts can be eaten, but water there may be contaminated. Be sure of the plant and avoid polluted areas. | A taboa cresce em áreas úmidas e várias partes podem ser comidas, mas a água ali pode estar contaminada. Tenha certeza da planta e evite áreas poluídas.
+## food.cold-soak
+D: Soaking food in cold water in a sealed container saves fuel and time. Use safe water and eat it the same day. | Deixar a comida de molho em água fria num recipiente fechado poupa combustível e tempo. Use água segura e coma no mesmo dia.
+## food.cook-no-power
+D: Without power, eat perishable food first, then frozen food, then dry goods. Cook thoroughly and never use a charcoal or gas appliance indoors. | Sem energia, coma primeiro os alimentos perecíveis, depois os congelados e por último os secos. Cozinhe bem e nunca use aparelho a carvão ou gás dentro de casa.
+H: Carbon monoxide is invisible. Cook outdoors with good airflow only. | O monóxido de carbono é invisível. Cozinhe só ao ar livre, com boa ventilação.
+## food.cooking-fire
+D: Cook over coals rather than flames, keep long hair and loose clothing away, and keep children well back. Use a stable pot support. | Cozinhe sobre brasas em vez de chamas, mantenha cabelos longos e roupas soltas afastados e crianças bem longe. Use um apoio estável para a panela.
+## food.cooking-leaves
+D: Wrapping food in leaves or foil lets you cook without pots. Use only leaves you know are safe, and check that the food is cooked through. | Embrulhar a comida em folhas ou papel-alumínio permite cozinhar sem panelas. Use só folhas que você sabe serem seguras e confira se a comida está bem cozida.
+## food.crisis-garden
+D: Fast, easy plants in pots, bottles or a small plot can add fresh food. Choose plants that suit the season and water them with safe water. | Plantas rápidas e fáceis em vasos, garrafas ou um canteiro pequeno podem acrescentar comida fresca. Escolha plantas para a estação e regue com água segura.
+## food.dandelion-nettle
+D: Dandelion and nettle are common greens, but make sure of the plant, avoid areas with chemicals or pollution and cook nettle to remove the sting. | Dente-de-leão e urtiga são verduras comuns, mas tenha certeza da planta, evite áreas com produtos químicos ou poluição e cozinhe a urtiga para tirar a ardência.
+## food.dehydrating
+D: Dry thin slices in strong sun with good airflow until they are hard and brittle. Store them dry and sealed, and check for mould. | Seque fatias finas ao sol forte com boa ventilação até ficarem duras e quebradiças. Guarde-as secas e fechadas e confira se há mofo.
+## food.field-dressing
+D: Clean game quickly, keep it clean and cook it fully. Wear gloves if you can and wash hands and tools well afterwards. | Limpe a caça rápido, mantenha-a limpa e cozinhe por completo. Use luvas se puder e lave bem as mãos e as ferramentas depois.
+H: Do not eat game that looks diseased or smells wrong. | Não coma caça que pareça doente ou cheire mal.
+## food.fish-traps
+D: A funnel trap lets fish in but makes it hard to leave. Check local rules first, since traps are often restricted. | Uma armadilha em funil deixa o peixe entrar, mas dificulta a saída. Veja primeiro as regras locais, pois armadilhas costumam ser restritas.
+## food.fishing-basics
+D: Simple gear can catch fish where it is allowed. Check local rules, fish at dawn and dusk and handle and cook the catch carefully. | Equipamento simples pode pescar onde é permitido. Veja as regras locais, pesque ao amanhecer e ao entardecer e manuseie e cozinhe a pesca com cuidado.
+## food.food-safety-temps
+D: Without a fridge, eat perishable food first and keep the rest cold and covered. When in doubt, throw it out. | Sem geladeira, coma primeiro o que é perecível e mantenha o resto frio e coberto. Na dúvida, jogue fora.
+## food.grain-storage
+D: Keep rice, flour and beans in sealed containers in a cool, dry place. Check them for moisture, pests and smell. | Guarde arroz, farinha e feijão em recipientes fechados, em lugar fresco e seco. Confira umidade, pragas e cheiro.
+## food.honey-seeds
+D: Honey, nuts and seeds are dense in energy, but some are risky, such as for babies or people with allergies. Eat only what you know and be careful with wild ones. | Mel, castanhas e sementes são ricos em energia, mas alguns trazem risco, como para bebês ou pessoas com alergias. Coma só o que conhece e tenha cuidado com os silvestres.
+## food.hunger-effects
+D: Low food makes you slow, cold and irritable, and judgement suffers. Eat small amounts regularly and rest in a warm place. | Pouca comida deixa você lento, com frio e irritado, e o julgamento piora. Coma pequenas quantidades com regularidade e descanse num lugar aquecido.
+## food.improvised-hooks
+D: Hooks and lines can be made from small items such as pins, wire or thorns. They catch less than real gear, so use them only when you must. | Anzóis e linhas podem ser feitos com itens pequenos, como alfinetes, arame ou espinhos. Pegam menos que equipamento de verdade, então use só quando necessário.
+## food.improvised-stove
+D: Cook outdoors on a steady, level base with a shield from wind, and keep fuel away from the flame. Never use it in a tent or small room. | Cozinhe ao ar livre sobre uma base firme e plana, com proteção do vento, e mantenha o combustível longe da chama. Nunca use dentro de barraca ou cômodo pequeno.
+## food.insects
+D: Some insects can be eaten when cooked, but many are toxic or carry germs. Learn the local ones from a reliable source and avoid bright, hairy or strong-smelling ones. | Alguns insetos podem ser comidos cozidos, mas muitos são tóxicos ou carregam germes. Aprenda os locais com uma fonte confiável e evite os coloridos, peludos ou de cheiro forte.
+## food.know-plants-home
+D: Learn a few local plants with an expert and a good local guide well before you need them. A screen at the last minute is not enough. | Aprenda algumas plantas locais com um especialista e um bom guia da região bem antes de precisar. Uma tela na última hora não basta.
+## food.no-cook-meals
+D: Foods such as nuts, bread, canned goods, dried fruit and spreads need no cooking. Combine them for a balanced meal and drink safe water. | Alimentos como castanhas, pão, enlatados, frutas secas e pastas não precisam de cozimento. Combine-os para uma refeição equilibrada e beba água segura.
+## food.one-pot-meals
+D: One pot saves fuel and washing. Start with the ingredients that take longest to cook and add the quick ones at the end. | Uma só panela poupa combustível e louça. Comece pelos ingredientes que demoram mais para cozinhar e junte os rápidos no fim.
+## food.pantry-list
+D: Keep foods that last, need little cooking and suit your household, including any special diets. Rotate them so older items are eaten first. | Tenha alimentos duráveis que exijam pouco preparo e combinem com sua casa, incluindo dietas especiais. Faça rodízio para que os mais antigos sejam consumidos primeiro.
+## food.pine-tea
+D: Some conifer needles can make a warm drink, but some conifers are toxic. Be certain of the tree, and avoid it if you are pregnant. | Algumas agulhas de coníferas podem fazer uma bebida quente, mas algumas coníferas são tóxicas. Tenha certeza da árvore e evite se estiver grávida.
+## food.preserve
+D: Keep food cold, covered and out of the sun, cook it well and throw away anything doubtful. Salting, drying and sealing slow spoilage. | Mantenha a comida fria, coberta e fora do sol, cozinhe bem e jogue fora o que for duvidoso. Salgar, secar e vedar reduzem a deterioração.
+## food.rationing
+D: Count what you have and how long it must last, share it fairly and prioritise children, the sick and anyone doing hard work. Keep drinking water first. | Conte o que tem e por quanto tempo precisa durar, divida de forma justa e priorize crianças, doentes e quem faz trabalho pesado. Mantenha a água para beber em primeiro lugar.
+## food.reef-fish-caution
+D: Some reef fish carry toxins that cooking does not remove. Do not eat large predatory reef fish unless local people say it is safe. | Alguns peixes de recife carregam toxinas que o cozimento não remove. Não coma peixes grandes e predadores de recife, a menos que pessoas locais digam que é seguro.
+## food.refeeding
+D: After days without food, start slowly with small, simple meals and drink water. Eating too much too fast can make you ill. | Depois de dias sem comida, comece devagar com refeições pequenas e simples e beba água. Comer demais e rápido pode adoecer.
+H: Seek medical care if you feel very weak or have swelling, confusion or trouble breathing. | Procure atendimento se sentir muita fraqueza, inchaço, confusão ou falta de ar.
+## food.rice-beans-low-fuel
+D: Soak rice and beans first to cut cooking time, and cook with a lid on. Use a pot that fits the flame, and cook enough for more than one meal. | Deixe arroz e feijão de molho antes para reduzir o tempo de cozimento e cozinhe com tampa. Use uma panela que caiba na chama e cozinhe para mais de uma refeição.
+## food.seaweed
+D: Some seaweeds are food, but they can absorb pollution. Gather from clean water, learn which are safe from a local source and eat small amounts at first. | Algumas algas são comida, mas podem absorver poluição. Colha em água limpa, aprenda quais são seguras com uma fonte local e coma pouco no início.
+## food.shellfish-caution
+D: Shellfish can carry germs and toxins, especially in warm water. Do not eat them after warnings, and cook them well. | Mariscos podem carregar germes e toxinas, sobretudo em água quente. Não os coma após avisos e cozinhe bem.
+H: Seek care if you get numbness, tingling or trouble breathing after eating shellfish. | Procure atendimento se tiver dormência, formigamento ou falta de ar depois de comer mariscos.
+## food.smoking-drying
+D: Thin strips dried well can last longer, but poor drying lets germs grow. Keep meat clean, dry it fully and store it sealed. | Tiras finas bem secas duram mais, mas uma secagem ruim deixa os germes crescerem. Mantenha a carne limpa, seque por completo e guarde fechada.
+## food.snares-ethics
+D: Hunting and trapping are limited by law and skill, and badly set traps cause suffering. Check the local rules and use other food first. | Caça e armadilhas são limitadas por lei e habilidade, e armadilhas mal feitas causam sofrimento. Veja as regras locais e use outra comida antes.
+## food.solar-cooker
+D: A reflective, insulated box or bowl can warm food using only sunlight. It is slow and needs strong direct sun. | Uma caixa ou tigela refletiva e isolada pode aquecer comida só com a luz do sol. É lento e exige sol forte e direto.
+## food.sprouting
+D: Soak seeds in a jar, rinse them with safe water and drain well. Sprouts spread germs easily, so cook them if you are unsure. | Deixe sementes de molho num pote, enxágue com água segura e escorra bem. Brotos espalham germes com facilidade, então cozinhe se tiver dúvida.
+## food.stone-boiling
+D: Hot stones dropped in water can heat it when you have no pot. Use dry, dense stones from a safe place and never stones from water, which can burst. | Pedras quentes jogadas na água podem aquecê-la quando não há panela. Use pedras secas e densas de um local seguro e nunca pedras de dentro da água, que podem estourar.
+## food.trek-meals
+D: Light, dense, no-cook foods keep energy high on a trek. Eat small amounts often and carry a little more than you expect to need. | Alimentos leves, densos e sem cozimento mantêm a energia numa caminhada. Coma pouco e com frequência e leve um pouco mais do que acha que vai precisar.
+## food.wild-plants
+D: Do not eat plants you cannot identify with certainty. Many edible plants have poisonous lookalikes, and a small mistake can be serious. | Não coma plantas que não consiga identificar com certeza. Muitas plantas comestíveis têm parecidas venenosas, e um pequeno erro pode ser grave.
+H: If someone eats something doubtful, call the poison centre or emergency services. | Se alguém comer algo duvidoso, ligue para o centro de intoxicação ou a emergência.
+## tools.axe-safety
+D: Clear the space around you, keep a firm stance and swing away from your legs. Use a chopping block and keep other people well back. | Limpe o espaço ao redor, mantenha uma postura firme e golpeie para longe das pernas. Use um cepo e mantenha as outras pessoas bem afastadas.
+## tools.backpack-repair
+D: A broken strap or zip can be mended with cord, tape or a needle and thread. Reinforce the seam or lashing so it does not fail again under load. | Uma alça ou zíper quebrado pode ser consertado com cordão, fita ou agulha e linha. Reforce a costura ou o amarrado para não falhar de novo sob carga.
+## tools.batoning
+D: Batoning splits wood by knocking a strong, full-length knife through it with a stick. Use a strong knife, keep fingers clear and split only what you need. | Batonar racha madeira batendo uma faca forte e inteiriça com um graveto. Use uma faca resistente, mantenha os dedos longe e racha só o necessário.
+## tools.bike-repair
+D: Carry a spare tube, a pump and tyre levers. Find the cause of a puncture before you fit the new tube, or it will fail again. | Leve uma câmara de reserva, bomba e espátulas. Ache a causa do furo antes de colocar a câmara nova, ou ela vai furar de novo.
+## tools.boot-repair
+D: A loose sole or broken lace can end a trip. Tie or tape it firmly, use spare cord for laces and fix it early. | Uma sola solta ou cadarço rompido pode acabar com a viagem. Amarre ou prenda com fita com firmeza, use cordão de reserva como cadarço e conserte logo.
+## tools.bowline
+D: The bowline makes a fixed loop that does not slip and is easy to untie after a load. Practise it until you can do it without looking. | O nó de laço fixo faz uma alça que não desliza e é fácil de desatar depois da carga. Treine até conseguir fazer sem olhar.
+H: Do not trust a knot you cannot tie reliably for supporting a person. | Não confie num nó que você não sabe fazer com segurança para sustentar uma pessoa.
+## tools.camp-furniture
+D: Simple benches and racks keep gear off the damp ground and make camp tidier. Use dead wood, and lash joints firmly. | Bancos e suportes simples mantêm o equipamento fora do chão úmido e deixam o acampamento mais organizado. Use madeira morta e amarre bem as juntas.
+## tools.char-cloth
+D: Charred cotton catches sparks very easily. Make it in a closed tin with a small vent, and keep it dry in a sealed container. | Algodão carbonizado pega faísca com muita facilidade. Faça numa lata fechada com um pequeno respiro e guarde seco num recipiente vedado.
+## tools.clove-hitch
+D: The clove hitch ties a rope quickly to a pole or tree and is easy to adjust. It can slip under changing loads, so add a safety knot. | O nó de cabo em ponta amarra rápido uma corda num poste ou árvore e é fácil de ajustar. Pode escorregar com cargas variáveis, então acrescente um nó de segurança.
+## tools.cordage-uses
+D: Cord has many jobs around camp: guy lines, clothes lines, lashing, repairs and snares for gear. Keep several lengths and check them for wear. | A corda tem muitas funções no acampamento: cordas de barraca, varais, amarrações e reparos. Tenha vários comprimentos e confira o desgaste.
+## tools.duct-tape-repairs
+D: Strong tape can fix many things quickly, from torn tents to broken poles. Wrap a few turns of tape around a water bottle instead of carrying a whole roll. | Fita forte conserta muita coisa rápido, de barracas rasgadas a varas quebradas. Enrole algumas voltas de fita numa garrafa de água em vez de levar um rolo inteiro.
+## tools.field-sewing-kit
+D: A needle, strong thread and a few buttons mend clothes, tents and bags. Keep it in a small sealed tin. | Uma agulha, linha forte e alguns botões consertam roupas, barracas e mochilas. Guarde numa latinha vedada.
+## tools.figure-eight
+D: The figure-eight is a stop knot that also makes a strong loop. It is easy to check by eye and stays secure. | O nó oito é um nó de parada que também faz uma alça forte. É fácil de conferir a olho e fica seguro.
+## tools.fix-glasses
+D: A quick fix with a bit of tape or wire keeps you able to see and navigate. Carry a spare pair if you cannot see well without them. | Um conserto rápido com um pouco de fita ou arame mantém você enxergando e se orientando. Leve um par reserva se não enxerga bem sem eles.
+## tools.headlamp-care
+D: Light is safety. Carry spare batteries, lock the switch in the pack so it does not turn on and carry a second light as a backup. | Luz é segurança. Leve pilhas extras, trave o interruptor na mochila para não ligar sozinha e leve uma segunda luz de reserva.
+## tools.improvised-tools
+D: Simple tools can be made from what you have: a sharp stone, a stick with a hook or a flat piece of wood. Make them safe and test them gently. | Ferramentas simples podem ser feitas com o que se tem: uma pedra afiada, um pau com gancho ou uma tábua plana. Deixe-as seguras e teste com cuidado.
+## tools.knife-choice
+D: A good knife is strong, simple and kept sharp. A fixed blade with a full-length tang is more reliable than a folding one for hard work. | Uma boa faca é forte, simples e mantida afiada. Uma lâmina fixa que atravessa todo o cabo é mais confiável que uma dobrável para trabalho pesado.
+## tools.knife-safety
+D: Cut away from your body and others, keep your free hand clear and keep the knife sharp, since dull knives slip. Pass it handle first and close it when done. | Corte para longe do corpo e dos outros, mantenha a outra mão livre e a faca afiada, pois facas cegas escorregam. Passe-a com o cabo à frente e guarde quando terminar.
+## tools.knot-practice
+D: Knots are skills of the hands. Practise with cord at home until you can tie them in the dark and with cold or wet hands. | Nós são habilidades das mãos. Treine com cordão em casa até conseguir fazer no escuro e com as mãos frias ou molhadas.
+## tools.lashing
+D: Tie poles firmly to make a frame. Wrap turns tightly, then tighten the wraps with frapping turns and finish with a secure knot. | Amarre varas firmemente para fazer uma estrutura. Dê voltas bem apertadas, aperte com voltas de reforço e termine com um nó seguro.
+## tools.multi-tool
+D: Know the tools you carry and how to use them. Practise on safe tasks first, and keep the blades clean and dry. | Conheça as ferramentas que leva e como usá-las. Pratique primeiro em tarefas seguras e mantenha as lâminas limpas e secas.
+## tools.paracord-uses
+D: Paracord is strong and thin, with many camp uses. Do not use it for a fall or to support a person unless it is rated and you know how. | A paracord é forte e fina, com muitos usos no acampamento. Não a use para queda nem para sustentar uma pessoa a menos que tenha classificação para isso e você saiba como.
+## tools.plant-cordage
+D: Strong cord can be twisted from bark, grass or roots. Use dead, pliable fibre, twist two strands in opposite directions and test it before use. | É possível torcer corda forte de casca, capim ou raízes. Use fibra morta e flexível, torça dois fios em direções opostas e teste antes de usar.
+## tools.pot-hanger
+D: A simple frame keeps a pot above the flame and lets you adjust the heat. Use green wood or stones for the arm and make it stable. | Uma estrutura simples mantém a panela acima da chama e permite ajustar o calor. Use madeira verde ou pedras para o braço e deixe-a estável.
+## tools.repair-kit
+D: A few items fix most gear problems: tape, cord, a needle and thread, safety pins and a knife. Keep them together and know where they are. | Poucos itens resolvem a maioria dos problemas de equipamento: fita, cordão, agulha e linha, alfinetes de segurança e uma faca. Mantenha-os juntos e saiba onde estão.
+## tools.rope-safety
+D: Check rope for cuts, wear and damp before use, and keep it clean and dry. Know its limits and never use rope for a person unless you are trained. | Confira cortes, desgaste e umidade na corda antes de usar e mantenha-a limpa e seca. Conheça seus limites e nunca use corda para uma pessoa se não tiver treinamento.
+## tools.saw-use
+D: A folding saw cuts wood more safely than an axe. Let the saw do the work with long smooth strokes, and keep your free hand away from the blade. | Uma serra dobrável corta madeira com mais segurança que um machado. Deixe a serra trabalhar com movimentos longos e suaves e mantenha a outra mão longe da lâmina.
+## tools.sewing-repair
+D: Use small, tight stitches and strong thread, and knot the end. Mend clothes, tents and bags before the damage spreads. | Use pontos pequenos e firmes com linha forte e dê um nó na ponta. Conserte roupas, barracas e mochilas antes que o dano aumente.
+## tools.sharpening
+D: A sharp blade cuts cleanly and safely. Use a stone at a steady angle with light strokes, and wipe the blade clean afterwards. | Uma lâmina afiada corta limpo e com segurança. Use uma pedra num ângulo constante com movimentos leves e limpe a lâmina depois.
+## tools.sheet-bend
+D: The sheet bend joins two ropes, even of different thickness. Keep both tails on the same side so it holds. | O nó de cabo de escota une duas cordas, mesmo de espessuras diferentes. Mantenha as duas pontas do mesmo lado para segurar.
+## tools.square-knot
+D: The square knot joins two ropes of the same thickness, but it can slip under load or with slippery rope. Use it for bundles, never for a load that supports a person. | O nó direito une duas cordas da mesma espessura, mas pode escorregar sob carga ou com corda lisa. Use para amarrar pacotes, nunca para cargas que sustentam uma pessoa.
+## tools.stove-fix
+D: A clogged or leaking stove is a fire and poison risk. Fix it outdoors, away from flames, and test it with care. | Um fogareiro entupido ou vazando é risco de incêndio e intoxicação. Conserte ao ar livre, longe de chamas, e teste com cuidado.
+H: If you smell gas, stop, put out all flames and move away before you try again. | Se sentir cheiro de gás, pare, apague todas as chamas e afaste-se antes de tentar de novo.
+## tools.stretcher
+D: Two poles and a jacket or blanket can carry an injured person a short way. Use it only if help cannot come, and move slowly with enough people. | Duas varas e um casaco ou cobertor podem carregar uma pessoa ferida por um trecho curto. Use só se a ajuda não puder chegar e vá devagar com pessoas suficientes.
+H: If a spine injury is possible, do not move the person unless there is danger. Call emergency services. | Se houver possibilidade de lesão na coluna, não mova a pessoa a menos que haja perigo. Ligue para a emergência.
+## tools.tarp-repair
+D: Patch tears on both sides with tape or fabric and sew or lash the edges so the tear does not spread. Close small holes before the next rain. | Remende rasgos nos dois lados com fita ou tecido e costure ou amarre as bordas para o rasgo não aumentar. Feche furos pequenos antes da próxima chuva.
+## tools.taut-line-hitch
+D: The taut-line hitch makes an adjustable loop you can slide to tighten tent and tarp lines, and it grips when loaded. | O nó de tensão ajustável faz uma alça que se desliza para esticar as cordas da barraca e da lona e segura quando há carga.
+## tools.tent-pole-fix
+D: A splint, such as a stick lashed along the break or a sleeve over it, can save your shelter. Check it again after wind. | Uma tala, como um graveto amarrado ao longo da quebra ou uma luva sobre ela, pode salvar o abrigo. Confira de novo após o vento.
+## tools.tent-stakes
+D: Sticks can replace lost pegs. Cut a notch near the top, push them in at an angle away from the tent and use stones to help in loose ground. | Gravetos podem substituir estacas perdidas. Faça um entalhe perto do topo, finque-os em ângulo para fora da barraca e use pedras para ajudar em solo solto.
+## tools.tool-care-wet
+D: Dry and lightly oil metal so it does not rust. Wipe blades after use and store them out of the damp. | Seque e passe um pouco de óleo no metal para não enferrujar. Limpe as lâminas após o uso e guarde-as longe da umidade.
+## tools.toolkit-basics
+D: Keep the tools you need for common repairs together, such as a hammer, screwdrivers, pliers, tape and a torch. Know where the water, gas and power shut-offs are. | Mantenha juntas as ferramentas para consertos comuns, como martelo, chaves de fenda, alicate, fita e lanterna. Saiba onde ficam os registros de água, gás e energia.
+## tools.tripod-lashing
+D: Three poles lashed together make a stand for cooking or hanging. Spread the legs evenly and check the lashing is tight before you hang a load. | Três varas amarradas fazem um apoio para cozinhar ou pendurar. Abra as pernas por igual e confira se o amarrado está firme antes de pendurar carga.
+## tools.trucker-hitch
+D: The trucker's hitch gives a strong pull to tighten a load or a ridge line. Make a loop in the line and pass the end around the anchor and back through it. | O nó de caminhoneiro dá uma tração forte para esticar uma carga ou a corda da cumeeira. Faça uma alça na corda e passe a ponta em volta do ponto fixo e de volta por ela.
+## tools.two-half-hitches
+D: Two half hitches are a fast, reliable way to tie a rope to a post or ring. Pull each hitch snug and check it before you trust it. | Dois nós simples são um jeito rápido e confiável de prender uma corda num poste ou argola. Aperte cada nó e confira antes de confiar.
+## tools.walking-stick
+D: A stick adds balance on slopes, helps you test ground and takes some load off your knees. Choose a straight, strong piece and check it for cracks. | Um bastão ajuda no equilíbrio em ladeiras, permite testar o terreno e alivia o peso nos joelhos. Escolha uma peça reta e forte e confira se há rachaduras.
+## tools.waterproofing
+D: Dry gear means warmth and working tools. Pack important items in sealed bags, and keep a dry set of clothes separate. | Equipamento seco significa calor e ferramentas funcionando. Guarde os itens importantes em sacos vedados e mantenha um conjunto de roupas secas separado.
+## tools.zipper-fix
+D: Rescue a stuck or broken zipper by freeing the fabric, rubbing the teeth with a pencil or soap and pinching the slider gently to realign it. | Resgate um zíper preso ou quebrado soltando o tecido, esfregando os dentes com lápis ou sabão e apertando o cursor com delicadeza para realinhar.

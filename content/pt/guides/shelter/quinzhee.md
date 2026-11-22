@@ -21,6 +21,10 @@ related: [shelter.snow-trench, shelter.snow]
 mistakes:
   - "Fazer o teto fino demais."
   - "Cavar cedo demais."
+details:
+  - "Um quinzhee é um monte de neve compactada escavado depois de assentar. Deixe as paredes grossas, faça um respiro e mantenha suas ferramentas dentro com você."
+help:
+  - "Nunca durma num abrigo de neve fechado e mantenha o respiro sempre aberto."
 review:
   date: 2026-11-19
   level: draft

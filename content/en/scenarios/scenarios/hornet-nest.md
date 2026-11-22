@@ -27,6 +27,10 @@ timeline:
     - "Run, cover, treat stings."
   "24h":
     - "Mark and avoid the area."
+details:
+  - "If you disturb a nest, move away quickly in a straight line, cover your face and get indoors or into a vehicle. Do not swat."
+help:
+  - "Call for help if someone has trouble breathing, swelling or many stings."
 review:
   date: 2026-11-19
   level: draft

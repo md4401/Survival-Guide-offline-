@@ -21,6 +21,8 @@ related: [hygiene.shower-alternatives, hygiene.foot-care]
 mistakes:
   - "Washing in the stream."
   - "Wearing damp socks."
+details:
+  - "Wash hands before eating and after the toilet, and wash the body with a little water and soap away from streams. Staying clean prevents infection."
 review:
   date: 2026-11-19
   level: draft

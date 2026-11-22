@@ -22,6 +22,8 @@ related: [firstaid.drowning, travel.boat-emergency]
 mistakes:
   - "Sair sem coletes."
   - "Ignorar o tempo."
+details:
+  - "Leve o básico para emergências na água: coletes, um sinalizador, rádio ou celular em capa à prova d'água, balde e kit de primeiros socorros."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,10 @@ related: [firstaid.animal-bite, disaster.wild-animals]
 mistakes:
   - "Running."
   - "Reaching to pet a strange dog."
+details:
+  - "Stay calm, do not run or stare, and walk away slowly with your side turned. Keep a bag or jacket between you and the dog."
+help:
+  - "After any bite, wash the wound well with soap and water and seek medical care."
 review:
   date: 2026-11-19
   level: draft

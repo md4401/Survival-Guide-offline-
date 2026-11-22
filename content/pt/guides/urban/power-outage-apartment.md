@@ -22,6 +22,8 @@ related: [scenario.blackout, prepare.power-outage-kit]
 mistakes:
   - "Usar elevador quando a energia pode voltar."
   - "Queimar carvão dentro de casa."
+details:
+  - "Lide com falta de energia em prédio alto: use a escada com uma luz, veja como estão os vizinhos e mantenha água e carregador à mão."
 review:
   date: 2026-11-19
   level: draft

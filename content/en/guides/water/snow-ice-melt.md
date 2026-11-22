@@ -22,6 +22,10 @@ related: [water.disinfect, shelter.snow, food.improvised-stove]
 mistakes:
   - "Eating snow to quench thirst."
   - "Melting snow without any water in the pot."
+details:
+  - "Melt snow slowly in a pot with a little water at the bottom so it does not scorch. Snow and ice still need treating if they may be dirty."
+help:
+  - "Do not eat snow to hydrate in the cold, because it cools your body."
 review:
   date: 2026-11-19
   level: draft

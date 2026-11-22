@@ -24,6 +24,8 @@ related: [family.children, mental.calm]
 mistakes:
   - "Dizer à criança que não há nada a temer."
   - "Deixar as notícias ligadas o dia todo."
+details:
+  - "Console as crianças, responda às perguntas com honestidade em palavras simples e deixe-as expressar o medo. Fique perto e mantenha as rotinas."
 review:
   date: 2026-11-19
   level: draft

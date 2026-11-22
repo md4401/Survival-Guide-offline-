@@ -21,6 +21,8 @@ related: [travel.hiking-safety, prepare.first-aid-kit, nav.compass]
 mistakes:
   - "Trusting phone signal alone."
   - "Cotton clothes for cold, wet days."
+details:
+  - "Carry water, food, a map, a light, a whistle, spare layers, sun protection and a charged phone, so a delay does not become an emergency."
 review:
   date: 2026-11-19
   level: draft

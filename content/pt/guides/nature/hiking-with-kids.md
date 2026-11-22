@@ -21,6 +21,8 @@ related: [nav.lost-with-kids, travel.hiking-safety, comms.whistle-codes]
 mistakes:
   - "Planejar uma rota longa demais."
   - "Deixar as crianças correrem na frente."
+details:
+  - "Faça passeios curtos, divertidos e bem abastecidos, com lanches, água e camadas extras. Deixe as crianças ditarem parte do ritmo e dê a elas pequenas tarefas."
 review:
   date: 2026-11-19
   level: draft

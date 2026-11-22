@@ -21,6 +21,8 @@ related: [shelter.tent, shelter.tent-condensation]
 mistakes:
   - "Slack fly touching the inner wall."
   - "Putting the fly on backwards."
+details:
+  - "A rain fly pitched taut with a gap above the inner tent lets moisture escape and sheds water. A sagging fly touching the inner tent will leak."
 review:
   date: 2026-11-19
   level: draft

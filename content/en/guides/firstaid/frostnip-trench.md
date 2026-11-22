@@ -21,6 +21,10 @@ related: [firstaid.frostbite, hygiene.foot-care]
 mistakes:
   - "Rubbing numb skin."
   - "Warming by a hot flame."
+details:
+  - "Cold, wet feet can be damaged even above freezing. Keep feet dry, change socks and warm numb skin gently without rubbing."
+help:
+  - "White, hard or blistered skin needs medical care."
 review:
   date: 2026-11-19
   level: draft

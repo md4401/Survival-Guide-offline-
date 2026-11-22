@@ -21,6 +21,8 @@ related: [water.find, weather.flash-flood-signs]
 mistakes:
   - "Sheltering in the dry bed."
   - "Drinking it untreated."
+details:
+  - "Water may lie below a dry riverbed. Dig on the outside of a bend, where water collects, and let the hole fill and settle."
 review:
   date: 2026-11-19
   level: draft

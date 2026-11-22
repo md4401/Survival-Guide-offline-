@@ -22,6 +22,8 @@ related: [shelter.emergency, scenario.lost, firstaid.hypothermia]
 mistakes:
   - "Walking on in the dark."
   - "Sleeping unprotected on the ground."
+details:
+  - "An emergency bivouac needs three things: protection from wind and rain, insulation from the ground and a dry layer next to your skin. Do these before dark."
 review:
   date: 2026-11-19
   level: draft

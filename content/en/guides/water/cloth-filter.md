@@ -21,6 +21,8 @@ related: [water.diy-filter, water.boil-how]
 mistakes:
   - "Drinking strained water raw."
   - "Using a dirty cloth."
+details:
+  - "Straining through clean cloth removes mud and bits, but it does not remove germs. Always treat the water afterwards."
 review:
   date: 2026-11-19
   level: draft

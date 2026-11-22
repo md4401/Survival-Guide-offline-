@@ -22,6 +22,8 @@ related: [tools.bowline, tools.lashing]
 mistakes:
   - "Confiar na corda para escalar sem treino."
   - "Usar corda desfiada para cargas."
+details:
+  - "Confira cortes, desgaste e umidade na corda antes de usar e mantenha-a limpa e seca. Conheça seus limites e nunca use corda para uma pessoa se não tiver treinamento."
 review:
   date: 2026-11-19
   level: draft

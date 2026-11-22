@@ -25,6 +25,8 @@ materials: []
 related: [myths.dangerous]
 mistakes:
  []
+details:
+  - "Short facts about the planet, weather and navigation make learning easy and fun. Use them to start conversations and practise noticing."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [hygiene.laundry, food.preserve, water.disinfect]
 mistakes:
   - "Usar a mesma tábua para carne crua e salada."
   - "Deixar comida no calor."
+details:
+  - "Lave as mãos antes de cozinhar, separe alimentos crus e cozidos e limpe superfícies e utensílios. A maioria dos problemas de estômago no acampamento vem de mãos e água sujas."
 review:
   date: 2026-11-19
   level: draft

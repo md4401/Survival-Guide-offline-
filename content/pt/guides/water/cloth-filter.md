@@ -21,6 +21,8 @@ related: [water.diy-filter, water.boil-how]
 mistakes:
   - "Beber a água coada sem tratar."
   - "Usar pano sujo."
+details:
+  - "Coar em pano limpo remove barro e sujeira, mas não remove germes. Trate sempre a água depois."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [nav.compass, nav.take-bearing]
 mistakes:
   - "Ignoring declination on long routes."
   - "Adding when you should subtract."
+details:
+  - "The needle points to magnetic north, which can differ from true north on the map. Check the local difference and correct for it."
 review:
   date: 2026-11-19
   level: draft

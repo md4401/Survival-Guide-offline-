@@ -22,6 +22,8 @@ related: [hygiene.toilet, hygiene.laundry]
 mistakes:
   - "Leaving a tampon in too long."
   - "Using dirty cloth."
+details:
+  - "Change pads or cloths often, wash hands and the body and dry reusable cloth well. Prepare extra supplies and keep privacy."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,8 @@ timeline:
     - "Secure people, then gear."
   "24h":
     - "Repair or relocate."
+details:
+  - "When the tent collapses or flies off, get people into other shelter and secure gear first. Rebuild only when wind eases."
 review:
   date: 2026-11-19
   level: draft

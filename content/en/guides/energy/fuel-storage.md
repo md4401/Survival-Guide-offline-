@@ -22,6 +22,8 @@ related: [energy.generator-safety, fire.charcoal-safety]
 mistakes:
   - "Keeping fuel indoors."
   - "Storing near a heater."
+details:
+  - "Store fuel for stoves and generators in approved containers, outdoors, away from heat, flames and living space, and out of reach of children."
 review:
   date: 2026-11-19
   level: draft

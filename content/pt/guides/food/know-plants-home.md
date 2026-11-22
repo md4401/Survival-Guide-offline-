@@ -21,6 +21,8 @@ related: [food.forage-rules, food.wild-plants]
 mistakes:
   - "Aprender só pela internet."
   - "Pular as plantas parecidas."
+details:
+  - "Aprenda algumas plantas locais com um especialista e um bom guia da região bem antes de precisar. Uma tela na última hora não basta."
 review:
   date: 2026-11-19
   level: draft

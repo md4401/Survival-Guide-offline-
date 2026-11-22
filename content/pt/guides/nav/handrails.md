@@ -21,6 +21,8 @@ related: [nav.terrain-association, nav.landmarks]
 mistakes:
   - "Andar sem uma barreira de parada."
   - "Seguir um riacho para dentro de um desfiladeiro."
+details:
+  - "Siga uma linha do terreno, como riacho, crista ou cerca, para manter a rota. Referências além do destino avisam que você passou do ponto."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [water.store, water.chlorine-home, water.tank-cleaning]
 mistakes:
   - "Reutilizar frascos de cloro ou combustível."
   - "Guardar sob sol direto."
+details:
+  - "Mantenha água segura suficiente para sua casa em recipientes limpos, próprios para alimentos, com tampa, em local fresco e escuro, e troque-a regularmente."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [water.find, weather.flash-flood-signs]
 mistakes:
   - "Abrigar-se no leito seco."
   - "Beber sem tratar."
+details:
+  - "Pode haver água sob um leito seco de rio. Cave na parte externa de uma curva, onde a água se acumula, e deixe o buraco encher e assentar."
 review:
   date: 2026-11-19
   level: draft

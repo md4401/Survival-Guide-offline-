@@ -21,6 +21,8 @@ related: [weather.read-sky, weather.cloud-types]
 mistakes:
   - "Trusting one old forecast."
   - "Ignoring sky signs."
+details:
+  - "Check before leaving and know the signs for yourself: wind shifts, clouds and pressure changes can warn of a change."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [family.disability, prepare.evac-bag]
 mistakes:
   - "Leaving glasses in different places."
   - "Forgetting spare batteries."
+details:
+  - "Keep spare glasses, hearing aids and batteries in your go-bag. Without them, you may not be able to see or hear warnings."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [water.beach-well, comms.signals, shelter.beach-camp]
 mistakes:
   - "Drinking sea water."
   - "Sleeping below the tide line."
+details:
+  - "On an island, water, shelter and signals matter first. Look for fresh water, stay above the tide line and make a large signal visible from sea and air."
 review:
   date: 2026-11-19
   level: draft

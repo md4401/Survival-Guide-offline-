@@ -21,6 +21,8 @@ related: [nature.altitude-hiking, shelter.mountain-camp, weather.mountain-weathe
 mistakes:
   - "Going too high too fast."
   - "Ignoring afternoon clouds."
+details:
+  - "Mountains bring thin air, strong sun, wind and weather that can change within minutes. Start early, carry layers and be ready to turn back."
 review:
   date: 2026-11-19
   level: draft

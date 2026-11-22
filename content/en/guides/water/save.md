@@ -24,6 +24,8 @@ related: [water.store, water.rain-collect, disaster.drought]
 mistakes:
   - "Drinking less to make water last."
   - "Leaving containers uncovered."
+details:
+  - "In a crisis, drink first, cook second, wash last. Use water more than once where it is safe and collect rain or condensation from clean surfaces."
 review:
   date: 2026-11-19
   level: draft

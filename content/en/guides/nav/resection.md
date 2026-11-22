@@ -21,6 +21,8 @@ related: [nav.take-bearing, nav.landmarks, nav.topo-map]
 mistakes:
   - "Using landmarks too close together."
   - "Forgetting to reverse the bearing."
+details:
+  - "Take bearings to two or three known landmarks, draw them on the map and see where the lines cross. The more landmarks, the more reliable the result."
 review:
   date: 2026-11-19
   level: draft

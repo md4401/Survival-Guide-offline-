@@ -21,6 +21,8 @@ related: [nature.steep-terrain, disaster.landslide]
 mistakes:
   - "Andar em grupo apertado."
   - "Chutar pedras soltas."
+details:
+  - "Teste cada apoio, espalhem-se para que pedras não caiam em quem está embaixo e evite andar diretamente acima dos outros. Grite se soltar uma pedra."
 review:
   date: 2026-11-19
   level: draft

@@ -24,6 +24,8 @@ related: [family.elderly, prepare.family-plan]
 mistakes:
   - "Moving someone without asking."
   - "Talking only to the helper."
+details:
+  - "Make sure help, devices and information work for everyone. Ask people what they need, plan exits and keep spare equipment and medicines ready."
 review:
   date: 2026-11-19
   level: draft

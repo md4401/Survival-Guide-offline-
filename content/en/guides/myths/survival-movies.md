@@ -22,6 +22,8 @@ related: [myths.dangerous, curiosities.start]
 mistakes:
   - "Copying film stunts."
   - "Skipping practice."
+details:
+  - "Films show quick fixes and lone heroes. Real survival is slower, relies on preparation and cooperation and often means staying put."
 review:
   date: 2026-11-19
   level: draft

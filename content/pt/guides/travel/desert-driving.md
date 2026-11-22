@@ -22,6 +22,8 @@ related: [shelter.desert, comms.emergency-beacon, comms.signal-mirror]
 mistakes:
   - "Afastar-se do veículo."
   - "Sair sem avisar ninguém."
+details:
+  - "Prepare-se para uma pane longe de ajuda: leve água extra, avise alguém da rota e fique com o veículo se quebrar."
 review:
   date: 2026-11-19
   level: draft

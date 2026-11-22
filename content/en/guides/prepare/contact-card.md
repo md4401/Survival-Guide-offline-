@@ -22,6 +22,8 @@ related: [prepare.family-plan, comms.meeting-point]
 mistakes:
   - "Keeping numbers only in the phone."
   - "Not updating it."
+details:
+  - "Carry key details on paper in case your phone fails: names, numbers, allergies, medicines and blood type if you know it."
 review:
   date: 2026-11-19
   level: draft

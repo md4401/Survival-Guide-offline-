@@ -22,6 +22,10 @@ related: [hygiene.pests, weather.monsoon-season]
 mistakes:
   - "Leaving puddles near the house."
   - "Skipping the net."
+details:
+  - "Cover skin, use repellent as the label says, avoid dusk and dawn near still water and sleep under a net where disease is common."
+help:
+  - "Seek care for high fever after a trip to a mosquito-borne disease area."
 review:
   date: 2026-11-19
   level: draft

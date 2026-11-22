@@ -21,6 +21,8 @@ related: [tools.improvised-tools, water.find]
 mistakes:
   - "Cortar na sua direção."
   - "Beber água turva ou com cheiro."
+details:
+  - "Seções de bambu oco servem como garrafas e panelas. Mesmo com água clara dentro, trate antes de beber."
 review:
   date: 2026-11-19
   level: draft

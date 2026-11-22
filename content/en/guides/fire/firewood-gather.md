@@ -21,6 +21,10 @@ related: [tools.axe-safety, fire.wood-types]
 mistakes:
   - "Burning green wood."
   - "Using an axe when tired."
+details:
+  - "Dead wood that is still on the tree is drier than wood on the ground. Gather it in small pieces you can carry safely."
+tips:
+  - "Never cut living trees, and check dead branches overhead before you pull on them."
 review:
   date: 2026-11-19
   level: draft

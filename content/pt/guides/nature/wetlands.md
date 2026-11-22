@@ -21,6 +21,8 @@ related: [nature.mud-and-bog, shelter.swamp-camp]
 mistakes:
   - "Atravessar água desconhecida."
   - "Ir sozinho."
+details:
+  - "Lama, água e insetos atrasam a travessia. Siga o terreno firme, use calçado impermeável e espere demorar mais do que o mapa indica."
 review:
   date: 2026-11-19
   level: draft

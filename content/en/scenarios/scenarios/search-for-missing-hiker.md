@@ -27,6 +27,8 @@ timeline:
     - "Call and give details."
   "24h":
     - "Support the search team."
+details:
+  - "If someone you know did not return, call emergency services early and share where and when you last saw them. Do not search alone at night."
 review:
   date: 2026-11-19
   level: draft

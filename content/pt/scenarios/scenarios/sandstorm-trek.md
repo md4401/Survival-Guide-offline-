@@ -27,6 +27,8 @@ timeline:
     - "Cubra-se, abrigue-se, espere."
   "24h":
     - "Confira equipamento e água."
+details:
+  - "Cubra nariz, boca e olhos, vire as costas ao vento e fique parado até passar. Marque onde está para não vagar."
 review:
   date: 2026-11-19
   level: draft

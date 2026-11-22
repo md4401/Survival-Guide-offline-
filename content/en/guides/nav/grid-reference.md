@@ -21,6 +21,8 @@ related: [nav.gps-use, comms.phone-sos]
 mistakes:
   - "Giving numbers in the wrong order."
   - "Not saying which map you used."
+details:
+  - "A grid reference tells others exactly where you are. Read it carefully, and send both the numbers and the map name or system."
 review:
   date: 2026-11-19
   level: draft

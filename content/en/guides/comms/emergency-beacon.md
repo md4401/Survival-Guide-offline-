@@ -22,6 +22,8 @@ related: [comms.signals, nav.route-planning]
 mistakes:
   - "Activating it by mistake."
   - "Moving away after activation."
+details:
+  - "A personal locator beacon calls rescuers when you are far from any signal. Register it, keep its view of the sky clear and use it only for real emergencies."
 review:
   date: 2026-11-19
   level: draft

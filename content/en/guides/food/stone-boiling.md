@@ -21,6 +21,8 @@ related: [food.improvised-stove, water.boil-how]
 mistakes:
   - "Using wet, flaky stones."
   - "Dropping stones into a plastic bottle."
+details:
+  - "Hot stones dropped in water can heat it when you have no pot. Use dry, dense stones from a safe place and never stones from water, which can burst."
 review:
   date: 2026-11-19
   level: draft

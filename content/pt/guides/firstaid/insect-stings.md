@@ -24,6 +24,10 @@ related: [firstaid.bites, firstaid.shock]
 mistakes:
   - "Apertar o ferrão com os dedos."
   - "Ignorar sinais de reação alérgica grave."
+details:
+  - "Retire o ferrão visível raspando, lave o local e esfrie. Observe a pessoa por um tempo para ver se há reação grave."
+help:
+  - "Inchaço no rosto ou na garganta, chiado ou fraqueza exigem ajuda de emergência na hora."
 review:
   date: 2026-11-19
   level: draft

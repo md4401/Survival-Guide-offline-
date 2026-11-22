@@ -21,6 +21,8 @@ related: [tools.square-knot, tools.cordage-uses]
 mistakes:
   - "Fazer com as pontas do mesmo lado."
   - "Deixar pontas curtas."
+details:
+  - "O nó de cabo de escota une duas cordas, mesmo de espessuras diferentes. Mantenha as duas pontas do mesmo lado para segurar."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [disaster.wildfire, disaster.lightning-safety]
 mistakes:
   - "Tentar apagar um fogo grande."
   - "Esperar para ter certeza."
+details:
+  - "Raios sem chuva podem iniciar incêndios em vegetação seca. Evite cristas, árvores altas e campos abertos e fique atento à fumaça depois."
 review:
   date: 2026-11-19
   level: draft

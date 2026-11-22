@@ -21,6 +21,8 @@ related: [nav.backtracking, nav.forest-navigation, comms.signals]
 mistakes:
   - "Marcar poucos pontos."
   - "Cortar a casca."
+details:
+  - "Deixe marcas simples, como pano amarrado ou gravetos arrumados, para você ou os socorristas seguirem seu caminho. Não danifique as árvores."
 review:
   date: 2026-11-19
   level: draft

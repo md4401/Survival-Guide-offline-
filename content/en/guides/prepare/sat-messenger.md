@@ -21,6 +21,8 @@ related: [comms.satellite-messenger, comms.emergency-beacon]
 mistakes:
   - "Pressing SOS by accident."
   - "Never testing it."
+details:
+  - "A satellite device works where phones do not. Compare features and subscription costs, and learn to use it before you need it."
 review:
   date: 2026-11-19
   level: draft

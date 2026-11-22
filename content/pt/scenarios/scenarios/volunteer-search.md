@@ -27,6 +27,8 @@ timeline:
     - "Apresente-se e receba instruções."
   "24h":
     - "Descanse e relate."
+details:
+  - "Se pedirem para ajudar numa busca por alguém desaparecido, siga o organizador, fique na sua equipe e não saia sozinho."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [nav.follow-trail, nav.trail-markers]
 mistakes:
   - "Building extra cairns for fun."
   - "Trusting one without checking the map."
+details:
+  - "Stacked stones can mark a path above the tree line. Follow them carefully, and add a stone, never a new pile, so you do not mislead others."
 review:
   date: 2026-11-19
   level: draft

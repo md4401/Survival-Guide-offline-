@@ -22,6 +22,8 @@ related: [food.rationing, food.preserve, prepare.home-checklist]
 mistakes:
   - "Buying food you will not eat."
   - "Forgetting a manual can opener."
+details:
+  - "Keep foods that last, need little cooking and suit your household, including any special diets. Rotate them so older items are eaten first."
 review:
   date: 2026-11-19
   level: draft

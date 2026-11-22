@@ -27,6 +27,8 @@ timeline:
     - "Call, reach, treat."
   "24h":
     - "Medical check."
+details:
+  - "If someone slips on wet rock near water, keep calm, call for help and do not enter fast water to reach them. Throw something that floats."
 review:
   date: 2026-11-19
   level: draft

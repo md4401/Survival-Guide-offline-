@@ -22,6 +22,8 @@ related: [travel.car-breakdown, tools.multi-tool]
 mistakes:
   - "Pedalar com freios ruins."
   - "Não verificar o pneu por dentro."
+details:
+  - "Leve uma câmara de reserva, bomba e espátulas. Ache a causa do furo antes de colocar a câmara nova, ou ela vai furar de novo."
 review:
   date: 2026-11-19
   level: draft

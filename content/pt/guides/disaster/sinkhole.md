@@ -22,6 +22,8 @@ related: [disaster.landslide, scenario.flood]
 mistakes:
   - "Ir olhar a borda."
   - "Estacionar sobre solo instável."
+details:
+  - "Sinais de alerta incluem rachaduras, afundamento do chão e árvores ou cercas inclinadas. Se o chão ceder, afaste-se, avise os outros e ligue para a emergência."
 review:
   date: 2026-11-19
   level: draft

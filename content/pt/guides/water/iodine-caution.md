@@ -21,6 +21,8 @@ related: [water.chemical-label, water.boil-how, family.pregnancy-baby]
 mistakes:
   - "Dar água tratada a bebês sem orientação."
   - "Usar produtos além do rótulo."
+details:
+  - "Algumas pessoas, como as com problemas de tireoide ou alergias, e gestantes, devem evitar certos produtos químicos de tratamento. Em dúvida, use fervura ou filtro."
 review:
   date: 2026-11-19
   level: draft

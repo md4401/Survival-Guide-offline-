@@ -21,6 +21,8 @@ related: [water.save, nav.route-planning, firstaid.dehydration]
 mistakes:
   - "Economizar água no começo."
   - "Confiar em mapa antigo."
+details:
+  - "Saiba onde fica a fonte seguinte antes de a água acabar, comece com as garrafas cheias e beba com regularidade em vez de esperar a sede forte."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [nature.cold-wet-woods, shelter.winter-camp]
 mistakes:
   - "Walking in cotton."
   - "Ignoring daylight hours."
+details:
+  - "Long cold, wet ground and few landmarks make navigation and rest harder. Keep dry, carry extra layers and keep track of your route."
 review:
   date: 2026-11-19
   level: draft

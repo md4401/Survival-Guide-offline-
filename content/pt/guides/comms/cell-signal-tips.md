@@ -21,6 +21,8 @@ related: [comms.text-first, comms.phone-sos, comms.low-battery]
 mistakes:
   - "Vagar atrás de sinal."
   - "Deixar o celular procurando a noite toda."
+details:
+  - "Altura e visão aberta costumam ajudar. Vá a um ponto alto com visão livre, levante o celular e tente uma mensagem de texto, que precisa de menos sinal que uma ligação."
 review:
   date: 2026-11-19
   level: draft

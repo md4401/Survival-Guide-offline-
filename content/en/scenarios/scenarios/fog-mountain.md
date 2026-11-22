@@ -27,6 +27,8 @@ timeline:
     - "Stop, layer up and check the map."
   "24h":
     - "If stuck overnight, shelter low and out of wind."
+details:
+  - "Thick fog hides the trail and the edges. Stop, stay together, and wait for it to lift rather than step into unknown ground."
 review:
   date: 2026-11-19
   level: draft

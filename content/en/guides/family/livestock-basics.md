@@ -22,6 +22,8 @@ related: [family.pets, scenario.flood]
 mistakes:
   - "Leaving it until the water rises."
   - "Returning for animals in danger."
+details:
+  - "Protect farm animals in an emergency with water, shelter and a safe place to move, and know ahead who can help move them."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [scenario.blackout, urban.power-outage-apartment]
 mistakes:
   - "Walking in dark streets."
   - "Driving fast through dead lights."
+details:
+  - "Stay safe in the dark when the whole city loses power: use a light, stay inside if you can and avoid candles near flammable things."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [scenario.lost-in-jungle, nature.heat-in-forest]
 mistakes:
   - "Acampar perto de rios."
   - "Usar algodão."
+details:
+  - "Calor, umidade, chuva e rios que sobem rápido são os principais desafios. Mantenha roupas e equipamentos secos, evite acampar perto de rios e espere insetos."
 review:
   date: 2026-11-19
   level: draft

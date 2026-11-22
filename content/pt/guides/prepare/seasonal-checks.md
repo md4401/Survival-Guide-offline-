@@ -22,6 +22,8 @@ related: [prepare.home-checklist, prepare.drill]
 mistakes:
   - "Esperar a tempestade chegar."
   - "Pular o teste dos alarmes."
+details:
+  - "Prepare a casa e o kit para o tempo que vem: confira aquecimento, calhas, telhados e suprimentos na troca de estação."
 review:
   date: 2026-11-19
   level: draft

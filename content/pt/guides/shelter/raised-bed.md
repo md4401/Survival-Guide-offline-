@@ -21,6 +21,8 @@ related: [shelter.sleeping-insulation, tools.lashing]
 mistakes:
   - "Fazer alta demais."
   - "Deixar vãos que beliscam."
+details:
+  - "Uma cama fora do chão afasta você da umidade e do frio. Use varas ou galhos empilhados com uma camada de folhas ou ramos por cima."
 review:
   date: 2026-11-19
   level: draft

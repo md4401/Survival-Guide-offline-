@@ -27,6 +27,8 @@ timeline:
     - "Solte, pare o sangramento, chame."
   "24h":
     - "Avaliação médica para infecção."
+details:
+  - "Se um pé ou mão ficar preso numa armadilha, fique parado, solte só se souber como e procure atendimento médico. Anote o tipo de armadilha."
 review:
   date: 2026-11-19
   level: draft

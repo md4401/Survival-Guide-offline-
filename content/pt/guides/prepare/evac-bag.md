@@ -24,6 +24,8 @@ related: [prepare.family-plan, prepare.cash-documents, prepare.medicines]
 mistakes:
   - "Levar peso demais."
   - "Esquecer de atualizar o conteúdo."
+details:
+  - "Tenha uma mochila leve pronta para sair em minutos: água, comida, luz, carregador, documentos, remédios e roupas quentes. Deixe perto da porta."
 review:
   date: 2026-11-19
   level: draft

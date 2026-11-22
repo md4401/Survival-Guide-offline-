@@ -25,6 +25,10 @@ mistakes:
   - "Lighting fires in a tent or closed room."
   - "Leaving embers that are still hot."
   - "Using fuel or spirits to speed up a fire."
+details:
+  - "A small fire gives warmth, light and a way to boil water. Pick bare ground away from tents, dry grass and overhanging branches, and keep water or soil at hand."
+help:
+  - "Never leave a fire unattended, and put it out completely before you sleep or leave."
 review:
   date: 2026-11-19
   level: draft

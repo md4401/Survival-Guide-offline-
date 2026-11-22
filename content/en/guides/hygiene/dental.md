@@ -24,6 +24,8 @@ related: [hygiene.toilet, prepare.medicines]
 mistakes:
   - "Putting a painkiller directly on the gum."
   - "Ignoring swelling or fever."
+details:
+  - "Brush as you can, rinse your mouth and avoid sugar when supplies are short. Pain or swelling in the mouth needs a dentist."
 review:
   date: 2026-11-19
   level: draft

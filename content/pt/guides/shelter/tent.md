@@ -24,6 +24,8 @@ related: [shelter.camp-setup, shelter.emergency]
 mistakes:
   - "Montar em leito seco de rio."
   - "Cozinhar dentro da barraca."
+details:
+  - "Escolha terreno plano e seco, sem pedras pontudas, longe de caminhos de água e galhos mortos. Estaque primeiro os cantos e depois estique as cordas para o tecido ficar firme."
 review:
   date: 2026-11-19
   level: draft

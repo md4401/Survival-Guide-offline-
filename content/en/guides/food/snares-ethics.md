@@ -21,6 +21,8 @@ related: [food.fishing-basics, nature.leave-no-trace]
 mistakes:
   - "Setting snares near paths."
   - "Wasting energy on long hunts."
+details:
+  - "Hunting and trapping are limited by law and skill, and badly set traps cause suffering. Check the local rules and use other food first."
 review:
   date: 2026-11-19
   level: draft

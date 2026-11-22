@@ -22,6 +22,8 @@ related: [mental.grief-loss, mental.calm]
 mistakes:
   - "Usar álcool ou drogas para lidar."
   - "Esperar estar bem logo."
+details:
+  - "Cuide da mente e do corpo depois que o perigo passou: durma, coma, mexa-se e converse com outros. Procure ajuda se o sofrimento persistir."
 review:
   date: 2026-11-19
   level: draft

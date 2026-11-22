@@ -22,6 +22,8 @@ related: [tools.multi-tool, tools.cordage-uses]
 mistakes:
   - "Using glass edges without gloves."
   - "Trusting a weak stick for weight."
+details:
+  - "Simple tools can be made from what you have: a sharp stone, a stick with a hook or a flat piece of wood. Make them safe and test them gently."
 review:
   date: 2026-11-19
   level: draft

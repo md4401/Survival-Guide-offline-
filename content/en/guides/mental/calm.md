@@ -24,6 +24,8 @@ related: [scenario.lost, mental.isolation]
 mistakes:
   - "Making big decisions in panic."
   - "Isolating yourself from others."
+details:
+  - "Slow your breathing, with a longer breath out than in, and look around and name what you can see. It helps you think clearly."
 review:
   date: 2026-11-19
   level: draft

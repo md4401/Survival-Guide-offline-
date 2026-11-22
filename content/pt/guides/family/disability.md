@@ -24,6 +24,8 @@ related: [family.elderly, prepare.family-plan]
 mistakes:
   - "Mover alguém sem perguntar."
   - "Falar só com o acompanhante."
+details:
+  - "Garanta que ajuda, equipamentos e informação funcionem para todos. Pergunte o que as pessoas precisam, planeje saídas e mantenha equipamentos e remédios reservas prontos."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,10 @@ related: [nature.poisonous-plants, food.wild-plants]
 mistakes:
   - "Queimar mato para limpar."
   - "Tocar a planta \"para testar\"."
+details:
+  - "Aprenda a reconhecer plantas irritantes na sua região. Se tocar numa, lave a pele e as roupas logo com água e sabão e não coce."
+help:
+  - "Procure atendimento para erupção perto dos olhos, espalhada, inchaço ou falta de ar."
 review:
   date: 2026-11-19
   level: draft

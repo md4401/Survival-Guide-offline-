@@ -22,6 +22,10 @@ related: [firstaid.dehydration, scenario.lost]
 mistakes:
   - "Ignorar uma dor de cabeça forte e seguir subindo."
   - "Subir rápido nos primeiros dias."
+details:
+  - "Dor de cabeça, náusea, cansaço e sono ruim depois de subir rápido podem ser mal de altitude. Descanse, beba, não suba mais e desça se não melhorar."
+help:
+  - "Confusão, perda de equilíbrio, falta de ar em repouso ou tosse com chiado exigem descer já e buscar ajuda."
 review:
   date: 2026-11-19
   level: draft

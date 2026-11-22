@@ -22,6 +22,8 @@ related: [nav.topo-map, prepare.evac-bag, scenario.lost]
 mistakes:
   - "Going without telling anyone."
   - "Ignoring daylight limits."
+details:
+  - "Choose a route that suits the group, check weather and daylight, note escape points and share it with someone at home."
 review:
   date: 2026-11-19
   level: draft

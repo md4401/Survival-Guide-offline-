@@ -22,6 +22,8 @@ related: [nav.compass, nav.follow-trail]
 mistakes:
   - "Usar farol alto na neblina."
   - "Andar sem referências."
+details:
+  - "Mova-se com segurança, ou espere, quando a visibilidade cai. Reduza o ritmo, fiquem juntos e use luz e bússola."
 review:
   date: 2026-11-19
   level: draft

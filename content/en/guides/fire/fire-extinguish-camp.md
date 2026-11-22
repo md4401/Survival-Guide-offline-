@@ -22,6 +22,10 @@ related: [fire.forest-safety, shelter.fire]
 mistakes:
   - "Burying hot embers."
   - "Leaving when it only looks out."
+details:
+  - "A fire is out only when the ashes are cold to the back of your hand. Drown it, stir it and drown it again."
+tips:
+  - "Never bury a hot fire: it can smoulder and spread through roots."
 review:
   date: 2026-11-19
   level: draft

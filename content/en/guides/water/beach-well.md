@@ -21,6 +21,8 @@ related: [water.find, myths.water-myths]
 mistakes:
   - "Drinking sea water."
   - "Digging below the tide line."
+details:
+  - "Digging a hole in sand above the high-tide line may fill with less salty water, but it can still be unsafe. Treat it before drinking and do not rely on it."
 review:
   date: 2026-11-19
   level: draft

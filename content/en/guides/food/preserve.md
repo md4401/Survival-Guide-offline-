@@ -24,6 +24,8 @@ related: [food.cook-no-power, scenario.blackout]
 mistakes:
   - "Opening the fridge to check often."
   - "Refreezing food that fully thawed."
+details:
+  - "Keep food cold, covered and out of the sun, cook it well and throw away anything doubtful. Salting, drying and sealing slow spoilage."
 review:
   date: 2026-11-19
   level: draft

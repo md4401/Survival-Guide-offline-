@@ -24,6 +24,8 @@ related: [hygiene.toilet, water.save]
 mistakes:
   - "Skipping hand-washing to save water."
   - "Drying clothes in damp places."
+details:
+  - "With little water, wash hands first and clothes second. Wash small items with a little soap, rinse in clean water and dry in the sun."
 review:
   date: 2026-11-19
   level: draft

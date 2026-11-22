@@ -22,6 +22,8 @@ related: [hygiene.laundry, firstaid.wounds]
 mistakes:
   - "Usar calçado novo numa caminhada longa."
   - "Estourar a bolha com agulha suja."
+details:
+  - "Não estoure a bolha. Cubra com um curativo macio ou fita que fique no lugar e, se for grande, recorte um buraco na almofada ao redor. Mantenha os pés secos e troque as meias."
 review:
   date: 2026-11-19
   level: draft

@@ -24,6 +24,8 @@ related: [prepare.family-plan, prepare.evac-bag, family.children]
 mistakes:
   - "Practising only once."
   - "Skipping the talk afterwards."
+details:
+  - "Practise leaving home and meeting up, so everyone knows what to do. Do it at different times and fix what did not work."
 review:
   date: 2026-11-19
   level: draft

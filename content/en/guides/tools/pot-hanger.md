@@ -21,6 +21,8 @@ related: [food.improvised-stove, food.cooking-fire]
 mistakes:
   - "Using a dry pole that burns."
   - "Overloading the pole."
+details:
+  - "A simple frame keeps a pot above the flame and lets you adjust the heat. Use green wood or stones for the arm and make it stable."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [water.purification-tablets, water.chlorine-home]
 mistakes:
   - "Pular o tempo de espera."
   - "Usar pastilhas vencidas."
+details:
+  - "Pastilhas e gotas variam. Siga o rótulo para a quantidade e o tempo de espera e deixe a água fria ou turva esperar mais se o rótulo disser isso."
 review:
   date: 2026-11-19
   level: draft

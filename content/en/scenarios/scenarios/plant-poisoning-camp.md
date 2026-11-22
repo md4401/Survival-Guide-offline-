@@ -27,6 +27,8 @@ timeline:
     - "Call and keep a sample."
   "24h":
     - "Stay under medical advice."
+details:
+  - "If someone ate an unknown plant or mushroom, call the poison centre or emergency services at once and keep a sample. Do not induce vomiting unless told to."
 review:
   date: 2026-11-19
   level: draft

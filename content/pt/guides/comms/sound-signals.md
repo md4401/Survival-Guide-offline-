@@ -21,6 +21,8 @@ related: [comms.whistle-codes, nature.stay-or-move]
 mistakes:
   - "Gritar até ficar rouco."
   - "Soprar ao acaso."
+details:
+  - "Um apito vai mais longe que um grito e cansa menos. Três apitos é o sinal comum de socorro."
 review:
   date: 2026-11-19
   level: draft

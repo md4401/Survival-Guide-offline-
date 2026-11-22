@@ -21,6 +21,8 @@ related: [food.improvised-hooks, firstaid.wounds]
 mistakes:
   - "Pulling a barbed hook straight out."
   - "Trying it near the eye."
+details:
+  - "A hook that is deeply caught needs medical care. Cut the line, protect the hook with padding and do not force it out."
 review:
   date: 2026-11-19
   level: draft

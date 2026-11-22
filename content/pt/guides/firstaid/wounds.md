@@ -24,6 +24,8 @@ related: [firstaid.bleeding, water.disinfect]
 mistakes:
   - "Pôr terra ou folhas no ferimento."
   - "Fechar bem um ferimento sujo."
+details:
+  - "Controle o sangramento com pressão, limpe a ferida e cubra. Fique atento a vermelhidão, inchaço, calor ou pus, que podem indicar infecção."
 review:
   date: 2026-11-19
   level: draft

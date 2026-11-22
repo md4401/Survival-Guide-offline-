@@ -21,6 +21,8 @@ related: [nature.large-animals, nature.food-storage-animals]
 mistakes:
   - "Alimentá-los."
   - "Deixar o cão solto."
+details:
+  - "Esses animais costumam evitar pessoas. Mantenha os cães por perto, guarde bem a comida e faça-se parecer grande e fale firme se um se aproximar."
 review:
   date: 2026-11-19
   level: draft

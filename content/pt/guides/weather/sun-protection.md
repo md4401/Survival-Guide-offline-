@@ -21,6 +21,8 @@ related: [firstaid.sunburn, firstaid.snow-blindness]
 mistakes:
   - "Ignorar dias nublados."
   - "Esquecer lábios e orelhas."
+details:
+  - "O sol queima pele e olhos, sobretudo em altitude, na água e na neve. Use chapéu, óculos escuros e protetor e procure sombra ao meio-dia."
 review:
   date: 2026-11-19
   level: draft

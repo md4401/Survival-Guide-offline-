@@ -22,6 +22,8 @@ related: [firstaid.wounds, disaster.wild-animals]
 mistakes:
   - "Ignorar uma mordida pequena."
   - "Fechar bem o ferimento."
+details:
+  - "Lave bem a ferida com água limpa e sabão, cubra e procure orientação médica. Anote o animal e onde aconteceu."
 review:
   date: 2026-11-19
   level: draft

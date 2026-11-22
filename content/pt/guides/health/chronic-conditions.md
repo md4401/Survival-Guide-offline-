@@ -22,6 +22,8 @@ related: [prepare.medicines, health.insulin-cooling]
 mistakes:
   - "Ficar sem remédios antes de pedir mais."
   - "Parar remédios por conta própria."
+details:
+  - "Mantenha uma lista de suas condições, remédios e contatos médicos e leve um suprimento extra. Prepare-se antes para que uma crise não interrompa seu tratamento."
 review:
   date: 2026-11-19
   level: draft

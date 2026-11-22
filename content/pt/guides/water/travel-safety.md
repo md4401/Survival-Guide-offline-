@@ -22,6 +22,8 @@ related: [water.disinfect, hygiene.laundry]
 mistakes:
   - "Presumir que a água da torneira é segura em todo lugar."
   - "Beber de riachos sem tratar."
+details:
+  - "Em viagens, use água engarrafada lacrada ou trate a água você mesmo. Evite gelo de origem desconhecida e lave as mãos antes de comer."
 review:
   date: 2026-11-19
   level: draft

@@ -24,6 +24,10 @@ related: [food.preserve, water.disinfect, shelter.fire]
 mistakes:
   - "Cooking indoors with charcoal."
   - "Eating food that smells or looks spoiled."
+details:
+  - "Without power, eat perishable food first, then frozen food, then dry goods. Cook thoroughly and never use a charcoal or gas appliance indoors."
+help:
+  - "Carbon monoxide is invisible. Cook outdoors with good airflow only."
 review:
   date: 2026-11-19
   level: draft

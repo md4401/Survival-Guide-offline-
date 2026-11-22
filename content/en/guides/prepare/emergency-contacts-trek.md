@@ -21,6 +21,8 @@ related: [prepare.contact-card, family.family-communication]
 mistakes:
   - "Relying only on the phone."
   - "Leaving it out of date."
+details:
+  - "Carry key information in case you cannot speak: emergency contacts, allergies, medicines and your trip details."
 review:
   date: 2026-11-19
   level: draft

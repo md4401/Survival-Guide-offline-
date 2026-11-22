@@ -21,6 +21,8 @@ related: [nature.large-animals, nature.food-storage-animals]
 mistakes:
   - "Running or crouching."
   - "Hiking alone at dusk."
+details:
+  - "Big cats usually avoid people. Hike in groups, keep children close, make noise and do not run if you meet one."
 review:
   date: 2026-11-19
   level: draft

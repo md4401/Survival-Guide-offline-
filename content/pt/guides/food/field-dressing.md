@@ -21,6 +21,10 @@ related: [food.food-safety-temps, food.camp-kitchen-hygiene]
 mistakes:
   - "Comer carne mal cozida."
   - "Usar a mesma faca no cru e no cozido."
+details:
+  - "Limpe a caça rápido, mantenha-a limpa e cozinhe por completo. Use luvas se puder e lave bem as mãos e as ferramentas depois."
+help:
+  - "Não coma caça que pareça doente ou cheire mal."
 review:
   date: 2026-11-19
   level: draft

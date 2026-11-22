@@ -22,6 +22,8 @@ related: [comms.radio, comms.meeting-point]
 mistakes:
   - "Talking over other people."
   - "Leaving the radio on transmit."
+details:
+  - "Two-way radio lets you talk with nearby people when phones do not work. Check the rules in your area and learn how to call for help on the right channel."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [nature.group-hiking, nav.route-planning]
 mistakes:
   - "Following one person without checking."
   - "Ignoring a quiet doubt."
+details:
+  - "Share the job: one person leads, another checks the map, and everyone calls out landmarks. Two people checking catch mistakes."
 review:
   date: 2026-11-19
   level: draft

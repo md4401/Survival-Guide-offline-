@@ -24,6 +24,8 @@ related: [comms.signals, prepare.family-plan]
 mistakes:
   - "Espalhar boatos não confirmados."
   - "Deixar o celular descarregar em redes sociais."
+details:
+  - "Um rádio a pilha ou manivela traz informação oficial quando as redes falham. Guarde pilhas extras e sintonize o canal local de emergência."
 review:
   date: 2026-11-19
   level: draft

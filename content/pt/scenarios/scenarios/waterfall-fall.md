@@ -27,6 +27,8 @@ timeline:
     - "Chame, alcance, trate."
   "24h":
     - "Avaliação médica."
+details:
+  - "Se alguém escorregar em rocha molhada perto da água, mantenha a calma, peça ajuda e não entre em água rápida para alcançá-lo. Jogue algo que flutue."
 review:
   date: 2026-11-19
   level: draft

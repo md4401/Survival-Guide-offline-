@@ -24,6 +24,10 @@ related: [firstaid.seizure, firstaid.heat]
 mistakes:
   - "Giving medicine without advice."
   - "Using cold baths or alcohol on the skin."
+details:
+  - "Comfort the child, offer fluids, dress them lightly and rest. Fever is a sign, not an illness by itself."
+help:
+  - "Get medical care for a baby with fever, or a child who is very drowsy, has a stiff neck, a rash that does not fade or trouble breathing."
 review:
   date: 2026-11-19
   level: draft

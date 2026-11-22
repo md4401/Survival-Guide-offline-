@@ -21,6 +21,10 @@ related: [firstaid.eye-injury, firstaid.snow-blindness]
 mistakes:
   - "Esfregar o olho."
   - "Puxar objeto preso."
+details:
+  - "Não esfregue o olho. Enxágue com delicadeza com água limpa, puxando a pálpebra de cima sobre a de baixo, e pisque."
+help:
+  - "Procure um médico se dor, visão turva ou vermelhidão persistirem ou se algo ficar preso no olho."
 review:
   date: 2026-11-19
   level: draft

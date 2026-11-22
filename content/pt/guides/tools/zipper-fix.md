@@ -22,6 +22,8 @@ related: [tools.sewing-repair, tools.multi-tool]
 mistakes:
   - "Puxar com força um zíper preso."
   - "Esmagar o cursor."
+details:
+  - "Resgate um zíper preso ou quebrado soltando o tecido, esfregando os dentes com lápis ou sabão e apertando o cursor com delicadeza para realinhar."
 review:
   date: 2026-11-19
   level: draft

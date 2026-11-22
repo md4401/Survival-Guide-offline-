@@ -27,6 +27,10 @@ timeline:
     - "Abrigue-se e aqueça com cuidado."
   "24h":
     - "Procure atendimento médico."
+details:
+  - "Dedos, pés ou rosto dormentes e pálidos precisam ser aquecidos com delicadeza. Saia do frio, tire as roupas molhadas e aqueça a área contra a pele ou em água morna, não quente. Não esfregue."
+help:
+  - "Não aqueça pele congelada se ela puder congelar de novo, e procure atendimento médico."
 review:
   date: 2026-11-19
   level: draft

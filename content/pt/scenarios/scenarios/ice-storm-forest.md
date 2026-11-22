@@ -27,6 +27,8 @@ timeline:
     - "Afaste-se de árvores, mantenha-se aquecido."
   "24h":
     - "Espere o degelo."
+details:
+  - "Quando a chuva congela em árvores e no chão, fique no acampamento, evite andar sobre o gelo e afaste-se de galhos que possam cair."
 review:
   date: 2026-11-19
   level: draft

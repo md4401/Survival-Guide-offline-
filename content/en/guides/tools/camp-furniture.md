@@ -21,6 +21,8 @@ related: [tools.lashing, shelter.camp-layout]
 mistakes:
   - "Building too tall."
   - "Skipping lashing."
+details:
+  - "Simple benches and racks keep gear off the damp ground and make camp tidier. Use dead wood, and lash joints firmly."
 review:
   date: 2026-11-19
   level: draft

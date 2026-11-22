@@ -21,6 +21,8 @@ related: [nav.terrain-association, firstaid.sprain, nature.loose-rock]
 mistakes:
   - "Descending in a straight line."
   - "Pulling on loose branches or rocks."
+details:
+  - "Take slow, steady steps, keep your weight over your feet and use hands or poles for balance. Zigzag on steep slopes to lessen the strain."
 review:
   date: 2026-11-19
   level: draft

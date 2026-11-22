@@ -21,6 +21,10 @@ related: [shelter.camp-setup, shelter.river-camp-risk]
 mistakes:
   - "Acampar numa depressão."
   - "Deixar a vala entupir."
+details:
+  - "A chuva segue os declives. Monte em terreno um pouco elevado e faça uma vala rasa acima do abrigo para desviar a água."
+tips:
+  - "Não acampe em depressões, mesmo pequenas: elas enchem primeiro."
 review:
   date: 2026-11-19
   level: draft

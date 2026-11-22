@@ -22,6 +22,10 @@ related: [shelter.emergency, comms.signals]
 mistakes:
   - "Exploring deep alone."
   - "Lighting a big fire in a closed cave."
+details:
+  - "Caves can shelter you from wind and rain, but may hold animals, bad air, rockfall or rising water. Check the roof and the entrance, and never go deep alone."
+help:
+  - "Do not light a fire in a small closed cave, because smoke and fumes can build up."
 review:
   date: 2026-11-19
   level: draft

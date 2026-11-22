@@ -22,6 +22,8 @@ related: [shelter.tent, tools.duct-tape-repairs]
 mistakes:
   - "Ignorar um rasgo pequeno."
   - "Consertar superfície suja."
+details:
+  - "Remende rasgos nos dois lados com fita ou tecido e costure ou amarre as bordas para o rasgo não aumentar. Feche furos pequenos antes da próxima chuva."
 review:
   date: 2026-11-19
   level: draft

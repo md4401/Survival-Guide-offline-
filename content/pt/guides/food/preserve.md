@@ -24,6 +24,8 @@ related: [food.cook-no-power, scenario.blackout]
 mistakes:
   - "Abrir a geladeira toda hora para olhar."
   - "Recongelar comida que descongelou por completo."
+details:
+  - "Mantenha a comida fria, coberta e fora do sol, cozinhe bem e jogue fora o que for duvidoso. Salgar, secar e vedar reduzem a deterioração."
 review:
   date: 2026-11-19
   level: draft

@@ -24,6 +24,8 @@ related: [nav.compass, nav.topo-map, prepare.family-plan]
 mistakes:
   - "Following strangers into side streets."
   - "Walking at night when you can wait."
+details:
+  - "Without GPS, use landmarks, street signs, public transport maps and people. Ask someone behind a counter rather than a stranger on the street."
 review:
   date: 2026-11-19
   level: draft

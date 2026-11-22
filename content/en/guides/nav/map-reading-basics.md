@@ -21,6 +21,8 @@ related: [nav.topo-map, nav.compass, nav.terrain-association]
 mistakes:
   - "Holding the map with north not matching."
   - "Trusting an old map."
+details:
+  - "Learn the symbols, colours and north arrow, and check the legend. Always orient the map to the land before you decide on a route."
 review:
   date: 2026-11-19
   level: draft

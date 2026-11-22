@@ -21,6 +21,8 @@ related: [hygiene.toilet, water.travel-safety]
 mistakes:
   - "Washing in the stream."
   - "Digging toilets uphill."
+details:
+  - "Keep the water source clean: wash and toilet well away from it, and use a separate spot upstream for drinking."
 review:
   date: 2026-11-19
   level: draft

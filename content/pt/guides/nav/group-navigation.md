@@ -21,6 +21,8 @@ related: [nature.group-hiking, nav.route-planning]
 mistakes:
   - "Seguir uma pessoa sem conferir."
   - "Ignorar uma dúvida em voz baixa."
+details:
+  - "Divida a tarefa: uma pessoa guia, outra confere o mapa e todos avisam sobre referências. Duas pessoas conferindo pegam erros."
 review:
   date: 2026-11-19
   level: draft

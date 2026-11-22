@@ -22,6 +22,8 @@ related: [travel.car-breakdown, tools.multi-tool]
 mistakes:
   - "Usar o macaco em solo mole."
   - "Entrar sob o carro levantado."
+details:
+  - "Troque a roda com segurança num local plano e firme, com freio de mão e pisca-alerta ligados. Afrouxe as porcas antes de levantar o carro."
 review:
   date: 2026-11-19
   level: draft

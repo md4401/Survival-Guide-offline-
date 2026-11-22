@@ -21,6 +21,8 @@ related: [comms.whistle-codes, mental.leadership-crisis, nav.lost-with-kids]
 mistakes:
   - "Separar-se para ir mais rápido."
   - "Ignorar um membro cansado."
+details:
+  - "Ande no ritmo do mais lento, tenha um líder e alguém no final e confira se todos estão presentes em cada parada."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [nature.group-hiking, nav.pace-counting]
 mistakes:
   - "Começar rápido demais."
   - "Pular as pausas."
+details:
+  - "Um ritmo constante e confortável permite continuar e aproveitar a trilha. Comece mais devagar do que parece necessário e descanse antes de cansar."
 review:
   date: 2026-11-19
   level: draft

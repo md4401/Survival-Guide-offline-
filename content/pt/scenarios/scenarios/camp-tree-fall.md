@@ -27,6 +27,8 @@ timeline:
     - "Veja as pessoas e saia."
   "24h":
     - "Monte em área aberta."
+details:
+  - "Se uma árvore ou galho grande cair, afaste todos e confira ferimentos. Mude o acampamento para longe de outras árvores e galhos mortos."
 review:
   date: 2026-11-19
   level: draft

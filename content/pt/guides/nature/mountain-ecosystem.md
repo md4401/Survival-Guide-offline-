@@ -21,6 +21,8 @@ related: [nature.altitude-hiking, shelter.mountain-camp, weather.mountain-weathe
 mistakes:
   - "Subir alto rápido demais."
   - "Ignorar nuvens da tarde."
+details:
+  - "Montanhas trazem ar rarefeito, sol forte, vento e um tempo que muda em minutos. Comece cedo, leve camadas e esteja pronto para voltar."
 review:
   date: 2026-11-19
   level: draft

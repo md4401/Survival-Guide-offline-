@@ -22,6 +22,8 @@ related: [family.disability, family.elderly]
 mistakes:
   - "Esperar ajuda sem avisar ninguém."
   - "Contar com elevadores."
+details:
+  - "Se você não consegue andar muito, decida cedo para onde ir, quem ajuda e como chegar e fale com vizinhos antes de um desastre."
 review:
   date: 2026-11-19
   level: draft

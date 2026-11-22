@@ -21,6 +21,10 @@ related: [fire.safe-site, disaster.wildfire]
 mistakes:
   - "Acender em vento aberto."
   - "Ignorar faíscas voando."
+details:
+  - "O vento ajuda o fogo a respirar, mas também espalha faíscas. Use uma depressão, um muro de pedras ou um tronco para proteger a chama e mantenha o fogo pequeno."
+help:
+  - "Com vento forte em locais secos, não acenda fogo nenhum."
 review:
   date: 2026-11-19
   level: draft

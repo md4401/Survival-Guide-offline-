@@ -22,6 +22,8 @@ related: [tools.lashing, shelter.tarp-setups]
 mistakes:
   - "Using it as the only knot for heavy loads."
   - "Leaving loose ends."
+details:
+  - "The clove hitch ties a rope quickly to a pole or tree and is easy to adjust. It can slip under changing loads, so add a safety knot."
 review:
   date: 2026-11-19
   level: draft

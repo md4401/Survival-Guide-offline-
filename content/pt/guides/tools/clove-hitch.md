@@ -22,6 +22,8 @@ related: [tools.lashing, shelter.tarp-setups]
 mistakes:
   - "Usá-lo como único nó para cargas pesadas."
   - "Deixar pontas soltas."
+details:
+  - "O nó de cabo em ponta amarra rápido uma corda num poste ou árvore e é fácil de ajustar. Pode escorregar com cargas variáveis, então acrescente um nó de segurança."
 review:
   date: 2026-11-19
   level: draft

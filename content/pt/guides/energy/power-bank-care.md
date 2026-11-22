@@ -22,6 +22,8 @@ related: [comms.low-battery, energy.solar-charger]
 mistakes:
   - "Carregar embaixo do travesseiro."
   - "Usar cabos danificados."
+details:
+  - "Faça as baterias durarem e evite incêndios. Não as deixe no calor, não use as danificadas e carregue em superfície segura."
 review:
   date: 2026-11-19
   level: draft

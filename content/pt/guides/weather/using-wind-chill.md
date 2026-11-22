@@ -22,6 +22,8 @@ related: [firstaid.frostbite, scenario.coldwave]
 mistakes:
   - "Vestir-se só pela temperatura do ar."
   - "Deixar a pele descoberta."
+details:
+  - "Avalie quanto frio realmente se sente na pele. O vento faz o ar frio parecer mais frio, então vista-se para a sensação térmica, não só para a temperatura."
 review:
   date: 2026-11-19
   level: draft

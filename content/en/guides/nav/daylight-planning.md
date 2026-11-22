@@ -21,6 +21,8 @@ related: [nav.route-planning, nature.night-in-woods]
 mistakes:
   - "Ignoring the turn-back time."
   - "Underestimating forest darkness."
+details:
+  - "Sunset arrives sooner than you think in the woods. Set a turn-around time, start early and carry a light in case you are late."
 review:
   date: 2026-11-19
   level: draft

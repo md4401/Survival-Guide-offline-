@@ -27,6 +27,8 @@ timeline:
     - "Segurança, inventário, chamada."
   "24h":
     - "Registre e reponha itens-chave."
+details:
+  - "Veja primeiro se todos estão bem, depois anote o que foi levado e registre na polícia. Proteja o que sobrou e pense em como vai sair."
 review:
   date: 2026-11-19
   level: draft

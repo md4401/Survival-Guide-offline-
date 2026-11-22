@@ -21,6 +21,8 @@ related: [firstaid.hypothermia, shelter.sleeping-insulation]
 mistakes:
   - "Deixar alguém sozinho e com frio."
   - "Pular o isolamento de baixo."
+details:
+  - "Dormir juntos divide o calor do corpo, sobretudo com isolamento por baixo e cobertura por cima. Deixe crianças e a pessoa mais gelada no meio."
 review:
   date: 2026-11-19
   level: draft

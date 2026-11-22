@@ -22,6 +22,8 @@ related: [mental.group-stress, firstaid.triage]
 mistakes:
   - "Esconder más notícias."
   - "Assumir todo o trabalho sozinho."
+details:
+  - "Guie os outros com calma e justiça: diga o que sabe, divida decisões e dê crédito aos outros. Líderes calmos deixam os grupos mais calmos."
 review:
   date: 2026-11-19
   level: draft

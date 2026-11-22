@@ -21,6 +21,8 @@ related: [tools.square-knot, tools.cordage-uses]
 mistakes:
   - "Tying it with both tails on one side."
   - "Leaving tails too short."
+details:
+  - "The sheet bend joins two ropes, even of different thickness. Keep both tails on the same side so it holds."
 review:
   date: 2026-11-19
   level: draft

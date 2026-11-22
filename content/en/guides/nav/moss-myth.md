@@ -21,6 +21,8 @@ related: [myths.survival-movies, nav.sun-stars]
 mistakes:
   - "Trusting a single tree."
   - "Walking by moss alone."
+details:
+  - "Moss grows where it is damp and shady, not always on one side of a tree. Do not use it as a compass."
 review:
   date: 2026-11-19
   level: draft

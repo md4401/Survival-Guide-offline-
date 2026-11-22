@@ -22,6 +22,8 @@ related: [shelter.fire, shelter.lean-to]
 mistakes:
   - "Pôr o fogo perto demais do abrigo."
   - "Dormir com fogo sem vigilância."
+details:
+  - "Uma parede refletora atrás do fogo manda calor para dentro do abrigo. Mantenha uma distância segura entre o fogo, a parede e qualquer coisa que queime."
 review:
   date: 2026-11-19
   level: draft

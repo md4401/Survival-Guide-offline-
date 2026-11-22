@@ -22,6 +22,8 @@ related: [comms.emergency-beacon, comms.low-battery]
 mistakes:
   - "Nunca testá-lo."
   - "Usá-lo como brinquedo."
+details:
+  - "Um mensageiro por satélite envia mensagens e SOS de lugares sem sinal de celular. Teste antes da viagem e mantenha-o com vista livre do céu."
 review:
   date: 2026-11-19
   level: draft

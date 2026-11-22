@@ -22,6 +22,8 @@ related: [prepare.evac-bag, prepare.home-checklist]
 mistakes:
   - "Não saber as saídas."
   - "Usar só calçado inadequado."
+details:
+  - "Mantenha um kit pequeno onde você passa o dia: água, lanches, luz, carregador, sapatos confortáveis e lista de contatos."
 review:
   date: 2026-11-19
   level: draft

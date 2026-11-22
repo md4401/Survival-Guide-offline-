@@ -22,6 +22,8 @@ related: [comms.meeting-point, comms.low-battery]
 mistakes:
   - "Making long calls."
   - "Posting unverified news."
+details:
+  - "Use short messages when networks are busy. A text can get through when a call cannot, and it saves battery."
 review:
   date: 2026-11-19
   level: draft

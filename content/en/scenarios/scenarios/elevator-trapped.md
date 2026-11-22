@@ -35,6 +35,8 @@ timeline:
     - "Rest and talk about the event."
   "30d":
     - "Report problems so the lift is serviced."
+details:
+  - "Stay calm, use the alarm or intercom and wait for help. Do not try to climb out or force the doors."
 review:
   date: 2026-11-19
   level: draft

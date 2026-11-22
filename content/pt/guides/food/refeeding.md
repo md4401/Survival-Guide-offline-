@@ -21,6 +21,10 @@ related: [food.rationing, firstaid.dehydration]
 mistakes:
   - "Comer muito de uma vez."
   - "Ignorar a fraqueza."
+details:
+  - "Depois de dias sem comida, comece devagar com refeições pequenas e simples e beba água. Comer demais e rápido pode adoecer."
+help:
+  - "Procure atendimento se sentir muita fraqueza, inchaço, confusão ou falta de ar."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [mental.leadership-crisis, nature.stop-method]
 mistakes:
   - "Deciding in a rush."
   - "Choosing the riskiest shortcut."
+details:
+  - "Hunger, cold and lack of sleep damage judgement. Eat, warm up and rest before you make big decisions."
 review:
   date: 2026-11-19
   level: draft

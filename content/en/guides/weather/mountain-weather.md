@@ -21,6 +21,8 @@ related: [weather.read-sky, shelter.mountain-camp, nature.altitude-hiking]
 mistakes:
   - "Going on because you are close."
   - "Trusting a morning forecast all day."
+details:
+  - "Mountain weather can change within an hour. Start early, carry layers and be ready to turn back."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [prepare.home-checklist, tools.multi-tool]
 mistakes:
   - "Emprestar o único conjunto."
   - "Deixar ferramentas na umidade."
+details:
+  - "Mantenha juntas as ferramentas para consertos comuns, como martelo, chaves de fenda, alicate, fita e lanterna. Saiba onde ficam os registros de água, gás e energia."
 review:
   date: 2026-11-19
   level: draft

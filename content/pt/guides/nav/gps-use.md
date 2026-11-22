@@ -22,6 +22,8 @@ related: [comms.low-battery, nav.topo-map, nav.compass]
 mistakes:
   - "Depender de dados móveis para mapas."
   - "Deixar a tela sempre acesa."
+details:
+  - "Use o GPS para confirmar onde está, não como única ferramenta. Salve sua rota e leve mapa e bússola como reserva."
 review:
   date: 2026-11-19
   level: draft

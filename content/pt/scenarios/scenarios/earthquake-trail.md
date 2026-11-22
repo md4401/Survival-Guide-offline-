@@ -27,6 +27,8 @@ timeline:
     - "Abaixe, cubra e vá a terreno aberto."
   "24h":
     - "Evite encostas; atenção às réplicas."
+details:
+  - "Numa encosta ou na mata, afaste-se de encostas íngremes, penhascos e árvores se puder, abaixe-se e proteja a cabeça até o tremor parar."
 review:
   date: 2026-11-19
   level: draft

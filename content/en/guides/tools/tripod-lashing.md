@@ -21,6 +21,8 @@ related: [tools.lashing, tools.clove-hitch]
 mistakes:
   - "Wrapping too tightly before spreading."
   - "Building it on soft ground."
+details:
+  - "Three poles lashed together make a stand for cooking or hanging. Spread the legs evenly and check the lashing is tight before you hang a load."
 review:
   date: 2026-11-19
   level: draft

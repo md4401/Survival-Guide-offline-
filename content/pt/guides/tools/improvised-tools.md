@@ -22,6 +22,8 @@ related: [tools.multi-tool, tools.cordage-uses]
 mistakes:
   - "Usar bordas de vidro sem luvas."
   - "Confiar peso a um graveto fraco."
+details:
+  - "Ferramentas simples podem ser feitas com o que se tem: uma pedra afiada, um pau com gancho ou uma tábua plana. Deixe-as seguras e teste com cuidado."
 review:
   date: 2026-11-19
   level: draft

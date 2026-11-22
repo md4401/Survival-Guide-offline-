@@ -22,6 +22,8 @@ related: [family.pregnancy-baby, hygiene.laundry, food.baby-feeding]
 mistakes:
   - "Pular a lavagem das mãos."
   - "Deixar a fralda molhada por horas."
+details:
+  - "Troque as fraldas com frequência, limpe a pele e lave as mãos a cada vez. Use pano ou outro material limpo se acabarem."
 review:
   date: 2026-11-19
   level: draft

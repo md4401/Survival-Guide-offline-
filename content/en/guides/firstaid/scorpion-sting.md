@@ -21,6 +21,10 @@ related: [nature.spiders-scorpions, firstaid.bites, firstaid.allergic-reaction]
 mistakes:
   - "Cutting or sucking the wound."
   - "Waiting at home for symptoms."
+details:
+  - "Keep the person calm and still, wash the area and cool it. Do not cut, suck or tie a tight band."
+help:
+  - "Get medical help quickly, especially for children, older adults or if symptoms spread."
 review:
   date: 2026-11-19
   level: draft

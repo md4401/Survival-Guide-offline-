@@ -22,6 +22,8 @@ related: [food.crisis-garden, food.pantry-list]
 mistakes:
   - "Deixar água parada no pote."
   - "Comer brotos com cheiro ruim."
+details:
+  - "Deixe sementes de molho num pote, enxágue com água segura e escorra bem. Brotos espalham germes com facilidade, então cozinhe se tiver dúvida."
 review:
   date: 2026-11-19
   level: draft

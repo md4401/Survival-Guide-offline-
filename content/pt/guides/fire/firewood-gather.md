@@ -21,6 +21,10 @@ related: [tools.axe-safety, fire.wood-types]
 mistakes:
   - "Queimar madeira verde."
   - "Usar machado cansado."
+details:
+  - "A lenha morta que ainda está na árvore é mais seca que a do chão. Junte em pedaços pequenos que você consiga carregar com segurança."
+tips:
+  - "Nunca corte árvores vivas e confira galhos mortos acima antes de puxá-los."
 review:
   date: 2026-11-19
   level: draft

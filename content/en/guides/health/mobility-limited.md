@@ -22,6 +22,8 @@ related: [family.disability, family.elderly]
 mistakes:
   - "Waiting for help without telling anyone."
   - "Relying on lifts."
+details:
+  - "If you cannot walk far, decide early where to go, who will help and how to get there, and ask neighbours before a disaster."
 review:
   date: 2026-11-19
   level: draft

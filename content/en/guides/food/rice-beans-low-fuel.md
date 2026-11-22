@@ -22,6 +22,8 @@ related: [food.improvised-stove, food.cook-no-power]
 mistakes:
   - "Cooking with the lid off."
   - "Skipping the soak."
+details:
+  - "Soak rice and beans first to cut cooking time, and cook with a lid on. Use a pot that fits the flame, and cook enough for more than one meal."
 review:
   date: 2026-11-19
   level: draft

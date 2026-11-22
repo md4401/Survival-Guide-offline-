@@ -22,6 +22,8 @@ related: [family.children, prepare.contact-card]
 mistakes:
   - "Leaving numbers only in your head."
   - "Not telling about allergies."
+details:
+  - "Leave clear emergency numbers, allergies, medicines, a meeting point and your whereabouts for whoever cares for your child."
 review:
   date: 2026-11-19
   level: draft

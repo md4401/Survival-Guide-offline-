@@ -21,6 +21,8 @@ related: [water.disinfect, water.boil-how]
 mistakes:
   - "Usar garrafas riscadas ou sujas."
   - "Pular a etapa de clarear."
+details:
+  - "Garrafas plásticas transparentes ao sol forte por horas podem reduzir germes em água clara. Não funciona em água turva nem com sol fraco."
 review:
   date: 2026-11-19
   level: draft

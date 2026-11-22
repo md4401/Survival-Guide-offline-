@@ -21,6 +21,8 @@ related: [food.camp-kitchen-hygiene, fire.safe-site]
 mistakes:
   - "Cooking in the tent door."
   - "Leaving a stove unattended."
+details:
+  - "Keep the cooking area downwind and away from tents, with a clear safe spot for stoves and a place to wash up. A tidy kitchen attracts fewer animals and prevents burns."
 review:
   date: 2026-11-19
   level: draft

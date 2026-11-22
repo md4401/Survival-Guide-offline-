@@ -21,6 +21,8 @@ related: [comms.whistle-codes, nature.stay-or-move]
 mistakes:
   - "Shouting until hoarse."
   - "Blowing at random."
+details:
+  - "A whistle carries farther than a shout and takes less effort. Three blasts is the common signal for help."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [food.fishing-basics, nature.leave-no-trace]
 mistakes:
   - "Armar laços perto de trilhas."
   - "Gastar energia em caças longas."
+details:
+  - "Caça e armadilhas são limitadas por lei e habilidade, e armadilhas mal feitas causam sofrimento. Veja as regras locais e use outra comida antes."
 review:
   date: 2026-11-19
   level: draft

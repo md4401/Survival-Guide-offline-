@@ -21,6 +21,8 @@ related: [comms.trip-plan, comms.text-first]
 mistakes:
   - "Skipping a check-in."
   - "Setting no \"alarm\" time."
+details:
+  - "Agreed check-in times let others know you are safe. Tell them when you will contact them and when they should raise the alarm."
 review:
   date: 2026-11-19
   level: draft

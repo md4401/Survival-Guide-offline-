@@ -22,6 +22,8 @@ related: [firstaid.wounds, hygiene.dental]
 mistakes:
   - "Tocar na raiz."
   - "Deixar o dente secar."
+details:
+  - "Pegue o dente pela coroa, não pela raiz, enxágue com delicadeza e guarde em leite ou na bochecha. Procure um dentista o mais rápido possível."
 review:
   date: 2026-11-19
   level: draft

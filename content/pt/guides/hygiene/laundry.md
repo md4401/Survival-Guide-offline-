@@ -24,6 +24,8 @@ related: [hygiene.toilet, water.save]
 mistakes:
   - "Deixar de lavar as mãos para economizar água."
   - "Secar roupas em lugares úmidos."
+details:
+  - "Com pouca água, lave primeiro as mãos e depois as roupas. Lave peças pequenas com um pouco de sabão, enxágue em água limpa e seque ao sol."
 review:
   date: 2026-11-19
   level: draft

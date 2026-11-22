@@ -22,6 +22,8 @@ related: [water.disinfect, myths.dangerous]
 mistakes:
   - "Beber de riachos claros de montanha sem tratar."
   - "Achar que a água engarrafada está sempre lacrada."
+details:
+  - "Evite erros comuns com água, como beber de cactos, beber urina ou confiar em água clara. Trate a água e beba água segura com regularidade."
 review:
   date: 2026-11-19
   level: draft

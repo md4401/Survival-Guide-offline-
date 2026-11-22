@@ -27,6 +27,8 @@ timeline:
     - "Stop and find direction by sun."
   "24h":
     - "Stay put or follow a safe feature."
+details:
+  - "If your navigation tool is lost, broken or wrong, stop and use landmarks, the sun and the map. Do not guess: return to the last known point."
 review:
   date: 2026-11-19
   level: draft

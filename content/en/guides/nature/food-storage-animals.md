@@ -21,6 +21,8 @@ related: [nature.large-animals, travel.bear-safety, food.camp-kitchen-hygiene]
 mistakes:
   - "Leaving snacks in a tent."
   - "Burying trash."
+details:
+  - "Store food, rubbish and scented items in a sealed or hung container well away from where you sleep. Clean up after meals so smells do not draw animals."
 review:
   date: 2026-11-19
   level: draft

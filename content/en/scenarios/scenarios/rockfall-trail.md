@@ -27,6 +27,8 @@ timeline:
     - "Take cover and check everyone."
   "24h":
     - "Do not return to the route."
+details:
+  - "When rocks are falling, move out of the path quickly, shelter under a solid overhang or behind a large rock and protect your head."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,10 @@ related: [fire.fire-lay, shelter.fire-safety-shelter]
 mistakes:
   - "Leaving the fire alone."
   - "Sleeping close to sparks."
+details:
+  - "Dense, large logs and a bed of coals hold heat for hours. Bank the coals with ash and add a log before you sleep."
+help:
+  - "Never sleep with a fire close to a tent or flammable gear, and keep water nearby."
 review:
   date: 2026-11-19
   level: draft

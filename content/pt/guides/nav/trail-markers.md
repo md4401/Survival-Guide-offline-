@@ -21,6 +21,8 @@ related: [nav.follow-trail, nav.backtracking]
 mistakes:
   - "Seguir um desvio por engano."
   - "Ignorar uma marca de curva."
+details:
+  - "Marcas pintadas, placas e postes mostram o caminho. Se faz tempo que não vê uma marca, volte à última."
 review:
   date: 2026-11-19
   level: draft

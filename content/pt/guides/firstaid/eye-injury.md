@@ -22,6 +22,8 @@ related: [firstaid.chemical-burn, firstaid.head-injury]
 mistakes:
   - "Esfregar o olho."
   - "Puxar um objeto preso."
+details:
+  - "Proteja o olho com uma cobertura frouxa e não pressione. Mantenha a pessoa parada e peça ajuda médica."
 review:
   date: 2026-11-19
   level: draft

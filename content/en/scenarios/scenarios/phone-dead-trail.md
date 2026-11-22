@@ -27,6 +27,8 @@ timeline:
     - "Stay calm and use backups."
   "24h":
     - "Keep signalling if lost."
+details:
+  - "With a dead phone far from help, stay put if lost, use a whistle and signals and save energy. Carry a power bank on your trips."
 review:
   date: 2026-11-19
   level: draft

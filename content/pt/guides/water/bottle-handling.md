@@ -21,6 +21,8 @@ related: [water.store, water.carrying]
 mistakes:
   - "Misturar tratada com crua."
   - "Mergulhar as mãos no recipiente."
+details:
+  - "A água limpa volta a ser insegura em recipientes sujos. Lave as mãos, evite tocar na boca da garrafa e limpe os recipientes com frequência."
 review:
   date: 2026-11-19
   level: draft

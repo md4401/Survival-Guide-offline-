@@ -21,6 +21,10 @@ related: [firstaid.hypothermia, shelter.sleeping-insulation, weather.using-wind-
 mistakes:
   - "Usar algodão em clima molhado."
   - "Esperar até tremer."
+details:
+  - "Roupas molhadas e vento tiram calor rápido. Pare cedo, vista camadas secas, coma e aqueça-se antes de esfriar demais."
+help:
+  - "Tremor incontrolável, fala enrolada ou confusão indicam que o frio é grave. Busque abrigo e ajuda."
 review:
   date: 2026-11-19
   level: draft

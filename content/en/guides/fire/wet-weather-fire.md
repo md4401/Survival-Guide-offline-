@@ -22,6 +22,10 @@ related: [fire.tinder, shelter.fire]
 mistakes:
   - "Piling wet wood on a young flame."
   - "Building the fire on wet ground."
+details:
+  - "Look for dry wood under dense trees, inside dead standing trunks and under logs. Split wet wood to reach the dry core."
+tips:
+  - "Build the fire on a platform and shelter it with a tarp that stays well above the flames."
 review:
   date: 2026-11-19
   level: draft

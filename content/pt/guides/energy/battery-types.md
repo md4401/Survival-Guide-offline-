@@ -22,6 +22,8 @@ related: [prepare.power-outage-kit, energy.power-bank-care]
 mistakes:
   - "Misturar pilhas velhas e novas."
   - "Levar pilhas soltas no bolso com moedas."
+details:
+  - "Saiba quais pilhas guardar e como armazená-las. Mantenha reservas secas e frescas, não misture velhas e novas e retire-as de aparelhos sem uso."
 review:
   date: 2026-11-19
   level: draft

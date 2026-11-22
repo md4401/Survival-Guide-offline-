@@ -21,6 +21,8 @@ related: [firstaid.wounds, firstaid.bleeding]
 mistakes:
   - "Despejar produtos agressivos."
   - "Fechar com força uma ferida suja."
+details:
+  - "Lave as mãos, enxágue a ferida com água limpa corrente, retire a sujeira e cubra com curativo limpo. Feridas limpas cicatrizam melhor e infeccionam menos."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,10 @@ related: [fire.fire-lay, shelter.fire-safety-shelter]
 mistakes:
   - "Deixar o fogo sozinho."
   - "Dormir perto de faíscas."
+details:
+  - "Troncos grandes e densos e um leito de brasas seguram o calor por horas. Cubra as brasas com cinza e acrescente um tronco antes de dormir."
+help:
+  - "Nunca durma com fogo perto da barraca ou de equipamentos inflamáveis e deixe água por perto."
 review:
   date: 2026-11-19
   level: draft

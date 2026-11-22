@@ -21,6 +21,8 @@ related: [nav.route-planning, nav.distance-estimation, nav.pace-counting]
 mistakes:
   - "Forgetting the climb."
   - "Measuring in a straight line only."
+details:
+  - "The scale turns map distance into real distance. Remember that steep ground and rough terrain take longer than flat distance suggests."
 review:
   date: 2026-11-19
   level: draft

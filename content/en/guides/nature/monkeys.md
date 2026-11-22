@@ -21,6 +21,10 @@ related: [nature.rabies-awareness, firstaid.animal-bite]
 mistakes:
   - "Feeding them."
   - "Holding food in the open."
+details:
+  - "Do not show or offer food, keep bags closed and do not stare or smile with teeth showing. Back away calmly if a monkey approaches."
+help:
+  - "Wash any bite or scratch well and seek medical advice."
 review:
   date: 2026-11-19
   level: draft

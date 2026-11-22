@@ -21,6 +21,8 @@ related: [shelter.snow, firstaid.frostbite, water.snow-ice-melt]
 mistakes:
   - "Dormir com roupa úmida."
   - "Pular a comida à noite."
+details:
+  - "O frio exige mais isolamento, mais comida e mais tempo. Mantenha uma rotina: coma, fique seco, troque as roupas suadas e aqueça os pés antes de dormir."
 review:
   date: 2026-11-19
   level: draft

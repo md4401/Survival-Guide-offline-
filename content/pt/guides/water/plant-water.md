@@ -21,6 +21,8 @@ related: [water.dew-collect, water.solar-still]
 mistakes:
   - "Beber seiva de cipós desconhecidos."
   - "Usar plantas no lugar de água segura."
+details:
+  - "Algumas plantas guardam água, mas muitas são venenosas ou amargas. Nunca beba de uma planta se não souber exatamente o que é."
 review:
   date: 2026-11-19
   level: draft

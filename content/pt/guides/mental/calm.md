@@ -24,6 +24,8 @@ related: [scenario.lost, mental.isolation]
 mistakes:
   - "Tomar decisões grandes em pânico."
   - "Isolar-se dos outros."
+details:
+  - "Desacelere a respiração, soltando o ar por mais tempo que puxa, e olhe ao redor nomeando o que vê. Isso ajuda a pensar com clareza."
 review:
   date: 2026-11-19
   level: draft

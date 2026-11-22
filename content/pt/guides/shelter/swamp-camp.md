@@ -21,6 +21,8 @@ related: [nature.mud-and-bog, nature.mosquito-protection]
 mistakes:
   - "Acampar ao lado de água parada."
   - "Deixar equipamento no chão."
+details:
+  - "Solo molhado traz frio, insetos e água subindo. Procure um ponto elevado, faça uma cama fora do chão e mantenha fogo e comida longe de onde dorme."
 review:
   date: 2026-11-19
   level: draft

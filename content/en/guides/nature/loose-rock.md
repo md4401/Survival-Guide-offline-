@@ -21,6 +21,8 @@ related: [nature.steep-terrain, disaster.landslide]
 mistakes:
   - "Walking in a tight group."
   - "Kicking rocks loose."
+details:
+  - "Test each foothold, spread out so rocks do not fall on those below and avoid moving directly above others. Shout if you dislodge a rock."
 review:
   date: 2026-11-19
   level: draft

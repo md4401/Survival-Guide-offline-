@@ -22,6 +22,8 @@ related: [mental.calm, mental.isolation]
 mistakes:
   - "Pushing feelings away."
   - "Expecting a set timetable."
+details:
+  - "Grief is a normal response to loss. Let people feel it, listen without hurry and look for support from others."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [scenario.heatwave, firstaid.heat-cramps]
 mistakes:
   - "Julgar o calor só pela temperatura."
   - "Trabalhar pesado ao meio-dia."
+details:
+  - "Use temperatura e umidade para avaliar o perigo do calor. O ar úmido impede o suor de refrescar, então parece mais quente que o número."
 review:
   date: 2026-11-19
   level: draft

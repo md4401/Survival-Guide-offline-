@@ -21,6 +21,10 @@ related: [shelter.debris-hut, shelter.lean-to]
 mistakes:
   - "Abrigar-se sob tronco suspenso."
   - "Pular a cama no chão."
+details:
+  - "Um tronco grande caído é uma parede pronta. Encoste galhos nele e cubra com folhas ou casca para fazer um telhado inclinado."
+help:
+  - "Confira se o tronco está firme e se não há galhos mortos acima."
 review:
   date: 2026-11-19
   level: draft

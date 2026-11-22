@@ -24,6 +24,8 @@ related: [food.preserve, prepare.family-plan]
 mistakes:
   - "Comer tudo nos primeiros dias."
   - "Dar partes menores a quem precisa de mais."
+details:
+  - "Conte o que tem e por quanto tempo precisa durar, divida de forma justa e priorize crianças, doentes e quem faz trabalho pesado. Mantenha a água para beber em primeiro lugar."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [water.find, myths.water-myths]
 mistakes:
   - "Beber água do mar."
   - "Cavar abaixo da linha da maré."
+details:
+  - "Cavar um buraco na areia acima da linha da maré pode encher com água menos salgada, mas ainda pode ser insegura. Trate antes de beber e não dependa disso."
 review:
   date: 2026-11-19
   level: draft

@@ -24,6 +24,8 @@ related: [prepare.family-plan, prepare.medicines]
 mistakes:
   - "Ter só uma cópia."
   - "Guardar papéis importantes onde a água alcança."
+details:
+  - "Esteja pronto para quando cartões, bancos e redes pararem: tenha algum dinheiro em notas pequenas e cópias de documentos num saco impermeável."
 review:
   date: 2026-11-19
   level: draft

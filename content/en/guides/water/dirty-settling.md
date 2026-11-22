@@ -21,6 +21,8 @@ related: [water.cloth-filter, water.boil-how]
 mistakes:
   - "Stirring the dirt back up."
   - "Skipping treatment."
+details:
+  - "Let muddy water stand in a container, then pour the clearer top slowly into another. Settling clears dirt but does not make water safe."
 review:
   date: 2026-11-19
   level: draft

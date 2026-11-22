@@ -21,6 +21,8 @@ related: [tools.sewing-repair, shelter.tent-repair]
 mistakes:
   - "Using weak thread."
   - "Losing needles in the grass."
+details:
+  - "A needle, strong thread and a few buttons mend clothes, tents and bags. Keep it in a small sealed tin."
 review:
   date: 2026-11-19
   level: draft

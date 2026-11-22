@@ -27,6 +27,8 @@ timeline:
     - "Release, stop bleeding, call."
   "24h":
     - "Medical check for infection."
+details:
+  - "If a foot or hand is caught in a trap, keep still, release it only if you know how and get medical care. Note the type of trap."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [shelter.emergency, scenario.lost, firstaid.hypothermia]
 mistakes:
   - "Continuar andando no escuro."
   - "Dormir sem proteção no chão."
+details:
+  - "Um bivaque de emergência precisa de três coisas: proteção do vento e da chuva, isolamento do chão e uma camada seca junto à pele. Faça isso antes de escurecer."
 review:
   date: 2026-11-19
   level: draft

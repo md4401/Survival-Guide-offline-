@@ -21,6 +21,8 @@ related: [food.forage-rules, food.wild-plants]
 mistakes:
   - "Comê-las cruas."
   - "Pular as trocas de água."
+details:
+  - "As bolotas cruas têm compostos amargos que podem irritar o estômago. Devem ser preparadas com imersão ou lavagem em água antes, e você deve aprender o método com uma fonte local confiável."
 review:
   date: 2026-11-19
   level: draft

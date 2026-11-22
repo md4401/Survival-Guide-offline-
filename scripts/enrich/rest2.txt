@@ -1,0 +1,207 @@
+## nature.altitude-hiking
+D: Going up slowly gives the body time to adapt. Drink water, eat well and avoid sleeping much higher than the day before. | Subir devagar dá tempo ao corpo para se adaptar. Beba água, coma bem e evite dormir muito acima do dia anterior.
+H: Bad headache, vomiting, confusion or breathlessness at rest are warning signs. Stop going up and descend. | Dor de cabeça forte, vômitos, confusão ou falta de ar em repouso são sinais de alerta. Pare de subir e desça.
+## nature.animal-tracks
+D: Tracks, droppings and chewed plants show which animals use a place and where they travel. Fresh signs mean the animal passed recently. | Pegadas, fezes e plantas mordidas mostram quais animais usam um lugar e por onde passam. Sinais frescos indicam passagem recente.
+## nature.bear-spray-use
+D: Keep bear spray in easy reach, not in the pack, and read its label before the trip. Use it only when a bear approaches, aiming just below the animal and allowing for wind. | Deixe o spray de urso ao alcance, não dentro da mochila, e leia o rótulo antes da viagem. Use apenas quando o urso se aproximar, mirando logo abaixo do animal e levando o vento em conta.
+## nature.bees-wasps
+D: Stay calm, do not swat, and move away steadily. Cover your face if you can and get into a building or vehicle. | Mantenha a calma, não bata e afaste-se com firmeza. Cubra o rosto se puder e entre num prédio ou veículo.
+H: Call for help if someone has trouble breathing, swelling of the face or many stings. | Peça ajuda se alguém tiver falta de ar, inchaço no rosto ou muitas picadas.
+## nature.berries-caution
+D: Many berries look like safe ones but are toxic, and cooking does not fix that. Eat only fruit you know very well. | Muitas frutas silvestres parecem seguras, mas são tóxicas, e cozinhar não resolve. Coma só frutas que você conhece muito bem.
+H: If someone eats something doubtful, call the poison centre or emergency services. | Se alguém comer algo duvidoso, ligue para o centro de intoxicação ou a emergência.
+## nature.big-cats
+D: Big cats usually avoid people. Hike in groups, keep children close, make noise and do not run if you meet one. | Os grandes felinos costumam evitar pessoas. Ande em grupo, mantenha as crianças por perto, faça barulho e não corra se encontrar um.
+## nature.birds-water-myth
+D: Some birds visit water at dawn and dusk, but many travel far. Treat bird behaviour as a hint only and check the ground. | Algumas aves visitam a água ao amanhecer e ao entardecer, mas muitas viajam longe. Considere o comportamento das aves só como pista e confira o terreno.
+## nature.boreal-forest
+D: Long cold, wet ground and few landmarks make navigation and rest harder. Keep dry, carry extra layers and keep track of your route. | O frio prolongado, o solo molhado e poucos pontos de referência dificultam a navegação e o descanso. Mantenha-se seco, leve camadas extras e acompanhe sua rota.
+## nature.cold-wet-woods
+D: Wet clothes and wind take heat away fast. Stop early, put on dry layers, eat and warm up before you get too cold. | Roupas molhadas e vento tiram calor rápido. Pare cedo, vista camadas secas, coma e aqueça-se antes de esfriar demais.
+H: Uncontrolled shivering, slurred speech or confusion mean the cold is serious. Get shelter and help. | Tremor incontrolável, fala enrolada ou confusão indicam que o frio é grave. Busque abrigo e ajuda.
+## nature.crocodile-safety
+D: Stay away from the water's edge in areas with crocodiles or alligators, do not swim there and never feed them. Camp well back from the bank. | Fique longe da beira da água em áreas com crocodilos ou jacarés, não nade ali e nunca os alimente. Acampe bem afastado da margem.
+## nature.day-hike-pack
+D: Carry water, food, a map, a light, a whistle, spare layers, sun protection and a charged phone, so a delay does not become an emergency. | Leve água, comida, mapa, luz, apito, camadas extras, proteção solar e celular carregado, para que um atraso não vire emergência.
+## nature.desert-hiking
+D: Heat, little water and long distances make careful timing vital. Walk early or late, rest in shade and carry more water than you expect to use. | Calor, pouca água e longas distâncias tornam o horário essencial. Ande cedo ou tarde, descanse na sombra e leve mais água do que acha que vai usar.
+## nature.dogs-strays
+D: Stay calm, do not run or stare, and walk away slowly with your side turned. Keep a bag or jacket between you and the dog. | Mantenha a calma, não corra nem encare e se afaste devagar de lado. Mantenha uma bolsa ou casaco entre você e o cão.
+H: After any bite, wash the wound well with soap and water and seek medical care. | Após qualquer mordida, lave bem a ferida com água e sabão e procure atendimento médico.
+## nature.dry-lightning
+D: Lightning without rain can start fires in dry vegetation. Avoid ridges, tall trees and open fields, and watch for smoke afterwards. | Raios sem chuva podem iniciar incêndios em vegetação seca. Evite cristas, árvores altas e campos abertos e fique atento à fumaça depois.
+## nature.elephant-hippo-safety
+D: Keep a long distance, never come between a mother and her young and keep an escape route. Hippos are dangerous on land at night and in water. | Mantenha grande distância, nunca fique entre a mãe e o filhote e tenha uma rota de fuga. Hipopótamos são perigosos em terra à noite e na água.
+## nature.fire-ants
+D: Do not step on mounds. If you are bitten, move away quickly, brush the ants off and wash the area. | Não pise em formigueiros. Se for picado, afaste-se rápido, tire as formigas e lave o local.
+H: Seek care for swelling of the face or throat, trouble breathing or signs of allergy. | Procure atendimento para inchaço no rosto ou na garganta, falta de ar ou sinais de alergia.
+## nature.floodplain-hiking
+D: Valleys, gullies and dry riverbeds can flood fast, even when it is not raining where you are. Camp and rest on higher ground and watch the sky upstream. | Vales, ravinas e leitos secos podem inundar rápido, mesmo sem chuva onde você está. Acampe e descanse em terreno alto e observe o céu a montante.
+## nature.food-storage-animals
+D: Store food, rubbish and scented items in a sealed or hung container well away from where you sleep. Clean up after meals so smells do not draw animals. | Guarde comida, lixo e itens perfumados num recipiente vedado ou pendurado, longe de onde dorme. Limpe após as refeições para que os cheiros não atraiam animais.
+## nature.forest-hazards
+D: Common forest hazards include falling branches, uneven ground, wildlife, getting lost and weather change. Know them and carry a map and a light. | Perigos comuns em florestas incluem queda de galhos, terreno irregular, animais, se perder e mudança de tempo. Conheça-os e leve mapa e luz.
+## nature.group-hiking
+D: Walk at the pace of the slowest, keep a leader and a sweeper at the back, and check that everyone is present at each stop. | Ande no ritmo do mais lento, tenha um líder e alguém no final e confira se todos estão presentes em cada parada.
+## nature.heat-in-forest
+D: Hot, damp forests drain you faster than you notice because sweat does not dry. Rest often, drink regularly and loosen clothing. | Florestas quentes e úmidas esgotam você mais rápido do que se nota, pois o suor não seca. Descanse com frequência, beba com regularidade e afrouxe a roupa.
+## nature.hiking-pace
+D: A steady, comfortable pace lets you keep going and enjoy the trip. Start slower than feels necessary and rest before you are tired. | Um ritmo constante e confortável permite continuar e aproveitar a trilha. Comece mais devagar do que parece necessário e descanse antes de cansar.
+## nature.hiking-with-kids
+D: Keep trips short, fun and well supplied, with snacks, water and extra layers. Let children set part of the pace and give them small jobs. | Faça passeios curtos, divertidos e bem abastecidos, com lanches, água e camadas extras. Deixe as crianças ditarem parte do ritmo e dê a elas pequenas tarefas.
+## nature.insect-bites-woods
+D: Cover skin, use repellent as the label says and check yourself after walks. Do not scratch, because it can lead to infection. | Cubra a pele, use repelente conforme o rótulo e confira-se após as caminhadas. Não coce, pois isso pode causar infecção.
+## nature.island-survival
+D: On an island, water, shelter and signals matter first. Look for fresh water, stay above the tide line and make a large signal visible from sea and air. | Numa ilha, água, abrigo e sinais vêm primeiro. Procure água doce, fique acima da linha da maré e faça um grande sinal visível do mar e do ar.
+## nature.leave-no-trace
+D: Take out what you bring in, camp on durable ground, keep fires small and respect wildlife. It protects nature and keeps routes open. | Leve de volta o que levou, acampe em solo resistente, mantenha fogos pequenos e respeite os animais. Isso protege a natureza e mantém as trilhas abertas.
+## nature.leeches-insects
+D: Check legs and clothing often. To remove a leech, slide a fingernail under its mouth and flick it off, then clean the spot. | Confira pernas e roupas com frequência. Para tirar uma sanguessuga, deslize a unha sob a boca dela e solte, depois limpe o local.
+## nature.loose-rock
+D: Test each foothold, spread out so rocks do not fall on those below and avoid moving directly above others. Shout if you dislodge a rock. | Teste cada apoio, espalhem-se para que pedras não caiam em quem está embaixo e evite andar diretamente acima dos outros. Grite se soltar uma pedra.
+## nature.monkeys
+D: Do not show or offer food, keep bags closed and do not stare or smile with teeth showing. Back away calmly if a monkey approaches. | Não mostre nem ofereça comida, mantenha as bolsas fechadas e não encare nem sorria mostrando os dentes. Recue com calma se um macaco se aproximar.
+H: Wash any bite or scratch well and seek medical advice. | Lave bem qualquer mordida ou arranhão e procure orientação médica.
+## nature.moose-elk
+D: Big deer can charge, especially in the breeding season or with young. Keep a large distance and keep a tree or rock between you and the animal. | Cervos grandes podem atacar, sobretudo na época de acasalamento ou com filhotes. Mantenha grande distância e deixe uma árvore ou pedra entre você e o animal.
+## nature.mosquito-protection
+D: Cover skin, use repellent as the label says, avoid dusk and dawn near still water and sleep under a net where disease is common. | Cubra a pele, use repelente conforme o rótulo, evite o fim do dia e o amanhecer perto de água parada e durma sob mosquiteiro onde houver doenças.
+H: Seek care for high fever after a trip to a mosquito-borne disease area. | Procure atendimento diante de febre alta após viagem a área com doenças transmitidas por mosquitos.
+## nature.mountain-ecosystem
+D: Mountains bring thin air, strong sun, wind and weather that can change within minutes. Start early, carry layers and be ready to turn back. | Montanhas trazem ar rarefeito, sol forte, vento e um tempo que muda em minutos. Comece cedo, leve camadas e esteja pronto para voltar.
+## nature.mud-and-bog
+D: Test soft ground with a pole, spread your weight and step on firm patches. If you sink, lean back, lie flat and pull your legs out slowly. | Teste o solo mole com uma vara, distribua o peso e pise em trechos firmes. Se afundar, incline-se para trás, deite-se e puxe as pernas devagar.
+## nature.night-hiking
+D: Night hiking avoids heat but adds risk. Use a good light, a known route and a partner, and move slower than by day. | Caminhar à noite evita o calor, mas aumenta o risco. Use boa luz, rota conhecida e companhia e ande mais devagar que de dia.
+## nature.night-in-woods
+D: Night brings cold, strange noises and fear. Prepare your shelter before dark, eat, put on dry layers and keep a light within reach. | A noite traz frio, ruídos estranhos e medo. Prepare o abrigo antes de escurecer, coma, vista camadas secas e mantenha uma luz ao alcance.
+## nature.poison-ivy-contact
+D: Learn to recognise irritating plants in your region. If you touch one, wash skin and clothes soon with soap and water and do not scratch. | Aprenda a reconhecer plantas irritantes na sua região. Se tocar numa, lave a pele e as roupas logo com água e sabão e não coce.
+H: Get care for rash near the eyes, widespread rash, swelling or trouble breathing. | Procure atendimento para erupção perto dos olhos, espalhada, inchaço ou falta de ar.
+## nature.poisonous-plants
+D: Many dangerous plants look harmless. Avoid touching or eating unknown plants, and keep children and pets away from them. | Muitas plantas perigosas parecem inofensivas. Evite tocar ou comer plantas desconhecidas e mantenha crianças e animais longe.
+H: If someone swallows an unknown plant, call the poison centre or emergency services and keep a sample. | Se alguém engolir uma planta desconhecida, ligue para o centro de intoxicação ou a emergência e guarde uma amostra.
+## nature.rainforest-basics
+D: Heat, humidity, rain and rivers that rise fast are the main challenges. Keep clothes and gear dry, avoid camping near rivers and expect insects. | Calor, umidade, chuva e rios que sobem rápido são os principais desafios. Mantenha roupas e equipamentos secos, evite acampar perto de rios e espere insetos.
+## nature.rule-of-threes
+D: A rough guide to priorities: shelter and warmth first in harsh weather, then water, then food. It is a guide, not a promise, and depends on conditions. | Um guia aproximado das prioridades: abrigo e calor primeiro em tempo severo, depois água e depois comida. É uma orientação, não uma garantia, e depende das condições.
+## nature.savanna
+D: Open grassland has little shade and large wild animals. Keep distance from animals, stay near vehicles or camps and carry plenty of water. | Pastos abertos têm pouca sombra e animais selvagens grandes. Mantenha distância dos animais, fique perto de veículos ou acampamentos e leve bastante água.
+## nature.scrambling
+D: Scrambling uses hands on easy rock. Test holds before trusting them, keep three points of contact and know how you will come down. | Escalaminhada usa as mãos em rocha fácil. Teste os apoios antes de confiar, mantenha três pontos de contato e saiba como vai descer.
+## nature.sea-hazards
+D: Some sea animals sting, bite or pierce. Wear footwear in shallow water, look before you touch and never handle unknown creatures. | Alguns animais marinhos picam, mordem ou perfuram. Use calçado em águas rasas, olhe antes de tocar e nunca pegue criaturas desconhecidas.
+H: Get help for a sting with severe pain, trouble breathing or swelling. | Peça ajuda diante de uma picada com dor forte, falta de ar ou inchaço.
+## nature.snake-avoidance
+D: Watch where you step and put your hands, wear boots and long trousers, and use a light at night. Most snakes avoid people and bite when startled or handled. | Olhe onde pisa e põe as mãos, use botas e calça comprida e uma luz à noite. A maioria das cobras evita pessoas e morde quando se assusta ou é manuseada.
+## nature.snow-hiking
+D: Snow slows you, hides hazards and chills you. Keep dry, vent when you sweat, wear eye protection and check for avalanche risk before you go. | A neve atrasa você, esconde perigos e esfria. Mantenha-se seco, ventile quando suar, use proteção nos olhos e veja o risco de avalanche antes de sair.
+## nature.snowshoes
+D: Snowshoes spread your weight on soft snow. Adjust the straps so they fit snugly, and take wider steps than you would normally. | Raquetes de neve distribuem seu peso na neve mole. Ajuste as tiras para ficar firme e dê passos mais largos que o normal.
+## nature.sock-system
+D: Good socks prevent blisters. Wear a snug, dry pair, carry spares, change them when damp and treat hot spots at once. | Boas meias evitam bolhas. Use um par justo e seco, leve reservas, troque quando úmidas e trate pontos quentes logo.
+## nature.spiders-scorpions
+D: Shake out boots, clothing and bedding, wear gloves when moving wood and rocks, and watch where you put your hands. | Sacuda botas, roupas e roupa de cama, use luvas ao mexer em lenha e pedras e observe onde coloca as mãos.
+H: Seek care after a bite with severe pain, spreading symptoms or a spider you cannot identify. | Procure atendimento após uma picada com dor forte, sintomas que se espalham ou uma aranha que você não consegue identificar.
+## nature.steep-terrain
+D: Take slow, steady steps, keep your weight over your feet and use hands or poles for balance. Zigzag on steep slopes to lessen the strain. | Dê passos lentos e firmes, mantenha o peso sobre os pés e use as mãos ou bastões para o equilíbrio. Zigue-zague em encostas íngremes para reduzir o esforço.
+## nature.survival-kit-pocket
+D: A small kit of light, whistle, fire starter, cord, a knife, a blanket and basics fits a pocket. It is only useful if you have it with you. | Um pequeno kit com luz, apito, acendedor, cordão, faca, manta e itens básicos cabe no bolso. Só serve se estiver com você.
+## nature.swimming-rivers
+D: Cold water, currents and hidden objects are real risks. Check the depth and flow, swim with others and never swim after drinking alcohol. | Água fria, correntezas e objetos escondidos são riscos reais. Verifique a profundidade e a correnteza, nade acompanhado e nunca nade depois de beber álcool.
+## nature.tick-check
+D: Check your whole body, especially warm folds and the scalp, after walks in grass or woods. Remove a tick quickly with fine tweezers, pulling straight out. | Confira o corpo todo, sobretudo dobras quentes e o couro cabeludo, após caminhadas na grama ou mata. Retire o carrapato logo com uma pinça fina, puxando reto para fora.
+H: See a doctor if a rash, fever or tiredness appears after a bite. | Procure um médico se surgir erupção, febre ou cansaço após uma picada.
+## nature.trail-etiquette
+D: Step aside for others, keep to the trail, keep noise low and leave gates as you found them. Courtesy keeps everyone safe. | Dê passagem aos outros, fique na trilha, mantenha o barulho baixo e deixe porteiras como encontrou. A cortesia mantém todos seguros.
+## nature.tree-id-basics
+D: Learn a few common local trees, such as the ones that shed branches easily or burn well. It helps with shelter, firewood and safety. | Aprenda algumas árvores comuns da região, como as que soltam galhos com facilidade ou queimam bem. Isso ajuda com abrigo, lenha e segurança.
+## nature.trekking-poles
+D: Poles reduce knee strain, help balance and test ground ahead. Adjust their length so your elbows are at a comfortable angle. | Bastões reduzem a carga nos joelhos, ajudam no equilíbrio e testam o terreno à frente. Ajuste o comprimento para os cotovelos ficarem num ângulo confortável.
+## nature.tundra-polar
+D: Wind, cold and no shelter make planning essential. Carry windproof layers, protect skin and eyes and keep track of the weather. | Vento, frio e ausência de abrigo tornam o preparo essencial. Leve camadas corta-vento, proteja a pele e os olhos e acompanhe o tempo.
+## nature.venomous-snakes-id
+D: Do not rely on looks to tell dangerous snakes apart. Treat every snake as dangerous, keep your distance and never handle one. | Não confie na aparência para distinguir cobras perigosas. Trate toda cobra como perigosa, mantenha a distância e nunca manuseie uma.
+## nature.wetlands
+D: Mud, water and insects slow travel. Follow firm ground, wear waterproof footwear, and expect it to take longer than the map suggests. | Lama, água e insetos atrasam a travessia. Siga o terreno firme, use calçado impermeável e espere demorar mais do que o mapa indica.
+## nature.widowmakers
+D: Dead branches and leaning trees can fall in wind or storms. Do not rest or camp beneath them, and look up before you settle. | Galhos mortos e árvores inclinadas podem cair com vento ou tempestade. Não descanse nem acampe sob eles e olhe para cima antes de se instalar.
+## nature.wild-boar
+D: Keep your distance, never come between a mother and her young and back away slowly. Boars are most dangerous when cornered. | Mantenha distância, nunca fique entre a mãe e os filhotes e recue devagar. Javalis são mais perigosos quando encurralados.
+## nature.wildlife-distance
+D: A respectful distance protects you and the animal. Use binoculars or a zoom, never feed wildlife and leave if an animal changes its behaviour. | Uma distância respeitosa protege você e o animal. Use binóculos ou zoom, nunca alimente a vida selvagem e saia se um animal mudar de comportamento.
+## nature.wolves-coyotes
+D: These animals usually avoid people. Keep dogs close, store food well and make yourself look large and speak firmly if one approaches. | Esses animais costumam evitar pessoas. Mantenha os cães por perto, guarde bem a comida e faça-se parecer grande e fale firme se um se aproximar.
+## nav.aiming-off
+D: Aim deliberately to one side of a small target such as a bridge or hut, so when you reach the line feature you know which way to turn. | Mire de propósito para um lado de um alvo pequeno, como uma ponte ou cabana, para saber para qual lado virar ao chegar à linha de referência.
+## nav.cairns
+D: Stacked stones can mark a path above the tree line. Follow them carefully, and add a stone, never a new pile, so you do not mislead others. | Pedras empilhadas podem marcar uma trilha acima da linha de árvores. Siga-as com atenção e acrescente uma pedra, nunca um novo monte, para não enganar os outros.
+## nav.city
+D: Without GPS, use landmarks, street signs, public transport maps and people. Ask someone behind a counter rather than a stranger on the street. | Sem GPS, use pontos de referência, placas, mapas de transporte e pessoas. Pergunte a alguém atrás de um balcão em vez de um estranho na rua.
+## nav.compass-care
+D: Keep a compass away from magnets, phones and metal, and check the needle moves freely. A damaged or wrong compass can lead you astray. | Mantenha a bússola longe de ímãs, celulares e metal e confira se a agulha se move livremente. Uma bússola danificada ou errada pode desviar você.
+## nav.daylight-planning
+D: Sunset arrives sooner than you think in the woods. Set a turn-around time, start early and carry a light in case you are late. | O pôr do sol chega mais cedo do que se pensa na mata. Defina um horário para voltar, comece cedo e leve uma luz caso atrase.
+## nav.declination
+D: The needle points to magnetic north, which can differ from true north on the map. Check the local difference and correct for it. | A agulha aponta para o norte magnético, que pode diferir do norte verdadeiro do mapa. Veja a diferença local e corrija.
+## nav.descending-mountain
+D: Most accidents happen on the way down, when tired. Leave time, keep eating and drinking, and take care on loose or wet ground. | A maioria dos acidentes acontece na descida, com o cansaço. Reserve tempo, continue comendo e bebendo e tenha cuidado em terreno solto ou molhado.
+## nav.desert-navigation
+D: Features look the same and distances deceive. Use landmarks, track your route, travel in cooler hours and keep to known water points. | As formas parecem iguais e as distâncias enganam. Use pontos de referência, registre sua rota, viaje nas horas frescas e fique nos pontos de água conhecidos.
+## nav.distance-estimation
+D: Compare to something of known size, count how many times a known length fits, and remember that clear air and flat ground make things look closer. | Compare com algo de tamanho conhecido, conte quantas vezes um comprimento conhecido cabe e lembre que ar limpo e terreno plano fazem as coisas parecerem mais perto.
+## nav.emergency-bearing
+D: When you must walk out, pick a bearing that leads to a long feature such as a road, river or coast, and check it often. | Quando precisar sair andando, escolha um rumo que leve a uma linha longa, como estrada, rio ou costa, e confira com frequência.
+## nav.fog
+D: Slow down, use small sure steps and stay close to your group. If you are not sure of the way, stop and wait for it to lift. | Reduza o ritmo, dê passos curtos e seguros e fique perto do grupo. Se não tiver certeza do caminho, pare e espere melhorar.
+## nav.follow-trail
+D: Stay on the trail and notice when you leave it. If the path fades, go back to the last place you were sure of. | Fique na trilha e perceba quando sair dela. Se o caminho sumir, volte ao último ponto onde tinha certeza.
+## nav.following-water
+D: Water flows downhill toward people and roads, but valleys can have cliffs and falls. Keep to safe ground near the water instead of in the channel. | A água corre para baixo em direção a pessoas e estradas, mas vales podem ter penhascos e quedas. Fique em terreno seguro perto da água, não no leito.
+## nav.forest-navigation
+D: Dense forest hides landmarks and the sun. Use a compass, choose objects in line ahead and keep checking your direction. | Floresta densa esconde pontos de referência e o sol. Use bússola, escolha objetos em linha à frente e confira sempre a direção.
+## nav.gps-battery
+D: Keep your phone alive: lower brightness, use airplane mode and download maps in advance. Carry a power bank and keep the phone warm. | Mantenha o celular vivo: reduza o brilho, use modo avião e baixe mapas antes. Leve um carregador portátil e mantenha o aparelho aquecido.
+## nav.gps-use
+D: Use GPS to confirm where you are, not as your only tool. Save your route and carry a map and compass as a backup. | Use o GPS para confirmar onde está, não como única ferramenta. Salve sua rota e leve mapa e bússola como reserva.
+## nav.grid-reference
+D: A grid reference tells others exactly where you are. Read it carefully, and send both the numbers and the map name or system. | Uma referência de grade diz aos outros exatamente onde você está. Leia com cuidado e envie os números e o nome do mapa ou sistema.
+## nav.group-navigation
+D: Share the job: one person leads, another checks the map, and everyone calls out landmarks. Two people checking catch mistakes. | Divida a tarefa: uma pessoa guia, outra confere o mapa e todos avisam sobre referências. Duas pessoas conferindo pegam erros.
+## nav.handrails
+D: Follow a line in the land, such as a stream, ridge or fence, to stay on route. Catching features beyond your target tell you that you went too far. | Siga uma linha do terreno, como riacho, crista ou cerca, para manter a rota. Referências além do destino avisam que você passou do ponto.
+## nav.landmarks
+D: Use big, lasting landmarks such as peaks, rivers and roads to keep your bearings, and look back now and then so you recognise the way home. | Use pontos de referência grandes e duradouros, como picos, rios e estradas, e olhe para trás de vez em quando para reconhecer o caminho de volta.
+## nav.map-case
+D: A wet map is a lost map. Keep it in a waterproof case or bag, fold it so the area you need shows and carry a spare. | Um mapa molhado é um mapa perdido. Guarde-o numa capa ou saco impermeável, dobre para mostrar a área necessária e leve uma cópia.
+## nav.map-reading-basics
+D: Learn the symbols, colours and north arrow, and check the legend. Always orient the map to the land before you decide on a route. | Aprenda os símbolos, cores e a seta do norte e consulte a legenda. Sempre oriente o mapa ao terreno antes de escolher a rota.
+## nav.map-scale
+D: The scale turns map distance into real distance. Remember that steep ground and rough terrain take longer than flat distance suggests. | A escala converte a distância do mapa em distância real. Lembre que terreno íngreme e acidentado leva mais tempo do que a distância plana sugere.
+## nav.moss-myth
+D: Moss grows where it is damp and shady, not always on one side of a tree. Do not use it as a compass. | O musgo cresce onde é úmido e sombreado, não sempre num lado da árvore. Não o use como bússola.
+## nav.night-navigation
+D: Decide whether it is safer to stop. If you must move, use a light, go slowly, stay on known paths and keep contact with your group. | Decida se é mais seguro parar. Se precisar andar, use uma luz, vá devagar, fique em caminhos conhecidos e mantenha contato com o grupo.
+## nav.orient-map
+D: Turn the map until the north on it points to north on the ground, then features on the map line up with those around you. | Gire o mapa até o norte dele apontar para o norte do terreno, assim as referências do mapa se alinham com as ao seu redor.
+## nav.pace-counting
+D: Count your steps over a known distance to learn your pace, then use it to estimate how far you have walked. Count again on slopes and rough ground. | Conte seus passos numa distância conhecida para saber seu passo e use isso para estimar quanto andou. Conte de novo em subidas e terreno irregular.
+## nav.phone-offline-maps
+D: Download maps before you go, since they work without signal. Check that they open offline and that your phone has enough storage. | Baixe mapas antes de sair, pois funcionam sem sinal. Confira se abrem offline e se o celular tem espaço suficiente.
+## nav.resection
+D: Take bearings to two or three known landmarks, draw them on the map and see where the lines cross. The more landmarks, the more reliable the result. | Tome rumos para dois ou três pontos conhecidos, trace-os no mapa e veja onde as linhas se cruzam. Quanto mais pontos, mais confiável o resultado.
+## nav.route-planning
+D: Choose a route that suits the group, check weather and daylight, note escape points and share it with someone at home. | Escolha uma rota adequada ao grupo, veja o tempo e a luz do dia, anote pontos de saída e compartilhe com alguém em casa.
+## nav.southern-cross
+D: In the southern hemisphere, the long axis of the Southern Cross points toward the south pole. Find the point on the horizon below it to get south. | No hemisfério sul, o eixo maior do Cruzeiro do Sul aponta para o polo sul. Ache o ponto no horizonte abaixo dele para saber o sul.
+## nav.terrain-association
+D: Match what you see to the map: hills, streams, bends and clearings. If something on the ground is not on the map, stop and recheck. | Combine o que vê com o mapa: morros, riachos, curvas e clareiras. Se algo no terreno não está no mapa, pare e confira de novo.
+## nav.topo-map
+D: Contour lines show the height of the land: lines close together mean steep ground, wide apart mean gentle. Read the scale and legend first. | As curvas de nível mostram a altura do terreno: linhas juntas indicam terreno íngreme, afastadas indicam suave. Leia a escala e a legenda primeiro.
+## nav.trail-markers
+D: Painted blazes, signs and posts show the way. If you have not seen a marker for a while, go back to the last one. | Marcas pintadas, placas e postes mostram o caminho. Se faz tempo que não vê uma marca, volte à última.
+## nav.trail-marking
+D: Leave simple marks, such as tied cloth or arranged sticks, so you or rescuers can follow your path. Do not damage trees. | Deixe marcas simples, como pano amarrado ou gravetos arrumados, para você ou os socorristas seguirem seu caminho. Não danifique as árvores.
+## nav.watch-method
+D: With an analogue watch, point the hour hand at the sun and the middle between that hand and the 12 gives a rough north-south line. It is a rough guide only. | Com um relógio analógico, aponte o ponteiro das horas para o sol e o meio entre ele e o 12 dá uma linha norte-sul aproximada. É só uma orientação aproximada.

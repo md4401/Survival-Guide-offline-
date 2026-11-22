@@ -21,6 +21,8 @@ related: [food.no-cook-meals, food.trek-meals]
 mistakes:
   - "Usar água não tratada."
   - "Deixar um dia inteiro."
+details:
+  - "Deixar a comida de molho em água fria num recipiente fechado poupa combustível e tempo. Use água segura e coma no mesmo dia."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [firstaid.wounds, hygiene.dental]
 mistakes:
   - "Touching the root."
   - "Letting the tooth dry out."
+details:
+  - "Pick the tooth up by the crown, not the root, rinse it gently and keep it in milk or in the cheek. See a dentist as fast as you can."
 review:
   date: 2026-11-19
   level: draft

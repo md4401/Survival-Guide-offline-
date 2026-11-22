@@ -21,6 +21,8 @@ related: [energy.lanterns-candles, energy.battery-types]
 mistakes:
   - "Guardar ligada."
   - "Ter só uma luz."
+details:
+  - "Luz é segurança. Leve pilhas extras, trave o interruptor na mochila para não ligar sozinha e leve uma segunda luz de reserva."
 review:
   date: 2026-11-19
   level: draft

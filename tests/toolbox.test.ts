@@ -462,3 +462,35 @@ describe('games 5: arcade', () => {
     expect(A.dartScore(0, 0).points).toBe(50); expect(A.dartScore(0, -0.07).points).toBe(25); expect(A.dartScore(0, -0.3).points).toBe(20); expect(A.dartScore(0, -0.6).points).toBe(60); expect(A.dartScore(0, -0.95).points).toBe(40); expect(A.dartScore(2, 0).points).toBe(0); expect(A.dartScore(0.3, 0).points).toBe(6);
   });
 });
+
+import * as Z from '../src/lib/games6';
+describe('games 6: freecell, spider, hearts, ludo, archery', () => {
+  it('freecell: deal, move limits and foundations', () => {
+    const f = Z.fcNew(); expect(f.tab.map((c) => c.length)).toEqual([7, 7, 7, 7, 6, 6, 6, 6]); expect(Z.fcMax(f, false)).toBe(5);
+    const z: Z.Free = { tab: [[{ s: 0, r: 6 }], [{ s: 1, r: 7 }], [], [], [], [], [], []], cells: [null, null, null, null], found: [0, 0, 0, 0] };
+    expect(Z.fcCanMove(z, { from: 'tab', col: 0, idx: 0 }, { to: 'tab', col: 1 })).toBe(true); expect(Z.fcCanMove(z, { from: 'tab', col: 0, idx: 0 }, { to: 'cell', i: 2 })).toBe(true);
+    const m = Z.fcMove(z, { from: 'tab', col: 0, idx: 0 }, { to: 'cell', i: 0 }); expect(m.cells[0]).toEqual({ s: 0, r: 6 }); expect(Z.fcMove(m, { from: 'cell', i: 0 }, { to: 'tab', col: 1 }).tab[1].length).toBe(2);
+    const a: Z.Free = { ...z, tab: [[{ s: 2, r: 1 }], [], [], [], [], [], [], []] }; expect(Z.fcAuto(a)).toEqual({ from: 'tab', col: 0, idx: 0 }); expect(Z.fcMove(a, { from: 'tab', col: 0, idx: 0 }, { to: 'found' }).found[2]).toBe(1);
+  });
+  it('spider: deal, run moves, run removal and stock deal', () => {
+    for (const n of [1, 2, 4] as const) { const s = Z.spNew(n); expect(s.tab.flat().length).toBe(54); expect(s.stock.length).toBe(50); }
+    const z: Z.Spd = { tab: [[{ s: 0, r: 5, up: true }, { s: 0, r: 4, up: true }], [{ s: 1, r: 6, up: true }], ...Array.from({ length: 8 }, () => [])], stock: [], done: 0 };
+    expect(Z.spCanMove(z, 0, 0, 1)).toBe(true); expect(Z.spMove(z, 0, 0, 1).tab[1].length).toBe(3); expect(Z.spCanMove(z, 0, 1, 1)).toBe(false);
+    const run: Z.Cd[] = Array.from({ length: 13 }, (_, i) => ({ s: 0, r: 13 - i, up: true })); const w: Z.Spd = { tab: [run.slice(1), [run[0]], ...Array.from({ length: 8 }, () => [])], stock: [], done: 0 }; expect(Z.spMove({ ...w, tab: [w.tab[0], [], ...w.tab.slice(2)] }, 0, 0, 1).done).toBe(0);
+    const full: Z.Spd = { tab: [run.slice(0, 12), [], ...Array.from({ length: 8 }, () => [])], stock: [], done: 0 }; const one: Z.Spd = { ...full, tab: [run.slice(0, 12), [{ s: 0, r: 1, up: true }], ...full.tab.slice(2)] }; expect(Z.spMove(one, 1, 0, 0).done).toBe(1);
+    expect(Z.spDeal(Z.spNew(1)).stock.length).toBe(40);
+  });
+  it('hearts: lead rule, follow suit, trick winner, points and bots finish a hand', () => {
+    const h = Z.hNew(); expect(h.hands.every((x) => x.length === 13)).toBe(true); expect(Z.hLegal(h, h.lead).length).toBe(1); expect(Z.hLegal(h, h.lead)[0]).toEqual({ s: 3, r: 2 });
+    for (let g = 0; g < 30; g++) { let s = Z.hNew(); let n = 0; while (!Z.hOver(s) && n++ < 60) s = Z.hPlay(s, s.turn, Z.hBot(s, s.turn, (['easy', 'medium', 'hard'] as const)[g % 3])); expect(Z.hOver(s)).toBe(true); expect(s.taken.reduce((a, b) => a + b, 0)).toBe(26); }
+    const m = Z.hScores({ ...Z.hNew(), taken: [26, 0, 0, 0] }); expect(m).toEqual([0, 26, 26, 26]);
+  });
+  it('ludo: needs a six to start, captures, safe squares, finishing', () => {
+    const l = Z.ludoNew(); expect(Z.ludoMovable(l, 3)).toEqual([]); expect(Z.ludoMovable(l, 6).length).toBe(4); const s = Z.ludoMove(l, 0, 6); expect(s.tok[0][0]).toBe(0); expect(s.turn).toBe(0);
+    const c: Z.Ludo = { tok: [[5, -1, -1, -1], [-1, -1, -1, -1]], turn: 0, die: 0, sixes: 0 }; const a = Z.ludoAbs(0, 9); c.tok[1][0] = ((a - 26 + 52) % 52); expect(Z.ludoMove(c, 0, 4).tok[1][0]).toBe(-1);
+    const safe: Z.Ludo = { tok: [[5, -1, -1, -1], [8, -1, -1, -1]], turn: 0, die: 0, sixes: 0 }; expect(Z.ludoMove(safe, 0, 3).tok[1][0]).toBe(8);
+    expect(Z.ludoMovable({ ...l, tok: [[56, 57, 57, 57], l.tok[1]] }, 2)).toEqual([]);
+    for (let g = 0; g < 20; g++) { let x = Z.ludoNew(); let n = 0; while (Z.ludoWinner(x) < 0 && n++ < 4000) { const die = 1 + Math.floor(Math.random() * 6); const mv = Z.ludoMovable(x, die); x = mv.length ? Z.ludoMove(x, Z.ludoBot(x, die, (['easy', 'medium', 'hard'] as const)[x.turn + g % 2]), die) : Z.ludoPass(x); } expect(Z.ludoWinner(x)).toBeGreaterThanOrEqual(0); }
+  });
+  it('archery scoring', () => { expect(Z.archeryScore(0, 0)).toBe(10); expect(Z.archeryScore(0.55, 0)).toBe(5); expect(Z.archeryScore(1.2, 0)).toBe(0); });
+});

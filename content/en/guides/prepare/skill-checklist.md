@@ -22,6 +22,8 @@ related: [firstaid.cpr, nav.compass]
 mistakes:
   - "Learning only from videos."
   - "Never practising."
+details:
+  - "Check which skills you have and which to learn, such as first aid, navigation, fire and water treatment. Practise them."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,8 @@ timeline:
     - "Proteja-se e recue."
   "24h":
     - "Trate qualquer ferida e busque atendimento."
+details:
+  - "Mantenha a calma, vá para trás de uma árvore ou pedra e recue devagar. O javali geralmente ataca quando assustado ou protegendo filhotes."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [shelter.tent, shelter.tarp-setups, disaster.tornado]
 mistakes:
   - "Acampar em cristas expostas."
   - "Deixar a barraca vazia e sem estacas."
+details:
+  - "Monte atrás de uma barreira natural, baixo e com a ponta mais estreita contra o vento. Confira as cordas com frequência, pois as rajadas afrouxam nós."
 review:
   date: 2026-11-19
   level: draft

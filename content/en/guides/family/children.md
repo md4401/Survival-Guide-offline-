@@ -24,6 +24,8 @@ related: [prepare.family-plan, family.elderly]
 mistakes:
   - "Hiding the truth completely."
   - "Leaving a child with a stranger."
+details:
+  - "Keep children safe, informed and calm. Explain simply what is happening and what will happen, give them a role and keep them close."
 review:
   date: 2026-11-19
   level: draft

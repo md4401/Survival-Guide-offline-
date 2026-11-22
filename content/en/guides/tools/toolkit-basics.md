@@ -22,6 +22,8 @@ related: [prepare.home-checklist, tools.multi-tool]
 mistakes:
   - "Lending out the only set."
   - "Leaving tools in the damp."
+details:
+  - "Keep the tools you need for common repairs together, such as a hammer, screwdrivers, pliers, tape and a torch. Know where the water, gas and power shut-offs are."
 review:
   date: 2026-11-19
   level: draft

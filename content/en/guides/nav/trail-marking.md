@@ -21,6 +21,8 @@ related: [nav.backtracking, nav.forest-navigation, comms.signals]
 mistakes:
   - "Marking too few places."
   - "Cutting bark."
+details:
+  - "Leave simple marks, such as tied cloth or arranged sticks, so you or rescuers can follow your path. Do not damage trees."
 review:
   date: 2026-11-19
   level: draft

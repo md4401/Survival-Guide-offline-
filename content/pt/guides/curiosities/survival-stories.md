@@ -22,6 +22,8 @@ related: [myths.survival-movies]
 mistakes:
   - "Tratar sorte como plano."
   - "Pular o preparo."
+details:
+  - "Sobreviventes reais costumam ter feito coisas simples certas: manter a calma, ficar aquecidos, ficar visíveis e trabalhar em grupo. Essas histórias mostram padrões dos quais se pode aprender."
 review:
   date: 2026-11-19
   level: draft

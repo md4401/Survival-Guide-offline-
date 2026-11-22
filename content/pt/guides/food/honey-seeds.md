@@ -21,6 +21,8 @@ related: [nature.bees-wasps, food.forage-rules]
 mistakes:
   - "Mexer numa colmeia por um lanche."
   - "Comer castanhas amargas silvestres."
+details:
+  - "Mel, castanhas e sementes são ricos em energia, mas alguns trazem risco, como para bebês ou pessoas com alergias. Coma só o que conhece e tenha cuidado com os silvestres."
 review:
   date: 2026-11-19
   level: draft

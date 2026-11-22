@@ -21,6 +21,8 @@ related: [nature.stay-or-move, nav.handrails]
 mistakes:
   - "Sair sem água."
   - "Seguir para dentro da mata."
+details:
+  - "Quando precisar sair andando, escolha um rumo que leve a uma linha longa, como estrada, rio ou costa, e confira com frequência."
 review:
   date: 2026-11-19
   level: draft

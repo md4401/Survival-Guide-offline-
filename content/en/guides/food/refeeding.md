@@ -21,6 +21,10 @@ related: [food.rationing, firstaid.dehydration]
 mistakes:
   - "Eating a huge meal at once."
   - "Ignoring weakness."
+details:
+  - "After days without food, start slowly with small, simple meals and drink water. Eating too much too fast can make you ill."
+help:
+  - "Seek medical care if you feel very weak or have swelling, confusion or trouble breathing."
 review:
   date: 2026-11-19
   level: draft

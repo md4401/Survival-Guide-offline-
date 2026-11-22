@@ -21,6 +21,8 @@ related: [nature.bees-wasps, nature.mosquito-protection, firstaid.insect-stings]
 mistakes:
   - "Coçar picadas até abrirem."
   - "Ignorar febre após uma picada."
+details:
+  - "Cubra a pele, use repelente conforme o rótulo e confira-se após as caminhadas. Não coce, pois isso pode causar infecção."
 review:
   date: 2026-11-19
   level: draft

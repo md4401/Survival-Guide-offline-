@@ -21,6 +21,10 @@ related: [disaster.storm-surge, disaster.tsunami, shelter.windproof-camp]
 mistakes:
   - "Pitching near the water line."
   - "Ignoring storm surge warnings."
+details:
+  - "Camp above the high-tide line and away from dunes that can shift. Wind and sand get into everything, so face the entrance away from it."
+help:
+  - "Check tide times and weather before you settle, and leave if surf or storms rise."
 review:
   date: 2026-11-19
   level: draft

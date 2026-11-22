@@ -27,6 +27,8 @@ timeline:
     - "Back away and leave."
   "24h":
     - "Seek care for any bite."
+details:
+  - "Stay calm, do not run, and keep an object between you and the dogs. Back away slowly and do not turn your back."
 review:
   date: 2026-11-19
   level: draft

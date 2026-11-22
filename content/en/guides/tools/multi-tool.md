@@ -22,6 +22,8 @@ related: [tools.knife-safety, tools.sharpening]
 mistakes:
   - "Using it as a hammer."
   - "Not knowing the tools on it."
+details:
+  - "Know the tools you carry and how to use them. Practise on safe tasks first, and keep the blades clean and dry."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [water.find-signs, water.valley-low-points]
 mistakes:
   - "Following one bird."
   - "Drinking without treating."
+details:
+  - "Some birds visit water at dawn and dusk, but many travel far. Treat bird behaviour as a hint only and check the ground."
 review:
   date: 2026-11-19
   level: draft

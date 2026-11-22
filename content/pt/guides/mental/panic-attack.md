@@ -22,6 +22,10 @@ related: [mental.calm, firstaid.fainting]
 mistakes:
   - "Mandar a pessoa se acalmar."
   - "Deixar a pessoa sozinha."
+details:
+  - "Respire devagar, soltando o ar por mais tempo, nomeie coisas que vê e lembre-se de que vai passar. Fique com a pessoa e fale baixo."
+help:
+  - "Peça ajuda se a dor no peito for nova, forte ou se não tiver certeza de que é pânico."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,8 @@ timeline:
     - "Pare, agasalhe-se e confira o mapa."
   "24h":
     - "Se ficar a noite, abrigue-se em local baixo, sem vento."
+details:
+  - "A neblina densa esconde a trilha e as bordas. Pare, fiquem juntos e espere levantar em vez de pisar em terreno desconhecido."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [mental.isolation, mental.calm]
 mistakes:
   - "Pensar só nos piores casos."
   - "Abandonar a rotina."
+details:
+  - "Mantenha a motivação quando a espera é longa definindo metas pequenas por dia, mantendo rotinas e lembrando de quem espera por você."
 review:
   date: 2026-11-19
   level: draft

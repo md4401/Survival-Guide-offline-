@@ -22,6 +22,8 @@ related: [food.pantry-list, food.preserve]
 mistakes:
   - "Comer de latas estufadas ou vazando."
   - "Deixar comida aberta fora por horas."
+details:
+  - "Alimentos como castanhas, pão, enlatados, frutas secas e pastas não precisam de cozimento. Combine-os para uma refeição equilibrada e beba água segura."
 review:
   date: 2026-11-19
   level: draft

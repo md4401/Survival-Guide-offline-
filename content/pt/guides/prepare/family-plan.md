@@ -24,6 +24,8 @@ related: [water.store, comms.signals]
 mistakes:
   - "Guardar o plano só no celular."
   - "Não contar o plano a crianças e idosos."
+details:
+  - "Combine antes como sair, onde se encontrar e como manter contato. Escreva, compartilhe e revise com regularidade."
 review:
   date: 2026-11-19
   level: draft

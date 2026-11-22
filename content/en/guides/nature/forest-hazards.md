@@ -21,6 +21,8 @@ related: [travel.hiking-safety, nav.route-planning, prepare.evac-bag]
 mistakes:
   - "Going alone without telling anyone."
   - "Ignoring the first sign of trouble."
+details:
+  - "Common forest hazards include falling branches, uneven ground, wildlife, getting lost and weather change. Know them and carry a map and a light."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [prepare.evac-bag, prepare.home-checklist]
 mistakes:
   - "Not knowing the exits."
   - "Wearing only unsuitable shoes."
+details:
+  - "Keep a small kit where you spend your day: water, snacks, a light, a charger, comfortable shoes and a list of contacts."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,10 @@ related: [firstaid.hypothermia, shelter.sleeping-insulation, weather.using-wind-
 mistakes:
   - "Wearing cotton in wet weather."
   - "Waiting until you shiver."
+details:
+  - "Wet clothes and wind take heat away fast. Stop early, put on dry layers, eat and warm up before you get too cold."
+help:
+  - "Uncontrolled shivering, slurred speech or confusion mean the cold is serious. Get shelter and help."
 review:
   date: 2026-11-19
   level: draft

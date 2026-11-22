@@ -21,6 +21,10 @@ related: [firstaid.tick-removal, nature.leeches-insects]
 mistakes:
   - "Burning or smothering the tick."
   - "Skipping the check on children."
+details:
+  - "Check your whole body, especially warm folds and the scalp, after walks in grass or woods. Remove a tick quickly with fine tweezers, pulling straight out."
+help:
+  - "See a doctor if a rash, fever or tiredness appears after a bite."
 review:
   date: 2026-11-19
   level: draft

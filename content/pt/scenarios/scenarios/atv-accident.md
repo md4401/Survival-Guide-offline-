@@ -27,6 +27,8 @@ timeline:
     - "Respiração, sangramento, chamada."
   "24h":
     - "É necessário atendimento médico."
+details:
+  - "Deixe o local seguro, veja respiração e sangramento e peça ajuda. Não mova o condutor a menos que haja perigo, pois pode haver lesão no pescoço ou nas costas."
 review:
   date: 2026-11-19
   level: draft

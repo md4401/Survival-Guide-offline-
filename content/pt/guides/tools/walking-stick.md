@@ -21,6 +21,8 @@ related: [nature.steep-terrain, nav.river-crossing]
 mistakes:
   - "Usar galho verde e flexível."
   - "Apoiar-se num bastão rachado."
+details:
+  - "Um bastão ajuda no equilíbrio em ladeiras, permite testar o terreno e alivia o peso nos joelhos. Escolha uma peça reta e forte e confira se há rachaduras."
 review:
   date: 2026-11-19
   level: draft

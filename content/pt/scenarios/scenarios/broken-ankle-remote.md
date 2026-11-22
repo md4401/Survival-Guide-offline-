@@ -27,6 +27,8 @@ timeline:
     - "Imobilize, aqueça-se e chame."
   "24h":
     - "Verifique a circulação nos dedos."
+details:
+  - "Não ande sobre ele. Mantenha-o parado com uma tala, mantenha a pessoa aquecida e peça ou sinalize por ajuda."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [nav.terrain-association, nav.landmarks]
 mistakes:
   - "Walking with no backstop."
   - "Following a stream into a gorge."
+details:
+  - "Follow a line in the land, such as a stream, ridge or fence, to stay on route. Catching features beyond your target tell you that you went too far."
 review:
   date: 2026-11-19
   level: draft

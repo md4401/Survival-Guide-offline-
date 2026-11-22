@@ -22,6 +22,8 @@ related: [nav.route-planning, scenario.lost]
 mistakes:
   - "Sair tarde."
   - "Levar pouca água."
+details:
+  - "Ande com segurança e volte no horário: avise alguém da rota, veja o tempo e leve água, luz e mapa."
 review:
   date: 2026-11-19
   level: draft

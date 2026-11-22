@@ -21,6 +21,8 @@ related: [nav.compass, nav.take-bearing]
 mistakes:
   - "Ignorar a declinação em rotas longas."
   - "Somar quando devia subtrair."
+details:
+  - "A agulha aponta para o norte magnético, que pode diferir do norte verdadeiro do mapa. Veja a diferença local e corrija."
 review:
   date: 2026-11-19
   level: draft

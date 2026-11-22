@@ -22,6 +22,8 @@ related: [firstaid.child-fever, family.children]
 mistakes:
   - "Using sharp tools."
   - "Blowing hard to force it out."
+details:
+  - "Do not poke an object in the ear or nose. For an object in the nose, breathe through the mouth and get it removed by a professional."
 review:
   date: 2026-11-19
   level: draft

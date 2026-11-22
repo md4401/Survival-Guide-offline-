@@ -21,6 +21,8 @@ related: [myths.water-myths, water.solar-still, shelter.desert]
 mistakes:
   - "Cutting cacti for water."
   - "Trusting movie myths."
+details:
+  - "Cactus liquid is usually bitter and can cause stomach upset, so it can leave you worse off. Do not rely on cacti for water."
 review:
   date: 2026-11-19
   level: draft

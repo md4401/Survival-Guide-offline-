@@ -21,6 +21,8 @@ related: [shelter.camp-setup, hygiene.toilet]
 mistakes:
   - "Cozinhar junto à porta da barraca."
   - "Banheiro acima da fonte de água."
+details:
+  - "Separe as áreas de dormir, cozinhar e o banheiro, com o banheiro bem longe da água e a cozinha a favor do vento das barracas. Deixe caminhos livres no escuro."
 review:
   date: 2026-11-19
   level: draft

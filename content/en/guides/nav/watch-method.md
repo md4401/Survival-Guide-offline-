@@ -21,6 +21,8 @@ related: [nav.sun-stars, nav.shadow-stick]
 mistakes:
   - "Trusting it with daylight saving time."
   - "Using it near the equator."
+details:
+  - "With an analogue watch, point the hour hand at the sun and the middle between that hand and the 12 gives a rough north-south line. It is a rough guide only."
 review:
   date: 2026-11-19
   level: draft

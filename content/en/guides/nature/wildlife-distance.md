@@ -21,6 +21,8 @@ related: [nature.large-animals, nature.leave-no-trace]
 mistakes:
   - "Approaching for a selfie."
   - "Blocking an animal's escape."
+details:
+  - "A respectful distance protects you and the animal. Use binoculars or a zoom, never feed wildlife and leave if an animal changes its behaviour."
 review:
   date: 2026-11-19
   level: draft

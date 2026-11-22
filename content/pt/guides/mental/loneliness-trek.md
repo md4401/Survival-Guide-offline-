@@ -21,6 +21,8 @@ related: [mental.isolation, mental.hope-purpose]
 mistakes:
   - "Ficar ocioso o dia todo."
   - "Deixar a esperança diminuir."
+details:
+  - "Ficar sozinho por muito tempo desgasta a mente. Fale em voz alta, mantenha rotina, ocupe as mãos e mantenha contato se puder."
 review:
   date: 2026-11-19
   level: draft

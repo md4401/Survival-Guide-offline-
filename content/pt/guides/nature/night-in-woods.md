@@ -21,6 +21,8 @@ related: [shelter.sleeping-insulation, mental.calm, nature.camp-site-choice]
 mistakes:
   - "Andar à noite sem luz."
   - "Ficar com a roupa molhada."
+details:
+  - "A noite traz frio, ruídos estranhos e medo. Prepare o abrigo antes de escurecer, coma, vista camadas secas e mantenha uma luz ao alcance."
 review:
   date: 2026-11-19
   level: draft

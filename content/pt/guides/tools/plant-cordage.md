@@ -21,6 +21,8 @@ related: [tools.cordage-uses, tools.lashing]
 mistakes:
   - "Pular o teste de resistência."
   - "Usar como linha de segurança."
+details:
+  - "É possível torcer corda forte de casca, capim ou raízes. Use fibra morta e flexível, torça dois fios em direções opostas e teste antes de usar."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [food.preserve, food.pantry-list]
 mistakes:
   - "Drying in damp weather."
   - "Storing food that is still soft inside."
+details:
+  - "Dry thin slices in strong sun with good airflow until they are hard and brittle. Store them dry and sealed, and check for mould."
 review:
   date: 2026-11-19
   level: draft

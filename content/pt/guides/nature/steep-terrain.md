@@ -21,6 +21,8 @@ related: [nav.terrain-association, firstaid.sprain, nature.loose-rock]
 mistakes:
   - "Descer em linha reta."
   - "Puxar galhos ou pedras soltas."
+details:
+  - "Dê passos lentos e firmes, mantenha o peso sobre os pés e use as mãos ou bastões para o equilíbrio. Zigue-zague em encostas íngremes para reduzir o esforço."
 review:
   date: 2026-11-19
   level: draft

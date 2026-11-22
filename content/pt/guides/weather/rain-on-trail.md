@@ -21,6 +21,8 @@ related: [weather.flash-flood-signs, nature.steep-terrain]
 mistakes:
   - "Atravessar riachos cheios."
   - "Ficar parado molhado e com frio."
+details:
+  - "A chuva deixa as trilhas escorregadias e frias. Reduza o ritmo, mantenha camadas secas e evite cruzar riachos cheios."
 review:
   date: 2026-11-19
   level: draft

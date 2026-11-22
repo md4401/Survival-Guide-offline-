@@ -21,6 +21,8 @@ related: [disaster.lightning-safety, weather.wind-signs, nature.altitude-hiking]
 mistakes:
   - "Acampar em terreno alto exposto."
   - "Subestimar o frio."
+details:
+  - "O tempo na montanha muda rápido. Acampe baixo, fora do vento, longe de ravinas, queda de pedras e árvores isoladas e mantenha sempre camadas quentes e impermeáveis à mão."
 review:
   date: 2026-11-19
   level: draft

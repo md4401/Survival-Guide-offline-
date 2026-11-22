@@ -21,6 +21,10 @@ related: [food.improvised-stove, fire.safe-site]
 mistakes:
   - "Using a painted or coated can."
   - "Moving it while hot."
+details:
+  - "A can stove shields the flame from wind and focuses heat under a small pot. Make air holes at the bottom and a good opening at the top for the pot."
+tips:
+  - "Handle cut metal with care, since edges are sharp, and use it only outdoors."
 review:
   date: 2026-11-19
   level: draft

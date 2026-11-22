@@ -21,6 +21,8 @@ related: [water.solar-still, water.plant-water]
 mistakes:
   - "Using poisonous plants."
   - "Expecting large amounts."
+details:
+  - "A clear bag tied over leafy branches collects small amounts of water in the sun. It is slow, so use it as a help, not your only source."
 review:
   date: 2026-11-19
   level: draft

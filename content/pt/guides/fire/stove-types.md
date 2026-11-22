@@ -21,6 +21,10 @@ related: [tools.stove-fix, energy.fuel-storage, shelter.fire-safety-shelter]
 mistakes:
   - "Usar combustível errado."
   - "Cozinhar em barraca fechada."
+details:
+  - "Fogareiros a gás são simples e limpos, os de combustível líquido funcionam bem no frio e na altitude, e os de álcool são leves e silenciosos. Escolha o que combina com sua viagem."
+help:
+  - "Use fogareiros só ao ar livre, com boa ventilação, nunca dentro da barraca, pois os gases podem matar."
 review:
   date: 2026-11-19
   level: draft

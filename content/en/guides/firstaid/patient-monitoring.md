@@ -21,6 +21,8 @@ related: [firstaid.shock, firstaid.recovery-position, firstaid.trail-assessment]
 mistakes:
   - "Leaving the person alone."
   - "Forgetting to note times."
+details:
+  - "Check the person regularly for breathing, colour, alertness and pain, and write down changes with times. This helps you notice if they get worse."
 review:
   date: 2026-11-19
   level: draft

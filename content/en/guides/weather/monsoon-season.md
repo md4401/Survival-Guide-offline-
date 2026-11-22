@@ -22,6 +22,8 @@ related: [scenario.flood, disaster.landslide, hygiene.pests]
 mistakes:
   - "Ignoring blocked drains."
   - "Leaving standing water around."
+details:
+  - "Prepare for weeks of heavy rain: keep drains clear, keep dry food and water and know the flood-risk routes."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,10 @@ materials: []
 related: [firstaid.sunburn, shelter.snow]
 mistakes:
   - "Ir sem proteção nos olhos na neve ou na água."
+details:
+  - "O brilho forte pode queimar os olhos. Descanse num lugar escuro, cubra os olhos com panos frescos e evite esfregar. Previna com óculos escuros adequados."
+help:
+  - "Procure um médico se dor ou visão ruim não passarem."
 review:
   date: 2026-11-19
   level: draft

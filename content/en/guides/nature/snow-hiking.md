@@ -21,6 +21,8 @@ related: [disaster.avalanche, shelter.winter-camp]
 mistakes:
   - "Walking on slopes with avalanche danger."
   - "Sweating in heavy layers."
+details:
+  - "Snow slows you, hides hazards and chills you. Keep dry, vent when you sweat, wear eye protection and check for avalanche risk before you go."
 review:
   date: 2026-11-19
   level: draft

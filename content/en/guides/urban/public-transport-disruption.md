@@ -22,6 +22,8 @@ related: [nav.city, prepare.office-kit]
 mistakes:
   - "Walking on a motorway."
   - "Accepting rides from strangers."
+details:
+  - "Get home or to safety when buses and trains stop: stay calm, check official updates and choose a safe route or wait point."
 review:
   date: 2026-11-19
   level: draft

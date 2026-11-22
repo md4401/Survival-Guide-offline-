@@ -21,6 +21,8 @@ related: [shelter.windproof-camp, shelter.tent]
 mistakes:
   - "Skipping guy lines."
   - "Vertical stakes in sand."
+details:
+  - "Stake all guy lines at an angle away from the tent, pitch the narrow end into the wind and keep the tent low. Use rocks or buried sticks if stakes will not hold."
 review:
   date: 2026-11-19
   level: draft

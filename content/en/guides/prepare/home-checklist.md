@@ -24,6 +24,8 @@ related: [scenario.house-fire, disaster.gas-leak, prepare.family-plan]
 mistakes:
   - "Not knowing where the main shut-off is."
   - "Blocking exits with furniture."
+details:
+  - "Know where to cut gas, power and water, and fix common risks such as loose shelves, blocked exits and old wiring."
 review:
   date: 2026-11-19
   level: draft

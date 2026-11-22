@@ -21,6 +21,8 @@ related: [nature.large-animals]
 mistakes:
   - "Aproximar-se do filhote."
   - "Correr em campo aberto."
+details:
+  - "Cervos grandes podem atacar, sobretudo na época de acasalamento ou com filhotes. Mantenha grande distância e deixe uma árvore ou pedra entre você e o animal."
 review:
   date: 2026-11-19
   level: draft

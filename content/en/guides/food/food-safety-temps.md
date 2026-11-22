@@ -22,6 +22,8 @@ related: [food.preserve, scenario.blackout]
 mistakes:
   - "Tasting food to test it."
   - "Keeping food warm for hours."
+details:
+  - "Without a fridge, eat perishable food first and keep the rest cold and covered. When in doubt, throw it out."
 review:
   date: 2026-11-19
   level: draft

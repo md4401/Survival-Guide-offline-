@@ -27,6 +27,8 @@ timeline:
     - "Sombra, água, refresque-se."
   "24h":
     - "Planeje atividades para horas frescas."
+details:
+  - "Temperaturas altas e pouca sombra pedem descanso nas horas mais quentes, bastante água e um abrigo que deixe o ar passar."
 review:
   date: 2026-11-19
   level: draft

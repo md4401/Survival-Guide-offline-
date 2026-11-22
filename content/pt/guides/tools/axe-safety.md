@@ -22,6 +22,8 @@ related: [tools.knife-safety, shelter.fire]
 mistakes:
   - "Cortar cansado."
   - "Rachar lenha no chão."
+details:
+  - "Limpe o espaço ao redor, mantenha uma postura firme e golpeie para longe das pernas. Use um cepo e mantenha as outras pessoas bem afastadas."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,8 @@ timeline:
     - "Ache solo firme e sinalize."
   "24h":
     - "Faça cama elevada e fique parado."
+details:
+  - "Água, lama e insetos dificultam o movimento. Fique parado se puder ser encontrado, faça um sinal e mantenha-se seco e sem picadas."
 review:
   date: 2026-11-19
   level: draft

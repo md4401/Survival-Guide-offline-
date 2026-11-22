@@ -24,6 +24,10 @@ related: [firstaid.bites, firstaid.shock]
 mistakes:
   - "Squeezing the stinger with fingers."
   - "Ignoring signs of a severe allergic reaction."
+details:
+  - "Remove a visible stinger by scraping it off, wash the area and cool it. Watch the person for a while for a serious reaction."
+help:
+  - "Swelling of the face or throat, wheezing or faintness needs emergency help at once."
 review:
   date: 2026-11-19
   level: draft

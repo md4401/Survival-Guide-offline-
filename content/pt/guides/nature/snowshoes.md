@@ -21,6 +21,8 @@ related: [nature.snow-hiking, disaster.avalanche]
 mistakes:
   - "Usar em rocha nua."
   - "Amarrar frouxo."
+details:
+  - "Raquetes de neve distribuem seu peso na neve mole. Ajuste as tiras para ficar firme e dê passos mais largos que o normal."
 review:
   date: 2026-11-19
   level: draft

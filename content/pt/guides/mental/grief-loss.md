@@ -22,6 +22,8 @@ related: [mental.calm, mental.isolation]
 mistakes:
   - "Empurrar os sentimentos para longe."
   - "Esperar um prazo fixo."
+details:
+  - "O luto é uma resposta normal à perda. Deixe as pessoas senti-lo, ouça sem pressa e procure apoio de outros."
 review:
   date: 2026-11-19
   level: draft

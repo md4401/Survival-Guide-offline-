@@ -24,6 +24,8 @@ related: [water.rain-collect, water.store, water.disinfect]
 mistakes:
   - "Gastar água em gramados e carros."
   - "Beber água parada."
+details:
+  - "Use menos água, proteja seu abastecimento e procure fontes seguras e trate a água que coletar. Siga as regras locais de uso."
 review:
   date: 2026-11-19
   level: draft

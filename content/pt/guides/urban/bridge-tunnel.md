@@ -22,6 +22,8 @@ related: [urban.public-transport-disruption, travel.car-breakdown]
 mistakes:
   - "Ficar num túnel em chamas."
   - "Andar na pista da ponte à noite."
+details:
+  - "Reaja a acidente, fogo ou alagamento em túnel ou ponte saindo do veículo se mandarem, indo às saídas e chamando a emergência."
 review:
   date: 2026-11-19
   level: draft

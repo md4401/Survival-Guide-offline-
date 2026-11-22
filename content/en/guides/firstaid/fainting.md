@@ -22,6 +22,10 @@ related: [firstaid.low-blood-sugar, firstaid.recovery-position]
 mistakes:
   - "Sitting the person up at once."
   - "Slapping the face."
+details:
+  - "Lay the person down and raise their legs if no injury is suspected. Loosen tight clothing and check breathing."
+help:
+  - "Call emergency services if the person does not wake quickly, is injured, has chest pain or faints again."
 review:
   date: 2026-11-19
   level: draft

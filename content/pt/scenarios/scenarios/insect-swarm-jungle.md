@@ -27,6 +27,8 @@ timeline:
     - "Cubra-se e vá para local com brisa."
   "24h":
     - "Examine carrapatos e picadas."
+details:
+  - "Insetos dificultam o acampamento e a viagem. Cubra a pele, use repelente conforme o rótulo e durma sob mosquiteiro."
 review:
   date: 2026-11-19
   level: draft

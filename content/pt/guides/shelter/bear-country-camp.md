@@ -21,6 +21,10 @@ related: [nature.food-storage-animals, nature.bear-spray-use, travel.bear-safety
 mistakes:
   - "Comer na barraca."
   - "Acampar em trilhas de animais."
+details:
+  - "Os ursos são atraídos por comida e cheiros. Cozinhe longe de onde dorme e guarde comida, lixo e itens de higiene num recipiente à prova de urso ou pendurado longe do acampamento."
+tips:
+  - "Nunca guarde comida na barraca e siga a orientação local sobre spray e regras de armazenamento."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [mental.calm, mental.isolation]
 mistakes:
   - "Ficar alerta a noite toda sozinho."
   - "Usar álcool para dormir."
+details:
+  - "Tenha o descanso necessário criando um lugar seguro e aquecido, mantendo rotina e revezando a vigia. Até descansos curtos ajudam."
 review:
   date: 2026-11-19
   level: draft

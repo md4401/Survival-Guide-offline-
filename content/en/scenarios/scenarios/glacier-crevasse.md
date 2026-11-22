@@ -27,6 +27,8 @@ timeline:
     - "Stop, call, stay back."
   "24h":
     - "Rescue by trained teams."
+details:
+  - "Hidden crevasses and unstable ice make glaciers dangerous. Do not travel on glaciers without training, equipment and a guide."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [hygiene.laundry, tools.sewing-repair]
 mistakes:
   - "Dormir com roupa molhada."
   - "Ignorar rasgos pequenos."
+details:
+  - "Mantenha as roupas secas, limpas e consertadas. Troque as molhadas ou suadas e areje-as todo dia."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [prepare.evac-bag, family.children, prepare.medicines]
 mistakes:
   - "Levar peso demais."
   - "Esquecer de renovar comida e água."
+details:
+  - "Dê a cada membro da família sua própria mochila leve com água, luz, apito, cópias de documentos e remédios."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,10 @@ related: [nature.poisonous-plants, food.wild-plants]
 mistakes:
   - "Burning brush to clear it."
   - "Touching the plant \"to test\"."
+details:
+  - "Learn to recognise irritating plants in your region. If you touch one, wash skin and clothes soon with soap and water and do not scratch."
+help:
+  - "Get care for rash near the eyes, widespread rash, swelling or trouble breathing."
 review:
   date: 2026-11-19
   level: draft

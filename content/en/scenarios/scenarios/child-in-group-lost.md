@@ -27,6 +27,8 @@ timeline:
     - "Warm, calm and shelter."
   "24h":
     - "Keep routine and play."
+details:
+  - "Children are tired, scared and cold. Stop, keep them warm and calm, give them food and water and make shelter early."
 review:
   date: 2026-11-19
   level: draft

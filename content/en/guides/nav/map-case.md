@@ -21,6 +21,8 @@ related: [nav.map-reading-basics, nav.topo-map]
 mistakes:
   - "Packing it at the bottom."
   - "Using ink that runs."
+details:
+  - "A wet map is a lost map. Keep it in a waterproof case or bag, fold it so the area you need shows and carry a spare."
 review:
   date: 2026-11-19
   level: draft

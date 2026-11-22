@@ -22,6 +22,8 @@ related: [food.pantry-list, food.food-safety-temps]
 mistakes:
   - "Eating from a bulging can."
   - "Leaving opened cans on the counter."
+details:
+  - "Do not eat from cans that are bulging, leaking, deeply dented or that spurt when opened. Check the seal and the smell before you eat."
 review:
   date: 2026-11-19
   level: draft

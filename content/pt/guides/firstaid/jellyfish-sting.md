@@ -22,6 +22,10 @@ related: [firstaid.insect-stings, firstaid.allergic-reaction]
 mistakes:
   - "Esfregar a área."
   - "Lavar com água doce no início."
+details:
+  - "Saia da água, enxágue o local e siga a orientação local para a espécie, pois o tratamento varia. Não esfregue com areia."
+help:
+  - "Falta de ar, dor no peito ou área grande atingida precisa de ajuda de emergência."
 review:
   date: 2026-11-19
   level: draft

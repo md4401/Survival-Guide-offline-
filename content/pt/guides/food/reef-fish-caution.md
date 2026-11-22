@@ -21,6 +21,8 @@ related: [food.fish-handling, firstaid.poisoning]
 mistakes:
   - "Achar que cozinhar torna todo peixe seguro."
   - "Ignorar o conselho local."
+details:
+  - "Alguns peixes de recife carregam toxinas que o cozimento não remove. Não coma peixes grandes e predadores de recife, a menos que pessoas locais digam que é seguro."
 review:
   date: 2026-11-19
   level: draft

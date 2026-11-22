@@ -22,6 +22,8 @@ related: [prepare.power-outage-kit, scenario.blackout]
 mistakes:
   - "Dormir com vela acesa."
   - "Usar vela no quarto."
+details:
+  - "Ilumine a casa com segurança numa queda de energia. Prefira lanternas a pilha e, se usar velas, deixe em suportes estáveis longe de qualquer coisa que queime."
 review:
   date: 2026-11-19
   level: draft

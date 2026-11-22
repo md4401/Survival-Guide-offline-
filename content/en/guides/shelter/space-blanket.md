@@ -21,6 +21,8 @@ related: [firstaid.hypothermia, shelter.emergency]
 mistakes:
   - "Wearing it over wet clothes alone."
   - "Tearing it with sharp edges."
+details:
+  - "A foil blanket reflects body heat but traps moisture. Wrap it close to your body under a windproof layer and vent it a little."
 review:
   date: 2026-11-19
   level: draft

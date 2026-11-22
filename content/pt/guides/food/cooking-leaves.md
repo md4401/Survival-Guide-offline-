@@ -21,6 +21,8 @@ related: [fire.cooking-coals, food.cooking-fire]
 mistakes:
   - "Usar filme plástico."
   - "Abrir o pacote rápido demais."
+details:
+  - "Embrulhar a comida em folhas ou papel-alumínio permite cozinhar sem panelas. Use só folhas que você sabe serem seguras e confira se a comida está bem cozida."
 review:
   date: 2026-11-19
   level: draft

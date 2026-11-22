@@ -24,6 +24,10 @@ related: [firstaid.triage, firstaid.cpr]
 mistakes:
   - "Putting fingers or objects in the mouth."
   - "Giving food or drink before they are fully awake."
+details:
+  - "Keep the person safe: move hard objects away, cushion the head and do not hold them down or put anything in their mouth. When it ends, place them on their side."
+help:
+  - "Call emergency services if it lasts a long time, repeats, or the person is hurt, pregnant or does not recover."
 review:
   date: 2026-11-19
   level: draft

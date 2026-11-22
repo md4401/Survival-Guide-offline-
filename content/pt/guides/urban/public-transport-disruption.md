@@ -22,6 +22,8 @@ related: [nav.city, prepare.office-kit]
 mistakes:
   - "Andar numa rodovia."
   - "Aceitar carona de estranhos."
+details:
+  - "Chegue em casa ou a um lugar seguro quando ônibus e trens param: mantenha a calma, veja atualizações oficiais e escolha uma rota ou ponto de espera seguro."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [food.cook-no-power, food.improvised-stove]
 mistakes:
   - "Usar em dias nublados."
   - "Olhar para o refletor."
+details:
+  - "Uma caixa ou tigela refletiva e isolada pode aquecer comida só com a luz do sol. É lento e exige sol forte e direto."
 review:
   date: 2026-11-19
   level: draft

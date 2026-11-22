@@ -21,6 +21,8 @@ related: [mental.leadership-crisis, firstaid.triage]
 mistakes:
   - "Todos se aglomerando."
   - "Ninguém no comando."
+details:
+  - "Divida tarefas: uma pessoa lidera, uma chama ajuda, uma atende e uma observa o local. Dividir evita sobrecarregar quem ajuda."
 review:
   date: 2026-11-19
   level: draft

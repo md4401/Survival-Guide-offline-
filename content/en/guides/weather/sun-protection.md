@@ -21,6 +21,8 @@ related: [firstaid.sunburn, firstaid.snow-blindness]
 mistakes:
   - "Ignoring cloudy days."
   - "Skipping the lips and ears."
+details:
+  - "Sun burns skin and eyes, especially at altitude and on water or snow. Wear a hat, sunglasses and sunscreen and seek shade at midday."
 review:
   date: 2026-11-19
   level: draft

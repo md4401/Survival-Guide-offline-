@@ -22,6 +22,8 @@ related: [water.store, water.chlorine-home, water.tank-cleaning]
 mistakes:
   - "Reusing bleach or fuel containers."
   - "Storing in direct sun."
+details:
+  - "Keep enough safe water for your household in clean, food-safe containers with lids, in a cool, dark place, and replace it regularly."
 review:
   date: 2026-11-19
   level: draft

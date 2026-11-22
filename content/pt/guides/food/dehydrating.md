@@ -22,6 +22,8 @@ related: [food.preserve, food.pantry-list]
 mistakes:
   - "Secar em tempo úmido."
   - "Guardar comida ainda mole por dentro."
+details:
+  - "Seque fatias finas ao sol forte com boa ventilação até ficarem duras e quebradiças. Guarde-as secas e fechadas e confira se há mofo."
 review:
   date: 2026-11-19
   level: draft

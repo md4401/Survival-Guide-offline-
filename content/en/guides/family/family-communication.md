@@ -22,6 +22,8 @@ related: [family.children, mental.calm]
 mistakes:
   - "Hiding information from everyone."
   - "Arguing in front of children."
+details:
+  - "Keep everyone informed, heard and calm. Agree on how to reach each other and a place to meet."
 review:
   date: 2026-11-19
   level: draft

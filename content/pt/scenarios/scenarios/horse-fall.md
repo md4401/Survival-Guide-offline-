@@ -27,6 +27,8 @@ timeline:
     - "Verifique, chame, mantenha imóvel."
   "24h":
     - "Avaliação médica."
+details:
+  - "Não mova um cavaleiro que caiu se houver dor no pescoço ou nas costas. Mantenha-o parado e aquecido e ligue para a emergência."
 review:
   date: 2026-11-19
   level: draft

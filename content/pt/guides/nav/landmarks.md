@@ -22,6 +22,8 @@ related: [nav.follow-trail, nav.backtracking]
 mistakes:
   - "Escolher coisas pequenas que se movem."
   - "Nunca olhar para trás."
+details:
+  - "Use pontos de referência grandes e duradouros, como picos, rios e estradas, e olhe para trás de vez em quando para reconhecer o caminho de volta."
 review:
   date: 2026-11-19
   level: draft

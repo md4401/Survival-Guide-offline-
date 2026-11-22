@@ -22,6 +22,8 @@ related: [mental.calm, mental.isolation]
 mistakes:
   - "Staying on alert all night alone."
   - "Using alcohol to sleep."
+details:
+  - "Get the rest you need by making a safe, warm place, keeping to a routine and taking turns to keep watch. Even short rests help."
 review:
   date: 2026-11-19
   level: draft

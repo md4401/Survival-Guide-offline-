@@ -21,6 +21,10 @@ related: [firstaid.dehydration, water.trek-rationing]
 mistakes:
   - "Ignorar urina escura."
   - "Esperar sentir muita sede."
+details:
+  - "Urina escura, sede, dor de cabeça e cansaço podem indicar que você precisa beber mais. Observem uns aos outros no grupo e bebam pouco e com frequência."
+help:
+  - "Confusão, desmaio ou muito pouca urina é grave: descanse na sombra e peça ajuda."
 review:
   date: 2026-11-19
   level: draft

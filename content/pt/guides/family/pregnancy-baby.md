@@ -24,6 +24,8 @@ related: [family.children, prepare.medicines, prepare.evac-bag]
 mistakes:
   - "Usar água sem tratar na fórmula."
   - "Esperar para pedir ajuda."
+details:
+  - "Planeje as necessidades extras de gestantes e bebês: remédios, prontuário, água limpa, calor e um jeito de chegar rápido a atendimento."
 review:
   date: 2026-11-19
   level: draft

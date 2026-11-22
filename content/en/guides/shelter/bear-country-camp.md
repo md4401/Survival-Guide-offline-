@@ -21,6 +21,10 @@ related: [nature.food-storage-animals, nature.bear-spray-use, travel.bear-safety
 mistakes:
   - "Eating in the tent."
   - "Camping on animal paths."
+details:
+  - "Bears are drawn by food and smells. Cook away from where you sleep and store food, rubbish and toiletries in a bear-proof container or hung well away from camp."
+tips:
+  - "Never keep food in the tent, and follow local advice on bear spray and storage rules."
 review:
   date: 2026-11-19
   level: draft

@@ -24,6 +24,8 @@ related: [water.store, comms.signals]
 mistakes:
   - "Keeping the plan only on a phone."
   - "Not telling children and elders the plan."
+details:
+  - "Agree in advance on how to get out, where to meet and how to stay in touch. Write it down, share it and review it regularly."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [shelter.tent, shelter.fire-safety-shelter]
 mistakes:
   - "Cooking inside a closed tent."
   - "Hanging wet clothes inside."
+details:
+  - "Breath and wet gear fill a tent with moisture. Open vents, keep wet clothes out of the sleeping area and avoid cooking inside."
 review:
   date: 2026-11-19
   level: draft

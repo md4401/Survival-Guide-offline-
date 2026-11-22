@@ -21,6 +21,8 @@ related: [nav.handrails, nav.take-bearing]
 mistakes:
   - "Aiming straight at a tiny target."
   - "Forgetting which side you chose."
+details:
+  - "Aim deliberately to one side of a small target such as a bridge or hut, so when you reach the line feature you know which way to turn."
 review:
   date: 2026-11-19
   level: draft

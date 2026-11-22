@@ -22,6 +22,8 @@ related: [shelter.fire, shelter.lean-to]
 mistakes:
   - "Putting the fire too close to the shelter."
   - "Sleeping with an unattended fire."
+details:
+  - "A reflector wall behind a fire sends heat into the shelter. Keep a safe gap between the fire, the wall and anything that can burn."
 review:
   date: 2026-11-19
   level: draft

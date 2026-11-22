@@ -27,6 +27,8 @@ timeline:
     - "Espalhe o peso, solte cada perna."
   "24h":
     - "Aqueça-se e seque-se."
+details:
+  - "Mantenha a calma, incline-se para trás para distribuir o peso e mexa as pernas devagar para soltá-las. Não se debata com força."
 review:
   date: 2026-11-19
   level: draft

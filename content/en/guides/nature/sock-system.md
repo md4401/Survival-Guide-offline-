@@ -21,6 +21,8 @@ related: [hygiene.foot-care, firstaid.blisters]
 mistakes:
   - "Wearing cotton socks."
   - "Ignoring a hot spot."
+details:
+  - "Good socks prevent blisters. Wear a snug, dry pair, carry spares, change them when damp and treat hot spots at once."
 review:
   date: 2026-11-19
   level: draft

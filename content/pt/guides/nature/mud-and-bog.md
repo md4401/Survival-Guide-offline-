@@ -21,6 +21,8 @@ related: [nav.river-crossing, nav.terrain-association]
 mistakes:
   - "Se debater e chutar."
   - "Atravessar sozinho sem bastão."
+details:
+  - "Teste o solo mole com uma vara, distribua o peso e pise em trechos firmes. Se afundar, incline-se para trás, deite-se e puxe as pernas devagar."
 review:
   date: 2026-11-19
   level: draft

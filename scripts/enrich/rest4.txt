@@ -1,0 +1,187 @@
+## firstaid.altitude-sickness
+D: Headache, nausea, tiredness and poor sleep after going up fast can be altitude sickness. Rest, drink, do not go higher and go down if you do not improve. | Dor de cabeça, náusea, cansaço e sono ruim depois de subir rápido podem ser mal de altitude. Descanse, beba, não suba mais e desça se não melhorar.
+H: Confusion, loss of balance, breathlessness at rest or a bubbling cough means go down now and get help. | Confusão, perda de equilíbrio, falta de ar em repouso ou tosse com chiado exigem descer já e buscar ajuda.
+## firstaid.animal-attack-aftermath
+D: Get to safety first, then control bleeding with firm pressure and clean the wound with clean water. Cover it and get medical care. | Vá primeiro para um lugar seguro, depois controle o sangramento com pressão firme e limpe a ferida com água limpa. Cubra e procure atendimento.
+H: Any bite needs medical advice, because of infection and diseases such as rabies. | Qualquer mordida precisa de orientação médica, por causa de infecção e doenças como a raiva.
+## firstaid.animal-bite
+D: Wash the wound well with soap and clean water, cover it and get medical advice. Note the animal and where it happened. | Lave bem a ferida com água limpa e sabão, cubra e procure orientação médica. Anote o animal e onde aconteceu.
+## firstaid.ankle-wrap
+D: Support, rest and cooling help a sprain. Wrap firmly but not tight, and check that toes stay warm and pink. | Apoio, repouso e resfriamento ajudam numa torção. Enfaixe com firmeza, mas sem apertar, e confira se os dedos continuam quentes e rosados.
+H: If the ankle cannot take weight, looks deformed or the foot is numb, treat it as a break and get help. | Se o tornozelo não suporta peso, parece deformado ou o pé está dormente, trate como fratura e peça ajuda.
+## firstaid.blisters
+D: Do not pop a blister. Cover it with a soft pad or tape that stays on, and cut a hole in the pad around it if it is large. Keep feet dry and change socks. | Não estoure a bolha. Cubra com um curativo macio ou fita que fique no lugar e, se for grande, recorte um buraco na almofada ao redor. Mantenha os pés secos e troque as meias.
+## firstaid.camp-kit-contents
+D: A small kit handles the common problems: plasters, dressings, tape, a bandage, gloves, tweezers, antiseptic wipes and pain relief you can safely use. Check it before every trip. | Um kit pequeno resolve os problemas comuns: curativos, gazes, fita, atadura, luvas, pinça, lenços antissépticos e analgésico que você use com segurança. Confira antes de cada viagem.
+## firstaid.chemical-burn
+D: Remove contaminated clothing and rinse the skin with plenty of clean water for a long time. Do not try to neutralise the chemical. | Retire a roupa contaminada e enxágue a pele com bastante água limpa por bastante tempo. Não tente neutralizar o produto.
+H: Call emergency services for burns on the eyes, face or large areas, and bring the product label. | Ligue para a emergência para queimaduras nos olhos, no rosto ou grandes, e leve o rótulo do produto.
+## firstaid.child-fever
+D: Comfort the child, offer fluids, dress them lightly and rest. Fever is a sign, not an illness by itself. | Console a criança, ofereça líquidos, vista com roupa leve e deixe descansar. A febre é um sinal, não uma doença em si.
+H: Get medical care for a baby with fever, or a child who is very drowsy, has a stiff neck, a rash that does not fade or trouble breathing. | Procure atendimento para bebê com febre ou criança muito sonolenta, com pescoço rígido, manchas que não somem ou falta de ar.
+## firstaid.ear-object
+D: Do not poke an object in the ear or nose. For an object in the nose, breathe through the mouth and get it removed by a professional. | Não cutuque um objeto no ouvido ou no nariz. Se for no nariz, respire pela boca e peça a um profissional que o retire.
+## firstaid.eye-debris
+D: Do not rub the eye. Rinse gently with clean water, pulling the upper lid over the lower, and blink. | Não esfregue o olho. Enxágue com delicadeza com água limpa, puxando a pálpebra de cima sobre a de baixo, e pisque.
+H: See a doctor if pain, blurred vision or redness lasts or if something is stuck in the eye. | Procure um médico se dor, visão turva ou vermelhidão persistirem ou se algo ficar preso no olho.
+## firstaid.eye-injury
+D: Protect the eye with a loose cover and do not press on it. Keep the person still and get medical help. | Proteja o olho com uma cobertura frouxa e não pressione. Mantenha a pessoa parada e peça ajuda médica.
+## firstaid.fainting
+D: Lay the person down and raise their legs if no injury is suspected. Loosen tight clothing and check breathing. | Deite a pessoa e eleve as pernas se não houver suspeita de lesão. Afrouxe roupas apertadas e confira a respiração.
+H: Call emergency services if the person does not wake quickly, is injured, has chest pain or faints again. | Ligue para a emergência se a pessoa não acordar logo, estiver ferida, tiver dor no peito ou desmaiar de novo.
+## firstaid.frostnip-trench
+D: Cold, wet feet can be damaged even above freezing. Keep feet dry, change socks and warm numb skin gently without rubbing. | Pés frios e molhados podem sofrer dano mesmo acima de zero. Mantenha os pés secos, troque as meias e aqueça a pele dormente com delicadeza, sem esfregar.
+H: White, hard or blistered skin needs medical care. | Pele branca, dura ou com bolhas precisa de atendimento médico.
+## firstaid.group-roles
+D: Share tasks: one person leads, one calls for help, one treats, one watches the scene. Sharing keeps the helper from being overwhelmed. | Divida tarefas: uma pessoa lidera, uma chama ajuda, uma atende e uma observa o local. Dividir evita sobrecarregar quem ajuda.
+## firstaid.heat-cramps
+D: Cramps and exhaustion come with heat and lost fluid. Rest in shade, sip fluids and cool the skin before it becomes heat illness. | Cãibras e exaustão vêm com calor e perda de líquido. Descanse na sombra, beba goles e esfrie a pele antes que vire doença do calor.
+H: Confusion, fainting or very hot dry skin is an emergency. | Confusão, desmaio ou pele muito quente e seca é emergência.
+## firstaid.hook-removal
+D: A hook that is deeply caught needs medical care. Cut the line, protect the hook with padding and do not force it out. | Um anzol cravado fundo precisa de atendimento médico. Corte a linha, proteja o anzol com acolchoado e não force para tirar.
+## firstaid.insect-stings
+D: Remove a visible stinger by scraping it off, wash the area and cool it. Watch the person for a while for a serious reaction. | Retire o ferrão visível raspando, lave o local e esfrie. Observe a pessoa por um tempo para ver se há reação grave.
+H: Swelling of the face or throat, wheezing or faintness needs emergency help at once. | Inchaço no rosto ou na garganta, chiado ou fraqueza exigem ajuda de emergência na hora.
+## firstaid.jellyfish-sting
+D: Get out of the water, rinse the area and follow local advice for the species, as treatment differs. Do not rub with sand. | Saia da água, enxágue o local e siga a orientação local para a espécie, pois o tratamento varia. Não esfregue com areia.
+H: Trouble breathing, chest pain or a large sting area needs emergency help. | Falta de ar, dor no peito ou área grande atingida precisa de ajuda de emergência.
+## firstaid.leech-removal
+D: Slide a fingernail under the mouth end and flick the leech off, then clean the spot and cover it. Bleeding can last a while. | Deslize a unha sob a ponta da boca e solte a sanguessuga, depois limpe o local e cubra. O sangramento pode durar um tempo.
+## firstaid.muscle-cramp
+D: Stop, gently stretch and massage the muscle, and drink. Cramps often come with effort, heat and loss of fluid. | Pare, alongue e massageie o músculo com delicadeza e beba. Cãibras costumam vir com esforço, calor e perda de líquido.
+## firstaid.nosebleed
+D: Sit up and lean forward, then pinch the soft part of the nose firmly and breathe through the mouth for several minutes. Do not tip the head back. | Sente-se e incline-se para a frente, aperte a parte mole do nariz com firmeza e respire pela boca por vários minutos. Não incline a cabeça para trás.
+H: If bleeding does not stop, or follows a blow to the head, get medical help. | Se o sangramento não parar ou vier depois de uma pancada na cabeça, peça ajuda médica.
+## firstaid.patient-monitoring
+D: Check the person regularly for breathing, colour, alertness and pain, and write down changes with times. This helps you notice if they get worse. | Confira a pessoa com regularidade: respiração, cor, estado de alerta e dor, e anote as mudanças com horários. Isso ajuda a perceber se ela piora.
+## firstaid.rope-burn
+D: Cool the skin with clean water, keep it clean and cover it loosely. Do not pop blisters. | Esfrie a pele com água limpa, mantenha-a limpa e cubra sem apertar. Não estoure bolhas.
+## firstaid.scorpion-sting
+D: Keep the person calm and still, wash the area and cool it. Do not cut, suck or tie a tight band. | Mantenha a pessoa calma e parada, lave o local e esfrie. Não corte, não chupe nem amarre com força.
+H: Get medical help quickly, especially for children, older adults or if symptoms spread. | Procure ajuda médica rápido, sobretudo para crianças, idosos ou se os sintomas se espalharem.
+## firstaid.seizure
+D: Keep the person safe: move hard objects away, cushion the head and do not hold them down or put anything in their mouth. When it ends, place them on their side. | Mantenha a pessoa segura: afaste objetos duros, apoie a cabeça e não a segure nem ponha nada na boca. Quando acabar, deite-a de lado.
+H: Call emergency services if it lasts a long time, repeats, or the person is hurt, pregnant or does not recover. | Ligue para a emergência se durar muito, se repetir ou se a pessoa estiver ferida, grávida ou não se recuperar.
+## firstaid.sling
+D: A sling supports an injured arm or shoulder and keeps it still. Check that fingers stay warm and pink, and do not tie it too tight. | Uma tipoia apoia um braço ou ombro ferido e o mantém parado. Confira se os dedos continuam quentes e rosados e não amarre apertado.
+## firstaid.snow-blindness
+D: Strong glare can burn the eyes. Rest in a dark place, cover the eyes with cool cloths and avoid rubbing. Prevent it with proper dark glasses. | O brilho forte pode queimar os olhos. Descanse num lugar escuro, cubra os olhos com panos frescos e evite esfregar. Previna com óculos escuros adequados.
+H: See a doctor if pain or poor vision does not go away. | Procure um médico se dor ou visão ruim não passarem.
+## firstaid.splinter-thorn
+D: Remove small ones with clean tweezers, then wash the skin. Leave deep or large splinters to a doctor. | Retire os pequenos com pinça limpa e depois lave a pele. Deixe os fundos ou grandes para um médico.
+## firstaid.sunburn
+D: Get out of the sun, cool the skin with cool water and drink fluids. Cover the area and avoid more sun. | Saia do sol, esfrie a pele com água fresca e beba líquidos. Cubra a área e evite mais sol.
+H: Blisters over a large area, fever or confusion need medical care. | Bolhas em área grande, febre ou confusão precisam de atendimento médico.
+## firstaid.tooth-knocked
+D: Pick the tooth up by the crown, not the root, rinse it gently and keep it in milk or in the cheek. See a dentist as fast as you can. | Pegue o dente pela coroa, não pela raiz, enxágue com delicadeza e guarde em leite ou na bochecha. Procure um dentista o mais rápido possível.
+## firstaid.vomiting-trail
+D: Rest and sip fluids slowly, a little at a time. Wash hands well to avoid spreading illness. | Descanse e tome líquidos devagar, aos poucos. Lave bem as mãos para não espalhar a doença.
+H: Seek help if there is blood, severe pain, signs of dehydration or it lasts long. | Procure ajuda se houver sangue, dor forte, sinais de desidratação ou se durar muito.
+## firstaid.wound-cleaning
+D: Wash hands, rinse the wound with clean running water, remove dirt and cover with a clean dressing. Clean wounds heal better and get less infected. | Lave as mãos, enxágue a ferida com água limpa corrente, retire a sujeira e cubra com curativo limpo. Feridas limpas cicatrizam melhor e infeccionam menos.
+## firstaid.wounds
+D: Control bleeding with pressure, clean the wound and cover it. Watch for redness, swelling, heat or pus, which can mean infection. | Controle o sangramento com pressão, limpe a ferida e cubra. Fique atento a vermelhidão, inchaço, calor ou pus, que podem indicar infecção.
+## health.chronic-conditions
+D: Keep a list of your conditions, medicines and doctor contacts, and carry a spare supply. Plan ahead so a crisis does not interrupt your care. | Mantenha uma lista de suas condições, remédios e contatos médicos e leve um suprimento extra. Prepare-se antes para que uma crise não interrompa seu tratamento.
+## health.eye-glasses-hearing
+D: Keep spare glasses, hearing aids and batteries in your go-bag. Without them, you may not be able to see or hear warnings. | Guarde óculos, aparelhos auditivos e pilhas extras na mochila de emergência. Sem eles, você pode não ver nem ouvir avisos.
+## health.infant-care-crisis
+D: Keep a baby warm, clean and fed, wash hands before every feed and prepare feeds with safe water. Skin-to-skin contact keeps a baby warm. | Mantenha o bebê aquecido, limpo e alimentado, lave as mãos antes de cada mamada e prepare as mamadas com água segura. O contato pele a pele mantém o bebê aquecido.
+## health.insulin-cooling
+D: Some medicines are sensitive to heat. Check the label, keep them cool and out of the sun, and ask a pharmacist how long they last without a fridge. | Alguns remédios são sensíveis ao calor. Veja o rótulo, mantenha-os frescos e fora do sol e pergunte a um farmacêutico quanto tempo duram sem geladeira.
+## health.mobility-limited
+D: If you cannot walk far, decide early where to go, who will help and how to get there, and ask neighbours before a disaster. | Se você não consegue andar muito, decida cedo para onde ir, quem ajuda e como chegar e fale com vizinhos antes de um desastre.
+## health.older-adult-care
+D: Support older people with medicines, warmth, water and company, and check on them often. Keep a list of their medicines and contacts. | Apoie pessoas idosas com remédios, calor, água e companhia e visite-as com frequência. Tenha uma lista dos remédios e contatos.
+## hygiene.camp-toilet-dig
+D: Dig a small hole far from water, trails and camp, bury waste and cover it with soil. Pack out paper if rules require it. | Cave um buraco pequeno longe de água, trilhas e acampamento, enterre os dejetos e cubra com terra. Leve o papel de volta se as regras exigirem.
+## hygiene.camp-washing
+D: Wash hands before eating and after the toilet, and wash the body with a little water and soap away from streams. Staying clean prevents infection. | Lave as mãos antes de comer e depois do banheiro e lave o corpo com pouca água e sabão longe de riachos. Ficar limpo previne infecções.
+## hygiene.camp-waste
+D: Trash attracts animals and spoils nature. Carry out what you carry in and keep scraps in a closed bag. | O lixo atrai animais e estraga a natureza. Leve de volta o que levou e guarde restos num saco fechado.
+## hygiene.clothing-care
+D: Keep clothes dry, clean and in good repair. Change out of wet or sweaty clothes and air them each day. | Mantenha as roupas secas, limpas e consertadas. Troque as molhadas ou suadas e areje-as todo dia.
+## hygiene.dental
+D: Brush as you can, rinse your mouth and avoid sugar when supplies are short. Pain or swelling in the mouth needs a dentist. | Escove como puder, enxágue a boca e evite açúcar quando os suprimentos forem poucos. Dor ou inchaço na boca precisa de um dentista.
+## hygiene.diapers
+D: Change diapers often, clean the skin and wash hands each time. Use cloth or other clean material if you run out. | Troque as fraldas com frequência, limpe a pele e lave as mãos a cada vez. Use pano ou outro material limpo se acabarem.
+## hygiene.foot-care
+D: Keep feet clean and dry, trim nails, change socks and treat hot spots early. Healthy feet let you keep walking. | Mantenha os pés limpos e secos, apare as unhas, troque as meias e trate pontos quentes cedo. Pés saudáveis permitem continuar andando.
+## hygiene.laundry
+D: With little water, wash hands first and clothes second. Wash small items with a little soap, rinse in clean water and dry in the sun. | Com pouca água, lave primeiro as mãos e depois as roupas. Lave peças pequenas com um pouco de sabão, enxágue em água limpa e seque ao sol.
+## hygiene.menstrual-hygiene
+D: Change pads or cloths often, wash hands and the body and dry reusable cloth well. Prepare extra supplies and keep privacy. | Troque absorventes ou panos com frequência, lave as mãos e o corpo e seque bem o pano reutilizável. Tenha suprimentos extras e mantenha a privacidade.
+## hygiene.pests
+D: Keep waste in closed containers and away from living areas, and clean food spills fast. Pests spread disease. | Guarde o lixo em recipientes fechados e longe de onde se vive e limpe derramamentos de comida rápido. As pragas espalham doenças.
+## hygiene.shower-alternatives
+D: Wash the key areas with a cloth, a little soap and warm water, and dry well. Wash from cleaner to dirtier areas. | Lave as áreas principais com um pano, um pouco de sabão e água morna e seque bem. Lave das áreas mais limpas para as mais sujas.
+## hygiene.toilet
+D: When water or sewage stops, use a bucket with a bag, cover waste, wash hands well and keep it away from food and water. | Quando a água ou o esgoto param, use um balde com saco, cubra os dejetos, lave bem as mãos e mantenha longe de comida e água.
+## mental.accept-situation
+D: Accepting what has happened lets you act instead of freezing. Name the facts, then choose the next small step. | Aceitar o que aconteceu permite agir em vez de paralisar. Nomeie os fatos e escolha o próximo passo pequeno.
+## mental.after-rescue
+D: Safe does not always feel safe. Give yourself time to rest, talk to people you trust and ask for help if sleep, mood or fear stay bad. | Estar a salvo nem sempre dá sensação de segurança. Dê tempo a si mesmo para descansar, converse com quem confia e peça ajuda se sono, humor ou medo continuarem ruins.
+## mental.anger-stress
+D: Step away, breathe slowly and drink water before stress turns into conflict. Name what you feel, then speak calmly. | Afaste-se, respire devagar e beba água antes que o estresse vire conflito. Dê nome ao que sente e fale com calma.
+## mental.calm
+D: Slow your breathing, with a longer breath out than in, and look around and name what you can see. It helps you think clearly. | Desacelere a respiração, soltando o ar por mais tempo que puxa, e olhe ao redor nomeando o que vê. Isso ajuda a pensar com clareza.
+## mental.camp-comfort-kids
+D: Routine, play and warmth help children feel safe. Keep meals and bedtime regular and give them small jobs. | Rotina, brincadeiras e calor ajudam as crianças a se sentirem seguras. Mantenha refeições e hora de dormir regulares e dê pequenas tarefas.
+## mental.decision-fatigue
+D: Hunger, cold and lack of sleep damage judgement. Eat, warm up and rest before you make big decisions. | Fome, frio e falta de sono prejudicam o julgamento. Coma, aqueça-se e descanse antes de tomar decisões importantes.
+## mental.fear-of-dark
+D: Night makes the mind busy, and this is normal. Keep a light, a routine and a companion, and focus on small tasks. | A noite deixa a mente agitada, e isso é normal. Mantenha uma luz, uma rotina e companhia e concentre-se em tarefas pequenas.
+## mental.grief-loss
+D: Grief is a normal response to loss. Let people feel it, listen without hurry and look for support from others. | O luto é uma resposta normal à perda. Deixe as pessoas senti-lo, ouça sem pressa e procure apoio de outros.
+## mental.group-stress
+D: Share jobs, speak plainly and give everyone a voice and a rest. Keep the group working well under pressure. | Divida tarefas, fale com clareza e dê a todos voz e descanso. Mantenha o grupo funcionando bem sob pressão.
+## mental.hope-purpose
+D: Stay motivated when waiting is long by setting small daily goals, keeping routines and remembering who is waiting for you. | Mantenha a motivação quando a espera é longa definindo metas pequenas por dia, mantendo rotinas e lembrando de quem espera por você.
+## mental.isolation
+D: Keep a routine, move, wash and eat at regular times and write down your thoughts. Routine and hope help you wait. | Mantenha uma rotina, mexa-se, lave-se e coma em horários regulares e escreva seus pensamentos. Rotina e esperança ajudam a esperar.
+## mental.kids-fear
+D: Comfort children, answer questions honestly in simple words and let them express fear. Stay close and keep routines. | Console as crianças, responda às perguntas com honestidade em palavras simples e deixe-as expressar o medo. Fique perto e mantenha as rotinas.
+## mental.leadership-crisis
+D: Guide others calmly and fairly: say what you know, share decisions and credit others. Calm leaders make groups calmer. | Guie os outros com calma e justiça: diga o que sabe, divida decisões e dê crédito aos outros. Líderes calmos deixam os grupos mais calmos.
+## mental.loneliness-trek
+D: Being alone for a long time wears down the mind. Talk aloud, keep a routine, keep your hands busy and stay in touch if you can. | Ficar sozinho por muito tempo desgasta a mente. Fale em voz alta, mantenha rotina, ocupe as mãos e mantenha contato se puder.
+## mental.panic-attack
+D: Breathe slowly, with a longer breath out, name things you can see and remind yourself it will pass. Stay with the person and speak softly. | Respire devagar, soltando o ar por mais tempo, nomeie coisas que vê e lembre-se de que vai passar. Fique com a pessoa e fale baixo.
+H: Get help if chest pain is new, severe or you are not sure it is panic. | Peça ajuda se a dor no peito for nova, forte ou se não tiver certeza de que é pânico.
+## mental.recovery-after-disaster
+D: Look after your mind and body after the danger has passed: sleep, eat, move and talk with others. Seek help if distress lasts. | Cuide da mente e do corpo depois que o perigo passou: durma, coma, mexa-se e converse com outros. Procure ajuda se o sofrimento persistir.
+## mental.sleep-in-crisis
+D: Get the rest you need by making a safe, warm place, keeping to a routine and taking turns to keep watch. Even short rests help. | Tenha o descanso necessário criando um lugar seguro e aquecido, mantendo rotina e revezando a vigia. Até descansos curtos ajudam.
+## myths.dangerous
+D: Some old beliefs make emergencies worse. Check advice against reliable sources, and when in doubt call emergency services. | Algumas crenças antigas pioram emergências. Confira os conselhos em fontes confiáveis e, na dúvida, ligue para a emergência.
+## myths.first-aid-myths
+D: Do the right thing instead of old habits, such as putting butter on burns or tilting the head back during a nosebleed. | Faça o certo em vez de velhos hábitos, como passar manteiga em queimaduras ou inclinar a cabeça para trás no sangramento do nariz.
+## myths.survival-movies
+D: Films show quick fixes and lone heroes. Real survival is slower, relies on preparation and cooperation and often means staying put. | Os filmes mostram soluções rápidas e heróis solitários. A sobrevivência real é mais lenta, depende de preparo e cooperação e muitas vezes significa ficar parado.
+## myths.water-myths
+D: Avoid common water mistakes, such as drinking from cacti, drinking urine or trusting clear water. Treat water, and drink safe water regularly. | Evite erros comuns com água, como beber de cactos, beber urina ou confiar em água clara. Trate a água e beba água segura com regularidade.
+## family.babysitter-plan
+D: Leave clear emergency numbers, allergies, medicines, a meeting point and your whereabouts for whoever cares for your child. | Deixe números de emergência, alergias, remédios, ponto de encontro e onde você está para quem cuida do seu filho.
+## family.caregiver-at-home
+D: Care for someone ill when services are not available: keep them comfortable, hydrated and clean, watch them for changes and wash your hands well. | Cuide de alguém doente quando os serviços não estão disponíveis: mantenha-o confortável, hidratado e limpo, observe mudanças e lave bem as mãos.
+H: Get help if breathing is difficult, the person is confused or gets worse. | Peça ajuda se a respiração estiver difícil, a pessoa estiver confusa ou piorar.
+## family.children
+D: Keep children safe, informed and calm. Explain simply what is happening and what will happen, give them a role and keep them close. | Mantenha as crianças seguras, informadas e calmas. Explique de forma simples o que está acontecendo e o que vai acontecer, dê uma função a elas e fique perto.
+## family.disability
+D: Make sure help, devices and information work for everyone. Ask people what they need, plan exits and keep spare equipment and medicines ready. | Garanta que ajuda, equipamentos e informação funcionem para todos. Pergunte o que as pessoas precisam, planeje saídas e mantenha equipamentos e remédios reservas prontos.
+## family.elderly
+D: Plan help, medicines and exits for people who need more time. Check on them often and agree in advance who helps. | Planeje ajuda, remédios e saídas para quem precisa de mais tempo. Visite com frequência e combine antes quem ajuda.
+## family.family-communication
+D: Keep everyone informed, heard and calm. Agree on how to reach each other and a place to meet. | Mantenha todos informados, ouvidos e calmos. Combine como se comunicar e um lugar para se encontrar.
+## family.home-alone-kids
+D: Prepare children who are sometimes home alone: teach them the emergency number, door rules and who to call, and practise it. | Prepare as crianças que ficam sozinhas às vezes: ensine o número de emergência, regras da porta e a quem ligar e pratiquem.
+## family.livestock-basics
+D: Protect farm animals in an emergency with water, shelter and a safe place to move, and know ahead who can help move them. | Proteja animais de fazenda numa emergência com água, abrigo e um lugar seguro para mover, e saiba antes quem pode ajudar.
+## family.long-distance
+D: Stay in touch and help relatives who live far away: agree on a contact schedule and a backup way to reach each other. | Mantenha contato e ajude parentes distantes: combine horários de contato e uma forma reserva de se falarem.
+## family.pets
+D: Keep animals safe and ready to leave with you: carriers, leashes, food, water, medicines and papers. Not every shelter accepts pets, so ask ahead. | Mantenha os animais seguros e prontos para sair com você: transportadoras, coleiras, comida, água, remédios e documentos. Nem todo abrigo aceita animais, então pergunte antes.
+## family.pregnancy-baby
+D: Plan for the extra needs of pregnant women and babies: medicines, records, clean water, warmth and a way to reach care quickly. | Planeje as necessidades extras de gestantes e bebês: remédios, prontuário, água limpa, calor e um jeito de chegar rápido a atendimento.
+## family.teens
+D: Give teenagers a real role and clear information. Treat them as helpers, not as children, and listen to what they notice. | Dê aos adolescentes uma função real e informação clara. Trate-os como ajudantes, não como crianças, e ouça o que percebem.

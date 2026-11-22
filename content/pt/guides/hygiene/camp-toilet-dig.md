@@ -21,6 +21,8 @@ related: [hygiene.toilet, hygiene.handwashing-technique, water.camp-source-care]
 mistakes:
   - "Cavar perto de um riacho."
   - "Deixar dejetos na superfície."
+details:
+  - "Cave um buraco pequeno longe de água, trilhas e acampamento, enterre os dejetos e cubra com terra. Leve o papel de volta se as regras exigirem."
 review:
   date: 2026-11-19
   level: draft

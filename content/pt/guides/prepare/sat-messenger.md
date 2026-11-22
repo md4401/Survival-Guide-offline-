@@ -21,6 +21,8 @@ related: [comms.satellite-messenger, comms.emergency-beacon]
 mistakes:
   - "Apertar o SOS sem querer."
   - "Nunca testar."
+details:
+  - "Um aparelho de satélite funciona onde o celular não funciona. Compare recursos e custos de assinatura e aprenda a usar antes de precisar."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [prepare.hot-car-kit, prepare.winter-car, travel.car-breakdown]
 mistakes:
   - "Dirigir com sono."
   - "Pular a revisão do veículo."
+details:
+  - "Confira carro, rota e kit antes de sair: pneus, líquidos, luzes, estepe, água e carregador."
 review:
   date: 2026-11-19
   level: draft

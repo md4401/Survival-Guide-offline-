@@ -22,6 +22,8 @@ related: [scenario.blackout, comms.low-battery, prepare.evac-bag]
 mistakes:
   - "Relying only on phone lights."
   - "Using candles unattended."
+details:
+  - "Be ready for hours or days without electricity: lights, spare batteries, a radio, a charger, water and food that needs no cooking."
 review:
   date: 2026-11-19
   level: draft

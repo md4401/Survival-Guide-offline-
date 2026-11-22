@@ -22,6 +22,8 @@ related: [food.pantry-list, food.rationing]
 mistakes:
   - "Buying more than you need."
   - "Fighting over items."
+details:
+  - "Shop calmly and fairly when stores run low: buy what you need, not more, and leave some for others."
 review:
   date: 2026-11-19
   level: draft

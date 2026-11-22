@@ -21,6 +21,8 @@ related: [food.no-cook-meals, food.trek-meals]
 mistakes:
   - "Levar muita comida pesada."
   - "Esquecer alergias."
+details:
+  - "Escreva um cardápio simples, conte as refeições por dia e por pessoa e acrescente um pouco para imprevistos. Uma lista simples evita desperdício e falta."
 review:
   date: 2026-11-19
   level: draft

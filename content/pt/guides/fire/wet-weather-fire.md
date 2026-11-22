@@ -22,6 +22,10 @@ related: [fire.tinder, shelter.fire]
 mistakes:
   - "Pôr lenha úmida numa chama nova."
   - "Fazer o fogo em chão molhado."
+details:
+  - "Procure madeira seca sob árvores densas, dentro de troncos mortos em pé e sob troncos caídos. Racha a madeira molhada para chegar ao miolo seco."
+tips:
+  - "Faça o fogo sobre uma plataforma e proteja-o com uma lona bem acima das chamas."
 review:
   date: 2026-11-19
   level: draft

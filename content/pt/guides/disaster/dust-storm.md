@@ -22,6 +22,8 @@ related: [shelter.desert, shelter.car-sleep, firstaid.eye-injury]
 mistakes:
   - "Dirigir no meio dela."
   - "Deixar as luzes acesas na beira da pista."
+details:
+  - "Proteja a respiração com um pano sobre nariz e boca e fique parado até passar. Se estiver dirigindo, saia da pista e apague as luzes."
 review:
   date: 2026-11-19
   level: draft

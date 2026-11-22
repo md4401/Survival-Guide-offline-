@@ -21,6 +21,10 @@ related: [fire.safe-site, fire.fire-extinguish-camp]
 mistakes:
   - "Cavar em turfa ou raízes."
   - "Deixar brasas no buraco."
+details:
+  - "O buraco Dakota tem duas aberturas: uma para o fogo e um túnel que leva ar. Queima quente, gasta pouca lenha e esconde a luz."
+tips:
+  - "Escolha solo firme e bem drenado e nunca cave onde haja raízes ou turfa que possam queimar por baixo da terra."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,10 @@ materials: []
 related: [firstaid.sunburn, shelter.snow]
 mistakes:
   - "Going without eye protection on snow or water."
+details:
+  - "Strong glare can burn the eyes. Rest in a dark place, cover the eyes with cool cloths and avoid rubbing. Prevent it with proper dark glasses."
+help:
+  - "See a doctor if pain or poor vision does not go away."
 review:
   date: 2026-11-19
   level: draft

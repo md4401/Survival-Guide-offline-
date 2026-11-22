@@ -22,6 +22,10 @@ related: [firstaid.dehydration, scenario.lost]
 mistakes:
   - "Ignoring a bad headache and climbing on."
   - "Going up fast on the first days."
+details:
+  - "Headache, nausea, tiredness and poor sleep after going up fast can be altitude sickness. Rest, drink, do not go higher and go down if you do not improve."
+help:
+  - "Confusion, loss of balance, breathlessness at rest or a bubbling cough means go down now and get help."
 review:
   date: 2026-11-19
   level: draft

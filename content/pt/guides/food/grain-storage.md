@@ -22,6 +22,8 @@ related: [food.pantry-list, hygiene.pests]
 mistakes:
   - "Guardar em saco de papel em local úmido."
   - "Misturar grão novo e velho."
+details:
+  - "Guarde arroz, farinha e feijão em recipientes fechados, em lugar fresco e seco. Confira umidade, pragas e cheiro."
 review:
   date: 2026-11-19
   level: draft

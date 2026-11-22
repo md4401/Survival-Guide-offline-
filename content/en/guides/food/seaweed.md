@@ -21,6 +21,8 @@ related: [food.forage-rules, food.shellfish-caution]
 mistakes:
   - "Collecting beached seaweed."
   - "Eating large amounts."
+details:
+  - "Some seaweeds are food, but they can absorb pollution. Gather from clean water, learn which are safe from a local source and eat small amounts at first."
 review:
   date: 2026-11-19
   level: draft

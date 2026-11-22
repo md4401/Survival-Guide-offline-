@@ -27,6 +27,8 @@ timeline:
     - "Chame, sombra, sinal."
   "24h":
     - "Racione água e espere."
+details:
+  - "Fique com o veículo: é mais fácil de achar e dá abrigo. Deixe-o visível, racione a água e espere ajuda."
 review:
   date: 2026-11-19
   level: draft

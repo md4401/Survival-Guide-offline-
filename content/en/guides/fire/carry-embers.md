@@ -21,6 +21,8 @@ related: [fire.keep-overnight, fire.safe-site]
 mistakes:
   - "Packing embers with gear."
   - "Sealing it airtight."
+details:
+  - "Embers carried in a metal container with dry fuel can save a lot of effort, but they are also a fire risk. Carry them only in a closed non-flammable container, away from your pack and clothes."
 review:
   date: 2026-11-19
   level: draft

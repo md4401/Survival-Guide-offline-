@@ -21,6 +21,8 @@ related: [nature.night-in-woods, nav.night-navigation]
 mistakes:
   - "Sair da trilha à noite."
   - "Usar a luz fraca do celular."
+details:
+  - "Caminhar à noite evita o calor, mas aumenta o risco. Use boa luz, rota conhecida e companhia e ande mais devagar que de dia."
 review:
   date: 2026-11-19
   level: draft

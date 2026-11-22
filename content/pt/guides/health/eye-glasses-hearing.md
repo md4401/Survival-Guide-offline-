@@ -22,6 +22,8 @@ related: [family.disability, prepare.evac-bag]
 mistakes:
   - "Deixar óculos em lugares diferentes."
   - "Esquecer pilhas reservas."
+details:
+  - "Guarde óculos, aparelhos auditivos e pilhas extras na mochila de emergência. Sem eles, você pode não ver nem ouvir avisos."
 review:
   date: 2026-11-19
   level: draft

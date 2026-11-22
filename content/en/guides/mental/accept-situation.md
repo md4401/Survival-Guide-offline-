@@ -21,6 +21,8 @@ related: [mental.hope-purpose, mental.calm]
 mistakes:
   - "Denying the danger."
   - "Dwelling on blame."
+details:
+  - "Accepting what has happened lets you act instead of freezing. Name the facts, then choose the next small step."
 review:
   date: 2026-11-19
   level: draft

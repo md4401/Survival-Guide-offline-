@@ -21,6 +21,8 @@ related: [water.store, water.carrying]
 mistakes:
   - "Mixing treated with raw water."
   - "Dipping hands into the container."
+details:
+  - "Clean water becomes unsafe again in dirty containers. Wash hands, avoid touching the opening and clean bottles often."
 review:
   date: 2026-11-19
   level: draft

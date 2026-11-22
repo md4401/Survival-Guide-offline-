@@ -21,6 +21,8 @@ related: [nature.snake-avoidance, firstaid.snakebite]
 mistakes:
   - "Julgar o perigo pela cor ou forma."
   - "Pegar uma cobra \"morta\"."
+details:
+  - "Não confie na aparência para distinguir cobras perigosas. Trate toda cobra como perigosa, mantenha a distância e nunca manuseie uma."
 review:
   date: 2026-11-19
   level: draft

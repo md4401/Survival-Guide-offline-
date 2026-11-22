@@ -25,6 +25,8 @@ materials: []
 related: [firstaid.bleeding, firstaid.hypothermia, water.find]
 mistakes:
   - "Repeating tips without checking a source."
+details:
+  - "Some old beliefs make emergencies worse. Check advice against reliable sources, and when in doubt call emergency services."
 review:
   date: 2026-11-19
   level: draft

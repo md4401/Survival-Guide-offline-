@@ -21,6 +21,8 @@ related: [prepare.contact-card, family.family-communication]
 mistakes:
   - "Depender só do celular."
   - "Deixar desatualizado."
+details:
+  - "Leve informações importantes caso não consiga falar: contatos de emergência, alergias, remédios e detalhes da viagem."
 review:
   date: 2026-11-19
   level: draft

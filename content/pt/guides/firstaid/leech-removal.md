@@ -21,6 +21,8 @@ related: [nature.leeches-insects, firstaid.bites]
 mistakes:
   - "Queimar a sanguessuga."
   - "Puxar com força."
+details:
+  - "Deslize a unha sob a ponta da boca e solte a sanguessuga, depois limpe o local e cubra. O sangramento pode durar um tempo."
 review:
   date: 2026-11-19
   level: draft

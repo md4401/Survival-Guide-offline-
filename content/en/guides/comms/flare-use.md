@@ -22,6 +22,10 @@ related: [comms.signals, shelter.fire]
 mistakes:
   - "Firing flares when nobody can see them."
   - "Pointing them at people."
+details:
+  - "Use a flare only when you can be seen, such as when you hear or see a helicopter or boat. Hold it downwind and away from your body."
+help:
+  - "Flares cause fires and burns. Never use one in dry vegetation."
 review:
   date: 2026-11-19
   level: draft

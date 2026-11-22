@@ -27,6 +27,8 @@ timeline:
     - "Agasalhe-se e isole."
   "24h":
     - "Reaqueça-se e descanse antes de se mover."
+details:
+  - "O deserto esfria rápido depois do pôr do sol. Vista camadas antes de esfriar, fique fora do vento e isole-se do chão."
 review:
   date: 2026-11-19
   level: draft

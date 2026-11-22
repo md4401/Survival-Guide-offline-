@@ -24,6 +24,10 @@ related: [comms.signals, shelter.fire]
 mistakes:
   - "Acender sinais sob árvores."
   - "Deixar o fogo sem vigilância."
+details:
+  - "Faça os socorristas notarem você de longe. Acrescente folhas verdes ao fogo para fumaça grossa de dia e use uma chama viva à noite."
+help:
+  - "Mantenha o fogo controlado e nunca o deixe sozinho."
 review:
   date: 2026-11-19
   level: draft

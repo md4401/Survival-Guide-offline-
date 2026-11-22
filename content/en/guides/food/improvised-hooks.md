@@ -21,6 +21,8 @@ related: [food.fishing-basics, food.fish-handling]
 mistakes:
   - "Casting without checking the area."
   - "Ignoring fishing laws when not in danger."
+details:
+  - "Hooks and lines can be made from small items such as pins, wire or thorns. They catch less than real gear, so use them only when you must."
 review:
   date: 2026-11-19
   level: draft

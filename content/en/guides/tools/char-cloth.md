@@ -21,6 +21,8 @@ related: [fire.ferro-rod, fire.tinder]
 mistakes:
   - "Opening the tin while hot."
   - "Using synthetic cloth."
+details:
+  - "Charred cotton catches sparks very easily. Make it in a closed tin with a small vent, and keep it dry in a sealed container."
 review:
   date: 2026-11-19
   level: draft

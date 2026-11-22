@@ -21,6 +21,10 @@ related: [shelter.snow, disaster.avalanche]
 mistakes:
   - "Sleeping in a deep tree well."
   - "Lying on bare snow."
+details:
+  - "The hollow around the base of a snow-covered evergreen can shield you from wind. Check the snow for stability, since snow can drop from branches."
+help:
+  - "Beware of tree wells that are deep: you can get stuck. Never go near them alone."
 review:
   date: 2026-11-19
   level: draft

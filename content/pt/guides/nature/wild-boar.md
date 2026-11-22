@@ -21,6 +21,8 @@ related: [nature.large-animals, nature.food-storage-animals]
 mistakes:
   - "Encurralar o animal."
   - "Aproximar-se dos filhotes."
+details:
+  - "Mantenha distância, nunca fique entre a mãe e os filhotes e recue devagar. Javalis são mais perigosos quando encurralados."
 review:
   date: 2026-11-19
   level: draft

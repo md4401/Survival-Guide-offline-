@@ -21,6 +21,8 @@ related: [comms.signals, tools.headlamp-care]
 mistakes:
   - "Wasting light on empty sky."
   - "Leaving the torch on."
+details:
+  - "A light can be seen for a long way in the dark. Flash it in groups of three, and keep the beam pointed toward the area where help may be."
 review:
   date: 2026-11-19
   level: draft

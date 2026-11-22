@@ -21,6 +21,8 @@ related: [shelter.tent-condensation, tools.waterproofing]
 mistakes:
   - "Levar roupa molhada para o saco de dormir."
   - "Cozinhar na barraca."
+details:
+  - "Guarde um conjunto seco de roupas só para dormir, cozinhe sob cobertura e ventile a barraca. Ordem e um canto seco importam mais que rapidez em tempo molhado."
 review:
   date: 2026-11-19
   level: draft

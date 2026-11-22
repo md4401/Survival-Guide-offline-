@@ -21,6 +21,10 @@ related: [food.improvised-stove, fire.safe-site]
 mistakes:
   - "Usar lata pintada ou revestida."
   - "Mover quente."
+details:
+  - "O fogareiro de lata protege a chama do vento e concentra o calor sob uma panela pequena. Faça furos de ar na base e uma boa abertura no topo para a panela."
+tips:
+  - "Trate o metal cortado com cuidado, pois as bordas cortam, e use só ao ar livre."
 review:
   date: 2026-11-19
   level: draft

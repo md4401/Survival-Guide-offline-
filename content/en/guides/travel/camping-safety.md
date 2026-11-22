@@ -22,6 +22,8 @@ related: [shelter.camp-setup, shelter.tent, fire.forest-safety]
 mistakes:
   - "Leaving food in the tent."
   - "Camping in a gully."
+details:
+  - "Camp safely and leave no trace: choose a safe spot, keep a clean camp and put the fire out completely."
 review:
   date: 2026-11-19
   level: draft

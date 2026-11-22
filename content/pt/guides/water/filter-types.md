@@ -21,6 +21,8 @@ related: [water.diy-filter, water.chemical-label, water.boil-how]
 mistakes:
   - "Usar filtro congelado."
   - "Confiar em água de esgoto."
+details:
+  - "Filtros removem muitos germes, mas nem todos, e alguns não removem vírus. Veja o que o seu cobre e acrescente fervura ou tratamento químico se tiver dúvida."
 review:
   date: 2026-11-19
   level: draft

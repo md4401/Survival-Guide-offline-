@@ -21,6 +21,10 @@ related: [firstaid.dehydration, firstaid.poisoning]
 mistakes:
   - "Beber muito de uma vez."
   - "Ignorar possível intoxicação."
+details:
+  - "Descanse e tome líquidos devagar, aos poucos. Lave bem as mãos para não espalhar a doença."
+help:
+  - "Procure ajuda se houver sangue, dor forte, sinais de desidratação ou se durar muito."
 review:
   date: 2026-11-19
   level: draft

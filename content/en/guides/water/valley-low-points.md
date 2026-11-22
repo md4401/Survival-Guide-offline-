@@ -21,6 +21,8 @@ related: [water.find, water.find-signs]
 mistakes:
   - "Climbing uphill for water."
   - "Drinking from stagnant pools."
+details:
+  - "Water runs downhill and collects in valleys, hollows and the base of cliffs. Search there first, but stay careful of flooding in narrow places."
 review:
   date: 2026-11-19
   level: draft

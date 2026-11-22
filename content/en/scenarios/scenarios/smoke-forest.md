@@ -27,6 +27,8 @@ timeline:
     - "Leave the smoke and breathe slowly."
   "24h":
     - "Rest and check your breathing."
+details:
+  - "Heavy smoke makes your eyes burn and breathing harder. Move away from the smoke, cover your nose and mouth with a damp cloth and follow the evacuation route."
 review:
   date: 2026-11-19
   level: draft

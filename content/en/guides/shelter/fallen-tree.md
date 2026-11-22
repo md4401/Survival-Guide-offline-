@@ -21,6 +21,10 @@ related: [shelter.debris-hut, shelter.lean-to]
 mistakes:
   - "Sheltering under a hanging trunk."
   - "Skipping the ground bed."
+details:
+  - "A big fallen trunk gives a ready wall. Lean branches on it and cover them with leaves or bark to make a sloped roof."
+help:
+  - "Check that the trunk is stable and that there are no dead branches overhead."
 review:
   date: 2026-11-19
   level: draft

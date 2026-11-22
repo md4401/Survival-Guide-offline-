@@ -21,6 +21,8 @@ related: [shelter.windproof-camp, weather.wind-signs]
 mistakes:
   - "Abertura voltada ao vento."
   - "Montar ao pé de uma encosta."
+details:
+  - "Vire a abertura contra o vento e a chuva e longe de declives por onde a água corre. No frio, o sol da manhã na entrada ajuda a aquecer cedo."
 review:
   date: 2026-11-19
   level: draft

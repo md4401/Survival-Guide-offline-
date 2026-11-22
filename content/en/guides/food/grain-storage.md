@@ -22,6 +22,8 @@ related: [food.pantry-list, hygiene.pests]
 mistakes:
   - "Storing in paper bags in a damp place."
   - "Mixing new and old grain."
+details:
+  - "Keep rice, flour and beans in sealed containers in a cool, dry place. Check them for moisture, pests and smell."
 review:
   date: 2026-11-19
   level: draft

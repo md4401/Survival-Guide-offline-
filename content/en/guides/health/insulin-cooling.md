@@ -22,6 +22,8 @@ related: [health.chronic-conditions, prepare.medicines]
 mistakes:
   - "Putting it directly on ice."
   - "Using medicine that looks changed."
+details:
+  - "Some medicines are sensitive to heat. Check the label, keep them cool and out of the sun, and ask a pharmacist how long they last without a fridge."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,8 @@ timeline:
     - "Pare e ache direção pelo sol."
   "24h":
     - "Fique ou siga uma feição segura."
+details:
+  - "Se sua ferramenta de navegação foi perdida, quebrou ou está errada, pare e use pontos de referência, o sol e o mapa. Não adivinhe: volte ao último ponto conhecido."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,10 @@ related: [firstaid.snakebite, firstaid.insect-stings]
 mistakes:
   - "Cutting the bite."
   - "Ignoring a painful bite."
+details:
+  - "Shake out boots, clothing and bedding, wear gloves when moving wood and rocks, and watch where you put your hands."
+help:
+  - "Seek care after a bite with severe pain, spreading symptoms or a spider you cannot identify."
 review:
   date: 2026-11-19
   level: draft

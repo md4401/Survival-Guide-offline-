@@ -27,6 +27,8 @@ timeline:
     - "Check in and brief."
   "24h":
     - "Rest and debrief."
+details:
+  - "If asked to help search for someone missing, follow the organiser, stay in your team and do not go off alone."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [tools.cordage-uses, tools.lashing]
 mistakes:
   - "Skipping the strength test."
   - "Using it for safety lines."
+details:
+  - "Strong cord can be twisted from bark, grass or roots. Use dead, pliable fibre, twist two strands in opposite directions and test it before use."
 review:
   date: 2026-11-19
   level: draft

@@ -1,0 +1,299 @@
+## comms.bright-markers
+D: Bright colours stand out in forest, snow and rock. Lay out bright clothing or gear in an open place, in a large shape. | Cores vivas se destacam na floresta, na neve e na rocha. Estenda roupas ou equipamentos vivos num local aberto, em formato grande.
+## comms.cell-signal-tips
+D: Height and open views often help. Move to a high point with a clear view, hold the phone up and try a text message, which needs less signal than a call. | Altura e visão aberta costumam ajudar. Vá a um ponto alto com visão livre, levante o celular e tente uma mensagem de texto, que precisa de menos sinal que uma ligação.
+## comms.check-in-schedule
+D: Agreed check-in times let others know you are safe. Tell them when you will contact them and when they should raise the alarm. | Horários combinados de contato avisam aos outros que você está bem. Diga quando vai falar com eles e quando devem dar o alarme.
+## comms.emergency-beacon
+D: A personal locator beacon calls rescuers when you are far from any signal. Register it, keep its view of the sky clear and use it only for real emergencies. | Um localizador pessoal chama socorro quando você está longe de qualquer sinal. Registre-o, mantenha a visão do céu livre e use só em emergências reais.
+## comms.flare-use
+D: Use a flare only when you can be seen, such as when you hear or see a helicopter or boat. Hold it downwind and away from your body. | Use um sinalizador só quando puderem ver você, como ao ouvir ou ver um helicóptero ou barco. Segure-o a favor do vento e longe do corpo.
+H: Flares cause fires and burns. Never use one in dry vegetation. | Sinalizadores causam incêndios e queimaduras. Nunca use em vegetação seca.
+## comms.ham-radio-basics
+D: Two-way radio lets you talk with nearby people when phones do not work. Check the rules in your area and learn how to call for help on the right channel. | O rádio de duas vias permite falar com pessoas próximas quando os telefones não funcionam. Veja as regras da sua região e aprenda a pedir ajuda no canal certo.
+## comms.light-signals-night
+D: A light can be seen for a long way in the dark. Flash it in groups of three, and keep the beam pointed toward the area where help may be. | Uma luz pode ser vista de muito longe no escuro. Pisque em grupos de três e aponte o feixe para onde a ajuda pode estar.
+## comms.meeting-point
+D: Agree on a meeting point and a check-in plan so you can find each other and report you are safe when networks fail. | Combine um ponto de encontro e um jeito de avisar para se encontrarem e informarem que estão bem quando as redes falham.
+## comms.phone-sos
+D: Set up your phone so it can help in an emergency: emergency contacts, medical information, location sharing and the emergency call shortcut. | Configure o celular para ajudar numa emergência: contatos de emergência, informações médicas, compartilhamento de localização e o atalho de chamada de emergência.
+## comms.radio-emergency
+D: Short-range radios can reach nearby people when phones fail. Agree on a channel, keep messages short and take turns to talk. | Rádios de curto alcance chegam a pessoas próximas quando os telefones falham. Combine um canal, mantenha mensagens curtas e revezem a fala.
+## comms.radio
+D: A battery or crank radio brings official information when networks fail. Keep spare batteries and tune to the local emergency channel. | Um rádio a pilha ou manivela traz informação oficial quando as redes falham. Guarde pilhas extras e sintonize o canal local de emergência.
+## comms.rescue-meeting
+D: Help the team find you and know what to do: stay visible, follow their instructions and tell them who is hurt and what happened. | Ajude a equipe a achar você e saiba o que fazer: fique visível, siga as instruções e diga quem está ferido e o que aconteceu.
+## comms.satellite-messenger
+D: A satellite messenger sends messages and an SOS from places with no phone signal. Test it before the trip and keep it with a clear view of the sky. | Um mensageiro por satélite envia mensagens e SOS de lugares sem sinal de celular. Teste antes da viagem e mantenha-o com vista livre do céu.
+## comms.smoke-signals
+D: Make rescuers notice you from far away. Add green leaves to a fire for thick smoke by day, and use a bright flame by night. | Faça os socorristas notarem você de longe. Acrescente folhas verdes ao fogo para fumaça grossa de dia e use uma chama viva à noite.
+H: Keep the fire contained and never leave it unattended. | Mantenha o fogo controlado e nunca o deixe sozinho.
+## comms.sound-signals
+D: A whistle carries farther than a shout and takes less effort. Three blasts is the common signal for help. | Um apito vai mais longe que um grito e cansa menos. Três apitos é o sinal comum de socorro.
+## comms.text-first
+D: Use short messages when networks are busy. A text can get through when a call cannot, and it saves battery. | Use mensagens curtas quando as redes estão congestionadas. Um texto pode passar quando uma ligação não passa e economiza bateria.
+## curiosities.start
+D: Short facts about the planet, weather and navigation make learning easy and fun. Use them to start conversations and practise noticing. | Fatos curtos sobre o planeta, o clima e a navegação tornam aprender fácil e divertido. Use-os para puxar conversa e treinar a observação.
+## curiosities.survival-stories
+D: Real survivors often did simple things right: stayed calm, kept warm, stayed visible and worked as a group. These stories show patterns you can learn from. | Sobreviventes reais costumam ter feito coisas simples certas: manter a calma, ficar aquecidos, ficar visíveis e trabalhar em grupo. Essas histórias mostram padrões dos quais se pode aprender.
+## disaster.drought
+D: Use less water, protect your supply and look for safe sources, and treat water you collect. Follow local water rules. | Use menos água, proteja seu abastecimento e procure fontes seguras e trate a água que coletar. Siga as regras locais de uso.
+## disaster.dust-storm
+D: Protect your breathing with a cloth over nose and mouth and stay put until it passes. If you are driving, pull off the road and turn the lights off. | Proteja a respiração com um pano sobre nariz e boca e fique parado até passar. Se estiver dirigindo, saia da pista e apague as luzes.
+## disaster.hurricane-aftermath
+D: After a hurricane or cyclone, stay safe from damage, floods and power lines. Do not drive through water and treat all fallen lines as live. | Depois de um furacão ou ciclone, mantenha-se longe de danos, enchentes e fios. Não dirija na água e trate todo fio caído como energizado.
+## disaster.ice-storm
+D: Stay safe from ice, falling branches and power cuts. Stay indoors, keep warm and avoid walking or driving on ice. | Fique a salvo do gelo, de galhos caindo e de quedas de energia. Fique em casa, mantenha-se aquecido e evite andar ou dirigir sobre gelo.
+## disaster.sinkhole
+D: Warning signs include cracks, sagging ground and tilting trees or fences. If the ground gives way, move back, warn others and call emergency services. | Sinais de alerta incluem rachaduras, afundamento do chão e árvores ou cercas inclinadas. Se o chão ceder, afaste-se, avise os outros e ligue para a emergência.
+## disaster.urban-heat
+D: Stay cool, hydrated and check on others. Stay indoors in the hottest hours, wear light clothes and use cool water on skin. | Mantenha-se fresco e hidratado e veja como os outros estão. Fique dentro nas horas mais quentes, use roupas leves e água fresca na pele.
+## disaster.volcano
+D: Protect yourself from ash with a mask or damp cloth and goggles, and follow evacuation routes. Stay indoors if told to and seal gaps. | Proteja-se das cinzas com máscara ou pano úmido e óculos e siga as rotas de evacuação. Fique dentro se mandarem e vede frestas.
+## disaster.wild-animals
+D: Avoid encounters by keeping your distance, and react calmly if one happens: do not run, back away and give the animal a way out. | Evite encontros mantendo distância e reaja com calma se acontecer: não corra, recue e dê ao animal uma saída.
+## energy.battery-types
+D: Know which batteries to keep and how to store them. Keep spares dry and cool, do not mix old and new and remove them from devices not in use. | Saiba quais pilhas guardar e como armazená-las. Mantenha reservas secas e frescas, não misture velhas e novas e retire-as de aparelhos sem uso.
+## energy.fuel-storage
+D: Store fuel for stoves and generators in approved containers, outdoors, away from heat, flames and living space, and out of reach of children. | Guarde combustível de fogareiros e geradores em recipientes aprovados, ao ar livre, longe de calor, chamas e áreas de convivência e fora do alcance de crianças.
+## energy.lanterns-candles
+D: Light your home safely during a power cut. Prefer battery lanterns, and if you use candles keep them on stable holders away from anything that burns. | Ilumine a casa com segurança numa queda de energia. Prefira lanternas a pilha e, se usar velas, deixe em suportes estáveis longe de qualquer coisa que queime.
+## energy.power-bank-care
+D: Make batteries last and avoid fires. Do not leave them in heat, do not use damaged ones and charge them on a safe surface. | Faça as baterias durarem e evite incêndios. Não as deixe no calor, não use as danificadas e carregue em superfície segura.
+## energy.solar-charger
+D: Charge phones and lights from sunlight. Point the panel at the sun, keep it clean and charge a power bank first so you have energy at night. | Carregue celulares e luzes com luz solar. Aponte o painel para o sol, mantenha-o limpo e carregue primeiro um carregador portátil para ter energia à noite.
+## prepare.apartment-prep
+D: Prepare when you have little space and many neighbours: know the exits and stairs, keep a kit by the door and agree with neighbours how to help. | Prepare-se quando há pouco espaço e muitos vizinhos: saiba as saídas e escadas, deixe um kit perto da porta e combine com os vizinhos como ajudar.
+## prepare.bags-per-person
+D: Give each family member their own light bag with water, a light, a whistle, copies of papers and any medicines. | Dê a cada membro da família sua própria mochila leve com água, luz, apito, cópias de documentos e remédios.
+## prepare.boat-kit
+D: Carry the basics for water emergencies: life jackets, a signalling device, a radio or phone in a waterproof case, a bailer and a first aid kit. | Leve o básico para emergências na água: coletes, um sinalizador, rádio ou celular em capa à prova d'água, balde e kit de primeiros socorros.
+## prepare.cash-documents
+D: Be ready when cards, banks and networks stop working: keep some cash in small notes and copies of key papers in a waterproof bag. | Esteja pronto para quando cartões, bancos e redes pararem: tenha algum dinheiro em notas pequenas e cópias de documentos num saco impermeável.
+## prepare.community-plan
+D: Work with neighbours so a street network can help in an emergency: share contacts, skills and tools, and know who needs extra help. | Trabalhe com os vizinhos para que a rua forme uma rede de ajuda: troquem contatos, habilidades e ferramentas e saibam quem precisa de ajuda extra.
+## prepare.contact-card
+D: Carry key details on paper in case your phone fails: names, numbers, allergies, medicines and blood type if you know it. | Leve detalhes importantes no papel caso o celular falhe: nomes, números, alergias, remédios e tipo sanguíneo se souber.
+## prepare.drill
+D: Practise leaving home and meeting up, so everyone knows what to do. Do it at different times and fix what did not work. | Pratiquem sair de casa e se encontrar, para que todos saibam o que fazer. Façam em horários diferentes e corrijam o que não funcionou.
+## prepare.emergency-contacts-trek
+D: Carry key information in case you cannot speak: emergency contacts, allergies, medicines and your trip details. | Leve informações importantes caso não consiga falar: contatos de emergência, alergias, remédios e detalhes da viagem.
+## prepare.evac-bag
+D: Have a light bag ready to leave in minutes: water, food, a light, a charger, documents, medicines and warm clothes. Keep it by the door. | Tenha uma mochila leve pronta para sair em minutos: água, comida, luz, carregador, documentos, remédios e roupas quentes. Deixe perto da porta.
+## prepare.family-plan
+D: Agree in advance on how to get out, where to meet and how to stay in touch. Write it down, share it and review it regularly. | Combine antes como sair, onde se encontrar e como manter contato. Escreva, compartilhe e revise com regularidade.
+## prepare.first-aid-kit
+D: Pack the basics for cuts, burns and sprains, and add medicines your family needs. Check it regularly and replace what is used or expired. | Guarde o básico para cortes, queimaduras e torções e acrescente remédios de que sua família precisa. Confira com regularidade e reponha o que for usado ou vencer.
+## prepare.fitness-for-trek
+D: Fitness reduces accidents and tiredness. Build up walking with a loaded pack gradually before the trip. | Boa forma física reduz acidentes e cansaço. Aumente aos poucos as caminhadas com a mochila carregada antes da viagem.
+## prepare.footwear-choice
+D: Good footwear prevents blisters and sprains. Choose a fit with room for socks, break them in before the trip and match them to the terrain. | Bom calçado previne bolhas e torções. Escolha um que caiba com meias, amacie-o antes da viagem e combine com o terreno.
+## prepare.home-checklist
+D: Know where to cut gas, power and water, and fix common risks such as loose shelves, blocked exits and old wiring. | Saiba onde cortar gás, energia e água e corrija riscos comuns como prateleiras soltas, saídas bloqueadas e fiação velha.
+## prepare.hot-car-kit
+D: Be ready if your car breaks down in heat: water, shade, a hat, a phone charger and a way to signal for help. | Esteja pronto para o caso de o carro quebrar no calor: água, sombra, chapéu, carregador de celular e um jeito de pedir ajuda.
+## prepare.insurance-docs
+D: Keep copies of papers you need after a disaster, such as insurance, deeds and IDs, in a waterproof bag and in a safe cloud or with someone you trust. | Guarde cópias de papéis de que precisará após um desastre, como seguros, escrituras e documentos, num saco impermeável e em local seguro ou com alguém de confiança.
+## prepare.medicines
+D: Keep what you need on hand and know when it expires. Rotate supplies, store them as the label says and keep a list. | Tenha à mão o que precisa e saiba quando vence. Faça rodízio dos suprimentos, guarde como diz o rótulo e mantenha uma lista.
+## prepare.office-kit
+D: Keep a small kit where you spend your day: water, snacks, a light, a charger, comfortable shoes and a list of contacts. | Mantenha um kit pequeno onde você passa o dia: água, lanches, luz, carregador, sapatos confortáveis e lista de contatos.
+## prepare.pack-weight
+D: Weight tires you and raises injury risk. Take only what you need, put heavy items close to your back and check the pack fit. | O peso cansa e aumenta o risco de lesões. Leve só o necessário, coloque itens pesados perto das costas e confira o ajuste da mochila.
+## prepare.power-outage-kit
+D: Be ready for hours or days without electricity: lights, spare batteries, a radio, a charger, water and food that needs no cooking. | Esteja pronto para horas ou dias sem eletricidade: luzes, pilhas reservas, rádio, carregador, água e comida que não precise cozinhar.
+## prepare.sat-messenger
+D: A satellite device works where phones do not. Compare features and subscription costs, and learn to use it before you need it. | Um aparelho de satélite funciona onde o celular não funciona. Compare recursos e custos de assinatura e aprenda a usar antes de precisar.
+## prepare.school-kit
+D: Prepare children and school for an emergency: contacts, pickup rules, a small kit and practice drills. | Prepare crianças e escola para uma emergência: contatos, regras de retirada, um kit pequeno e treinos.
+## prepare.seasonal-checks
+D: Prepare your home and kit for the weather that is coming: check heating, drains, roofs and supplies when the season changes. | Prepare a casa e o kit para o tempo que vem: confira aquecimento, calhas, telhados e suprimentos na troca de estação.
+## prepare.skill-checklist
+D: Check which skills you have and which to learn, such as first aid, navigation, fire and water treatment. Practise them. | Veja quais habilidades você tem e quais aprender, como primeiros socorros, navegação, fogo e tratamento de água. Pratique.
+## prepare.trek-checklist
+D: Check the route and weather, test gear, tell someone your plan and check the list before you go. | Confira rota e tempo, teste o equipamento, avise alguém do seu roteiro e revise a lista antes de sair.
+## prepare.water-storage
+D: Keep enough safe water for your household in clean, food-safe containers with lids, in a cool, dark place, and replace it regularly. | Mantenha água segura suficiente para sua casa em recipientes limpos, próprios para alimentos, com tampa, em local fresco e escuro, e troque-a regularmente.
+## prepare.weather-gear-check
+D: Gear fails when you least expect it. Check zips, seams and waterproofing before each trip and repair or replace what is worn. | O equipamento falha quando menos se espera. Confira zíperes, costuras e impermeabilização antes de cada viagem e conserte ou troque o que estiver gasto.
+## prepare.winter-car
+D: Be ready if you are stuck on a cold road: blankets, warm clothes, water, snacks, a shovel, a light and a charger. | Esteja pronto se ficar preso numa estrada fria: cobertores, roupas quentes, água, lanches, uma pá, luz e carregador.
+## security.home-security
+D: Make your home harder to break into during a crisis: lock doors and windows, light entrances and know your neighbours. | Dificulte a invasão da casa numa crise: tranque portas e janelas, ilumine as entradas e conheça os vizinhos.
+## security.personal-safety
+D: Reduce your risk of crime and harm when things are unsettled: stay with others, avoid risky places and trust your instincts. | Reduza o risco de crimes e danos quando as coisas estão instáveis: fique com outras pessoas, evite lugares arriscados e confie nos seus instintos.
+## security.protect-valuables
+D: Keep important items safe from theft, loss and damage: copies of papers, a small safe place and a list of what you own. | Mantenha itens importantes protegidos de roubo, perda e dano: cópias de documentos, um lugar pequeno e seguro e uma lista do que você tem.
+## security.scams-crisis
+D: Avoid scams that appear after disasters. Do not pay in advance, do not share codes and check offers and charities through official channels. | Evite golpes que surgem após desastres. Não pague adiantado, não compartilhe códigos e confira ofertas e instituições por canais oficiais.
+## travel.bear-safety
+D: Avoid bad encounters with large wild animals: make noise, keep food sealed and give animals space. | Evite encontros ruins com animais selvagens grandes: faça barulho, mantenha comida vedada e dê espaço aos animais.
+## travel.camping-safety
+D: Camp safely and leave no trace: choose a safe spot, keep a clean camp and put the fire out completely. | Acampe com segurança e sem deixar rastro: escolha um local seguro, mantenha o acampamento limpo e apague o fogo por completo.
+## travel.desert-driving
+D: Prepare for a breakdown far from help: carry extra water, tell someone your route and stay with the vehicle if you break down. | Prepare-se para uma pane longe de ajuda: leve água extra, avise alguém da rota e fique com o veículo se quebrar.
+## travel.flat-tire
+D: Change a wheel safely on a flat, firm spot with the handbrake on and hazard lights on. Loosen the nuts before you lift the car. | Troque a roda com segurança num local plano e firme, com freio de mão e pisca-alerta ligados. Afrouxe as porcas antes de levantar o carro.
+## travel.hiking-safety
+D: Walk safely and come home on time: tell someone your route, check the weather and carry water, a light and a map. | Ande com segurança e volte no horário: avise alguém da rota, veja o tempo e leve água, luz e mapa.
+## travel.lost-passport
+D: Get documents replaced when you are abroad: report the loss to local police and contact your embassy or consulate. | Substitua documentos quando estiver no exterior: registre a perda na polícia local e fale com sua embaixada ou consulado.
+## travel.road-trip-prep
+D: Check the car, route and kit before you leave: tyres, fluids, lights, a spare, water and a charger. | Confira carro, rota e kit antes de sair: pneus, líquidos, luzes, estepe, água e carregador.
+## urban.atm-down
+D: Manage money when payments do not work: keep some cash, make a list of essentials and shop calmly. | Administre o dinheiro quando os pagamentos não funcionam: tenha algum dinheiro vivo, faça lista do essencial e compre com calma.
+## urban.basement-flood
+D: Handle a flooded basement without risking electric shock: do not enter if water covers outlets or appliances, and turn off power from a dry place if it is safe. | Lide com um porão alagado sem risco de choque: não entre se a água cobrir tomadas ou aparelhos e desligue a energia de um lugar seco se for seguro.
+## urban.bridge-tunnel
+D: React to an accident, fire or flooding in a tunnel or on a bridge by leaving the vehicle if told to, moving to exits and calling emergency services. | Reaja a acidente, fogo ou alagamento em túnel ou ponte saindo do veículo se mandarem, indo às saídas e chamando a emergência.
+## urban.night-blackout-city
+D: Stay safe in the dark when the whole city loses power: use a light, stay inside if you can and avoid candles near flammable things. | Fique seguro no escuro quando toda a cidade perde energia: use uma luz, fique dentro se puder e evite velas perto de coisas inflamáveis.
+## urban.power-outage-apartment
+D: Handle a power cut when you live in a tall building: use the stairs with a light, check on neighbours and keep water and a charger handy. | Lide com falta de energia em prédio alto: use a escada com uma luz, veja como estão os vizinhos e mantenha água e carregador à mão.
+## urban.public-transport-disruption
+D: Get home or to safety when buses and trains stop: stay calm, check official updates and choose a safe route or wait point. | Chegue em casa ou a um lugar seguro quando ônibus e trens param: mantenha a calma, veja atualizações oficiais e escolha uma rota ou ponto de espera seguro.
+## urban.shortage-shopping
+D: Shop calmly and fairly when stores run low: buy what you need, not more, and leave some for others. | Compre com calma e justiça quando as lojas ficam com pouco: leve o que precisa, não mais, e deixe para os outros.
+## weather.cloud-types
+D: Use clouds to see how the weather may change. Towering dark clouds warn of storms, and high thin clouds may come before a change. | Use as nuvens para ver como o tempo pode mudar. Nuvens altas e escuras avisam de tempestades, e nuvens finas e altas podem vir antes de uma mudança.
+## weather.coastal-weather
+D: Wind, tide and fog change quickly by the sea. Check forecasts and tide times and carry a layer for wind. | Vento, maré e neblina mudam rápido à beira-mar. Veja previsões e horários de maré e leve uma camada contra o vento.
+## weather.fog
+D: Move safely, or wait, when visibility drops. Slow down, stay together and use a light and a compass. | Mova-se com segurança, ou espere, quando a visibilidade cai. Reduza o ritmo, fiquem juntos e use luz e bússola.
+## weather.hail
+D: Protect yourself from hail by covering your head and getting under solid shelter. In a car, stop away from trees and cover your face from windows. | Proteja-se do granizo cobrindo a cabeça e indo para um abrigo firme. Num carro, pare longe de árvores e proteja o rosto das janelas.
+## weather.monsoon-season
+D: Prepare for weeks of heavy rain: keep drains clear, keep dry food and water and know the flood-risk routes. | Prepare-se para semanas de chuva forte: mantenha os ralos limpos, tenha comida seca e água e conheça as rotas de risco de enchente.
+## weather.mountain-weather
+D: Mountain weather can change within an hour. Start early, carry layers and be ready to turn back. | O tempo na montanha pode mudar em uma hora. Comece cedo, leve camadas e esteja pronto para voltar.
+## weather.offline-forecast
+D: Check before leaving and know the signs for yourself: wind shifts, clouds and pressure changes can warn of a change. | Veja antes de sair e conheça os sinais por conta própria: mudanças de vento, nuvens e pressão podem avisar de uma virada.
+## weather.rain-on-trail
+D: Rain makes trails slippery and cold. Slow down, keep dry layers and avoid crossing swollen streams. | A chuva deixa as trilhas escorregadias e frias. Reduza o ritmo, mantenha camadas secas e evite cruzar riachos cheios.
+## weather.read-sky
+D: Spot signs of a coming storm and decide early. Fast-building clouds, a sudden wind change and a falling temperature all call for shelter. | Perceba sinais de uma tempestade chegando e decida cedo. Nuvens crescendo rápido, mudança súbita de vento e queda de temperatura pedem abrigo.
+## weather.sun-protection
+D: Sun burns skin and eyes, especially at altitude and on water or snow. Wear a hat, sunglasses and sunscreen and seek shade at midday. | O sol queima pele e olhos, sobretudo em altitude, na água e na neve. Use chapéu, óculos escuros e protetor e procure sombra ao meio-dia.
+## weather.temperature-extremes
+D: Prepare clothing, shelter and checks for very hot or cold days, and look after people who are more at risk. | Prepare roupas, abrigo e verificações para dias muito quentes ou frios e cuide de quem corre mais risco.
+## weather.using-heat-index
+D: Use temperature and humidity to judge heat danger. Humid air stops sweat from cooling you, so it feels hotter than the number. | Use temperatura e umidade para avaliar o perigo do calor. O ar úmido impede o suor de refrescar, então parece mais quente que o número.
+## weather.using-wind-chill
+D: Judge how cold it really feels on skin. Wind makes cold air feel colder, so dress for the wind chill, not only the temperature. | Avalie quanto frio realmente se sente na pele. O vento faz o ar frio parecer mais frio, então vista-se para a sensação térmica, não só para a temperatura.
+## weather.wind-signs
+D: Notice wind shifts that warn of a front or storm. A steady change in direction or a sudden calm can mean weather is on the way. | Perceba mudanças de vento que avisam de uma frente ou tempestade. Uma troca constante de direção ou uma calmaria súbita podem indicar mudança de tempo.
+## scenario.atv-accident
+D: Make the scene safe, check breathing and bleeding and call for help. Do not move the rider unless there is danger, since there may be neck or back injury. | Deixe o local seguro, veja respiração e sangramento e peça ajuda. Não mova o condutor a menos que haja perigo, pois pode haver lesão no pescoço ou nas costas.
+## scenario.bad-water-sickness-camp
+D: Several people with stomach illness after drinking bad water need fluids and rest. Separate them, wash hands often and use safe water only. | Várias pessoas com mal-estar no estômago depois de beber água ruim precisam de líquidos e descanso. Separe-as, lave as mãos com frequência e use só água segura.
+H: Get help if there is blood, high fever, severe dehydration or children and older adults are affected. | Peça ajuda se houver sangue, febre alta, desidratação grave ou se crianças e idosos forem afetados.
+## scenario.bear-camp-food
+D: If an animal raids your food at night, stay inside, make noise from the tent and do not go out to confront it. Secure food afterwards. | Se um animal atacar sua comida à noite, fique dentro, faça barulho da barraca e não saia para enfrentá-lo. Proteja a comida depois.
+## scenario.bike-crash-trail
+D: Check the rider for breathing, bleeding and neck pain before moving them, and call for help. Stay with them and keep them warm. | Confira respiração, sangramento e dor no pescoço do ciclista antes de movê-lo e peça ajuda. Fique com ele e mantenha-o aquecido.
+## scenario.boar-charge
+D: Stay calm, move behind a tree or rock and back away slowly. A boar usually charges when scared or protecting young. | Mantenha a calma, vá para trás de uma árvore ou pedra e recue devagar. O javali geralmente ataca quando assustado ou protegendo filhotes.
+## scenario.broken-ankle-remote
+D: Do not walk on it. Keep it still with a splint, keep the person warm and call or signal for help. | Não ande sobre ele. Mantenha-o parado com uma tala, mantenha a pessoa aquecida e peça ou sinalize por ajuda.
+## scenario.camp-theft-remote
+D: Check everyone is safe first, then record what was taken and report it to the police. Secure what remains and think about how you will get out. | Veja primeiro se todos estão bem, depois anote o que foi levado e registre na polícia. Proteja o que sobrou e pense em como vai sair.
+## scenario.camp-tree-fall
+D: If a tree or large branch falls, get everyone clear and check for injuries. Move camp away from other dead trees and branches. | Se uma árvore ou galho grande cair, afaste todos e confira ferimentos. Mude o acampamento para longe de outras árvores e galhos mortos.
+## scenario.canoe-lost-paddle
+D: Stay calm and with the boat, use your hands or a flat object to steer toward shore and signal if you drift away from help. | Mantenha a calma e fique com o barco, use as mãos ou um objeto plano para dirigir à margem e sinalize se se afastar de ajuda.
+## scenario.child-in-group-lost
+D: Children are tired, scared and cold. Stop, keep them warm and calm, give them food and water and make shelter early. | As crianças estão cansadas, assustadas e com frio. Pare, mantenha-as aquecidas e calmas, dê comida e água e faça abrigo cedo.
+## scenario.cold-snap-camp
+D: When temperatures drop far below what you planned for, add layers, share warmth, eat and stay dry, and consider leaving if you cannot stay warm. | Quando a temperatura cai muito abaixo do previsto, acrescente camadas, divida calor, coma e fique seco e considere sair se não conseguir se aquecer.
+## scenario.compass-broken
+D: If your navigation tool is lost, broken or wrong, stop and use landmarks, the sun and the map. Do not guess: return to the last known point. | Se sua ferramenta de navegação foi perdida, quebrou ou está errada, pare e use pontos de referência, o sol e o mapa. Não adivinhe: volte ao último ponto conhecido.
+## scenario.cougar-encounter
+D: Face the animal, make yourself look large, speak firmly and back away slowly. Never run or turn your back. | Encare o animal, faça-se parecer grande, fale firme e recue devagar. Nunca corra nem vire as costas.
+## scenario.dog-pack
+D: Stay calm, do not run, and keep an object between you and the dogs. Back away slowly and do not turn your back. | Mantenha a calma, não corra e deixe um objeto entre você e os cães. Recue devagar e não vire as costas.
+## scenario.drought
+D: Weeks without rain and falling water supplies mean you must save water, protect sources and follow local rules. | Semanas sem chuva e reservas de água caindo exigem poupar água, proteger as fontes e seguir as regras locais.
+## scenario.earthquake-trail
+D: On a slope or in woods, move away from steep slopes, cliffs and trees if you can, drop low and protect your head until shaking stops. | Numa encosta ou na mata, afaste-se de encostas íngremes, penhascos e árvores se puder, abaixe-se e proteja a cabeça até o tremor parar.
+## scenario.elevator-trapped
+D: Stay calm, use the alarm or intercom and wait for help. Do not try to climb out or force the doors. | Mantenha a calma, use o alarme ou interfone e espere ajuda. Não tente sair escalando nem forçar as portas.
+## scenario.fog-mountain
+D: Thick fog hides the trail and the edges. Stop, stay together, and wait for it to lift rather than step into unknown ground. | A neblina densa esconde a trilha e as bordas. Pare, fiquem juntos e espere levantar em vez de pisar em terreno desconhecido.
+## scenario.food-shortage
+D: When shops empty or you cannot get food for days, ration what you have, prioritise children and the sick and look for safe community help. | Quando as lojas esvaziam ou você não consegue comida por dias, racione o que tem, priorize crianças e doentes e procure ajuda segura da comunidade.
+## scenario.forest-road-night
+D: Slow down on dark, narrow roads with animals and little traffic. Use full beams when it is safe, and keep a kit in the car. | Reduza a velocidade em estradas escuras e estreitas com animais e pouco tráfego. Use farol alto quando for seguro e mantenha um kit no carro.
+## scenario.found-by-rescuers
+D: Help has arrived. Follow their lead, tell them who is hurt and what happened and do not run toward moving aircraft. | A ajuda chegou. Siga as orientações deles, diga quem está ferido e o que aconteceu e não corra em direção a aeronaves em movimento.
+## scenario.frostbite-trek
+D: Numb, pale fingers, toes or face need warming gently. Get out of the cold, remove wet clothes and warm the area against skin or in warm, not hot, water. Do not rub. | Dedos, pés ou rosto dormentes e pálidos precisam ser aquecidos com delicadeza. Saia do frio, tire as roupas molhadas e aqueça a área contra a pele ou em água morna, não quente. Não esfregue.
+H: Do not warm frozen skin if it could freeze again, and get medical care. | Não aqueça pele congelada se ela puder congelar de novo, e procure atendimento médico.
+## scenario.gas-stove-fire
+D: If a stove or fuel is on fire near the tent, get people away first. Smother small flames with a lid or soil, and never use water on a fuel fire. | Se um fogareiro ou combustível pegar fogo perto da barraca, afaste primeiro as pessoas. Abafe chamas pequenas com tampa ou terra e nunca use água em fogo de combustível.
+## scenario.glacier-crevasse
+D: Hidden crevasses and unstable ice make glaciers dangerous. Do not travel on glaciers without training, equipment and a guide. | Fendas escondidas e gelo instável tornam as geleiras perigosas. Não viaje em geleiras sem treinamento, equipamento e guia.
+## scenario.gravel-road-breakdown
+D: Stay with your vehicle: it is easier to find and gives shelter. Make it visible, ration water and wait for help. | Fique com o veículo: é mais fácil de achar e dá abrigo. Deixe-o visível, racione a água e espere ajuda.
+## scenario.group-conflict-stranded
+D: Stress, hunger and fear lead to quarrels. Take a break, share jobs fairly and listen to each person. | Estresse, fome e medo levam a brigas. Faça uma pausa, divida tarefas com justiça e ouça cada pessoa.
+## scenario.heatwave-camp
+D: High temperatures and little shade call for rest in the hottest hours, plenty of water and a shelter that lets air through. | Temperaturas altas e pouca sombra pedem descanso nas horas mais quentes, bastante água e um abrigo que deixe o ar passar.
+## scenario.hornet-nest
+D: If you disturb a nest, move away quickly in a straight line, cover your face and get indoors or into a vehicle. Do not swat. | Se você perturbar um ninho, afaste-se rápido em linha reta, cubra o rosto e entre num prédio ou veículo. Não bata nas abelhas.
+H: Call for help if someone has trouble breathing, swelling or many stings. | Peça ajuda se alguém tiver falta de ar, inchaço ou muitas picadas.
+## scenario.horse-fall
+D: Do not move a rider who has fallen if there is neck or back pain. Keep them still and warm and call emergency services. | Não mova um cavaleiro que caiu se houver dor no pescoço ou nas costas. Mantenha-o parado e aquecido e ligue para a emergência.
+## scenario.hunting-accident-zone
+D: When you hear shots or see hunters, wear bright colours, make yourself known by talking loudly and avoid areas where hunting is allowed. | Ao ouvir tiros ou ver caçadores, use cores vivas, faça-se notar falando alto e evite áreas onde a caça é permitida.
+## scenario.ice-storm-forest
+D: When rain freezes on trees and ground, stay in camp, avoid walking on ice and keep clear of branches that may fall. | Quando a chuva congela em árvores e no chão, fique no acampamento, evite andar sobre o gelo e afaste-se de galhos que possam cair.
+## scenario.injured-leader
+D: When the person who knew the way is hurt, stay calm, treat the injury, agree on a new leader and use maps and landmarks together. | Quando quem conhecia o caminho se fere, mantenha a calma, trate o ferimento, escolham um novo líder e usem mapas e referências juntos.
+## scenario.insect-swarm-jungle
+D: Insects make camp and travel hard. Cover skin, use repellent as labelled and sleep under a net. | Insetos dificultam o acampamento e a viagem. Cubra a pele, use repelente conforme o rótulo e durma sob mosquiteiro.
+## scenario.kayak-capsize
+D: Hold on to your boat, get to shore or stay with it if help is near. In cold water, get out as fast as you can and warm up. | Segure o barco, vá à margem ou fique com ele se a ajuda estiver perto. Em água fria, saia o mais rápido possível e aqueça-se.
+## scenario.night-cold-desert
+D: The desert cools quickly after sunset. Put on layers before it gets cold, stay out of the wind and insulate yourself from the ground. | O deserto esfria rápido depois do pôr do sol. Vista camadas antes de esfriar, fique fora do vento e isole-se do chão.
+## scenario.pack-lost
+D: When your pack with food, water and shelter is gone, look for it, keep warm and make a shelter from what you have. Signal for help. | Quando a mochila com comida, água e abrigo some, procure-a, mantenha-se aquecido e faça abrigo com o que tem. Sinalize por ajuda.
+## scenario.paraglider-forest
+D: A pilot hanging in trees should stay still until help arrives. Do not climb or cut lines unless trained. Call emergency services. | Um piloto preso nas árvores deve ficar parado até a ajuda chegar. Não escale nem corte linhas sem treinamento. Ligue para a emergência.
+## scenario.pet-lost-trail
+D: If a pet runs off, stay calm, call and wait at the last spot. Leave an item with your scent and do not put yourself at risk. | Se um animal fugir, mantenha a calma, chame e espere no último local. Deixe um objeto com seu cheiro e não se arrisque.
+## scenario.phone-dead-trail
+D: With a dead phone far from help, stay put if lost, use a whistle and signals and save energy. Carry a power bank on your trips. | Com o celular sem bateria longe de ajuda, fique parado se perdido, use apito e sinais e poupe energia. Leve um carregador portátil nas suas viagens.
+## scenario.plant-poisoning-camp
+D: If someone ate an unknown plant or mushroom, call the poison centre or emergency services at once and keep a sample. Do not induce vomiting unless told to. | Se alguém comeu uma planta ou cogumelo desconhecido, ligue já para o centro de intoxicação ou a emergência e guarde uma amostra. Não provoque vômito, a menos que mandem.
+## scenario.quicksand-mud
+D: Stay calm, lean back to spread your weight and move your legs slowly to free them. Do not struggle hard. | Mantenha a calma, incline-se para trás para distribuir o peso e mexa as pernas devagar para soltá-las. Não se debata com força.
+## scenario.rescue-wait-week
+D: When rescue takes longer than expected, keep a routine, ration supplies, stay visible and keep morale up. | Quando o resgate demora mais que o esperado, mantenha uma rotina, racione suprimentos, fique visível e mantenha o ânimo.
+## scenario.rockfall-trail
+D: When rocks are falling, move out of the path quickly, shelter under a solid overhang or behind a large rock and protect your head. | Quando pedras caem, saia do caminho rápido, abrigue-se sob um saliente firme ou atrás de uma rocha grande e proteja a cabeça.
+## scenario.sandstorm-trek
+D: Cover your nose, mouth and eyes, turn your back to the wind and stay put until it passes. Mark where you are so you do not wander. | Cubra nariz, boca e olhos, vire as costas ao vento e fique parado até passar. Marque onde está para não vagar.
+## scenario.search-for-missing-hiker
+D: If someone you know did not return, call emergency services early and share where and when you last saw them. Do not search alone at night. | Se alguém que você conhece não voltou, ligue cedo para a emergência e diga onde e quando viu a pessoa pela última vez. Não procure sozinho à noite.
+## scenario.separated-from-group
+D: If you lose your companions, stay where you are, call and use a whistle. Staying put makes it easier for them to find you. | Se perder os companheiros, fique onde está, chame e use o apito. Ficar parado facilita que eles encontrem você.
+## scenario.sinkhole
+D: When the ground sags, cracks or opens, move back at once, warn others and call emergency services. Do not go near the edge. | Quando o chão afunda, racha ou se abre, afaste-se na hora, avise os outros e ligue para a emergência. Não chegue perto da borda.
+## scenario.smoke-forest
+D: Heavy smoke makes your eyes burn and breathing harder. Move away from the smoke, cover your nose and mouth with a damp cloth and follow the evacuation route. | Muita fumaça faz os olhos arderem e dificulta a respiração. Afaste-se da fumaça, cubra nariz e boca com um pano úmido e siga a rota de evacuação.
+## scenario.snowmobile-breakdown
+D: Stranded in snow far from help: stay with the machine, make shelter, keep warm and signal. Do not leave unless you are sure of the way. | Preso na neve longe de ajuda: fique com a máquina, faça abrigo, mantenha-se aquecido e sinalize. Não saia a menos que tenha certeza do caminho.
+## scenario.swamp-lost
+D: Water, mud and insects make movement hard. Stay put if you can be found, make a signal and keep dry and bite-free. | Água, lama e insetos dificultam o movimento. Fique parado se puder ser encontrado, faça um sinal e mantenha-se seco e sem picadas.
+## scenario.telecom-outage
+D: When networks are down and you cannot call or message, use a radio, agreed meeting points and neighbours, and try again from a high place. | Quando as redes caem e você não consegue ligar nem mandar mensagem, use rádio, pontos de encontro combinados e vizinhos e tente de novo de um lugar alto.
+## scenario.tent-blown-away
+D: When the tent collapses or flies off, get people into other shelter and secure gear first. Rebuild only when wind eases. | Quando a barraca desaba ou voa, leve as pessoas a outro abrigo e proteja o equipamento primeiro. Remonte só quando o vento diminuir.
+## scenario.trap-injury
+D: If a foot or hand is caught in a trap, keep still, release it only if you know how and get medical care. Note the type of trap. | Se um pé ou mão ficar preso numa armadilha, fique parado, solte só se souber como e procure atendimento médico. Anote o tipo de armadilha.
+## scenario.volunteer-search
+D: If asked to help search for someone missing, follow the organiser, stay in your team and do not go off alone. | Se pedirem para ajudar numa busca por alguém desaparecido, siga o organizador, fique na sua equipe e não saia sozinho.
+## scenario.waterfall-fall
+D: If someone slips on wet rock near water, keep calm, call for help and do not enter fast water to reach them. Throw something that floats. | Se alguém escorregar em rocha molhada perto da água, mantenha a calma, peça ajuda e não entre em água rápida para alcançá-lo. Jogue algo que flutue.
+## scenario.wildlife-collision
+D: After hitting a deer, boar or livestock, stop safely, turn on hazard lights and check for injuries. Do not approach an injured animal. | Depois de bater num cervo, javali ou gado, pare em segurança, ligue o pisca-alerta e confira ferimentos. Não se aproxime de um animal ferido.

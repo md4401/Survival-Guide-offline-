@@ -24,6 +24,8 @@ related: [nav.compass, nav.topo-map, prepare.family-plan]
 mistakes:
   - "Seguir desconhecidos por ruas laterais."
   - "Andar à noite quando pode esperar."
+details:
+  - "Sem GPS, use pontos de referência, placas, mapas de transporte e pessoas. Pergunte a alguém atrás de um balcão em vez de um estranho na rua."
 review:
   date: 2026-11-19
   level: draft

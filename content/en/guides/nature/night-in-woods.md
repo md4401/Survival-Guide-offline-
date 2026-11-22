@@ -21,6 +21,8 @@ related: [shelter.sleeping-insulation, mental.calm, nature.camp-site-choice]
 mistakes:
   - "Walking at night with no light."
   - "Leaving wet clothes on."
+details:
+  - "Night brings cold, strange noises and fear. Prepare your shelter before dark, eat, put on dry layers and keep a light within reach."
 review:
   date: 2026-11-19
   level: draft

@@ -24,6 +24,8 @@ related: [scenario.storm, scenario.flood]
 mistakes:
   - "Esperar as primeiras gotas para se mover."
   - "Abrigar-se sob uma árvore isolada."
+details:
+  - "Perceba sinais de uma tempestade chegando e decida cedo. Nuvens crescendo rápido, mudança súbita de vento e queda de temperatura pedem abrigo."
 review:
   date: 2026-11-19
   level: draft

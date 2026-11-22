@@ -22,6 +22,8 @@ related: [weather.read-sky, disaster.lightning-safety]
 mistakes:
   - "Ignorar avisos oficiais."
   - "Esperar até chover."
+details:
+  - "Use as nuvens para ver como o tempo pode mudar. Nuvens altas e escuras avisam de tempestades, e nuvens finas e altas podem vir antes de uma mudança."
 review:
   date: 2026-11-19
   level: draft

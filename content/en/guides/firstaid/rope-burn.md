@@ -21,6 +21,8 @@ related: [firstaid.burns, firstaid.blisters]
 mistakes:
   - "Peeling skin off."
   - "Using dirty cloth."
+details:
+  - "Cool the skin with clean water, keep it clean and cover it loosely. Do not pop blisters."
 review:
   date: 2026-11-19
   level: draft

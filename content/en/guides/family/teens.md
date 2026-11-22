@@ -22,6 +22,8 @@ related: [family.children, prepare.family-plan]
 mistakes:
   - "Treating them like small children."
   - "Leaving them out of the plan."
+details:
+  - "Give teenagers a real role and clear information. Treat them as helpers, not as children, and listen to what they notice."
 review:
   date: 2026-11-19
   level: draft

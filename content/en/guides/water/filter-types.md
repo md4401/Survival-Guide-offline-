@@ -21,6 +21,8 @@ related: [water.diy-filter, water.chemical-label, water.boil-how]
 mistakes:
   - "Using a frozen filter."
   - "Trusting it with sewage water."
+details:
+  - "Filters remove many germs but not all, and some do not remove viruses. Check what yours covers and add boiling or chemical treatment if you are unsure."
 review:
   date: 2026-11-19
   level: draft

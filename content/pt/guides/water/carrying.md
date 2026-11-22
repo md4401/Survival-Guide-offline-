@@ -22,6 +22,8 @@ related: [water.store, water.save]
 mistakes:
   - "Carregar peso demais de uma vez."
   - "Usar recipientes que tiveram produtos químicos."
+details:
+  - "Leve a água na parte baixa da mochila, em recipientes bem vedados, e divida o peso. Planeje reabastecimentos para não carregar mais do que precisa."
 review:
   date: 2026-11-19
   level: draft

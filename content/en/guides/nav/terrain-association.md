@@ -22,6 +22,8 @@ related: [nav.topo-map, nav.compass, scenario.lost]
 mistakes:
   - "Forcing the map to fit what you want."
   - "Using only one feature."
+details:
+  - "Match what you see to the map: hills, streams, bends and clearings. If something on the ground is not on the map, stop and recheck."
 review:
   date: 2026-11-19
   level: draft

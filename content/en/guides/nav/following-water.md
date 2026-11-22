@@ -21,6 +21,8 @@ related: [nav.handrails, nature.river-hazards, water.find]
 mistakes:
   - "Following a river into a canyon."
   - "Walking in the water."
+details:
+  - "Water flows downhill toward people and roads, but valleys can have cliffs and falls. Keep to safe ground near the water instead of in the channel."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [tools.bowline, tools.lashing]
 mistakes:
   - "Trusting rope for climbing without training."
   - "Using frayed rope for loads."
+details:
+  - "Check rope for cuts, wear and damp before use, and keep it clean and dry. Know its limits and never use rope for a person unless you are trained."
 review:
   date: 2026-11-19
   level: draft

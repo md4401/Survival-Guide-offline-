@@ -21,6 +21,8 @@ related: [nav.map-reading-basics, nav.compass]
 mistakes:
   - "Ler o mapa virado ao contrário."
   - "Mexer o mapa depois de orientar."
+details:
+  - "Gire o mapa até o norte dele apontar para o norte do terreno, assim as referências do mapa se alinham com as ao seu redor."
 review:
   date: 2026-11-19
   level: draft

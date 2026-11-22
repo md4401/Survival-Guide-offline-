@@ -22,6 +22,10 @@ related: [firstaid.head-injury, firstaid.wounds]
 mistakes:
   - "Tilting the head back."
   - "Stuffing the nose with tissue deeply."
+details:
+  - "Sit up and lean forward, then pinch the soft part of the nose firmly and breathe through the mouth for several minutes. Do not tip the head back."
+help:
+  - "If bleeding does not stop, or follows a blow to the head, get medical help."
 review:
   date: 2026-11-19
   level: draft
