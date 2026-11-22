@@ -29,6 +29,7 @@ export function ExploreHub() {
       <div class="grid2">
         <a class="btn hub-card hub-danger" href={href('scenarios')}><span class="ico" aria-hidden="true">⚠️</span><b>{t('nav.scenarios')}</b><span class="muted">{t('explore.scenarios.sub')}</span>{all && <span class="count">{scen.length}</span>}</a>
         <a class="btn hub-card" style="--c:var(--teal)" href={href('guides')}><span class="ico" aria-hidden="true">📖</span><b>{t('nav.guides')}</b><span class="muted">{t('explore.guides.sub')}</span>{all && <span class="count">{guides.length}</span>}</a>
+        <a class="btn hub-card" style="--c:var(--neon)" href={href('games')}><span class="ico" aria-hidden="true">🎮</span><b>{t('gm.title')}</b><span class="muted">{t('explore.games.sub')}</span></a>
         <a class="btn hub-card" style="--c:var(--sky)" href={href('learn')}><span class="ico" aria-hidden="true">🎓</span><b>{t('learn.title')}</b><span class="muted">{t('explore.learn.sub')}</span></a>
         <a class="btn hub-card" href={href('library')}><span class="ico" aria-hidden="true">📚</span><b>{t('explore.library')}</b><span class="muted">{t('explore.library.sub')}</span></a>
       </div>

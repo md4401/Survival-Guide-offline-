@@ -202,11 +202,19 @@ try {
     await go('guide/water.find', '.cat-art'); check('every guide has a topic banner', (await page.$('svg.cat-art')) !== null);
     await go('figures', 'figure.fig'); check('illustration gallery lists 26 drawings', (await page.$$eval('figure.fig', (e) => e.length)) === 26);
   }
+  // Games
+  {
+    await go('games', '.hub-card'); check('games hub lists 12 games', (await page.$$eval('.hub-card', (e) => e.length)) === 12);
+    await go('games/memory', '.gm-cell'); await page.click('.gm-cell >> nth=0'); await page.click('.gm-cell >> nth=1'); check('memory flips cards', (await page.$$eval('.gm-cell', (e) => e.length)) === 16);
+    await go('games/ttt', '.gm-cell'); await page.click('.gm-cell >> nth=4'); check('tic-tac-toe answers', (await page.$$eval('.gm-cell', (e) => e.filter((c) => c.textContent).length)) === 2);
+    await go('games/g2048', '.tile'); check('2048 renders 16 tiles', (await page.$$eval('.tile', (e) => e.length)) === 16);
+    await go('games/mines', '.gm-cell'); await page.click('.gm-cell >> nth=14'); check('minesweeper opens a square', (await page.$$eval('.gm-cell.open', (e) => e.length)) >= 1);
+  }
   // Structure: five tabs, Explore and More hubs, grouped scenarios
   {
     await go('', '.tabbar'); const tabs = await page.$$eval('.tabbar a', (e) => e.length); check('tab bar has 5 tabs', tabs === 5, `(${tabs})`);
     await go('explore', '.cat-tile'); const cards = await page.$$eval('.hub-card', (e) => e.length); const tiles = await page.$$eval('.cat-tile', (e) => e.length);
-    check('explore hub has 4 cards and topic tiles', cards === 4 && tiles >= 10, `(${cards}, ${tiles})`);
+    check('explore hub has 5 cards and topic tiles', cards === 5 && tiles >= 10, `(${cards}, ${tiles})`);
     check('explore keeps its own tab highlighted', (await page.$eval('.tabbar a[aria-current=page]', (e) => e.getAttribute('href'))) === '#/explore');
     await go('guides/nature', 'h2'); check('a topic tile opens that topic', (await page.$$eval('button.primary', (e) => e.length)) >= 1);
     await go('more', '.row-link'); check('more hub lists 8 entries', (await page.$$eval('.row-link', (e) => e.length)) === 8);

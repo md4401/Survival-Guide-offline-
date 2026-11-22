@@ -295,3 +295,36 @@ describe('extras', () => {
     expect(crisisMenu(2000, 4)).toHaveLength(4); expect(crisisMenu(2000, 4)[0].kcal).toBe(500);
   });
 });
+
+import * as G from '../src/lib/games';
+describe('games', () => {
+  const seq = (vals: number[]) => { let i = 0; return () => vals[i++ % vals.length]; };
+  it('shuffle keeps the same items', () => { expect(G.shuffle([1, 2, 3, 4, 5], seq([0.3, 0.9, 0.1, 0.6])).sort()).toEqual([1, 2, 3, 4, 5]); expect(G.memoryDeck().length).toBe(16); });
+  it('tic-tac-toe AI never loses and takes a win', () => {
+    expect(G.tttWinner(['X', 'X', 'X', null, null, null, null, null, null])).toBe('X');
+    expect(G.tttBest(['O', 'O', null, 'X', 'X', null, null, null, null], 'O')).toBe(2);
+    expect(G.tttBest(['X', 'X', null, null, 'O', null, null, null, null], 'O')).toBe(2);
+    let b: G.Cell[] = Array(9).fill(null); let turn: 'X' | 'O' = 'X';
+    while (!G.tttWinner(b)) { const free = b.map((v, i) => (v ? -1 : i)).filter((i) => i >= 0); const mv = turn === 'O' ? G.tttBest(b, 'O') : free[Math.floor(Math.random() * free.length)]; b = b.slice(); b[mv] = turn; turn = turn === 'X' ? 'O' : 'X'; }
+    expect(G.tttWinner(b)).not.toBe('X');
+  });
+  it('hangman masks accents and counts wrong letters', () => {
+    expect(G.hangMask('FÓSFOROS', ['F', 'O']).join('')).toBe('FÓ_FO_O_'); expect(G.hangWrong('RIO', ['R', 'Z', 'Q'])).toBe(2);
+    const s = G.scramble('COMPASS'); expect(s).not.toBe('COMPASS'); expect(s.split('').sort().join('')).toBe('ACMOPSS');
+  });
+  it('minesweeper: first tap is safe, flood fill works, counts are right', () => {
+    const b = G.mineBoard(7, 7, 8, 24); expect(b.filter((c) => c.mine).length).toBe(8); expect(b[24].mine).toBe(false);
+    const r = G.mineReveal(b, 7, 24); expect(r[24].open).toBe(true); expect(r.filter((c) => c.mine && c.open).length).toBe(0);
+    const empty = G.mineBoard(3, 3, 0, 4); expect(G.mineReveal(empty, 3, 4).every((c) => c.open)).toBe(true); expect(G.mineWon(G.mineReveal(empty, 3, 4))).toBe(true);
+  });
+  it('2048 slides and merges', () => {
+    expect(G.slideRow([2, 2, 2, 2])).toEqual({ row: [4, 4, 0, 0], gain: 8 }); expect(G.slideRow([0, 2, 0, 2]).row).toEqual([4, 0, 0, 0]); expect(G.slideRow([4, 2, 2, 0]).row).toEqual([4, 4, 0, 0]);
+    const g = [[0, 0, 0, 2], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 2]]; expect(G.move2048(g, 0).grid[0][0]).toBe(2); expect(G.move2048(g, 3).grid[3][3]).toBe(4); expect(G.move2048(g, 2).moved).toBe(false);
+    expect(G.canMove([[2, 4, 2, 4], [4, 2, 4, 2], [2, 4, 2, 4], [4, 2, 4, 2]])).toBe(false);
+  });
+  it('teams, dice, breathing', () => {
+    const t = G.splitTeams(['a', 'b', 'c', 'd', 'e'], 2); expect(t.flat().length).toBe(5); expect(Math.abs(t[0].length - t[1].length)).toBeLessThanOrEqual(1);
+    expect(G.rollDice(3).every((d) => d >= 1 && d <= 6)).toBe(true);
+    expect(G.breathPhase([4, 0, 6, 0], 5)).toEqual({ phase: 2, left: 5 }); expect(G.breathPhase([4, 4, 4, 4], 4.5).phase).toBe(1);
+  });
+});

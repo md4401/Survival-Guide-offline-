@@ -177,3 +177,18 @@ table.cal td.hol { color: var(--danger); font-weight: 700; }
 .tool-wrap .fav[aria-pressed='true'] { color: var(--neon); }
 .tool-wrap:hover > .tool { border-color: var(--c, var(--border-strong)); }
 .tool:active { transform: scale(.96); }
+/* Games */
+.gm-grid { display: grid; gap: .5rem; }
+.gm-grid.c2 { grid-template-columns: repeat(2, 1fr); } .gm-grid.c3 { grid-template-columns: repeat(3, 1fr); } .gm-grid.c4 { grid-template-columns: repeat(4, 1fr); } .gm-grid.c6 { grid-template-columns: repeat(6, 1fr); gap: .3rem; }
+.gm-cell { aspect-ratio: 1; min-block-size: var(--tap); padding: 0; font-size: 1.7rem; background: var(--surface-2); border-radius: 12px; }
+.gm-cell.big { font: 700 3rem var(--font-display); } .gm-cell.sm { font-size: 1.15rem; font-weight: 800; border-radius: 8px; } .gm-cell.sm.open { background: var(--surface); }
+.gm-cell.ok { background: color-mix(in srgb, var(--ok) 25%, var(--surface)); }
+.gm-cell.pad { aspect-ratio: 1.3; border: 0; border-radius: 18px; }
+.gm-keys { display: flex; flex-wrap: wrap; gap: .35rem; } .gm-keys button { min-inline-size: 2.6rem; padding-inline: 0; flex: 1 0 2.6rem; max-inline-size: 3.4rem; }
+.gm-word { letter-spacing: .1em; text-align: center; word-break: break-all; }
+.gm-die { display: grid; place-items: center; inline-size: 3.4rem; block-size: 3.4rem; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--border-strong); font: 700 1.8rem var(--font-display); }
+.tile { display: grid; place-items: center; font: 700 1.6rem var(--font-display); background: var(--surface-2); border-radius: 12px; }
+.tile.v2 { background: var(--surface-3); } .tile.v4 { background: color-mix(in srgb, var(--teal) 35%, var(--surface)); } .tile.v8, .tile.v16 { background: color-mix(in srgb, var(--sky) 45%, var(--surface)); }
+.tile.v32, .tile.v64 { background: color-mix(in srgb, var(--neon) 45%, var(--surface)); } .tile.v128, .tile.v256, .tile.v512, .tile.v1024, .tile.v2048 { background: var(--neon); color: var(--on-neon); }
+.t2048 { touch-action: none; }
+.gm-breath { display: grid; place-items: center; block-size: 14rem; } .gm-orb { inline-size: 12rem; block-size: 12rem; border-radius: 50%; background: radial-gradient(circle at 35% 35%, var(--accent), var(--teal)); opacity: .85; transition-property: transform; transition-timing-function: ease-in-out; }
