@@ -1736,5 +1736,14 @@
   "plan.f.contractionTimer": "Cronômetro de contrações",
   "plan.f.starMap": "Mapa de estrelas offline",
   "plan.f.tripChecklist": "Gerador de lista para viagem",
-  "plan.f.consumptionLog": "Registro de consumo de suprimentos e cardápio do dia"
+  "plan.f.consumptionLog": "Registro de consumo de suprimentos e cardápio do dia",
+  "tools.search": "Buscar ferramentas",
+  "tools.filter": "Filtrar por grupo",
+  "tools.all": "Todas",
+  "tools.fav": "Favorita",
+  "tools.favs": "Favoritas",
+  "tools.recent": "Usadas recentemente",
+  "tools.results": "{n} resultado(s)",
+  "tools.none": "Nenhuma ferramenta encontrada. Tente outra palavra.",
+  "tools.favhint": "Toque na estrela de uma ferramenta para fixá-la no topo."
 }

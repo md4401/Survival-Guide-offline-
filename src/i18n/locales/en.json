@@ -1736,5 +1736,14 @@
   "plan.f.contractionTimer": "Contraction timer",
   "plan.f.starMap": "Offline star map",
   "plan.f.tripChecklist": "Trip checklist generator",
-  "plan.f.consumptionLog": "Supply consumption log and daily menu"
+  "plan.f.consumptionLog": "Supply consumption log and daily menu",
+  "tools.search": "Search tools",
+  "tools.filter": "Filter by group",
+  "tools.all": "All",
+  "tools.fav": "Favourite",
+  "tools.favs": "Favourites",
+  "tools.recent": "Recently used",
+  "tools.results": "{n} result(s)",
+  "tools.none": "No tool matches. Try another word.",
+  "tools.favhint": "Tap the star on a tool to keep it at the top."
 }

@@ -184,6 +184,8 @@ try {
     await page.click('button.btn-danger'); check('CPR metronome stops', true);
     await go('tools/lightning', 'button.primary'); await page.click('button.primary'); await wait(1200); await page.click('button.btn-danger'); await page.waitForSelector('text=Close: take shelter now'); check('lightning meter warns when thunder is close', true);
     await go('tools/ration', 'input'); await page.waitForSelector('text=per person per day'); check('ration plan shows days and per-person amounts', (await page.textContent('main')).includes('per person per day'));
+    await go('tools', '.tool-wrap'); await page.fill('input[type=search]', 'compass'); check('tools search filters', (await page.$$eval('.tool', (e) => e.length)) >= 1 && (await page.$$eval('.tool', (e) => e.length)) < 5);
+    await page.fill('input[type=search]', ''); await page.click('.tool-wrap .fav >> nth=0'); check('tool favourite appears at the top', (await page.textContent('main')).includes('Favourites'));
     await go('tools/trip', 'ul.list li'); check('trip checklist generates items', (await page.$$eval('ul.list li', (e) => e.length)) > 10);
     await go('tools/stars', 'svg[role=img]'); check('star map renders', !!(await page.$('svg[role=img]')));
     await go('tools/contractions', 'button.help-btn'); await page.click('button.help-btn'); check('contraction timer starts', !!(await page.$('[role=timer]')));
