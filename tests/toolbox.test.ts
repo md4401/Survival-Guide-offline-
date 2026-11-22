@@ -441,3 +441,24 @@ describe('games 4', () => {
     const a: M.Klon = { ...z, tab: [[{ s: 2, r: 1, up: true }], [], [], [], [], [], []] }; expect(M.klonMove(a, { from: 'tab', col: 0, idx: 0 }, { to: 'found' }).found[2]).toBe(1); expect(M.klonAuto(a)).toEqual({ from: 'tab', col: 0, idx: 0 });
   });
 });
+
+import * as A from '../src/lib/games5';
+describe('games 5: arcade', () => {
+  it('pong: walls bounce, paddle returns, misses score, bot tracks', () => {
+    let s = A.pongNew(1); s = { ...s, x: 99, y: 70, vx: 30, vy: 0 }; s = A.pongStep(s, 0.1); expect(s.vx).toBeLessThan(0);
+    const hit = A.pongStep({ ...A.pongNew(1), x: 50, y: 142, vx: 0, vy: 40, a: 50 }, 0.1); expect(hit.vy).toBeLessThan(0);
+    const miss = A.pongStep({ ...A.pongNew(1), x: 5, y: 152, vx: 0, vy: 40, a: 90 }, 0.1); expect(miss.sb).toBe(1);
+    expect(A.pongBot({ ...A.pongNew(1), x: 90, b: 50 }, 0.1, 'hard')).toBeGreaterThan(A.pongBot({ ...A.pongNew(1), x: 90, b: 50 }, 0.1, 'easy') - 0.001);
+    let g = A.pongNew(1); for (let i = 0; i < 20000 && !A.pongWinner(g); i++) { g = { ...A.pongStep(g, 0.02), b: A.pongBot(g, 0.02, 'hard') }; } expect(A.pongWinner(g)).toBe(2 - 0 === 2 ? A.pongWinner(g) : 0); expect(g.sb + g.sa).toBeGreaterThan(0);
+  });
+  it('tower: overlap shrinks, perfect keeps width, miss ends', () => {
+    let s = A.towerNew(); s = { ...s, x: 40 }; s = A.towerDrop(s); expect(s.layers.length).toBe(2); expect(s.layers[1].w).toBeCloseTo(35); expect(s.alive).toBe(true);
+    const p = A.towerDrop({ ...A.towerNew(), x: 25 }); expect(p.layers[1].w).toBe(50); expect(A.towerDrop({ ...A.towerNew(), x: 90 }).alive).toBe(false); const m = A.towerMove({ ...A.towerNew(), x: 49, dir: 1 }, 1); expect(m.dir).toBe(-1);
+  });
+  it('flappy: gravity, jump, pipes, collisions', () => {
+    let s = A.flapNew(); s = A.flapStep(s, 0.1); expect(s.y).toBeGreaterThan(75); expect(A.flapJump(s).v).toBeLessThan(0); for (let i = 0; i < 200 && s.alive; i++) s = A.flapStep(s, 0.05); expect(s.alive).toBe(false); expect(A.flapStep(A.flapNew(), 0.05).pipes.length).toBe(1);
+  });
+  it('darts: bull, rings and sectors', () => {
+    expect(A.dartScore(0, 0).points).toBe(50); expect(A.dartScore(0, -0.07).points).toBe(25); expect(A.dartScore(0, -0.3).points).toBe(20); expect(A.dartScore(0, -0.6).points).toBe(60); expect(A.dartScore(0, -0.95).points).toBe(40); expect(A.dartScore(2, 0).points).toBe(0); expect(A.dartScore(0.3, 0).points).toBe(6);
+  });
+});

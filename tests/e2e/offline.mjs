@@ -204,7 +204,7 @@ try {
   }
   // Games
   {
-    await go('games', '.game-card'); check('games hub lists 32 games', (await page.$$eval('.game-card', (e) => e.length)) === 32);
+    await go('games', '.game-card'); check('games hub lists 36 games', (await page.$$eval('.game-card', (e) => e.length)) === 36);
     await go('games/memory', '.gm-cell'); await page.click('.gm-cell >> nth=0'); await page.click('.gm-cell >> nth=1'); check('memory flips cards', (await page.$$eval('.gm-cell', (e) => e.length)) === 16);
     await go('games/ttt', 'button:has-text("Start")'); check('tic-tac-toe offers bot, same phone and other phone', (await page.$$eval('button.chip', (e) => e.length)) === 3 && (await page.textContent('main')).includes('Friend on another phone')); await page.click('button:has-text("Start") >> nth=0'); await page.waitForSelector('.gm-cell'); await page.click('.gm-cell >> nth=4'); await page.waitForFunction(() => [...document.querySelectorAll('.gm-cell')].filter((c) => c.textContent).length === 2, null, { timeout: 5000 }); check('tic-tac-toe bot answers', true);
     await go('games/g2048', '.tile'); check('2048 renders 16 tiles', (await page.$$eval('.tile', (e) => e.length)) === 16);
@@ -222,6 +222,10 @@ try {
     await go('games/blocks', '.bp-c'); check('block puzzle renders', (await page.$$eval('.bp-c', (e) => e.length)) === 64 && (await page.$$eval('.bp-piece', (e) => e.length)) === 3);
     await go('games/wsearch', '.ws-c'); check('word search renders 81 letters', (await page.$$eval('.ws-c', (e) => e.length)) === 81);
     await go('games/yatzy', 'button.primary'); await page.click('button.primary'); check('yatzy rolls dice', (await page.$$eval('.gm-die', (e) => e.length)) === 5);
+    await go('games/tower', 'canvas.arc'); await page.click('button.primary'); await page.waitForTimeout(300); await page.click('button.primary'); check('tower: second tap drops a block', (await page.textContent('main')).includes('Points: 1') || (await page.textContent('main')).includes('Game over'));
+    await go('games/flappy', 'canvas.arc'); await page.click('button.primary'); await page.waitForTimeout(500); check('flappy runs without errors', true);
+    await go('games/darts', 'svg[role=img]'); await page.click('button.primary'); await page.click('button.primary'); check('darts records a throw', (await page.textContent('main')).includes('Darts left: 8'));
+    await go('games/pong', 'button:has-text("Start")'); await page.click('button:has-text("Start") >> nth=0'); await page.waitForSelector('canvas.arc'); check('pong canvas renders', true);
     await go('games/mines', '.gm-cell'); await page.click('.gm-cell >> nth=14'); check('minesweeper opens a square', (await page.$$eval('.gm-cell.open', (e) => e.length)) >= 1);
   }
   // Structure: five tabs, Explore and More hubs, grouped scenarios

@@ -8,6 +8,7 @@ import * as G from '../../lib/games';
 import { Sudoku, SlidePuzzle, SnakeGame, WordGuess, ColourSort, PopIt } from './GamesMore';
 import { Ttt, ConnectFour, Reversi, Mancala } from './GamesBoard';
 import { Checkers, Chess, DotsBoxes } from './GamesBoard2';
+import { Pong, Tower, Flappy, Darts } from './GamesArcade';
 import { WordSearch, BlockPuzzle, Flow, Yatzy, Dominoes, Battleship, ColourCards, Solitaire } from './GamesSolo';
 
 const Page = ({ title, children }: { title: string; children: any }) => <main class="stack"><h1>{title}</h1>{children}</main>;
@@ -28,6 +29,7 @@ export const GAMES: Array<[string, string, string, string, string, string, strin
   ['blocks', '🟫', 'gm.blocks', 'gm.blocks.sub', 'puzzle', '#7a4a2a', '#3a2212'], ['flow', '🌈', 'gm.flow', 'gm.flow.sub', 'puzzle', '#2a4a8a', '#12224a'],
   ['solitaire', '🂡', 'gm.solitaire', 'gm.solitaire.sub', 'cards', '#1f6b3a', '#0d331c'], ['cards', '🃏', 'gm.cards', 'gm.cards.sub', 'cards', '#8a2a2a', '#401212'], ['yatzy', '🎲', 'gm.yatzy', 'gm.yatzy.sub', 'cards', '#6b4a14', '#33240a'], ['dominoes', '🁣', 'gm.dominoes', 'gm.dominoes.sub', 'cards', '#2a2a2a', '#111'], ['ships', '🚢', 'gm.ships', 'gm.ships.sub', 'board', '#1b4f7a', '#0b2640'],
   ['wsearch', '🔎', 'gm.wsearch', 'gm.wsearch.sub', 'words', '#5a2a7a', '#2a123a'], ['wordle', '🔠', 'gm.wordle', 'gm.wordle.sub', 'words', '#4a5a1b', '#222b0c'], ['hangman', '🔤', 'gm.hangman', 'gm.hangman.sub', 'words', '#8a3a1b', '#401a0c'], ['scramble', '🔀', 'gm.scramble', 'gm.scramble.sub', 'words', '#5a3a8a', '#2a1a44'],
+  ['pong', '🏓', 'gm.pong', 'gm.pong.sub', 'arcade', '#8a6a14', '#3a2d08'], ['tower', '🏗️', 'gm.tower', 'gm.tower.sub', 'arcade', '#5a2a8a', '#2a1244'], ['flappy', '🐦', 'gm.flappy', 'gm.flappy.sub', 'arcade', '#2a6b8a', '#0e2f3f'], ['darts', '🎯', 'gm.darts', 'gm.darts.sub', 'arcade', '#7a2a2a', '#3a1212'],
   ['snake', '🐍', 'gm.snake', 'gm.snake.sub', 'arcade', '#2a6b2a', '#123312'], ['simon', '🎵', 'gm.simon', 'gm.simon.sub', 'arcade', '#1b5a6b', '#0c2b33'], ['popit', '🫧', 'gm.popit', 'gm.popit.sub', 'arcade', '#7a5a14', '#3a2a0a'],
   ['dice', '🎲', 'gm.dice', 'gm.dice.sub', 'tools', '#6b2a2a', '#331212'], ['picker', '🎯', 'gm.picker', 'gm.picker.sub', 'tools', '#2a4a6b', '#122233'], ['teams', '👥', 'gm.teams', 'gm.teams.sub', 'tools', '#2a6b5a', '#12332b'],
   ['breathe', '🫁', 'gm.breathe', 'gm.breathe.sub', 'tools', '#1b6a6b', '#0c3233'], ['tally', '➕', 'gm.tally', 'gm.tally.sub', 'tools', '#4a4a4a', '#222'],
@@ -215,5 +217,5 @@ function Tally() {
   );
 }
 
-const VIEWS: Record<string, any> = { wsearch: WordSearch, blocks: BlockPuzzle, flow: Flow, yatzy: Yatzy, dominoes: Dominoes, ships: Battleship, cards: ColourCards, solitaire: Solitaire, checkers: Checkers, chess: Chess, dots: DotsBoxes, sudoku: Sudoku, four: ConnectFour, reversi: Reversi, slide: SlidePuzzle, snake: SnakeGame, wordle: WordGuess, sort: ColourSort, popit: PopIt, mancala: Mancala, memory: Memory, ttt: Ttt, hangman: Hangman, scramble: Scramble, mines: Mines, g2048: G2048, simon: Simon, dice: Dice, picker: Picker, teams: Teams, breathe: Breathe, tally: Tally };
+const VIEWS: Record<string, any> = { pong: Pong, tower: Tower, flappy: Flappy, darts: Darts, wsearch: WordSearch, blocks: BlockPuzzle, flow: Flow, yatzy: Yatzy, dominoes: Dominoes, ships: Battleship, cards: ColourCards, solitaire: Solitaire, checkers: Checkers, chess: Chess, dots: DotsBoxes, sudoku: Sudoku, four: ConnectFour, reversi: Reversi, slide: SlidePuzzle, snake: SnakeGame, wordle: WordGuess, sort: ColourSort, popit: PopIt, mancala: Mancala, memory: Memory, ttt: Ttt, hangman: Hangman, scramble: Scramble, mines: Mines, g2048: G2048, simon: Simon, dice: Dice, picker: Picker, teams: Teams, breathe: Breathe, tally: Tally };
 export function Games({ id }: { id?: string }) { const V = id ? VIEWS[id] : null; void getSettings; return V ? <V /> : <GamesHub />; }
