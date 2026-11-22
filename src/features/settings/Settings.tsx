@@ -16,7 +16,7 @@ export function Settings() {
         {sel(s.locale, (v) => updateSettings({ locale: v as Lang }), ALL_LANGS.map((l) => [l, t(`lang.${l}`) + (MVP_LANGS.includes(l as any) ? '' : ` (${t('settings.soon')})`)]))}
       </label>
       <label class="row"><span>{t('settings.theme')}</span>
-        {sel(s.theme, (v) => updateSettings({ theme: v as any }), [['dark', t('settings.theme.dark')], ['light', t('settings.theme.light')], ['red', t('settings.theme.red')]])}
+        {sel(s.theme, (v) => updateSettings({ theme: v as any }), [['dark', t('settings.theme.dark')], ['amber', t('settings.theme.amber')], ['ocean', t('settings.theme.ocean')], ['orange', t('settings.theme.orange')], ['violet', t('settings.theme.violet')], ['light', t('settings.theme.light')], ['red', t('settings.theme.red')]])}
       </label>
       <label class="row"><span>{t('settings.font')}</span>
         <input type="range" min="0.9" max="1.6" step="0.1" value={s.fontScale} onInput={(e) => updateSettings({ fontScale: Number((e.target as HTMLInputElement).value) })} />

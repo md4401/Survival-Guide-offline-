@@ -4,7 +4,7 @@ import type { Lang } from '../content/types';
 
 export interface Profile { people: number; kids: number; elderly: number; pets: number; home: 'house' | 'apartment' | ''; region: string }
 export interface Settings {
-  locale: Lang; theme: 'dark' | 'light' | 'red'; fontScale: number; battery: boolean;
+  locale: Lang; theme: 'dark' | 'amber' | 'ocean' | 'orange' | 'violet' | 'light' | 'red'; fontScale: number; battery: boolean;
   dev: boolean; country: string; onboarded: boolean;
   units: 'metric' | 'imperial'; hour12: boolean; clockOffsetMs: number; profile: Profile;
   /** IANA time zone for the Almanac ('' = device) and last used coordinates */

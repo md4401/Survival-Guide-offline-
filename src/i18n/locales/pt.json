@@ -689,8 +689,8 @@
   "settings.profile": "Editar perfil local",
   "settings.soon": "beta, parcialmente traduzido",
   "settings.theme": "Tema",
-  "settings.theme.dark": "Escuro",
-  "settings.theme.light": "Claro de alto contraste",
+  "settings.theme.dark": "Floresta (padrão)",
+  "settings.theme.light": "Claro (areia)",
   "settings.theme.red": "Vermelho noturno",
   "settings.title": "Configurações",
   "settings.units": "Unidades",
@@ -1745,5 +1745,9 @@
   "tools.recent": "Usadas recentemente",
   "tools.results": "{n} resultado(s)",
   "tools.none": "Nenhuma ferramenta encontrada. Tente outra palavra.",
-  "tools.favhint": "Toque na estrela de uma ferramenta para fixá-la no topo."
+  "tools.favhint": "Toque na estrela de uma ferramenta para fixá-la no topo.",
+  "settings.theme.amber": "Campo âmbar",
+  "settings.theme.ocean": "Oceano",
+  "settings.theme.orange": "Laranja segurança",
+  "settings.theme.violet": "Ardósia violeta"
 }

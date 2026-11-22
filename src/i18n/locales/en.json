@@ -689,8 +689,8 @@
   "settings.profile": "Edit local profile",
   "settings.soon": "beta, partly translated",
   "settings.theme": "Theme",
-  "settings.theme.dark": "Dark",
-  "settings.theme.light": "High-contrast light",
+  "settings.theme.dark": "Forest (default)",
+  "settings.theme.light": "Light (sand)",
   "settings.theme.red": "Night red",
   "settings.title": "Settings",
   "settings.units": "Units",
@@ -1745,5 +1745,9 @@
   "tools.recent": "Recently used",
   "tools.results": "{n} result(s)",
   "tools.none": "No tool matches. Try another word.",
-  "tools.favhint": "Tap the star on a tool to keep it at the top."
+  "tools.favhint": "Tap the star on a tool to keep it at the top.",
+  "settings.theme.amber": "Amber field kit",
+  "settings.theme.ocean": "Ocean",
+  "settings.theme.orange": "Safety orange",
+  "settings.theme.violet": "Slate violet"
 }
