@@ -7,6 +7,8 @@ import { beep, buzz } from '../../lib/beep';
 import * as G from '../../lib/games';
 import { Sudoku, SlidePuzzle, SnakeGame, WordGuess, ColourSort, PopIt } from './GamesMore';
 import { Ttt, ConnectFour, Reversi, Mancala } from './GamesBoard';
+import { Checkers, Chess, DotsBoxes } from './GamesBoard2';
+import { WordSearch, BlockPuzzle, Flow, Yatzy, Dominoes, Battleship, ColourCards, Solitaire } from './GamesSolo';
 
 const Page = ({ title, children }: { title: string; children: any }) => <main class="stack"><h1>{title}</h1>{children}</main>;
 const num = (v: string) => { const n = parseInt(v, 10); return Number.isFinite(n) ? n : 0; };
@@ -22,12 +24,15 @@ export const GAMES: Array<[string, string, string, string, string, string, strin
   ['sudoku', '🔢', 'gm.sudoku', 'gm.sudoku.sub', 'puzzle', '#14507a', '#0b2a44'], ['slide', '🧩', 'gm.slide', 'gm.slide.sub', 'puzzle', '#6a2d83', '#33153f'], ['sort', '🧪', 'gm.sort', 'gm.sort.sub', 'puzzle', '#7a3b6a', '#3a1a33'],
   ['g2048', '🔟', 'gm.g2048', 'gm.g2048.sub', 'puzzle', '#8a4a14', '#40220a'], ['mines', '💣', 'gm.mines', 'gm.mines.sub', 'puzzle', '#364049', '#171c21'], ['memory', '🃏', 'gm.memory', 'gm.memory.sub', 'puzzle', '#5c3a2a', '#2a1a12'],
   ['ttt', '❌', 'gm.ttt', 'gm.ttt.sub', 'board', '#1b5a8a', '#0c2b44'], ['four', '🔴', 'gm.four', 'gm.four.sub', 'board', '#1f4d7a', '#0e2640'], ['reversi', '⚫', 'gm.reversi', 'gm.reversi.sub', 'board', '#1f6b3a', '#0d331c'], ['mancala', '🪨', 'gm.mancala', 'gm.mancala.sub', 'board', '#8a4a1c', '#3f200c'],
-  ['wordle', '🔠', 'gm.wordle', 'gm.wordle.sub', 'words', '#4a5a1b', '#222b0c'], ['hangman', '🔤', 'gm.hangman', 'gm.hangman.sub', 'words', '#8a3a1b', '#401a0c'], ['scramble', '🔀', 'gm.scramble', 'gm.scramble.sub', 'words', '#5a3a8a', '#2a1a44'],
+  ['checkers', '⚪', 'gm.checkers', 'gm.checkers.sub', 'board', '#5a3a2a', '#2a1a12'], ['chess', '♞', 'gm.chess', 'gm.chess.sub', 'board', '#3a3f4a', '#171a21'], ['dots', '🔲', 'gm.dots', 'gm.dots.sub', 'board', '#4a2a6b', '#22123a'],
+  ['blocks', '🟫', 'gm.blocks', 'gm.blocks.sub', 'puzzle', '#7a4a2a', '#3a2212'], ['flow', '🌈', 'gm.flow', 'gm.flow.sub', 'puzzle', '#2a4a8a', '#12224a'],
+  ['solitaire', '🂡', 'gm.solitaire', 'gm.solitaire.sub', 'cards', '#1f6b3a', '#0d331c'], ['cards', '🃏', 'gm.cards', 'gm.cards.sub', 'cards', '#8a2a2a', '#401212'], ['yatzy', '🎲', 'gm.yatzy', 'gm.yatzy.sub', 'cards', '#6b4a14', '#33240a'], ['dominoes', '🁣', 'gm.dominoes', 'gm.dominoes.sub', 'cards', '#2a2a2a', '#111'], ['ships', '🚢', 'gm.ships', 'gm.ships.sub', 'board', '#1b4f7a', '#0b2640'],
+  ['wsearch', '🔎', 'gm.wsearch', 'gm.wsearch.sub', 'words', '#5a2a7a', '#2a123a'], ['wordle', '🔠', 'gm.wordle', 'gm.wordle.sub', 'words', '#4a5a1b', '#222b0c'], ['hangman', '🔤', 'gm.hangman', 'gm.hangman.sub', 'words', '#8a3a1b', '#401a0c'], ['scramble', '🔀', 'gm.scramble', 'gm.scramble.sub', 'words', '#5a3a8a', '#2a1a44'],
   ['snake', '🐍', 'gm.snake', 'gm.snake.sub', 'arcade', '#2a6b2a', '#123312'], ['simon', '🎵', 'gm.simon', 'gm.simon.sub', 'arcade', '#1b5a6b', '#0c2b33'], ['popit', '🫧', 'gm.popit', 'gm.popit.sub', 'arcade', '#7a5a14', '#3a2a0a'],
   ['dice', '🎲', 'gm.dice', 'gm.dice.sub', 'tools', '#6b2a2a', '#331212'], ['picker', '🎯', 'gm.picker', 'gm.picker.sub', 'tools', '#2a4a6b', '#122233'], ['teams', '👥', 'gm.teams', 'gm.teams.sub', 'tools', '#2a6b5a', '#12332b'],
   ['breathe', '🫁', 'gm.breathe', 'gm.breathe.sub', 'tools', '#1b6a6b', '#0c3233'], ['tally', '➕', 'gm.tally', 'gm.tally.sub', 'tools', '#4a4a4a', '#222'],
 ];
-const CATS = ['puzzle', 'board', 'words', 'arcade', 'tools'];
+const CATS = ['puzzle', 'board', 'cards', 'words', 'arcade', 'tools'];
 
 export function GamesHub() {
   return (
@@ -210,5 +215,5 @@ function Tally() {
   );
 }
 
-const VIEWS: Record<string, any> = { sudoku: Sudoku, four: ConnectFour, reversi: Reversi, slide: SlidePuzzle, snake: SnakeGame, wordle: WordGuess, sort: ColourSort, popit: PopIt, mancala: Mancala, memory: Memory, ttt: Ttt, hangman: Hangman, scramble: Scramble, mines: Mines, g2048: G2048, simon: Simon, dice: Dice, picker: Picker, teams: Teams, breathe: Breathe, tally: Tally };
+const VIEWS: Record<string, any> = { wsearch: WordSearch, blocks: BlockPuzzle, flow: Flow, yatzy: Yatzy, dominoes: Dominoes, ships: Battleship, cards: ColourCards, solitaire: Solitaire, checkers: Checkers, chess: Chess, dots: DotsBoxes, sudoku: Sudoku, four: ConnectFour, reversi: Reversi, slide: SlidePuzzle, snake: SnakeGame, wordle: WordGuess, sort: ColourSort, popit: PopIt, mancala: Mancala, memory: Memory, ttt: Ttt, hangman: Hangman, scramble: Scramble, mines: Mines, g2048: G2048, simon: Simon, dice: Dice, picker: Picker, teams: Teams, breathe: Breathe, tally: Tally };
 export function Games({ id }: { id?: string }) { const V = id ? VIEWS[id] : null; void getSettings; return V ? <V /> : <GamesHub />; }

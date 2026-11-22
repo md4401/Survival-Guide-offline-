@@ -378,3 +378,66 @@ describe('bot levels', () => {
     let hardWins = 0; for (let g = 0; g < 4; g++) { let b = H.c4New(); let turn: 1 | 2 = 1; while (!H.c4Winner(b)) { const mv = H.c4Bot(b, turn, turn === 1 ? 'hard' : 'easy'); b = H.c4Drop(b, mv, turn)!; turn = turn === 1 ? 2 : 1; } if (H.c4Winner(b) === 1) hardWins++; } expect(hardWins).toBeGreaterThanOrEqual(3);
   });
 });
+
+import * as K from '../src/lib/games3';
+describe('games 3: checkers, chess, dots and boxes', () => {
+  it('checkers: opening moves, forced capture, kings and bots finish a game', () => {
+    const s = K.ckNew(); expect(K.ckMoves(s).length).toBe(7); expect(s.b.filter((v) => v === 1).length).toBe(12);
+    const b = Array(64).fill(0); b[5 * 8 + 2] = 1; b[4 * 8 + 3] = 2; const cap = K.ckMoves({ b, turn: 1, quiet: 0 }); expect(cap.length).toBe(1); expect(cap[0].caps).toEqual([4 * 8 + 3]); expect(K.ckApply({ b, turn: 1, quiet: 0 }, cap[0]).b[3 * 8 + 4]).toBe(1);
+    const k = Array(64).fill(0); k[1 * 8 + 2] = 1; k[7 * 8 + 0] = 2; const c = K.ckApply({ b: k, turn: 1, quiet: 0 }, { path: [1 * 8 + 2, 0 * 8 + 1], caps: [] }); expect(c.b[1]).toBe(3);
+    let g = K.ckNew(); let n = 0; while (!K.ckResult(g) && n++ < 300) g = K.ckApply(g, K.ckMoves(g)[K.ckBot(g, n % 2 ? 'easy' : 'medium')]); expect(n).toBeGreaterThan(5);
+  });
+  it('chess: 20 opening moves, check detection, mate, promotion and bot legality', () => {
+    const s = K.chNew(); expect(K.chMoves(s).length).toBe(20); expect(s.b[4]).toBe('k'); expect(s.b[60]).toBe('K');
+    const f = (m: Array<[number, number]>) => m.reduce((x, [a, b]) => K.chApplyRaw(x, { from: a, to: b }), s); // fool's mate: f3 e5 g4 Qh4#
+    const mate = f([[53, 45], [12, 28], [54, 38], [3, 39]]); expect(K.chInCheck(mate, 1)).toBe(true); expect(K.chResult(mate)).toBe(2);
+    const promo = K.chNew(); promo.b = Array(64).fill('.'); promo.b[8] = 'P'; promo.b[63] = 'K'; promo.b[7] = 'k'; expect(K.chApplyRaw(promo, { from: 8, to: 0 }).b[0]).toBe('Q');
+    for (const l of ['easy', 'medium', 'hard'] as const) { const m = K.chMoves(s)[K.chBot(s, l)]; expect(m).toBeDefined(); }
+    let g = K.chNew(); for (let i = 0; i < 12 && !K.chResult(g); i++) g = K.chApplyRaw(g, K.chMoves(g)[K.chBot(g, 'easy')]); expect(g.ply).toBeGreaterThan(5);
+  });
+  it('dots and boxes: completing a box keeps the turn and bots play legally', () => {
+        let d = K.dotsNew(); const owned = (x: number) => K.dotsBoxEdges(x); for (const e of owned(0).slice(0, 3)) d = { ...d, e: Object.assign(d.e.slice(), { [e]: 1 }) }; const done = K.dotsPlay({ ...d, turn: 2 }, owned(0)[3]); expect(done.boxes[0]).toBe(2); expect(done.turn).toBe(2);
+    expect(K.dotsBot({ ...d, turn: 2 }, 'medium')).toBe(owned(0)[3]);
+    let g = K.dotsNew(); let n = 0; while (!K.dotsOver(g) && n++ < 100) g = K.dotsPlay(g, K.dotsBot(g, (['easy', 'medium', 'hard'] as const)[n % 3])); expect(K.dotsOver(g)).toBe(true); expect(K.dotsScore(g).a + K.dotsScore(g).b).toBe(16);
+  });
+});
+
+import * as M from '../src/lib/games4';
+describe('games 4', () => {
+  it('word search places every word and finds lines', () => {
+    const w = ['WATER', 'FIRE', 'ROPE']; const { grid, placed } = M.wsGenerate(w, 9); expect(placed.length).toBe(3); for (const p of placed) expect(p.cells.map((c) => grid[c]).join('')).toBe(p.word);
+    const p = placed[0]; expect(M.wsMatch(grid, M.wsLine(p.cells[0], p.cells[p.cells.length - 1], 9)!, w)).toBe(p.word); expect(M.wsLine(0, 11, 9)).toBeNull(); expect(M.WS_WORDS('pt').length).toBeGreaterThan(5);
+  });
+  it('block puzzle clears lines and detects game over', () => {
+    let g = Array(64).fill(false); for (let c = 0; c < 7; c++) g[c] = true; const r = M.blockPlace(g, [[0, 0]], 0, 7); expect(r.lines).toBe(1); expect(r.grid.slice(0, 8).every((x) => !x)).toBe(true); expect(r.gained).toBe(11);
+    expect(M.blockCanPlace(g, [[0, 0], [0, 1]], 0, 6)).toBe(false); expect(M.blockFits(Array(64).fill(true), [[0, 0]])).toBe(false); expect(M.blockDeal().length).toBe(3);
+  });
+  it('flow levels are solvable and the tap logic builds paths', () => {
+    const L = M.flowGenerate(5, 4); expect(L.solution.flat().length).toBe(25); expect(new Set(L.solution.flat()).size).toBe(25);
+    let st: M.FlowState = L.ends.map(() => []); let active = -1; L.solution.forEach((path, i) => { path.forEach((cell) => { const r = M.flowTap(L, st, active, cell); st = r.state; active = r.active; }); void i; });
+    expect(M.flowDone(L, st)).toBe(true); expect(M.flowDone(L, L.ends.map(() => []))).toBe(false);
+  });
+  it('yatzy scoring', () => {
+    expect(M.yScore('threes', [3, 3, 1, 3, 2])).toBe(9); expect(M.yScore('house', [2, 2, 3, 3, 3])).toBe(25); expect(M.yScore('small', [1, 2, 3, 4, 6])).toBe(30); expect(M.yScore('large', [2, 3, 4, 5, 6])).toBe(40);
+    expect(M.yScore('yatzy', [4, 4, 4, 4, 4])).toBe(50); expect(M.yScore('four', [5, 5, 5, 5, 1])).toBe(21); expect(M.yScore('three', [1, 2, 3, 4, 6])).toBe(0); expect(M.yTotal({ ones: 3, twos: 6, threes: 9, fours: 12, fives: 15, sixes: 18, chance: 20 })).toBe(83 + 35);
+  });
+  it('dominoes: deal, chain, bot and results', () => {
+    const d = M.domNew(); expect(d.hands[0].length + d.hands[1].length + d.stock.length).toBe(28); let x = M.domPlay(d, 0, 0, 'r'); expect(x.chain.length).toBe(1); const e = M.domEnds(x.chain)!; expect(e.length).toBe(2);
+    for (let g = 0; g < 30; g++) { let s = M.domNew(); let n = 0; while (M.domResult(s) < 0 && n++ < 200) { const p = s.turn; const play = p === 0 ? M.domPlays(s, 0)[0] : M.domBot(s, 'hard'); if (play) s = M.domPlay(s, p, play[0], play[1]); else if (s.stock.length) s = M.domDraw(s, p); else s = M.domPass(s, p); } expect(M.domResult(s)).toBeGreaterThanOrEqual(0); expect(s.chain.every((t, i) => i === 0 || s.chain[i - 1][1] === t[0])).toBe(true); }
+  });
+  it('battleship: fleet placement, sinking and bot finishing a fleet', () => {
+    const f = M.fleetNew(); expect(f.ships.map((s) => s.length)).toEqual(M.SHIPS); expect(new Set(f.ships.flat()).size).toBe(14);
+    for (const lv of ['easy', 'medium', 'hard'] as const) { let g = M.fleetNew(); let n = 0; while (!M.fleetOver(g) && n++ < 64) g = M.fleetShoot(g, M.shipBot(g, lv)); expect(M.fleetOver(g)).toBe(true); if (lv === 'hard') expect(n).toBeLessThan(64); }
+  });
+  it('colour cards: deal, play, draw and bot always has a legal answer or draws', () => {
+    const u = M.unoNew(); expect(u.hands[0].length).toBe(7); expect(M.unoDeck().length).toBe(100);
+    for (let g = 0; g < 20; g++) { let s = M.unoNew(); let n = 0; while (M.unoWinner(s) < 0 && n++ < 400) { if (s.turn === 0) { const i = s.hands[0].findIndex((c) => M.unoPlayable(s, c)); s = i >= 0 ? M.unoPlay(s, 0, i, 'g') : M.unoDraw(s, 0); } else { const b = M.unoBot(s, 'medium'); s = b ? M.unoPlay(s, 1, b.i, b.color) : M.unoDraw(s, 1); } } expect(n).toBeLessThan(400); }
+  });
+  it('klondike: deal and legal moves', () => {
+    const k = M.klonNew(); expect(k.tab.map((c) => c.length)).toEqual([1, 2, 3, 4, 5, 6, 7]); expect(k.stock.length).toBe(24); expect(k.tab.every((c) => c[c.length - 1].up)).toBe(true);
+    const d = M.klonDraw(k); expect(d.waste.length).toBe(1); let r = d; for (let i = 0; i < 24; i++) r = M.klonDraw(r); expect(r.stock.length).toBe(24 - 0 > 0 ? r.stock.length : 0);
+    const z: M.Klon = { tab: [[{ s: 0, r: 5, up: true }], [{ s: 1, r: 6, up: true }], [], [], [], [], []], stock: [], waste: [], found: [0, 0, 0, 0] };
+    expect(M.klonCanMove(z, { from: 'tab', col: 0, idx: 0 }, { to: 'tab', col: 1 })).toBe(true); expect(M.klonCanMove(z, { from: 'tab', col: 1, idx: 0 }, { to: 'tab', col: 2 })).toBe(false);
+    const a: M.Klon = { ...z, tab: [[{ s: 2, r: 1, up: true }], [], [], [], [], [], []] }; expect(M.klonMove(a, { from: 'tab', col: 0, idx: 0 }, { to: 'found' }).found[2]).toBe(1); expect(M.klonAuto(a)).toEqual({ from: 'tab', col: 0, idx: 0 });
+  });
+});

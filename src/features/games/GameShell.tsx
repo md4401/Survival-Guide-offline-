@@ -33,7 +33,7 @@ function LinkPanel({ online, onBack }: { online: boolean; onBack: () => void }) 
 }
 
 /** Mode picker (bot / same phone / other phone) in front of a turn-based game. */
-export function GameShell({ title, how, render }: { title: string; how?: string; render: (ctx: Ctx, restart: number) => any }) {
+export function GameShell({ title, how, render, modes = ['bot', 'local', 'remote'] }: { title: string; how?: string; render: (ctx: Ctx, restart: number) => any; modes?: Array<'bot' | 'local' | 'remote'> }) {
   const [choice, setChoice] = useState<Choice>(null); const [level, setLevel] = useState<Level>('medium'); const [net, setNet] = useState<null | 'near' | 'online'>(null); const [epoch, setEpoch] = useState(0);
   const l = useLink();
   const ctx: Ctx | null = choice ? { mode: choice.mode, level: choice.level, seat: choice.mode === 'remote' ? seatOf() : 1, send: sendGame, on: onGameMsg } : null;
@@ -53,8 +53,8 @@ export function GameShell({ title, how, render }: { title: string; how?: string;
   return (
     <main class="stack"><h1>{title}</h1>{how && <p class="muted">{how}</p>}
       <section class="card stack"><h2>{t('gm.vsphone')}</h2><div class="chips row">{LEVELS_ALL.map((k) => <button class={`chip ${level === k ? 'pill-on' : ''}`} aria-pressed={level === k} onClick={() => setLevel(k)}>{t(`gm.lvl.${k}`)}</button>)}</div><button class="primary" onClick={() => start('bot')}>{t('gm.start')}</button></section>
-      <section class="card stack"><h2>{t('gm.vsfriend.same')}</h2><p class="muted">{t('gm.vsfriend.same.sub')}</p><button onClick={() => start('local')}>{t('gm.start')}</button></section>
-      <section class="card stack"><h2>{t('gm.vsfriend.other')}</h2><p class="muted">{t('gm.vsfriend.other.sub')}</p><div class="row"><button onClick={() => setNet('near')}>{t('gm.net.near')}</button><button onClick={() => setNet('online')}>{t('gm.net.online')}</button></div></section>
+      {modes.includes('local') && <section class="card stack"><h2>{t('gm.vsfriend.same')}</h2><p class="muted">{t('gm.vsfriend.same.sub')}</p><button onClick={() => start('local')}>{t('gm.start')}</button></section>}
+      {modes.includes('remote') && <section class="card stack"><h2>{t('gm.vsfriend.other')}</h2><p class="muted">{t('gm.vsfriend.other.sub')}</p><div class="row"><button onClick={() => setNet('near')}>{t('gm.net.near')}</button><button onClick={() => setNet('online')}>{t('gm.net.online')}</button></div></section>}
     </main>
   );
 }

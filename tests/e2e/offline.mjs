@@ -204,7 +204,7 @@ try {
   }
   // Games
   {
-    await go('games', '.game-card'); check('games hub lists 21 games', (await page.$$eval('.game-card', (e) => e.length)) === 21);
+    await go('games', '.game-card'); check('games hub lists 32 games', (await page.$$eval('.game-card', (e) => e.length)) === 32);
     await go('games/memory', '.gm-cell'); await page.click('.gm-cell >> nth=0'); await page.click('.gm-cell >> nth=1'); check('memory flips cards', (await page.$$eval('.gm-cell', (e) => e.length)) === 16);
     await go('games/ttt', 'button:has-text("Start")'); check('tic-tac-toe offers bot, same phone and other phone', (await page.$$eval('button.chip', (e) => e.length)) === 3 && (await page.textContent('main')).includes('Friend on another phone')); await page.click('button:has-text("Start") >> nth=0'); await page.waitForSelector('.gm-cell'); await page.click('.gm-cell >> nth=4'); await page.waitForFunction(() => [...document.querySelectorAll('.gm-cell')].filter((c) => c.textContent).length === 2, null, { timeout: 5000 }); check('tic-tac-toe bot answers', true);
     await go('games/g2048', '.tile'); check('2048 renders 16 tiles', (await page.$$eval('.tile', (e) => e.length)) === 16);
@@ -214,6 +214,14 @@ try {
     await go('games/snake', '.sn'); check('snake grid renders', (await page.$$eval('.sn', (e) => e.length)) === 196);
     await go('games/wordle', 'input'); await page.fill('input', 'water'); await page.click('button.primary'); check('word guess accepts a guess', (await page.$$eval('.wd-c.hit, .wd-c.near, .wd-c.miss', (e) => e.length)) === 5);
     await go('games/mancala', 'button:has-text("Start")'); await page.click('button:has-text("Start") >> nth=0'); await page.waitForSelector('.mc-pit'); await page.click('.mc-pit:not(.them) >> nth=2'); check('mancala sows seeds', (await page.textContent('main')).includes('You 1'));
+    await go('games/chess', 'button:has-text("Start")'); await page.click('button:has-text("Start") >> nth=0'); await page.waitForSelector('.bd'); await page.click('.bd >> nth=52'); await page.click('.bd >> nth=36'); await page.waitForFunction(() => document.querySelectorAll('.bd')[36].textContent !== '', null, { timeout: 5000 }); await page.waitForFunction(() => document.querySelector('main').textContent.includes('Your turn'), null, { timeout: 10000 }); check('chess: e4 is accepted and the phone answers', (await page.$$eval('.bd', (e) => e.filter((b) => b.querySelector('.cp')?.textContent).length)) === 32);
+    await go('games/checkers', 'button:has-text("Start")'); await page.click('button:has-text("Start") >> nth=1'); await page.waitForSelector('.bd'); check('checkers shows 24 pieces', (await page.$$eval('.ck', (e) => e.length)) === 24);
+    await go('games/dots', 'button:has-text("Start")'); await page.click('button:has-text("Start") >> nth=1'); await page.waitForSelector('.dg-e'); check('dots and boxes draws 40 lines', (await page.$$eval('.dg-e', (e) => e.length)) === 40);
+    await go('games/solitaire', '.kl-tab'); check('solitaire deals 28 tableau cards', (await page.$$eval('.kl-col .kcard', (e) => e.length)) === 28);
+    await go('games/flow', '.fl-c'); check('flow grid renders', (await page.$$eval('.fl-c', (e) => e.length)) === 25);
+    await go('games/blocks', '.bp-c'); check('block puzzle renders', (await page.$$eval('.bp-c', (e) => e.length)) === 64 && (await page.$$eval('.bp-piece', (e) => e.length)) === 3);
+    await go('games/wsearch', '.ws-c'); check('word search renders 81 letters', (await page.$$eval('.ws-c', (e) => e.length)) === 81);
+    await go('games/yatzy', 'button.primary'); await page.click('button.primary'); check('yatzy rolls dice', (await page.$$eval('.gm-die', (e) => e.length)) === 5);
     await go('games/mines', '.gm-cell'); await page.click('.gm-cell >> nth=14'); check('minesweeper opens a square', (await page.$$eval('.gm-cell.open', (e) => e.length)) >= 1);
   }
   // Structure: five tabs, Explore and More hubs, grouped scenarios
