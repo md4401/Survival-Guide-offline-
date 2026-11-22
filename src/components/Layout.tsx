@@ -4,9 +4,10 @@ import { useEffect, useState } from 'preact/hooks';
 import { href, back } from '../router';
 import { applyUpdate, onUpdateChange, updateAllowed } from '../pwa';
 import { installState, onInstall } from '../ai/installer';
+import { Picto } from './figures/Picto';
 
 const TABS: Array<[string, string, string]> = [
-  ['home', '', '🏠'], ['explore', 'explore', '🧭'], ['tools', 'tools', '🧰'], ['prepare', 'prepare', '🎒'], ['more', 'more', '☰'],
+  ['home', '', 'home'], ['explore', 'explore', 'explore'], ['tools', 'tools', 'wrench'], ['prepare', 'prepare', 'bag'], ['more', 'more', 'menu'],
 ];
 /** Which tab stays highlighted for each route. */
 const TAB_OF: Record<string, string> = {
@@ -28,9 +29,9 @@ export function Layout({ route, children }: { route: string; children: Component
     <>
       <header class="topbar">
         {route !== '' && <button onClick={back} aria-label={t('common.back')}><span class="flip">‹</span></button>}
-        <a class="brand" href={href()}>{t('app.name')}</a>
-        <a class="btn" href={href('search')} aria-label={t('common.search')}>🔍</a>
-        <a class="btn" href={href('settings')} aria-label={t('settings.title')}>⚙️</a>
+        <a class="brand" href={href()} aria-label={t('app.name')}><span class="logo" aria-hidden="true"><Picto id="tent" size={18} /></span><span class={route === '' ? '' : 'brand-text'}>{t('app.name')}</span></a>
+        <a class="btn" href={href('search')} aria-label={t('common.search')}><Picto id="search" /></a>
+        <a class="btn" href={href('settings')} aria-label={t('settings.title')}><Picto id="gear" /></a>
         <a class="btn btn-danger" href={href('emergency')}>{t('nav.emergency')}</a>
       </header>
       {bat && !bat.charging && bat.p <= 20 && bat.p < dismissed - 0 + 100 && dismissed !== bat.p && <div class="card danger-box row" role="status"><span style="flex:1">🔋 {t(bat.p <= 10 ? 'bat.critical' : 'bat.low', { p: bat.p })} <a href={href('tools', 'autonomy')}>{t('bat.more')}</a></span><button class="btn" aria-label={t('common.close')} onClick={() => setDismissed(bat.p)}>✕</button></div>}
@@ -40,7 +41,7 @@ export function Layout({ route, children }: { route: string; children: Component
       <nav class="tabbar" aria-label={t('nav.main')}>
         {TABS.map(([k, r, icon]) => (
           <a href={href(...(r ? [r] : []))} aria-current={tabOf(route) === r ? 'page' : undefined}>
-            <span aria-hidden="true">{icon}</span>
+            <span class="tab-ico" aria-hidden="true"><Picto id={icon} /></span>
             <span>{t(`nav.${k}`)}</span>
           </a>
         ))}

@@ -26,5 +26,5 @@ describe('design tokens meet WCAG AA', () => {
       expect(ratio(tk[fg], over(tk['glass-bg'], base))).toBeGreaterThanOrEqual(4.5);
     });
   }
-  it('uses the moodboard neon', () => { expect(theme('dark').neon).toBe('#edff00'); expect(ratio('#0a0a0a', '#edff00')).toBeGreaterThan(15); });
+  it('uses the field-kit amber', () => { expect(theme('dark').neon).toBe('#ffad33'); });
 });

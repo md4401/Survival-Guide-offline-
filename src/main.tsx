@@ -1,5 +1,7 @@
 import { render } from 'preact';
-import '@fontsource/anton/latin-400.css';
+import '@fontsource-variable/inter/index.css';
+import '@fontsource/barlow-condensed/latin-600.css';
+import '@fontsource/barlow-condensed/latin-700.css';
 import './styles/base.css';
 import { loadSettings } from './db/settings';
 import { App } from './app';

@@ -1686,5 +1686,16 @@
   "fig.rivercross": "Atravessar um rio: escolha um ponto largo e raso, fique de frente para a corrente e cruze um pouco rio abaixo com um bastão, soltando o cinto da mochila.",
   "fig.campsite": "Escolha um local plano, seco e elevado, longe do rio e de galhos mortos. Evite leitos secos, baixadas e árvores isoladas.",
   "fig.layering": "Vista-se em camadas: base de secagem rápida, camada intermediária quente e casaco corta-vento e impermeável por cima.",
-  "fig.gallery": "Ilustrações"
+  "fig.gallery": "Ilustrações",
+  "home.hero.sub": "Toque e responda uma pergunta. Levamos você aos passos certos.",
+  "home.offline": "Pronto offline",
+  "home.fact": "Você sabia?",
+  "more.g.community": "Família e comunidade",
+  "more.g.knowledge": "Mundo e assistente",
+  "more.g.app": "Aplicativo",
+  "prep.intro": "Prepare-se antes que algo aconteça: kits, suprimentos, família e aprendizado.",
+  "prep.sec.kits": "Kits e planos",
+  "prep.sec.supplies": "Suprimentos",
+  "prep.sec.people": "Família e documentos",
+  "prep.sec.learn": "Aprender e praticar"
 }

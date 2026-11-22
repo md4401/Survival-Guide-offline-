@@ -1686,5 +1686,16 @@
   "fig.rivercross": "Crossing a river: choose a wide, shallow place, face upstream and move across slightly downstream with a stick, unbuckling the pack belt.",
   "fig.campsite": "Choose a flat, dry, raised site away from the river and dead branches. Avoid dry riverbeds, low hollows and lone trees.",
   "fig.layering": "Dress in layers: a base layer that dries fast, a warm middle layer, and a wind and rain shell on top.",
-  "fig.gallery": "Illustrations"
+  "fig.gallery": "Illustrations",
+  "home.hero.sub": "Tap and answer one question. We take you to the right steps.",
+  "home.offline": "Ready offline",
+  "home.fact": "Did you know?",
+  "more.g.community": "Family and community",
+  "more.g.knowledge": "World and assistant",
+  "more.g.app": "App",
+  "prep.intro": "Get ready before anything happens: kits, supplies, family and learning.",
+  "prep.sec.kits": "Kits and plans",
+  "prep.sec.supplies": "Supplies",
+  "prep.sec.people": "Family and documents",
+  "prep.sec.learn": "Learn and practise"
 }
