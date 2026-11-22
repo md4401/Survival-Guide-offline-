@@ -27,6 +27,8 @@ timeline:
     - "Layer up and insulate."
   "24h":
     - "Decide whether to leave."
+details:
+  - "When temperatures drop far below what you planned for, add layers, share warmth, eat and stay dry, and consider leaving if you cannot stay warm."
 review:
   date: 2026-11-19
   level: draft

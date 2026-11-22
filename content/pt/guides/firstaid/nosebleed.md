@@ -22,6 +22,10 @@ related: [firstaid.head-injury, firstaid.wounds]
 mistakes:
   - "Inclinar a cabeça para trás."
   - "Enfiar papel fundo no nariz."
+details:
+  - "Sente-se e incline-se para a frente, aperte a parte mole do nariz com firmeza e respire pela boca por vários minutos. Não incline a cabeça para trás."
+help:
+  - "Se o sangramento não parar ou vier depois de uma pancada na cabeça, peça ajuda médica."
 review:
   date: 2026-11-19
   level: draft

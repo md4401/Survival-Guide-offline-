@@ -27,6 +27,8 @@ timeline:
     - "Cover, shelter, wait."
   "24h":
     - "Check gear and water."
+details:
+  - "Cover your nose, mouth and eyes, turn your back to the wind and stay put until it passes. Mark where you are so you do not wander."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,10 @@ related: [firstaid.burns, firstaid.heat-cramps, firstaid.dehydration]
 mistakes:
   - "Staying out in the sun."
   - "Using ice directly on the skin."
+details:
+  - "Get out of the sun, cool the skin with cool water and drink fluids. Cover the area and avoid more sun."
+help:
+  - "Blisters over a large area, fever or confusion need medical care."
 review:
   date: 2026-11-19
   level: draft

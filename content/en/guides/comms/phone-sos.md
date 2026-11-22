@@ -22,6 +22,8 @@ related: [comms.low-battery, comms.meeting-point]
 mistakes:
   - "Locking the medical ID away."
   - "Making test calls to emergency numbers."
+details:
+  - "Set up your phone so it can help in an emergency: emergency contacts, medical information, location sharing and the emergency call shortcut."
 review:
   date: 2026-11-19
   level: draft

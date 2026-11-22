@@ -21,6 +21,8 @@ related: [nature.day-hike-pack, comms.trip-plan, prepare.first-aid-kit]
 mistakes:
   - "Pular o teste de equipamento."
   - "Não avisar ninguém."
+details:
+  - "Confira rota e tempo, teste o equipamento, avise alguém do seu roteiro e revise a lista antes de sair."
 review:
   date: 2026-11-19
   level: draft

@@ -24,6 +24,8 @@ related: [shelter.car-sleep, prepare.evac-bag]
 mistakes:
   - "Dirigir com o tanque quase vazio."
   - "Sair sem avisar ninguém."
+details:
+  - "Esteja pronto se ficar preso numa estrada fria: cobertores, roupas quentes, água, lanches, uma pá, luz e carregador."
 review:
   date: 2026-11-19
   level: draft

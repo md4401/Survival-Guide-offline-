@@ -22,6 +22,8 @@ related: [weather.read-sky, disaster.lightning-safety]
 mistakes:
   - "Ignoring official warnings."
   - "Waiting until it rains."
+details:
+  - "Use clouds to see how the weather may change. Towering dark clouds warn of storms, and high thin clouds may come before a change."
 review:
   date: 2026-11-19
   level: draft

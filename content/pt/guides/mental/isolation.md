@@ -24,6 +24,8 @@ related: [mental.calm, comms.radio]
 mistakes:
   - "Não seguir rotina nenhuma."
   - "Calar sobre o que você sente."
+details:
+  - "Mantenha uma rotina, mexa-se, lave-se e coma em horários regulares e escreva seus pensamentos. Rotina e esperança ajudam a esperar."
 review:
   date: 2026-11-19
   level: draft

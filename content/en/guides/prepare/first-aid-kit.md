@@ -22,6 +22,8 @@ related: [prepare.medicines, firstaid.wounds, firstaid.bleeding]
 mistakes:
   - "Never checking expiry dates."
   - "Packing items you cannot use."
+details:
+  - "Pack the basics for cuts, burns and sprains, and add medicines your family needs. Check it regularly and replace what is used or expired."
 review:
   date: 2026-11-19
   level: draft

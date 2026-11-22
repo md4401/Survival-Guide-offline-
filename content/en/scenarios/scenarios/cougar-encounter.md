@@ -27,6 +27,8 @@ timeline:
     - "Back out calmly and leave."
   "24h":
     - "Report it to local rangers."
+details:
+  - "Face the animal, make yourself look large, speak firmly and back away slowly. Never run or turn your back."
 review:
   date: 2026-11-19
   level: draft

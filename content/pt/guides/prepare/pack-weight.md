@@ -21,6 +21,8 @@ related: [nature.day-hike-pack, tools.backpack-repair]
 mistakes:
   - "Deixar equipamento de segurança."
   - "Levar comida demais."
+details:
+  - "O peso cansa e aumenta o risco de lesões. Leve só o necessário, coloque itens pesados perto das costas e confira o ajuste da mochila."
 review:
   date: 2026-11-19
   level: draft

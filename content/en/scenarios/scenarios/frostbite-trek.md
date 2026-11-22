@@ -27,6 +27,10 @@ timeline:
     - "Shelter and warm gently."
   "24h":
     - "Seek medical care."
+details:
+  - "Numb, pale fingers, toes or face need warming gently. Get out of the cold, remove wet clothes and warm the area against skin or in warm, not hot, water. Do not rub."
+help:
+  - "Do not warm frozen skin if it could freeze again, and get medical care."
 review:
   date: 2026-11-19
   level: draft

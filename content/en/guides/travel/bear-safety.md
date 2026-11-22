@@ -22,6 +22,8 @@ related: [disaster.wild-animals, travel.camping-safety]
 mistakes:
   - "Running away."
   - "Taking a close photo."
+details:
+  - "Avoid bad encounters with large wild animals: make noise, keep food sealed and give animals space."
 review:
   date: 2026-11-19
   level: draft

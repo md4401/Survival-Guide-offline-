@@ -21,6 +21,8 @@ related: [food.improvised-hooks, firstaid.wounds]
 mistakes:
   - "Puxar anzol farpado direto."
   - "Tentar perto do olho."
+details:
+  - "Um anzol cravado fundo precisa de atendimento médico. Corte a linha, proteja o anzol com acolchoado e não force para tirar."
 review:
   date: 2026-11-19
   level: draft

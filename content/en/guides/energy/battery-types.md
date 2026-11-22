@@ -22,6 +22,8 @@ related: [prepare.power-outage-kit, energy.power-bank-care]
 mistakes:
   - "Mixing old and new batteries."
   - "Carrying loose batteries in a pocket with coins."
+details:
+  - "Know which batteries to keep and how to store them. Keep spares dry and cool, do not mix old and new and remove them from devices not in use."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,8 @@ timeline:
     - "Splint, warm up and call."
   "24h":
     - "Keep checking circulation in the toes."
+details:
+  - "Do not walk on it. Keep it still with a splint, keep the person warm and call or signal for help."
 review:
   date: 2026-11-19
   level: draft

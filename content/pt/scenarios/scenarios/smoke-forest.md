@@ -27,6 +27,8 @@ timeline:
     - "Saia da fumaça e respire devagar."
   "24h":
     - "Descanse e verifique a respiração."
+details:
+  - "Muita fumaça faz os olhos arderem e dificulta a respiração. Afaste-se da fumaça, cubra nariz e boca com um pano úmido e siga a rota de evacuação."
 review:
   date: 2026-11-19
   level: draft

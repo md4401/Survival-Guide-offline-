@@ -21,6 +21,8 @@ related: [firstaid.fracture, firstaid.improvised-splint]
 mistakes:
   - "Amarrar o nó sobre o osso do pescoço."
   - "Deixar a mão pendurada."
+details:
+  - "Uma tipoia apoia um braço ou ombro ferido e o mantém parado. Confira se os dedos continuam quentes e rosados e não amarre apertado."
 review:
   date: 2026-11-19
   level: draft

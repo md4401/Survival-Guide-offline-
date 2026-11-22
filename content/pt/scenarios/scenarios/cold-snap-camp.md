@@ -27,6 +27,8 @@ timeline:
     - "Agasalhe-se e isole-se."
   "24h":
     - "Decida se vai sair."
+details:
+  - "Quando a temperatura cai muito abaixo do previsto, acrescente camadas, divida calor, coma e fique seco e considere sair se não conseguir se aquecer."
 review:
   date: 2026-11-19
   level: draft

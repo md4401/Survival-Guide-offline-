@@ -27,6 +27,8 @@ timeline:
     - "Be visible and leave."
   "24h":
     - "Plan your following trip away from hunting areas."
+details:
+  - "When you hear shots or see hunters, wear bright colours, make yourself known by talking loudly and avoid areas where hunting is allowed."
 review:
   date: 2026-11-19
   level: draft

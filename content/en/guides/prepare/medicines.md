@@ -24,6 +24,8 @@ related: [prepare.family-plan, firstaid.bleeding]
 mistakes:
   - "Sharing prescription medicines."
   - "Keeping medicines in a hot car."
+details:
+  - "Keep what you need on hand and know when it expires. Rotate supplies, store them as the label says and keep a list."
 review:
   date: 2026-11-19
   level: draft

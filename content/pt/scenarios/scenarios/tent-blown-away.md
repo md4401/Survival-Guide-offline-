@@ -27,6 +27,8 @@ timeline:
     - "Proteja as pessoas e depois o equipamento."
   "24h":
     - "Conserte ou mude de local."
+details:
+  - "Quando a barraca desaba ou voa, leve as pessoas a outro abrigo e proteja o equipamento primeiro. Remonte só quando o vento diminuir."
 review:
   date: 2026-11-19
   level: draft

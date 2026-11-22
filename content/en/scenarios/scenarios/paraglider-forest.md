@@ -27,6 +27,8 @@ timeline:
     - "Still, call, check injuries."
   "24h":
     - "Stay warm and visible."
+details:
+  - "A pilot hanging in trees should stay still until help arrives. Do not climb or cut lines unless trained. Call emergency services."
 review:
   date: 2026-11-19
   level: draft

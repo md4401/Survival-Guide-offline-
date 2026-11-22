@@ -21,6 +21,8 @@ related: [firstaid.wounds, firstaid.tick-removal]
 mistakes:
   - "Espremer a pele com força."
   - "Escavar com agulha suja."
+details:
+  - "Retire os pequenos com pinça limpa e depois lave a pele. Deixe os fundos ou grandes para um médico."
 review:
   date: 2026-11-19
   level: draft

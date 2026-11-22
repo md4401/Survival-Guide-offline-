@@ -27,6 +27,8 @@ timeline:
     - "Pare, chame, fique atrás."
   "24h":
     - "Resgate por equipes treinadas."
+details:
+  - "Fendas escondidas e gelo instável tornam as geleiras perigosas. Não viaje em geleiras sem treinamento, equipamento e guia."
 review:
   date: 2026-11-19
   level: draft

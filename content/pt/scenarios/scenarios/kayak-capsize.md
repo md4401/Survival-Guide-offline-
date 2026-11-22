@@ -27,6 +27,8 @@ timeline:
     - "Fique no barco, sinalize, vá à margem."
   "24h":
     - "Reaqueça-se e confira o equipamento."
+details:
+  - "Segure o barco, vá à margem ou fique com ele se a ajuda estiver perto. Em água fria, saia o mais rápido possível e aqueça-se."
 review:
   date: 2026-11-19
   level: draft

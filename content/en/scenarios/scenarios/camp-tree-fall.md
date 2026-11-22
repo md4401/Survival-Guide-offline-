@@ -27,6 +27,8 @@ timeline:
     - "Check people and leave."
   "24h":
     - "Set up in the open."
+details:
+  - "If a tree or large branch falls, get everyone clear and check for injuries. Move camp away from other dead trees and branches."
 review:
   date: 2026-11-19
   level: draft

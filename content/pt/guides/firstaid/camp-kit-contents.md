@@ -21,6 +21,8 @@ related: [prepare.first-aid-kit, nature.survival-kit-pocket]
 mistakes:
   - "Nunca checar validades."
   - "Levar itens que não sabe usar."
+details:
+  - "Um kit pequeno resolve os problemas comuns: curativos, gazes, fita, atadura, luvas, pinça, lenços antissépticos e analgésico que você use com segurança. Confira antes de cada viagem."
 review:
   date: 2026-11-19
   level: draft

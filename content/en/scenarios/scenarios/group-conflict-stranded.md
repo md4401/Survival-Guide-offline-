@@ -27,6 +27,8 @@ timeline:
     - "Calm and listen."
   "24h":
     - "Set roles and rules."
+details:
+  - "Stress, hunger and fear lead to quarrels. Take a break, share jobs fairly and listen to each person."
 review:
   date: 2026-11-19
   level: draft

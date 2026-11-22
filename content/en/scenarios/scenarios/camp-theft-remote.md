@@ -27,6 +27,8 @@ timeline:
     - "Safety, inventory, call."
   "24h":
     - "Report and replace key items."
+details:
+  - "Check everyone is safe first, then record what was taken and report it to the police. Secure what remains and think about how you will get out."
 review:
   date: 2026-11-19
   level: draft

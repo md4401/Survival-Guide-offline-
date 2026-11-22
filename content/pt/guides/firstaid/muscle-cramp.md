@@ -21,6 +21,8 @@ related: [firstaid.heat-cramps, firstaid.dehydration]
 mistakes:
   - "Forçar a câimbra."
   - "Beber só água por horas no calor."
+details:
+  - "Pare, alongue e massageie o músculo com delicadeza e beba. Cãibras costumam vir com esforço, calor e perda de líquido."
 review:
   date: 2026-11-19
   level: draft

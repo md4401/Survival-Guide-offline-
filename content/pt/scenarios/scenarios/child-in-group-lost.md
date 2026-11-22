@@ -27,6 +27,8 @@ timeline:
     - "Aqueça, acalme e abrigue."
   "24h":
     - "Mantenha rotina e brincadeiras."
+details:
+  - "As crianças estão cansadas, assustadas e com frio. Pare, mantenha-as aquecidas e calmas, dê comida e água e faça abrigo cedo."
 review:
   date: 2026-11-19
   level: draft

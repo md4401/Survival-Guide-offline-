@@ -21,6 +21,8 @@ related: [comms.signals, scenario.found-by-rescuers]
 mistakes:
   - "Moving away from your signal."
   - "Hiding when they call."
+details:
+  - "Help the team find you and know what to do: stay visible, follow their instructions and tell them who is hurt and what happened."
 review:
   date: 2026-11-19
   level: draft

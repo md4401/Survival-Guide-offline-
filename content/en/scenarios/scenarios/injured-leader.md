@@ -27,6 +27,8 @@ timeline:
     - "Treat and re-plan."
   "24h":
     - "Keep roles clear."
+details:
+  - "When the person who knew the way is hurt, stay calm, treat the injury, agree on a new leader and use maps and landmarks together."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [mental.calm, mental.group-stress]
 mistakes:
   - "Shouting in front of children."
   - "Holding everything in."
+details:
+  - "Step away, breathe slowly and drink water before stress turns into conflict. Name what you feel, then speak calmly."
 review:
   date: 2026-11-19
   level: draft

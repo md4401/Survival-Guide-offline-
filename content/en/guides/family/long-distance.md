@@ -22,6 +22,8 @@ related: [comms.meeting-point, comms.text-first]
 mistakes:
   - "Calling again and again."
   - "Travelling into danger."
+details:
+  - "Stay in touch and help relatives who live far away: agree on a contact schedule and a backup way to reach each other."
 review:
   date: 2026-11-19
   level: draft

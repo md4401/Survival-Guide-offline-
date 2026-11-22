@@ -24,6 +24,8 @@ related: [firstaid.bleeding, water.disinfect]
 mistakes:
   - "Putting soil or leaves on a wound."
   - "Closing a dirty wound tightly."
+details:
+  - "Control bleeding with pressure, clean the wound and cover it. Watch for redness, swelling, heat or pus, which can mean infection."
 review:
   date: 2026-11-19
   level: draft

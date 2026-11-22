@@ -22,6 +22,8 @@ related: [myths.survival-movies]
 mistakes:
   - "Treating luck as a plan."
   - "Skipping preparation."
+details:
+  - "Real survivors often did simple things right: stayed calm, kept warm, stayed visible and worked as a group. These stories show patterns you can learn from."
 review:
   date: 2026-11-19
   level: draft

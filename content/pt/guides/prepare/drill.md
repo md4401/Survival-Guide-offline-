@@ -24,6 +24,8 @@ related: [prepare.family-plan, prepare.evac-bag, family.children]
 mistakes:
   - "Treinar só uma vez."
   - "Pular a conversa depois."
+details:
+  - "Pratiquem sair de casa e se encontrar, para que todos saibam o que fazer. Façam em horários diferentes e corrijam o que não funcionou."
 review:
   date: 2026-11-19
   level: draft

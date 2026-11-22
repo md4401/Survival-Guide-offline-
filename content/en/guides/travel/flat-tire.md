@@ -22,6 +22,8 @@ related: [travel.car-breakdown, tools.multi-tool]
 mistakes:
   - "Using a jack on soft ground."
   - "Going under a raised car."
+details:
+  - "Change a wheel safely on a flat, firm spot with the handbrake on and hazard lights on. Loosen the nuts before you lift the car."
 review:
   date: 2026-11-19
   level: draft

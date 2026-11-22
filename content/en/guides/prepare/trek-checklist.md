@@ -21,6 +21,8 @@ related: [nature.day-hike-pack, comms.trip-plan, prepare.first-aid-kit]
 mistakes:
   - "Skipping a gear test."
   - "Telling no one."
+details:
+  - "Check the route and weather, test gear, tell someone your plan and check the list before you go."
 review:
   date: 2026-11-19
   level: draft

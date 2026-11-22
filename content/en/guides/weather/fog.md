@@ -22,6 +22,8 @@ related: [nav.compass, nav.follow-trail]
 mistakes:
   - "Using high beams in fog."
   - "Walking on without landmarks."
+details:
+  - "Move safely, or wait, when visibility drops. Slow down, stay together and use a light and a compass."
 review:
   date: 2026-11-19
   level: draft

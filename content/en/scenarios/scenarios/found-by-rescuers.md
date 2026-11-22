@@ -27,6 +27,8 @@ timeline:
     - "Report and follow instructions."
   "24h":
     - "Get a medical check."
+details:
+  - "Help has arrived. Follow their lead, tell them who is hurt and what happened and do not run toward moving aircraft."
 review:
   date: 2026-11-19
   level: draft

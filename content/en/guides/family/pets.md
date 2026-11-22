@@ -24,6 +24,8 @@ related: [prepare.family-plan, disaster.cyclone]
 mistakes:
   - "Letting pets roam free during an alarm."
   - "Leaving them with no food or water."
+details:
+  - "Keep animals safe and ready to leave with you: carriers, leashes, food, water, medicines and papers. Not every shelter accepts pets, so ask ahead."
 review:
   date: 2026-11-19
   level: draft

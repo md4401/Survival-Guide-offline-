@@ -21,6 +21,8 @@ related: [mental.recovery-after-disaster, scenario.found-by-rescuers]
 mistakes:
   - "Hiding how you feel."
   - "Going straight back to risk."
+details:
+  - "Safe does not always feel safe. Give yourself time to rest, talk to people you trust and ask for help if sleep, mood or fear stay bad."
 review:
   date: 2026-11-19
   level: draft

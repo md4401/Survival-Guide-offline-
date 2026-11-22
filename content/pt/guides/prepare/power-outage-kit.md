@@ -22,6 +22,8 @@ related: [scenario.blackout, comms.low-battery, prepare.evac-bag]
 mistakes:
   - "Depender só da luz do celular."
   - "Usar velas sem vigilância."
+details:
+  - "Esteja pronto para horas ou dias sem eletricidade: luzes, pilhas reservas, rádio, carregador, água e comida que não precise cozinhar."
 review:
   date: 2026-11-19
   level: draft

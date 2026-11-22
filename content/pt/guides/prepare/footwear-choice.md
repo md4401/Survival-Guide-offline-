@@ -21,6 +21,8 @@ related: [hygiene.foot-care, firstaid.blisters, tools.boot-repair]
 mistakes:
   - "Comprar calçado apertado."
   - "Começar com calçado novo."
+details:
+  - "Bom calçado previne bolhas e torções. Escolha um que caiba com meias, amacie-o antes da viagem e combine com o terreno."
 review:
   date: 2026-11-19
   level: draft

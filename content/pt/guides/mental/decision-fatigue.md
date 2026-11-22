@@ -21,6 +21,8 @@ related: [mental.leadership-crisis, nature.stop-method]
 mistakes:
   - "Decidir às pressas."
   - "Escolher o atalho mais arriscado."
+details:
+  - "Fome, frio e falta de sono prejudicam o julgamento. Coma, aqueça-se e descanse antes de tomar decisões importantes."
 review:
   date: 2026-11-19
   level: draft

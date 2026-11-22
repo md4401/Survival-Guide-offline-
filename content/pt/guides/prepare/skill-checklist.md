@@ -22,6 +22,8 @@ related: [firstaid.cpr, nav.compass]
 mistakes:
   - "Aprender só por vídeos."
   - "Nunca praticar."
+details:
+  - "Veja quais habilidades você tem e quais aprender, como primeiros socorros, navegação, fogo e tratamento de água. Pratique."
 review:
   date: 2026-11-19
   level: draft

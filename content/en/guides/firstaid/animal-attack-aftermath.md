@@ -21,6 +21,10 @@ related: [firstaid.animal-bite, nature.large-animals]
 mistakes:
   - "Delaying care."
   - "Chasing the animal."
+details:
+  - "Get to safety first, then control bleeding with firm pressure and clean the wound with clean water. Cover it and get medical care."
+help:
+  - "Any bite needs medical advice, because of infection and diseases such as rabies."
 review:
   date: 2026-11-19
   level: draft

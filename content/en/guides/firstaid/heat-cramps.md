@@ -22,6 +22,10 @@ related: [firstaid.heat, firstaid.dehydration, scenario.heatwave]
 mistakes:
   - "Drinking only when very thirsty."
   - "Taking salt tablets without advice."
+details:
+  - "Cramps and exhaustion come with heat and lost fluid. Rest in shade, sip fluids and cool the skin before it becomes heat illness."
+help:
+  - "Confusion, fainting or very hot dry skin is an emergency."
 review:
   date: 2026-11-19
   level: draft

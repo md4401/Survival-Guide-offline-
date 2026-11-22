@@ -21,6 +21,8 @@ related: [comms.signals, scenario.found-by-rescuers]
 mistakes:
   - "Afastar-se do seu sinal."
   - "Esconder-se quando chamam."
+details:
+  - "Ajude a equipe a achar você e saiba o que fazer: fique visível, siga as instruções e diga quem está ferido e o que aconteceu."
 review:
   date: 2026-11-19
   level: draft

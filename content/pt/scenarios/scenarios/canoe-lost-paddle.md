@@ -27,6 +27,8 @@ timeline:
     - "Estabilize, sinalize, chame."
   "24h":
     - "Poupe água e proteja-se do sol."
+details:
+  - "Mantenha a calma e fique com o barco, use as mãos ou um objeto plano para dirigir à margem e sinalize se se afastar de ajuda."
 review:
   date: 2026-11-19
   level: draft

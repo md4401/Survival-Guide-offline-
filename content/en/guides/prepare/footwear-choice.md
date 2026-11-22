@@ -21,6 +21,8 @@ related: [hygiene.foot-care, firstaid.blisters, tools.boot-repair]
 mistakes:
   - "Buying shoes too tight."
   - "Starting in new shoes."
+details:
+  - "Good footwear prevents blisters and sprains. Choose a fit with room for socks, break them in before the trip and match them to the terrain."
 review:
   date: 2026-11-19
   level: draft

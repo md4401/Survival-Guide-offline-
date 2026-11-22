@@ -21,6 +21,10 @@ related: [firstaid.sprain, firstaid.fracture]
 mistakes:
   - "Walking on a badly hurt ankle."
   - "Taking off the boot when it swells."
+details:
+  - "Support, rest and cooling help a sprain. Wrap firmly but not tight, and check that toes stay warm and pink."
+help:
+  - "If the ankle cannot take weight, looks deformed or the foot is numb, treat it as a break and get help."
 review:
   date: 2026-11-19
   level: draft

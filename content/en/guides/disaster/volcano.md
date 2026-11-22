@@ -24,6 +24,8 @@ related: [scenario.earthquake, disaster.cyclone]
 mistakes:
   - "Sweeping ash off a roof without protection."
   - "Staying to watch the eruption."
+details:
+  - "Protect yourself from ash with a mask or damp cloth and goggles, and follow evacuation routes. Stay indoors if told to and seal gaps."
 review:
   date: 2026-11-19
   level: draft

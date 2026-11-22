@@ -24,6 +24,8 @@ related: [prepare.family-plan, prepare.medicines]
 mistakes:
   - "Achar que a pessoa se vira sozinha."
   - "Esquecer a energia dos aparelhos médicos."
+details:
+  - "Planeje ajuda, remédios e saídas para quem precisa de mais tempo. Visite com frequência e combine antes quem ajuda."
 review:
   date: 2026-11-19
   level: draft

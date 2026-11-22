@@ -24,6 +24,8 @@ related: [prepare.family-plan, disaster.cyclone]
 mistakes:
   - "Deixar os animais soltos durante um alarme."
   - "Deixá-los sem comida nem água."
+details:
+  - "Mantenha os animais seguros e prontos para sair com você: transportadoras, coleiras, comida, água, remédios e documentos. Nem todo abrigo aceita animais, então pergunte antes."
 review:
   date: 2026-11-19
   level: draft

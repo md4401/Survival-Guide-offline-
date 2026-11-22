@@ -24,6 +24,8 @@ related: [family.children, mental.calm]
 mistakes:
   - "Telling a child there is nothing to fear."
   - "Showing the news all day."
+details:
+  - "Comfort children, answer questions honestly in simple words and let them express fear. Stay close and keep routines."
 review:
   date: 2026-11-19
   level: draft

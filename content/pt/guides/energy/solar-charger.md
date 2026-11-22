@@ -22,6 +22,8 @@ related: [comms.low-battery, prepare.power-outage-kit]
 mistakes:
   - "Carregar o celular direto sob sol forte."
   - "Deixar o painel na sombra."
+details:
+  - "Carregue celulares e luzes com luz solar. Aponte o painel para o sol, mantenha-o limpo e carregue primeiro um carregador portátil para ter energia à noite."
 review:
   date: 2026-11-19
   level: draft

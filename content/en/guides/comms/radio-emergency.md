@@ -21,6 +21,8 @@ related: [comms.radio, comms.ham-radio-basics]
 mistakes:
   - "Talking too fast."
   - "Using it for chat."
+details:
+  - "Short-range radios can reach nearby people when phones fail. Agree on a channel, keep messages short and take turns to talk."
 review:
   date: 2026-11-19
   level: draft

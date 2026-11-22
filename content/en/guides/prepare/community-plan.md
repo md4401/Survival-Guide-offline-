@@ -22,6 +22,8 @@ related: [prepare.family-plan, comms.meeting-point]
 mistakes:
   - "Leaving it until a disaster."
   - "Sharing private details without consent."
+details:
+  - "Work with neighbours so a street network can help in an emergency: share contacts, skills and tools, and know who needs extra help."
 review:
   date: 2026-11-19
   level: draft

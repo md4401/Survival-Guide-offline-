@@ -21,6 +21,8 @@ related: [comms.signals, comms.signal-mirror, comms.smoke-signals]
 mistakes:
   - "Hiding under the canopy."
   - "Wearing dull colours."
+details:
+  - "Bright colours stand out in forest, snow and rock. Lay out bright clothing or gear in an open place, in a large shape."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [health.chronic-conditions, prepare.medicines]
 mistakes:
   - "Colocá-lo direto no gelo."
   - "Usar remédio que parece alterado."
+details:
+  - "Alguns remédios são sensíveis ao calor. Veja o rótulo, mantenha-os frescos e fora do sol e pergunte a um farmacêutico quanto tempo duram sem geladeira."
 review:
   date: 2026-11-19
   level: draft

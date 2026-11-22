@@ -22,6 +22,8 @@ related: [prepare.cash-documents, prepare.insurance-docs]
 mistakes:
   - "Keeping everything in one spot."
   - "Telling everyone where valuables are."
+details:
+  - "Keep important items safe from theft, loss and damage: copies of papers, a small safe place and a list of what you own."
 review:
   date: 2026-11-19
   level: draft

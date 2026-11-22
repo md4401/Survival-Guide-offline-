@@ -27,6 +27,10 @@ timeline:
     - "Pare a água, ferva, dê líquidos."
   "24h":
     - "Observe desidratação."
+details:
+  - "Várias pessoas com mal-estar no estômago depois de beber água ruim precisam de líquidos e descanso. Separe-as, lave as mãos com frequência e use só água segura."
+help:
+  - "Peça ajuda se houver sangue, febre alta, desidratação grave ou se crianças e idosos forem afetados."
 review:
   date: 2026-11-19
   level: draft

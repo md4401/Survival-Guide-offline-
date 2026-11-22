@@ -27,6 +27,8 @@ timeline:
     - "Hazards, check people, call."
   "24h":
     - "Check the vehicle before driving."
+details:
+  - "After hitting a deer, boar or livestock, stop safely, turn on hazard lights and check for injuries. Do not approach an injured animal."
 review:
   date: 2026-11-19
   level: draft

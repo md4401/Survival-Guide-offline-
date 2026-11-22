@@ -35,6 +35,8 @@ timeline:
     - "Use grey water only where safe."
   "30d":
     - "Install rain collection and storage."
+details:
+  - "Weeks without rain and falling water supplies mean you must save water, protect sources and follow local rules."
 review:
   date: 2026-11-19
   level: draft

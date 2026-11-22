@@ -24,6 +24,10 @@ related: [firstaid.burns, firstaid.poisoning]
 mistakes:
   - "Usar outros produtos para neutralizar."
   - "Esfregar a pele ou o olho."
+details:
+  - "Retire a roupa contaminada e enxágue a pele com bastante água limpa por bastante tempo. Não tente neutralizar o produto."
+help:
+  - "Ligue para a emergência para queimaduras nos olhos, no rosto ou grandes, e leve o rótulo do produto."
 review:
   date: 2026-11-19
   level: draft

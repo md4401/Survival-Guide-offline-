@@ -22,6 +22,8 @@ related: [water.save, hygiene.laundry]
 mistakes:
   - "Ficar com roupas suadas."
   - "Pular pés e virilha."
+details:
+  - "Lave as áreas principais com um pano, um pouco de sabão e água morna e seque bem. Lave das áreas mais limpas para as mais sujas."
 review:
   date: 2026-11-19
   level: draft

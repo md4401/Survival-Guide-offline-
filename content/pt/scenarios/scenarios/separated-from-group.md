@@ -27,6 +27,8 @@ timeline:
     - "Pare e sinalize."
   "24h":
     - "Se não achar, abrigue-se em local visível."
+details:
+  - "Se perder os companheiros, fique onde está, chame e use o apito. Ficar parado facilita que eles encontrem você."
 review:
   date: 2026-11-19
   level: draft

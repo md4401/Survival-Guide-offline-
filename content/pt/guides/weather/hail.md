@@ -22,6 +22,8 @@ related: [scenario.storm, disaster.lightning-safety]
 mistakes:
   - "Ficar ao ar livre para olhar."
   - "Dirigir sob granizo forte."
+details:
+  - "Proteja-se do granizo cobrindo a cabeça e indo para um abrigo firme. Num carro, pare longe de árvores e proteja o rosto das janelas."
 review:
   date: 2026-11-19
   level: draft

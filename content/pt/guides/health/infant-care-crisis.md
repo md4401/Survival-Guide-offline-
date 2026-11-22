@@ -22,6 +22,8 @@ related: [food.baby-feeding, hygiene.diapers, firstaid.child-fever]
 mistakes:
   - "Dormir com o bebê no sofá."
   - "Dar mel ou remédio sem orientação."
+details:
+  - "Mantenha o bebê aquecido, limpo e alimentado, lave as mãos antes de cada mamada e prepare as mamadas com água segura. O contato pele a pele mantém o bebê aquecido."
 review:
   date: 2026-11-19
   level: draft

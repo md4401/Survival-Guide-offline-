@@ -27,6 +27,8 @@ timeline:
     - "Informe e siga instruções."
   "24h":
     - "Faça avaliação médica."
+details:
+  - "A ajuda chegou. Siga as orientações deles, diga quem está ferido e o que aconteceu e não corra em direção a aeronaves em movimento."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,8 @@ timeline:
     - "Reduza e observe as bordas."
   "24h":
     - "Descanse antes de continuar."
+details:
+  - "Reduza a velocidade em estradas escuras e estreitas com animais e pouco tráfego. Use farol alto quando for seguro e mantenha um kit no carro."
 review:
   date: 2026-11-19
   level: draft

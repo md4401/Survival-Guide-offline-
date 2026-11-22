@@ -22,6 +22,10 @@ related: [hygiene.handwashing-technique, firstaid.dehydration]
 mistakes:
   - "Ignoring signs that get worse."
   - "Skipping hand-washing."
+details:
+  - "Care for someone ill when services are not available: keep them comfortable, hydrated and clean, watch them for changes and wash your hands well."
+help:
+  - "Get help if breathing is difficult, the person is confused or gets worse."
 review:
   date: 2026-11-19
   level: draft

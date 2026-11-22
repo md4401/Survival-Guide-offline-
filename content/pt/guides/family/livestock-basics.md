@@ -22,6 +22,8 @@ related: [family.pets, scenario.flood]
 mistakes:
   - "Deixar para quando a água subir."
   - "Voltar para buscar animais em perigo."
+details:
+  - "Proteja animais de fazenda numa emergência com água, abrigo e um lugar seguro para mover, e saiba antes quem pode ajudar."
 review:
   date: 2026-11-19
   level: draft

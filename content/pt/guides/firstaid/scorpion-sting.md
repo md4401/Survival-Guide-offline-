@@ -21,6 +21,10 @@ related: [nature.spiders-scorpions, firstaid.bites, firstaid.allergic-reaction]
 mistakes:
   - "Cortar ou sugar a ferida."
   - "Esperar sintomas em casa."
+details:
+  - "Mantenha a pessoa calma e parada, lave o local e esfrie. Não corte, não chupe nem amarre com força."
+help:
+  - "Procure ajuda médica rápido, sobretudo para crianças, idosos ou se os sintomas se espalharem."
 review:
   date: 2026-11-19
   level: draft

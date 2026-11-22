@@ -22,6 +22,8 @@ related: [mental.leadership-crisis, mental.anger-stress]
 mistakes:
   - "Deixar uma só pessoa decidir tudo."
   - "Ignorar quem fala pouco."
+details:
+  - "Divida tarefas, fale com clareza e dê a todos voz e descanso. Mantenha o grupo funcionando bem sob pressão."
 review:
   date: 2026-11-19
   level: draft

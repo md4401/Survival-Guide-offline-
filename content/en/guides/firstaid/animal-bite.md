@@ -22,6 +22,8 @@ related: [firstaid.wounds, disaster.wild-animals]
 mistakes:
   - "Ignoring a small bite."
   - "Closing the wound tightly."
+details:
+  - "Wash the wound well with soap and clean water, cover it and get medical advice. Note the animal and where it happened."
 review:
   date: 2026-11-19
   level: draft

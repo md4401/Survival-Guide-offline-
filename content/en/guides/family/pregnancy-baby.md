@@ -24,6 +24,8 @@ related: [family.children, prepare.medicines, prepare.evac-bag]
 mistakes:
   - "Using untreated water for formula."
   - "Waiting to call for help."
+details:
+  - "Plan for the extra needs of pregnant women and babies: medicines, records, clean water, warmth and a way to reach care quickly."
 review:
   date: 2026-11-19
   level: draft

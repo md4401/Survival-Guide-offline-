@@ -27,6 +27,8 @@ timeline:
     - "Trate e replaneje."
   "24h":
     - "Mantenha papéis claros."
+details:
+  - "Quando quem conhecia o caminho se fere, mantenha a calma, trate o ferimento, escolham um novo líder e usem mapas e referências juntos."
 review:
   date: 2026-11-19
   level: draft

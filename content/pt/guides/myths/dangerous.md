@@ -25,6 +25,8 @@ materials: []
 related: [firstaid.bleeding, firstaid.hypothermia, water.find]
 mistakes:
   - "Repetir dicas sem conferir a fonte."
+details:
+  - "Algumas crenças antigas pioram emergências. Confira os conselhos em fontes confiáveis e, na dúvida, ligue para a emergência."
 review:
   date: 2026-11-19
   level: draft

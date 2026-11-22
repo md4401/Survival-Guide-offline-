@@ -27,6 +27,8 @@ timeline:
     - "Move away from trees, keep warm."
   "24h":
     - "Wait for the thaw."
+details:
+  - "When rain freezes on trees and ground, stay in camp, avoid walking on ice and keep clear of branches that may fall."
 review:
   date: 2026-11-19
   level: draft

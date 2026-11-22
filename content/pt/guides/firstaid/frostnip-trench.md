@@ -21,6 +21,10 @@ related: [firstaid.frostbite, hygiene.foot-care]
 mistakes:
   - "Esfregar pele dormente."
   - "Aquecer na chama quente."
+details:
+  - "Pés frios e molhados podem sofrer dano mesmo acima de zero. Mantenha os pés secos, troque as meias e aqueça a pele dormente com delicadeza, sem esfregar."
+help:
+  - "Pele branca, dura ou com bolhas precisa de atendimento médico."
 review:
   date: 2026-11-19
   level: draft

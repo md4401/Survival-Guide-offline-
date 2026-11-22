@@ -35,6 +35,8 @@ timeline:
     - "Keep paper copies of contacts."
   "30d":
     - "Review your offline communication plan."
+details:
+  - "When networks are down and you cannot call or message, use a radio, agreed meeting points and neighbours, and try again from a high place."
 review:
   date: 2026-11-19
   level: draft

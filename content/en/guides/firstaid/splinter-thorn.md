@@ -21,6 +21,8 @@ related: [firstaid.wounds, firstaid.tick-removal]
 mistakes:
   - "Squeezing the skin hard."
   - "Digging with a dirty needle."
+details:
+  - "Remove small ones with clean tweezers, then wash the skin. Leave deep or large splinters to a doctor."
 review:
   date: 2026-11-19
   level: draft

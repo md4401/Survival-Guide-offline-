@@ -22,6 +22,8 @@ related: [prepare.medicines, firstaid.wounds, firstaid.bleeding]
 mistakes:
   - "Nunca conferir validades."
   - "Levar itens que não sabe usar."
+details:
+  - "Guarde o básico para cortes, queimaduras e torções e acrescente remédios de que sua família precisa. Confira com regularidade e reponha o que for usado ou vencer."
 review:
   date: 2026-11-19
   level: draft

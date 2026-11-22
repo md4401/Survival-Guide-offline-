@@ -22,6 +22,10 @@ related: [firstaid.heat, firstaid.dehydration, scenario.heatwave]
 mistakes:
   - "Beber só com muita sede."
   - "Tomar comprimidos de sal sem orientação."
+details:
+  - "Cãibras e exaustão vêm com calor e perda de líquido. Descanse na sombra, beba goles e esfrie a pele antes que vire doença do calor."
+help:
+  - "Confusão, desmaio ou pele muito quente e seca é emergência."
 review:
   date: 2026-11-19
   level: draft

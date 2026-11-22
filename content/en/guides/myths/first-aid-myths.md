@@ -22,6 +22,8 @@ related: [myths.dangerous, firstaid.burns, firstaid.nosebleed]
 mistakes:
   - "Following advice from social media posts."
   - "Trusting a remedy because it is old."
+details:
+  - "Do the right thing instead of old habits, such as putting butter on burns or tilting the head back during a nosebleed."
 review:
   date: 2026-11-19
   level: draft

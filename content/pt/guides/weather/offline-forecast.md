@@ -21,6 +21,8 @@ related: [weather.read-sky, weather.cloud-types]
 mistakes:
   - "Confiar num boletim antigo."
   - "Ignorar sinais do céu."
+details:
+  - "Veja antes de sair e conheça os sinais por conta própria: mudanças de vento, nuvens e pressão podem avisar de uma virada."
 review:
   date: 2026-11-19
   level: draft

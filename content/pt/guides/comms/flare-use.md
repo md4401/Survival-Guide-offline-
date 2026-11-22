@@ -22,6 +22,10 @@ related: [comms.signals, shelter.fire]
 mistakes:
   - "Disparar quando ninguém pode ver."
   - "Apontar para pessoas."
+details:
+  - "Use um sinalizador só quando puderem ver você, como ao ouvir ou ver um helicóptero ou barco. Segure-o a favor do vento e longe do corpo."
+help:
+  - "Sinalizadores causam incêndios e queimaduras. Nunca use em vegetação seca."
 review:
   date: 2026-11-19
   level: draft

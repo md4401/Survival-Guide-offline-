@@ -22,6 +22,8 @@ related: [scenario.blackout, urban.power-outage-apartment]
 mistakes:
   - "Andar em ruas escuras."
   - "Dirigir rápido por semáforos apagados."
+details:
+  - "Fique seguro no escuro quando toda a cidade perde energia: use uma luz, fique dentro se puder e evite velas perto de coisas inflamáveis."
 review:
   date: 2026-11-19
   level: draft

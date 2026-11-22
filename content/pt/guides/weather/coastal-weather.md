@@ -21,6 +21,8 @@ related: [scenario.beach-tide-cutoff, disaster.storm-surge]
 mistakes:
   - "Andar em pedras molhadas perto das ondas."
   - "Ignorar as marés."
+details:
+  - "Vento, maré e neblina mudam rápido à beira-mar. Veja previsões e horários de maré e leve uma camada contra o vento."
 review:
   date: 2026-11-19
   level: draft

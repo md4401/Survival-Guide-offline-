@@ -24,6 +24,8 @@ related: [scenario.heatwave, firstaid.heat, firstaid.dehydration]
 mistakes:
   - "Relying on a fan alone in extreme heat."
   - "Drinking alcohol to cool down."
+details:
+  - "Stay cool, hydrated and check on others. Stay indoors in the hottest hours, wear light clothes and use cool water on skin."
 review:
   date: 2026-11-19
   level: draft

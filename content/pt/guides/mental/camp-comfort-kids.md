@@ -21,6 +21,8 @@ related: [mental.kids-fear, family.children, nature.hiking-with-kids]
 mistakes:
   - "Esconder o perigo por completo."
   - "Deixar vagarem."
+details:
+  - "Rotina, brincadeiras e calor ajudam as crianças a se sentirem seguras. Mantenha refeições e hora de dormir regulares e dê pequenas tarefas."
 review:
   date: 2026-11-19
   level: draft

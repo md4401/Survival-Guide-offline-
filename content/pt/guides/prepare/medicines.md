@@ -24,6 +24,8 @@ related: [prepare.family-plan, firstaid.bleeding]
 mistakes:
   - "Compartilhar remédios de uso controlado."
   - "Deixar remédios num carro quente."
+details:
+  - "Tenha à mão o que precisa e saiba quando vence. Faça rodízio dos suprimentos, guarde como diz o rótulo e mantenha uma lista."
 review:
   date: 2026-11-19
   level: draft

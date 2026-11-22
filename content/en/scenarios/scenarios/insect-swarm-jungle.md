@@ -27,6 +27,8 @@ timeline:
     - "Cover up and move to a breezy spot."
   "24h":
     - "Check for ticks and bites."
+details:
+  - "Insects make camp and travel hard. Cover skin, use repellent as labelled and sleep under a net."
 review:
   date: 2026-11-19
   level: draft

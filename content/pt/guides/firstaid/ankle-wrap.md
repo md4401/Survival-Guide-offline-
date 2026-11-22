@@ -21,6 +21,10 @@ related: [firstaid.sprain, firstaid.fracture]
 mistakes:
   - "Andar sobre tornozelo muito machucado."
   - "Tirar a bota quando incha."
+details:
+  - "Apoio, repouso e resfriamento ajudam numa torção. Enfaixe com firmeza, mas sem apertar, e confira se os dedos continuam quentes e rosados."
+help:
+  - "Se o tornozelo não suporta peso, parece deformado ou o pé está dormente, trate como fratura e peça ajuda."
 review:
   date: 2026-11-19
   level: draft

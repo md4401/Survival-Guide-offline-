@@ -24,6 +24,8 @@ related: [mental.calm, comms.radio]
 mistakes:
   - "Following no routine at all."
   - "Staying silent about how you feel."
+details:
+  - "Keep a routine, move, wash and eat at regular times and write down your thoughts. Routine and hope help you wait."
 review:
   date: 2026-11-19
   level: draft

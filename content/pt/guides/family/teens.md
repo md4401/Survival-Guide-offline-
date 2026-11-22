@@ -22,6 +22,8 @@ related: [family.children, prepare.family-plan]
 mistakes:
   - "Tratá-los como crianças pequenas."
   - "Deixá-los fora do plano."
+details:
+  - "Dê aos adolescentes uma função real e informação clara. Trate-os como ajudantes, não como crianças, e ouça o que percebem."
 review:
   date: 2026-11-19
   level: draft

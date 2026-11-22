@@ -27,6 +27,8 @@ timeline:
     - "Call, wait and leave a scented item."
   "24h":
     - "Search again at dawn."
+details:
+  - "If a pet runs off, stay calm, call and wait at the last spot. Leave an item with your scent and do not put yourself at risk."
 review:
   date: 2026-11-19
   level: draft

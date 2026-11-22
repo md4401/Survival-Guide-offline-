@@ -24,6 +24,8 @@ related: [firstaid.bites, firstaid.snakebite]
 mistakes:
   - "Running from a predator."
   - "Trying to take photos up close."
+details:
+  - "Avoid encounters by keeping your distance, and react calmly if one happens: do not run, back away and give the animal a way out."
 review:
   date: 2026-11-19
   level: draft

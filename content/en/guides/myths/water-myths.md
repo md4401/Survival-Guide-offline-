@@ -22,6 +22,8 @@ related: [water.disinfect, myths.dangerous]
 mistakes:
   - "Drinking from clear mountain streams untreated."
   - "Believing bottled water is always sealed."
+details:
+  - "Avoid common water mistakes, such as drinking from cacti, drinking urine or trusting clear water. Treat water, and drink safe water regularly."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,8 @@ timeline:
     - "Breathing, bleeding, call."
   "24h":
     - "Medical care is needed."
+details:
+  - "Make the scene safe, check breathing and bleeding and call for help. Do not move the rider unless there is danger, since there may be neck or back injury."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [prepare.skill-checklist, hygiene.foot-care]
 mistakes:
   - "Começar sem preparo."
   - "Botas novas no primeiro dia."
+details:
+  - "Boa forma física reduz acidentes e cansaço. Aumente aos poucos as caminhadas com a mochila carregada antes da viagem."
 review:
   date: 2026-11-19
   level: draft

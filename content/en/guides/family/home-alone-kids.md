@@ -22,6 +22,8 @@ related: [family.children, prepare.school-kit]
 mistakes:
   - "Not practising the plan."
   - "Leaving them without a way to call."
+details:
+  - "Prepare children who are sometimes home alone: teach them the emergency number, door rules and who to call, and practise it."
 review:
   date: 2026-11-19
   level: draft

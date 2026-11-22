@@ -27,6 +27,8 @@ timeline:
     - "Chame, espere e deixe item com cheiro."
   "24h":
     - "Procure de novo ao amanhecer."
+details:
+  - "Se um animal fugir, mantenha a calma, chame e espere no último local. Deixe um objeto com seu cheiro e não se arrisque."
 review:
   date: 2026-11-19
   level: draft

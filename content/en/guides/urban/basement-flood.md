@@ -22,6 +22,8 @@ related: [disaster.flood-aftermath, firstaid.electric-shock]
 mistakes:
   - "Wading in with power on."
   - "Pumping out too fast."
+details:
+  - "Handle a flooded basement without risking electric shock: do not enter if water covers outlets or appliances, and turn off power from a dry place if it is safe."
 review:
   date: 2026-11-19
   level: draft

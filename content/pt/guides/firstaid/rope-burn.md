@@ -21,6 +21,8 @@ related: [firstaid.burns, firstaid.blisters]
 mistakes:
   - "Arrancar a pele."
   - "Usar pano sujo."
+details:
+  - "Esfrie a pele com água limpa, mantenha-a limpa e cubra sem apertar. Não estoure bolhas."
 review:
   date: 2026-11-19
   level: draft

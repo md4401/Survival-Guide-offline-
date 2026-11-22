@@ -21,6 +21,8 @@ related: [nature.leave-no-trace, nature.food-storage-animals]
 mistakes:
   - "Burying trash."
   - "Burning plastic."
+details:
+  - "Trash attracts animals and spoils nature. Carry out what you carry in and keep scraps in a closed bag."
 review:
   date: 2026-11-19
   level: draft

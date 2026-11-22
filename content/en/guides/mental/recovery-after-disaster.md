@@ -22,6 +22,8 @@ related: [mental.grief-loss, mental.calm]
 mistakes:
   - "Using alcohol or drugs to cope."
   - "Expecting to feel fine right away."
+details:
+  - "Look after your mind and body after the danger has passed: sleep, eat, move and talk with others. Seek help if distress lasts."
 review:
   date: 2026-11-19
   level: draft

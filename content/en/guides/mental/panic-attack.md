@@ -22,6 +22,10 @@ related: [mental.calm, firstaid.fainting]
 mistakes:
   - "Telling someone to calm down."
   - "Leaving them alone."
+details:
+  - "Breathe slowly, with a longer breath out, name things you can see and remind yourself it will pass. Stay with the person and speak softly."
+help:
+  - "Get help if chest pain is new, severe or you are not sure it is panic."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [family.pregnancy-baby, hygiene.laundry, food.baby-feeding]
 mistakes:
   - "Skipping hand-washing."
   - "Leaving a wet diaper for hours."
+details:
+  - "Change diapers often, clean the skin and wash hands each time. Use cloth or other clean material if you run out."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [comms.meeting-point, comms.low-battery]
 mistakes:
   - "Fazer ligações longas."
   - "Publicar notícias não confirmadas."
+details:
+  - "Use mensagens curtas quando as redes estão congestionadas. Um texto pode passar quando uma ligação não passa e economiza bateria."
 review:
   date: 2026-11-19
   level: draft

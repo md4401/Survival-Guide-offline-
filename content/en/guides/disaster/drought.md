@@ -24,6 +24,8 @@ related: [water.rain-collect, water.store, water.disinfect]
 mistakes:
   - "Wasting water on lawns and cars."
   - "Drinking from stagnant water."
+details:
+  - "Use less water, protect your supply and look for safe sources, and treat water you collect. Follow local water rules."
 review:
   date: 2026-11-19
   level: draft

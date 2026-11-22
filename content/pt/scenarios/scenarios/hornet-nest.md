@@ -27,6 +27,10 @@ timeline:
     - "Corra, cubra-se, trate as picadas."
   "24h":
     - "Marque e evite a área."
+details:
+  - "Se você perturbar um ninho, afaste-se rápido em linha reta, cubra o rosto e entre num prédio ou veículo. Não bata nas abelhas."
+help:
+  - "Peça ajuda se alguém tiver falta de ar, inchaço ou muitas picadas."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [shelter.camp-setup, shelter.tent, fire.forest-safety]
 mistakes:
   - "Deixar comida na barraca."
   - "Acampar numa grota."
+details:
+  - "Acampe com segurança e sem deixar rastro: escolha um local seguro, mantenha o acampamento limpo e apague o fogo por completo."
 review:
   date: 2026-11-19
   level: draft

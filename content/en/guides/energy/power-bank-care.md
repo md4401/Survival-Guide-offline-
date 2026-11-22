@@ -22,6 +22,8 @@ related: [comms.low-battery, energy.solar-charger]
 mistakes:
   - "Charging under pillows."
   - "Using damaged cables."
+details:
+  - "Make batteries last and avoid fires. Do not leave them in heat, do not use damaged ones and charge them on a safe surface."
 review:
   date: 2026-11-19
   level: draft

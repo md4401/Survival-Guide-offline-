@@ -27,6 +27,8 @@ timeline:
     - "Fique, abrigue-se e chame."
   "24h":
     - "Mantenha-se aquecido e sinalize."
+details:
+  - "Preso na neve longe de ajuda: fique com a máquina, faça abrigo, mantenha-se aquecido e sinalize. Não saia a menos que tenha certeza do caminho."
 review:
   date: 2026-11-19
   level: draft

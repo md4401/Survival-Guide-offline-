@@ -22,6 +22,8 @@ related: [family.children, prepare.family-plan]
 mistakes:
   - "Não atualizar contatos."
   - "Dizer à criança para sair sozinha da escola."
+details:
+  - "Prepare crianças e escola para uma emergência: contatos, regras de retirada, um kit pequeno e treinos."
 review:
   date: 2026-11-19
   level: draft

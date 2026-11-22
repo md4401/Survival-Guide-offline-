@@ -22,6 +22,8 @@ related: [prepare.cash-documents, disaster.flood-aftermath]
 mistakes:
   - "Keeping all copies in one place."
   - "Skipping photos of belongings."
+details:
+  - "Keep copies of papers you need after a disaster, such as insurance, deeds and IDs, in a waterproof bag and in a safe cloud or with someone you trust."
 review:
   date: 2026-11-19
   level: draft

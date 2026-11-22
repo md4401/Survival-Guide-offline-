@@ -21,6 +21,8 @@ related: [comms.signals, comms.signal-mirror, comms.smoke-signals]
 mistakes:
   - "Esconder-se sob a copa."
   - "Usar cores neutras."
+details:
+  - "Cores vivas se destacam na floresta, na neve e na rocha. Estenda roupas ou equipamentos vivos num local aberto, em formato grande."
 review:
   date: 2026-11-19
   level: draft

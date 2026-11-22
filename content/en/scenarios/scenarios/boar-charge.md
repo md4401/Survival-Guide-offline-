@@ -27,6 +27,8 @@ timeline:
     - "Get to cover and back away."
   "24h":
     - "Treat any wound and seek care."
+details:
+  - "Stay calm, move behind a tree or rock and back away slowly. A boar usually charges when scared or protecting young."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [family.elderly, prepare.medicines, firstaid.dehydration]
 mistakes:
   - "Deixá-los sozinhos por muito tempo."
   - "Achar que pedirão ajuda."
+details:
+  - "Apoie pessoas idosas com remédios, calor, água e companhia e visite-as com frequência. Tenha uma lista dos remédios e contatos."
 review:
   date: 2026-11-19
   level: draft

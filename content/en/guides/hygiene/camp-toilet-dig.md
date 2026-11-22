@@ -21,6 +21,8 @@ related: [hygiene.toilet, hygiene.handwashing-technique, water.camp-source-care]
 mistakes:
   - "Digging near a stream."
   - "Leaving waste on the surface."
+details:
+  - "Dig a small hole far from water, trails and camp, bury waste and cover it with soil. Pack out paper if rules require it."
 review:
   date: 2026-11-19
   level: draft

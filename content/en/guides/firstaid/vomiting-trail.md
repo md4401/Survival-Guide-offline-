@@ -21,6 +21,10 @@ related: [firstaid.dehydration, firstaid.poisoning]
 mistakes:
   - "Drinking a lot at once."
   - "Ignoring a possible poisoning."
+details:
+  - "Rest and sip fluids slowly, a little at a time. Wash hands well to avoid spreading illness."
+help:
+  - "Seek help if there is blood, severe pain, signs of dehydration or it lasts long."
 review:
   date: 2026-11-19
   level: draft

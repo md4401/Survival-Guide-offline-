@@ -22,6 +22,8 @@ related: [scenario.flood, disaster.landslide, hygiene.pests]
 mistakes:
   - "Ignorar ralos entupidos."
   - "Deixar água parada por perto."
+details:
+  - "Prepare-se para semanas de chuva forte: mantenha os ralos limpos, tenha comida seca e água e conheça as rotas de risco de enchente."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [prepare.cash-documents, prepare.insurance-docs]
 mistakes:
   - "Guardar todos os documentos numa só maleta."
   - "Não registrar a perda."
+details:
+  - "Substitua documentos quando estiver no exterior: registre a perda na polícia local e fale com sua embaixada ou consulado."
 review:
   date: 2026-11-19
   level: draft

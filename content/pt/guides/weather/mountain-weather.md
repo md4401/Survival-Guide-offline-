@@ -21,6 +21,8 @@ related: [weather.read-sky, shelter.mountain-camp, nature.altitude-hiking]
 mistakes:
   - "Seguir por estar perto."
   - "Confiar no boletim da manhã o dia todo."
+details:
+  - "O tempo na montanha pode mudar em uma hora. Comece cedo, leve camadas e esteja pronto para voltar."
 review:
   date: 2026-11-19
   level: draft

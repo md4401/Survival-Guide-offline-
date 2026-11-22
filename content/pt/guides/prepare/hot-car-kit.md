@@ -22,6 +22,8 @@ related: [prepare.winter-car, firstaid.heat-cramps, travel.car-breakdown]
 mistakes:
   - "Dirigir longas distâncias com pouca água."
   - "Deixar crianças no carro."
+details:
+  - "Esteja pronto para o caso de o carro quebrar no calor: água, sombra, chapéu, carregador de celular e um jeito de pedir ajuda."
 review:
   date: 2026-11-19
   level: draft

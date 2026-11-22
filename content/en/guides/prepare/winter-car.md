@@ -24,6 +24,8 @@ related: [shelter.car-sleep, prepare.evac-bag]
 mistakes:
   - "Driving with an almost empty tank."
   - "Leaving without telling anyone."
+details:
+  - "Be ready if you are stuck on a cold road: blankets, warm clothes, water, snacks, a shovel, a light and a charger."
 review:
   date: 2026-11-19
   level: draft

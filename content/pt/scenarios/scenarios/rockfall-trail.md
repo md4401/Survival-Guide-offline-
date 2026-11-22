@@ -27,6 +27,8 @@ timeline:
     - "Proteja-se e confira todos."
   "24h":
     - "Não volte à rota."
+details:
+  - "Quando pedras caem, saia do caminho rápido, abrigue-se sob um saliente firme ou atrás de uma rocha grande e proteja a cabeça."
 review:
   date: 2026-11-19
   level: draft

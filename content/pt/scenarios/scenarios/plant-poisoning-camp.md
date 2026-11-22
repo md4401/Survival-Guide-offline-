@@ -27,6 +27,8 @@ timeline:
     - "Chame e guarde amostra."
   "24h":
     - "Siga orientação médica."
+details:
+  - "Se alguém comeu uma planta ou cogumelo desconhecido, ligue já para o centro de intoxicação ou a emergência e guarde uma amostra. Não provoque vômito, a menos que mandem."
 review:
   date: 2026-11-19
   level: draft

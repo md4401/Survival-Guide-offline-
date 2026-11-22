@@ -35,6 +35,8 @@ timeline:
     - "Use água cinza só onde for seguro."
   "30d":
     - "Instale coleta e armazenamento de chuva."
+details:
+  - "Semanas sem chuva e reservas de água caindo exigem poupar água, proteger as fontes e seguir as regras locais."
 review:
   date: 2026-11-19
   level: draft

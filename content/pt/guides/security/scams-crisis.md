@@ -22,6 +22,8 @@ related: [urban.atm-down, security.protect-valuables]
 mistakes:
   - "Agir sob pressão para pagar rápido."
   - "Clicar em links de mensagens estranhas."
+details:
+  - "Evite golpes que surgem após desastres. Não pague adiantado, não compartilhe códigos e confira ofertas e instituições por canais oficiais."
 review:
   date: 2026-11-19
   level: draft

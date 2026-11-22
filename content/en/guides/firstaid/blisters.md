@@ -22,6 +22,8 @@ related: [hygiene.laundry, firstaid.wounds]
 mistakes:
   - "Wearing new shoes on a long walk."
   - "Popping a blister with a dirty needle."
+details:
+  - "Do not pop a blister. Cover it with a soft pad or tape that stays on, and cut a hole in the pad around it if it is large. Keep feet dry and change socks."
 review:
   date: 2026-11-19
   level: draft

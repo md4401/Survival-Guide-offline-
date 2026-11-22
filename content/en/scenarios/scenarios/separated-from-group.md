@@ -27,6 +27,8 @@ timeline:
     - "Stop and signal."
   "24h":
     - "If not found, shelter at a visible place."
+details:
+  - "If you lose your companions, stay where you are, call and use a whistle. Staying put makes it easier for them to find you."
 review:
   date: 2026-11-19
   level: draft

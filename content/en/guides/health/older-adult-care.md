@@ -22,6 +22,8 @@ related: [family.elderly, prepare.medicines, firstaid.dehydration]
 mistakes:
   - "Leaving them alone for long."
   - "Assuming they will ask for help."
+details:
+  - "Support older people with medicines, warmth, water and company, and check on them often. Keep a list of their medicines and contacts."
 review:
   date: 2026-11-19
   level: draft

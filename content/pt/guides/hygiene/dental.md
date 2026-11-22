@@ -24,6 +24,8 @@ related: [hygiene.toilet, prepare.medicines]
 mistakes:
   - "Colocar analgésico direto na gengiva."
   - "Ignorar inchaço ou febre."
+details:
+  - "Escove como puder, enxágue a boca e evite açúcar quando os suprimentos forem poucos. Dor ou inchaço na boca precisa de um dentista."
 review:
   date: 2026-11-19
   level: draft

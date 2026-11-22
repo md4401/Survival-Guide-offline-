@@ -22,6 +22,8 @@ related: [energy.generator-safety, fire.charcoal-safety]
 mistakes:
   - "Guardar combustível em casa."
   - "Guardar perto de aquecedor."
+details:
+  - "Guarde combustível de fogareiros e geradores em recipientes aprovados, ao ar livre, longe de calor, chamas e áreas de convivência e fora do alcance de crianças."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [mental.hope-purpose, mental.calm]
 mistakes:
   - "Negar o perigo."
   - "Insistir em culpas."
+details:
+  - "Aceitar o que aconteceu permite agir em vez de paralisar. Nomeie os fatos e escolha o próximo passo pequeno."
 review:
   date: 2026-11-19
   level: draft

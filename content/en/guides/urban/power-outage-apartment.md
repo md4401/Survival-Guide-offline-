@@ -22,6 +22,8 @@ related: [scenario.blackout, prepare.power-outage-kit]
 mistakes:
   - "Using lifts when the power may return."
   - "Burning charcoal inside."
+details:
+  - "Handle a power cut when you live in a tall building: use the stairs with a light, check on neighbours and keep water and a charger handy."
 review:
   date: 2026-11-19
   level: draft

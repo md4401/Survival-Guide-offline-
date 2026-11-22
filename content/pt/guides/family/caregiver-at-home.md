@@ -22,6 +22,10 @@ related: [hygiene.handwashing-technique, firstaid.dehydration]
 mistakes:
   - "Ignorar sinais de piora."
   - "Pular a lavagem das mãos."
+details:
+  - "Cuide de alguém doente quando os serviços não estão disponíveis: mantenha-o confortável, hidratado e limpo, observe mudanças e lave bem as mãos."
+help:
+  - "Peça ajuda se a respiração estiver difícil, a pessoa estiver confusa ou piorar."
 review:
   date: 2026-11-19
   level: draft

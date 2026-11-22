@@ -22,6 +22,8 @@ related: [firstaid.chemical-burn, firstaid.head-injury]
 mistakes:
   - "Rubbing the eye."
   - "Pulling out a stuck object."
+details:
+  - "Protect the eye with a loose cover and do not press on it. Keep the person still and get medical help."
 review:
   date: 2026-11-19
   level: draft

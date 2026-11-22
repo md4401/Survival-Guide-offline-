@@ -21,6 +21,8 @@ related: [tools.waterproofing, shelter.tent-repair]
 mistakes:
   - "Packing gear damp."
   - "Never testing a tent."
+details:
+  - "Gear fails when you least expect it. Check zips, seams and waterproofing before each trip and repair or replace what is worn."
 review:
   date: 2026-11-19
   level: draft

@@ -24,6 +24,8 @@ related: [scenario.heatwave, firstaid.heat, firstaid.dehydration]
 mistakes:
   - "Contar só com ventilador no calor extremo."
   - "Beber álcool para refrescar."
+details:
+  - "Mantenha-se fresco e hidratado e veja como os outros estão. Fique dentro nas horas mais quentes, use roupas leves e água fresca na pele."
 review:
   date: 2026-11-19
   level: draft

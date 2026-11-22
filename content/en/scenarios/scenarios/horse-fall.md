@@ -27,6 +27,8 @@ timeline:
     - "Check, call, keep still."
   "24h":
     - "Medical check."
+details:
+  - "Do not move a rider who has fallen if there is neck or back pain. Keep them still and warm and call emergency services."
 review:
   date: 2026-11-19
   level: draft

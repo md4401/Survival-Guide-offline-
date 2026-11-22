@@ -22,6 +22,8 @@ related: [prepare.cash-documents, prepare.insurance-docs]
 mistakes:
   - "Keeping all documents in one bag."
   - "Not reporting the loss."
+details:
+  - "Get documents replaced when you are abroad: report the loss to local police and contact your embassy or consulate."
 review:
   date: 2026-11-19
   level: draft

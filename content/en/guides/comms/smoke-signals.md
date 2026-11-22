@@ -24,6 +24,10 @@ related: [comms.signals, shelter.fire]
 mistakes:
   - "Lighting signals under trees."
   - "Leaving the fire unattended."
+details:
+  - "Make rescuers notice you from far away. Add green leaves to a fire for thick smoke by day, and use a bright flame by night."
+help:
+  - "Keep the fire contained and never leave it unattended."
 review:
   date: 2026-11-19
   level: draft

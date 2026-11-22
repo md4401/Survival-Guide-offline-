@@ -22,6 +22,8 @@ related: [scenario.heatwave, scenario.coldwave, firstaid.hypothermia]
 mistakes:
   - "Ignoring early signs."
   - "Overdressing in heat."
+details:
+  - "Prepare clothing, shelter and checks for very hot or cold days, and look after people who are more at risk."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [mental.group-stress, firstaid.triage]
 mistakes:
   - "Hiding bad news."
   - "Taking all the work yourself."
+details:
+  - "Guide others calmly and fairly: say what you know, share decisions and credit others. Calm leaders make groups calmer."
 review:
   date: 2026-11-19
   level: draft

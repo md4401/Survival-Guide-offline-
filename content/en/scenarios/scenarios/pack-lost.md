@@ -27,6 +27,8 @@ timeline:
     - "Stop, layer up, review options."
   "24h":
     - "Shelter, water and signals."
+details:
+  - "When your pack with food, water and shelter is gone, look for it, keep warm and make a shelter from what you have. Signal for help."
 review:
   date: 2026-11-19
   level: draft

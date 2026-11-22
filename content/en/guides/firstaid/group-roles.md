@@ -21,6 +21,8 @@ related: [mental.leadership-crisis, firstaid.triage]
 mistakes:
   - "Everyone crowding around."
   - "No one in charge."
+details:
+  - "Share tasks: one person leads, one calls for help, one treats, one watches the scene. Sharing keeps the helper from being overwhelmed."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,8 @@ timeline:
     - "Recue e saia."
   "24h":
     - "Busque atendimento para qualquer mordida."
+details:
+  - "Mantenha a calma, não corra e deixe um objeto entre você e os cães. Recue devagar e não vire as costas."
 review:
   date: 2026-11-19
   level: draft

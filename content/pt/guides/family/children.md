@@ -24,6 +24,8 @@ related: [prepare.family-plan, family.elderly]
 mistakes:
   - "Esconder totalmente a verdade."
   - "Deixar a criança com um desconhecido."
+details:
+  - "Mantenha as crianças seguras, informadas e calmas. Explique de forma simples o que está acontecendo e o que vai acontecer, dê uma função a elas e fique perto."
 review:
   date: 2026-11-19
   level: draft

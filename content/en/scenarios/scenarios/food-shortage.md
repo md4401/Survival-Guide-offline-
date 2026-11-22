@@ -35,6 +35,8 @@ timeline:
     - "Start small food growing."
   "30d":
     - "Rebuild a pantry slowly."
+details:
+  - "When shops empty or you cannot get food for days, ration what you have, prioritise children and the sick and look for safe community help."
 review:
   date: 2026-11-19
   level: draft

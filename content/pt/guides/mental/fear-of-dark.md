@@ -21,6 +21,8 @@ related: [mental.calm, nature.night-in-woods]
 mistakes:
   - "Imaginar o pior."
   - "Ficar acordado a noite toda."
+details:
+  - "A noite deixa a mente agitada, e isso é normal. Mantenha uma luz, uma rotina e companhia e concentre-se em tarefas pequenas."
 review:
   date: 2026-11-19
   level: draft

@@ -22,6 +22,8 @@ related: [prepare.evac-bag, family.children, prepare.medicines]
 mistakes:
   - "Packing too much weight."
   - "Forgetting to refresh food and water."
+details:
+  - "Give each family member their own light bag with water, a light, a whistle, copies of papers and any medicines."
 review:
   date: 2026-11-19
   level: draft

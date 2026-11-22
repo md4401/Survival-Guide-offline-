@@ -21,6 +21,8 @@ related: [tools.waterproofing, shelter.tent-repair]
 mistakes:
   - "Guardar equipamento úmido."
   - "Nunca testar uma barraca."
+details:
+  - "O equipamento falha quando menos se espera. Confira zíperes, costuras e impermeabilização antes de cada viagem e conserte ou troque o que estiver gasto."
 review:
   date: 2026-11-19
   level: draft

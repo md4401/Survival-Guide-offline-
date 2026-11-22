@@ -21,6 +21,8 @@ related: [nature.leeches-insects, firstaid.bites]
 mistakes:
   - "Burning the leech."
   - "Pulling it hard."
+details:
+  - "Slide a fingernail under the mouth end and flick the leech off, then clean the spot and cover it. Bleeding can last a while."
 review:
   date: 2026-11-19
   level: draft

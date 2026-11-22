@@ -22,6 +22,8 @@ related: [scenario.heatwave, scenario.coldwave, firstaid.hypothermia]
 mistakes:
   - "Ignorar os primeiros sinais."
   - "Vestir-se demais no calor."
+details:
+  - "Prepare roupas, abrigo e verificações para dias muito quentes ou frios e cuide de quem corre mais risco."
 review:
   date: 2026-11-19
   level: draft

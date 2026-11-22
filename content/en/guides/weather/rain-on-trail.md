@@ -21,6 +21,8 @@ related: [weather.flash-flood-signs, nature.steep-terrain]
 mistakes:
   - "Crossing swollen streams."
   - "Standing still wet and cold."
+details:
+  - "Rain makes trails slippery and cold. Slow down, keep dry layers and avoid crossing swollen streams."
 review:
   date: 2026-11-19
   level: draft

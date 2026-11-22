@@ -21,6 +21,10 @@ related: [firstaid.eye-injury, firstaid.snow-blindness]
 mistakes:
   - "Rubbing the eye."
   - "Pulling at a stuck object."
+details:
+  - "Do not rub the eye. Rinse gently with clean water, pulling the upper lid over the lower, and blink."
+help:
+  - "See a doctor if pain, blurred vision or redness lasts or if something is stuck in the eye."
 review:
   date: 2026-11-19
   level: draft

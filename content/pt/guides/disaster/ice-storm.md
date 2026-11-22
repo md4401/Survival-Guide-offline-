@@ -22,6 +22,8 @@ related: [scenario.coldwave, scenario.blackout, firstaid.hypothermia]
 mistakes:
   - "Dirigir em estradas com gelo."
   - "Queimar carvão em ambiente fechado."
+details:
+  - "Fique a salvo do gelo, de galhos caindo e de quedas de energia. Fique em casa, mantenha-se aquecido e evite andar ou dirigir sobre gelo."
 review:
   date: 2026-11-19
   level: draft

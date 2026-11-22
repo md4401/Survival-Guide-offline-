@@ -22,6 +22,8 @@ related: [shelter.desert, shelter.car-sleep, firstaid.eye-injury]
 mistakes:
   - "Driving through it."
   - "Leaving lights on at the roadside."
+details:
+  - "Protect your breathing with a cloth over nose and mouth and stay put until it passes. If you are driving, pull off the road and turn the lights off."
 review:
   date: 2026-11-19
   level: draft

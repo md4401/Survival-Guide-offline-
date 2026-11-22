@@ -27,6 +27,8 @@ timeline:
     - "Call, shade, signal."
   "24h":
     - "Ration water and wait."
+details:
+  - "Stay with your vehicle: it is easier to find and gives shelter. Make it visible, ration water and wait for help."
 review:
   date: 2026-11-19
   level: draft

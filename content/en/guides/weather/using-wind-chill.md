@@ -22,6 +22,8 @@ related: [firstaid.frostbite, scenario.coldwave]
 mistakes:
   - "Dressing for the air temperature only."
   - "Leaving skin uncovered."
+details:
+  - "Judge how cold it really feels on skin. Wind makes cold air feel colder, so dress for the wind chill, not only the temperature."
 review:
   date: 2026-11-19
   level: draft

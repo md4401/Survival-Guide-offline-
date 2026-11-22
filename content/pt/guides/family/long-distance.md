@@ -22,6 +22,8 @@ related: [comms.meeting-point, comms.text-first]
 mistakes:
   - "Ligar de novo e de novo."
   - "Viajar para o perigo."
+details:
+  - "Mantenha contato e ajude parentes distantes: combine horários de contato e uma forma reserva de se falarem."
 review:
   date: 2026-11-19
   level: draft

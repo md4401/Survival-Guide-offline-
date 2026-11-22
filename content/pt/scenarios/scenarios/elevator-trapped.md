@@ -35,6 +35,8 @@ timeline:
     - "Descanse e converse sobre o ocorrido."
   "30d":
     - "Informe problemas para o elevador receber manutenção."
+details:
+  - "Mantenha a calma, use o alarme ou interfone e espere ajuda. Não tente sair escalando nem forçar as portas."
 review:
   date: 2026-11-19
   level: draft

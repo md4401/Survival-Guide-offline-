@@ -21,6 +21,8 @@ related: [firstaid.wounds, firstaid.bleeding]
 mistakes:
   - "Pouring harsh chemicals on it."
   - "Closing a dirty wound tightly."
+details:
+  - "Wash hands, rinse the wound with clean running water, remove dirt and cover with a clean dressing. Clean wounds heal better and get less infected."
 review:
   date: 2026-11-19
   level: draft

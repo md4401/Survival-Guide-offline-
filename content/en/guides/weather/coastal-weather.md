@@ -21,6 +21,8 @@ related: [scenario.beach-tide-cutoff, disaster.storm-surge]
 mistakes:
   - "Walking on wet rocks near waves."
   - "Ignoring tides."
+details:
+  - "Wind, tide and fog change quickly by the sea. Check forecasts and tide times and carry a layer for wind."
 review:
   date: 2026-11-19
   level: draft

@@ -27,6 +27,8 @@ timeline:
     - "Recue com calma e saia."
   "24h":
     - "Avise guardas locais."
+details:
+  - "Encare o animal, faça-se parecer grande, fale firme e recue devagar. Nunca corra nem vire as costas."
 review:
   date: 2026-11-19
   level: draft

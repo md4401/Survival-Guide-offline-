@@ -27,6 +27,8 @@ timeline:
     - "Pisca-alerta, veja pessoas, chame."
   "24h":
     - "Confira o veículo antes de dirigir."
+details:
+  - "Depois de bater num cervo, javali ou gado, pare em segurança, ligue o pisca-alerta e confira ferimentos. Não se aproxime de um animal ferido."
 review:
   date: 2026-11-19
   level: draft

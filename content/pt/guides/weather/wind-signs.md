@@ -22,6 +22,8 @@ related: [disaster.tornado, shelter.windproof-camp]
 mistakes:
   - "Acampar em cristas expostas com vento."
   - "Ignorar uma mudança repentina."
+details:
+  - "Perceba mudanças de vento que avisam de uma frente ou tempestade. Uma troca constante de direção ou uma calmaria súbita podem indicar mudança de tempo."
 review:
   date: 2026-11-19
   level: draft

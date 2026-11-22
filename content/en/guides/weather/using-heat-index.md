@@ -22,6 +22,8 @@ related: [scenario.heatwave, firstaid.heat-cramps]
 mistakes:
   - "Judging heat by temperature alone."
   - "Working hard at midday."
+details:
+  - "Use temperature and humidity to judge heat danger. Humid air stops sweat from cooling you, so it feels hotter than the number."
 review:
   date: 2026-11-19
   level: draft

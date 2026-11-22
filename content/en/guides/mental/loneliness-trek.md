@@ -21,6 +21,8 @@ related: [mental.isolation, mental.hope-purpose]
 mistakes:
   - "Staying idle all day."
   - "Letting hope fade."
+details:
+  - "Being alone for a long time wears down the mind. Talk aloud, keep a routine, keep your hands busy and stay in touch if you can."
 review:
   date: 2026-11-19
   level: draft

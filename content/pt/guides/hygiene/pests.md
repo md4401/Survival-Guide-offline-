@@ -24,6 +24,8 @@ related: [hygiene.toilet, food.preserve]
 mistakes:
   - "Deixar sacos abertos."
   - "Jogar lixo perto de fontes de água."
+details:
+  - "Guarde o lixo em recipientes fechados e longe de onde se vive e limpe derramamentos de comida rápido. As pragas espalham doenças."
 review:
   date: 2026-11-19
   level: draft

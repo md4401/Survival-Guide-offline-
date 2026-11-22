@@ -27,6 +27,8 @@ timeline:
     - "Layer and insulate."
   "24h":
     - "Rewarm and rest before moving."
+details:
+  - "The desert cools quickly after sunset. Put on layers before it gets cold, stay out of the wind and insulate yourself from the ground."
 review:
   date: 2026-11-19
   level: draft

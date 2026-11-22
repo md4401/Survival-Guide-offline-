@@ -24,6 +24,8 @@ related: [scenario.earthquake, disaster.cyclone]
 mistakes:
   - "Varrer cinza do telhado sem proteção."
   - "Ficar para ver a erupção."
+details:
+  - "Proteja-se das cinzas com máscara ou pano úmido e óculos e siga as rotas de evacuação. Fique dentro se mandarem e vede frestas."
 review:
   date: 2026-11-19
   level: draft

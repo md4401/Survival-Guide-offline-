@@ -22,6 +22,8 @@ related: [urban.public-transport-disruption, travel.car-breakdown]
 mistakes:
   - "Staying in a burning tunnel."
   - "Walking on the bridge deck at night."
+details:
+  - "React to an accident, fire or flooding in a tunnel or on a bridge by leaving the vehicle if told to, moving to exits and calling emergency services."
 review:
   date: 2026-11-19
   level: draft

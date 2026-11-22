@@ -24,6 +24,8 @@ related: [hygiene.toilet, food.preserve]
 mistakes:
   - "Leaving bags open."
   - "Throwing waste near water sources."
+details:
+  - "Keep waste in closed containers and away from living areas, and clean food spills fast. Pests spread disease."
 review:
   date: 2026-11-19
   level: draft

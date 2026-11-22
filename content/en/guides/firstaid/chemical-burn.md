@@ -24,6 +24,10 @@ related: [firstaid.burns, firstaid.poisoning]
 mistakes:
   - "Using other chemicals to neutralise it."
   - "Rubbing the skin or eye."
+details:
+  - "Remove contaminated clothing and rinse the skin with plenty of clean water for a long time. Do not try to neutralise the chemical."
+help:
+  - "Call emergency services for burns on the eyes, face or large areas, and bring the product label."
 review:
   date: 2026-11-19
   level: draft

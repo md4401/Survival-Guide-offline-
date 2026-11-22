@@ -22,6 +22,8 @@ related: [myths.dangerous, curiosities.start]
 mistakes:
   - "Copiar façanhas de filme."
   - "Pular o treino."
+details:
+  - "Os filmes mostram soluções rápidas e heróis solitários. A sobrevivência real é mais lenta, depende de preparo e cooperação e muitas vezes significa ficar parado."
 review:
   date: 2026-11-19
   level: draft

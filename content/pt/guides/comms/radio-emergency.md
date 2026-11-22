@@ -21,6 +21,8 @@ related: [comms.radio, comms.ham-radio-basics]
 mistakes:
   - "Falar rápido demais."
   - "Usar para conversa."
+details:
+  - "Rádios de curto alcance chegam a pessoas próximas quando os telefones falham. Combine um canal, mantenha mensagens curtas e revezem a fala."
 review:
   date: 2026-11-19
   level: draft

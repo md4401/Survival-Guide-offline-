@@ -22,6 +22,8 @@ related: [prepare.winter-car, firstaid.heat-cramps, travel.car-breakdown]
 mistakes:
   - "Driving long distances with little water."
   - "Leaving children in the car."
+details:
+  - "Be ready if your car breaks down in heat: water, shade, a hat, a phone charger and a way to signal for help."
 review:
   date: 2026-11-19
   level: draft

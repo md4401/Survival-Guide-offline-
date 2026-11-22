@@ -24,6 +24,8 @@ related: [prepare.family-plan, prepare.cash-documents, prepare.medicines]
 mistakes:
   - "Packing too much weight."
   - "Forgetting to update the contents."
+details:
+  - "Have a light bag ready to leave in minutes: water, food, a light, a charger, documents, medicines and warm clothes. Keep it by the door."
 review:
   date: 2026-11-19
   level: draft

@@ -21,6 +21,8 @@ related: [firstaid.fracture, firstaid.improvised-splint]
 mistakes:
   - "Tying the knot on the neck bone."
   - "Letting the hand hang low."
+details:
+  - "A sling supports an injured arm or shoulder and keeps it still. Check that fingers stay warm and pink, and do not tie it too tight."
 review:
   date: 2026-11-19
   level: draft

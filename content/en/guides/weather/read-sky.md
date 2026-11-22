@@ -24,6 +24,8 @@ related: [scenario.storm, scenario.flood]
 mistakes:
   - "Waiting for the first drops before moving."
   - "Sheltering under a lone tree."
+details:
+  - "Spot signs of a coming storm and decide early. Fast-building clouds, a sudden wind change and a falling temperature all call for shelter."
 review:
   date: 2026-11-19
   level: draft

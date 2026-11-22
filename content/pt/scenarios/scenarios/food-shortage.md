@@ -35,6 +35,8 @@ timeline:
     - "Comece uma pequena produção de comida."
   "30d":
     - "Refaça a despensa aos poucos."
+details:
+  - "Quando as lojas esvaziam ou você não consegue comida por dias, racione o que tem, priorize crianças e doentes e procure ajuda segura da comunidade."
 review:
   date: 2026-11-19
   level: draft

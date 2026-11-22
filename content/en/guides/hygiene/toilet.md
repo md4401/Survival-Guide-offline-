@@ -24,6 +24,8 @@ related: [water.disinfect, water.store]
 mistakes:
   - "Digging a latrine upstream of water you drink."
   - "Skipping hand-washing because water is short."
+details:
+  - "When water or sewage stops, use a bucket with a bag, cover waste, wash hands well and keep it away from food and water."
 review:
   date: 2026-11-19
   level: draft

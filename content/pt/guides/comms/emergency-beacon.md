@@ -22,6 +22,8 @@ related: [comms.signals, nav.route-planning]
 mistakes:
   - "Ativá-la por engano."
   - "Afastar-se depois de ativá-la."
+details:
+  - "Um localizador pessoal chama socorro quando você está longe de qualquer sinal. Registre-o, mantenha a visão do céu livre e use só em emergências reais."
 review:
   date: 2026-11-19
   level: draft

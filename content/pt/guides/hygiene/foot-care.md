@@ -22,6 +22,8 @@ related: [firstaid.blisters, hygiene.laundry]
 mistakes:
   - "Usar meias molhadas por horas."
   - "Ignorar um ponto quente."
+details:
+  - "Mantenha os pés limpos e secos, apare as unhas, troque as meias e trate pontos quentes cedo. Pés saudáveis permitem continuar andando."
 review:
   date: 2026-11-19
   level: draft

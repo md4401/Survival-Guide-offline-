@@ -22,6 +22,8 @@ related: [mental.leadership-crisis, mental.anger-stress]
 mistakes:
   - "Letting one person decide everything."
   - "Ignoring quiet members."
+details:
+  - "Share jobs, speak plainly and give everyone a voice and a rest. Keep the group working well under pressure."
 review:
   date: 2026-11-19
   level: draft

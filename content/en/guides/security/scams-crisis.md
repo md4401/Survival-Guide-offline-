@@ -22,6 +22,8 @@ related: [urban.atm-down, security.protect-valuables]
 mistakes:
   - "Acting under pressure to pay quickly."
   - "Clicking links in strange messages."
+details:
+  - "Avoid scams that appear after disasters. Do not pay in advance, do not share codes and check offers and charities through official channels."
 review:
   date: 2026-11-19
   level: draft

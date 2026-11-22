@@ -22,6 +22,10 @@ related: [firstaid.low-blood-sugar, firstaid.recovery-position]
 mistakes:
   - "Sentar a pessoa de repente."
   - "Dar tapas no rosto."
+details:
+  - "Deite a pessoa e eleve as pernas se não houver suspeita de lesão. Afrouxe roupas apertadas e confira a respiração."
+help:
+  - "Ligue para a emergência se a pessoa não acordar logo, estiver ferida, tiver dor no peito ou desmaiar de novo."
 review:
   date: 2026-11-19
   level: draft

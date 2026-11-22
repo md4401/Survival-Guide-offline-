@@ -21,6 +21,8 @@ related: [mental.calm, nature.night-in-woods]
 mistakes:
   - "Imagining the worst."
   - "Staying awake all night."
+details:
+  - "Night makes the mind busy, and this is normal. Keep a light, a routine and a companion, and focus on small tasks."
 review:
   date: 2026-11-19
   level: draft

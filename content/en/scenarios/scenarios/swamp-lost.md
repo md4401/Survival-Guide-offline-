@@ -27,6 +27,8 @@ timeline:
     - "Find firm ground and signal."
   "24h":
     - "Make a raised bed and stay put."
+details:
+  - "Water, mud and insects make movement hard. Stay put if you can be found, make a signal and keep dry and bite-free."
 review:
   date: 2026-11-19
   level: draft

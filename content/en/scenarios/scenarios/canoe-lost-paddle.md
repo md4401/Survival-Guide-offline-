@@ -27,6 +27,8 @@ timeline:
     - "Stabilise, signal, call."
   "24h":
     - "Conserve water and shade yourself."
+details:
+  - "Stay calm and with the boat, use your hands or a flat object to steer toward shore and signal if you drift away from help."
 review:
   date: 2026-11-19
   level: draft

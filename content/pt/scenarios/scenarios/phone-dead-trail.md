@@ -27,6 +27,8 @@ timeline:
     - "Calma e use as reservas."
   "24h":
     - "Continue sinalizando se perdido."
+details:
+  - "Com o celular sem bateria longe de ajuda, fique parado se perdido, use apito e sinais e poupe energia. Leve um carregador portátil nas suas viagens."
 review:
   date: 2026-11-19
   level: draft

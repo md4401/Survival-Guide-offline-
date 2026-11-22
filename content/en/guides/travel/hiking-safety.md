@@ -22,6 +22,8 @@ related: [nav.route-planning, scenario.lost]
 mistakes:
   - "Starting late in the day."
   - "Carrying too little water."
+details:
+  - "Walk safely and come home on time: tell someone your route, check the weather and carry water, a light and a map."
 review:
   date: 2026-11-19
   level: draft

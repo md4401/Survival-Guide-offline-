@@ -24,6 +24,8 @@ related: [prepare.family-plan, prepare.medicines]
 mistakes:
   - "Keeping only one copy."
   - "Storing important papers where water can reach them."
+details:
+  - "Be ready when cards, banks and networks stop working: keep some cash in small notes and copies of key papers in a waterproof bag."
 review:
   date: 2026-11-19
   level: draft

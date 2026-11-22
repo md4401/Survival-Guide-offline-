@@ -22,6 +22,8 @@ related: [scenario.coldwave, scenario.blackout, firstaid.hypothermia]
 mistakes:
   - "Driving on glazed roads."
   - "Burning charcoal indoors."
+details:
+  - "Stay safe from ice, falling branches and power cuts. Stay indoors, keep warm and avoid walking or driving on ice."
 review:
   date: 2026-11-19
   level: draft

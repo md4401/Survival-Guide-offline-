@@ -22,6 +22,10 @@ related: [firstaid.burns, firstaid.heat-cramps, firstaid.dehydration]
 mistakes:
   - "Continuar no sol."
   - "Usar gelo direto na pele."
+details:
+  - "Saia do sol, esfrie a pele com água fresca e beba líquidos. Cubra a área e evite mais sol."
+help:
+  - "Bolhas em área grande, febre ou confusão precisam de atendimento médico."
 review:
   date: 2026-11-19
   level: draft

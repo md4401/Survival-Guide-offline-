@@ -27,6 +27,8 @@ timeline:
     - "Slow down and watch edges."
   "24h":
     - "Rest before driving on."
+details:
+  - "Slow down on dark, narrow roads with animals and little traffic. Use full beams when it is safe, and keep a kit in the car."
 review:
   date: 2026-11-19
   level: draft

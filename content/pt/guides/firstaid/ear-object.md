@@ -22,6 +22,8 @@ related: [firstaid.child-fever, family.children]
 mistakes:
   - "Usar objetos pontiagudos."
   - "Assoar forte para forçar a saída."
+details:
+  - "Não cutuque um objeto no ouvido ou no nariz. Se for no nariz, respire pela boca e peça a um profissional que o retire."
 review:
   date: 2026-11-19
   level: draft

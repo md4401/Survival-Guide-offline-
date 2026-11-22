@@ -27,6 +27,8 @@ timeline:
     - "Spread weight, free each leg."
   "24h":
     - "Warm up and dry off."
+details:
+  - "Stay calm, lean back to spread your weight and move your legs slowly to free them. Do not struggle hard."
 review:
   date: 2026-11-19
   level: draft

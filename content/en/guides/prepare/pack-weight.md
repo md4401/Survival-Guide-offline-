@@ -21,6 +21,8 @@ related: [nature.day-hike-pack, tools.backpack-repair]
 mistakes:
   - "Leaving out safety gear."
   - "Carrying too much food."
+details:
+  - "Weight tires you and raises injury risk. Take only what you need, put heavy items close to your back and check the pack fit."
 review:
   date: 2026-11-19
   level: draft

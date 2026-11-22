@@ -22,6 +22,8 @@ related: [firstaid.blisters, hygiene.laundry]
 mistakes:
   - "Wearing wet socks for hours."
   - "Ignoring a hot spot."
+details:
+  - "Keep feet clean and dry, trim nails, change socks and treat hot spots early. Healthy feet let you keep walking."
 review:
   date: 2026-11-19
   level: draft

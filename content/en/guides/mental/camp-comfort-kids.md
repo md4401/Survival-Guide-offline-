@@ -21,6 +21,8 @@ related: [mental.kids-fear, family.children, nature.hiking-with-kids]
 mistakes:
   - "Hiding the danger completely."
   - "Letting them wander."
+details:
+  - "Routine, play and warmth help children feel safe. Keep meals and bedtime regular and give them small jobs."
 review:
   date: 2026-11-19
   level: draft

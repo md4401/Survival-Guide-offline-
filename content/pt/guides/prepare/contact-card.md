@@ -22,6 +22,8 @@ related: [prepare.family-plan, comms.meeting-point]
 mistakes:
   - "Guardar números só no celular."
   - "Não atualizar."
+details:
+  - "Leve detalhes importantes no papel caso o celular falhe: nomes, números, alergias, remédios e tipo sanguíneo se souber."
 review:
   date: 2026-11-19
   level: draft

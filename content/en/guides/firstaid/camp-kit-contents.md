@@ -21,6 +21,8 @@ related: [prepare.first-aid-kit, nature.survival-kit-pocket]
 mistakes:
   - "Never checking expiry dates."
   - "Packing items you cannot use."
+details:
+  - "A small kit handles the common problems: plasters, dressings, tape, a bandage, gloves, tweezers, antiseptic wipes and pain relief you can safely use. Check it before every trip."
 review:
   date: 2026-11-19
   level: draft
