@@ -2055,5 +2055,6 @@
   "ai.generalnote": "General answer from a small AI model, not from the guides. It can be wrong: check it before relying on it.",
   "ai.opt.general": "Answer general questions that no guide covers (less reliable)",
   "guide.sources": "Sources and review",
-  "guide.footnote": "General guidance for information only. It does not replace training or professional advice. In an emergency, call your local emergency number."
+  "guide.footnote": "General guidance for information only. It does not replace training or professional advice. In an emergency, call your local emergency number.",
+  "upd.play": "Updates arrive through Google Play. Turn on automatic updates in the Play Store to get new guides and features."
 }

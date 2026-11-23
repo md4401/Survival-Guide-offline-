@@ -29,3 +29,6 @@ Not yet tested on a real phone: torch via the WebView camera, QR scanning, geolo
 - **Download the latest APK** (no login): https://github.com/md4401/Survival-Guide-offline-/releases/download/latest/survival-guide.apk. It is signed with a fixed key, so install it over the old one and your data stays.
 - **Most updates need no install:** after each merge to `main` the web part is published to the `live` branch and the app downloads it by itself (Settings > App updates). Only changes to native code need a new APK; then the app shows a download link.
 
+
+## Google Play build
+`STORE=play npm run build` (or `npm run build:play`) builds the web part for Google Play: no live updates from GitHub and no SMS tool. The workflow `.github/workflows/play.yml` also removes `SEND_SMS` from the manifest and produces a signed `.aab`. Full checklist, form answers and assets: `store/PLAY.md`. The APK from the `latest` release is the sideload build and keeps live updates and SMS.

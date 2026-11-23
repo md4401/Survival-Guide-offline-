@@ -1,5 +1,6 @@
 // SOS by text message with a queue: the message is written now (with the position) and sent by itself when there is service.
 // Android app only (SMS through the SIM, no internet). On the web the queue can open the phone's messaging app instead.
+import { PLAY } from './store';
 import { Capacitor, registerPlugin } from '@capacitor/core';
 import { getKV, setKV } from '../db/dexie';
 import { nextSms, pendingSms, sosBody, type SmsItem } from './field';
@@ -8,7 +9,7 @@ import { t } from '../i18n';
 
 interface Native { isAvailable(): Promise<{ available: boolean; granted: boolean }>; send(o: { to: string; body: string }): Promise<void> }
 const Native = registerPlugin<Native>('Sms');
-export const smsNative = async (): Promise<boolean> => { if (!Capacitor.isNativePlatform()) return false; try { return (await Native.isAvailable()).available; } catch { return false; } };
+export const smsNative = async (): Promise<boolean> => { if (PLAY || !Capacitor.isNativePlatform()) return false; try { return (await Native.isAvailable()).available; } catch { return false; } };
 export const loadSms = () => getKV<SmsItem[]>('sms.queue', []);
 const save = (q: SmsItem[]) => setKV('sms.queue', q.slice(-50));
 export const loadNumbers = () => getKV<string>('sms.numbers', '');

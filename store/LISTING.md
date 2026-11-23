@@ -1,5 +1,7 @@
 # Store listing (draft for Google Play / other stores)
 
+See `store/PLAY.md` for the full Google Play checklist, form answers and assets (`store/play/`).
+
 Drafts for the publisher to review. Nothing here is a medical, legal or safety guarantee. The app is not a replacement for emergency services.
 
 ## English
@@ -9,13 +11,14 @@ Drafts for the publisher to review. Nothing here is a medical, legal or safety g
 **Full description:**
 Survival Guide Offline keeps step-by-step help on your phone for when there is no signal.
 
-- 590+ guides and 130+ scenarios: first aid, water, shelter, fire, food, navigation, weather, signals, family and the wilderness. All guides are marked "Draft" until a professional reviews them.
+- 590+ guides and 130+ scenarios: first aid, water, shelter, fire, food, navigation, weather, signals, family and the wilderness, with step-by-step instructions, illustrations and tips. General information, not a substitute for professional care or emergency services.
 - "I need help now": a short path to the first emergency step, plus emergency numbers by country.
 - Toolbox: flashlight, SOS light and whistle, compass, level, sound meter, metal detector, calculator and converters, notes with drawing, agenda, recorder, QR reader.
 - Family circles: share your position with people you trust with no internet and no server. Positions are encrypted and travel phone to phone (Bluetooth, direct link or QR).
 - Nearby messages and optional location channels (off until you agree).
 - Optional AI assistant that runs on your phone after you download a model. Emergency steps never depend on it.
-- Free for everything that can save a life. No ads, no analytics, no account. Your data stays on your device.
+- 40+ offline games and pastimes: chess, checkers, sudoku, solitaire, dominoes and more, against the phone (easy, medium, hard), on the same phone or with a friend on another phone.
+- Free. No ads, no analytics, no account. Your data stays on your device.
 
 **Keywords:** survival, offline, first aid, emergency, wilderness, hiking, camping, compass, SOS, preparedness
 **Category:** Tools (or Health & Fitness)
@@ -32,7 +35,7 @@ Survival Guide Offline keeps step-by-step help on your phone for when there is n
 - Location: coordinates, sun times, return trail, SOS position, family circles, optional location channels.
 - Camera: flashlight and QR scanning. Microphone: recorder and sound meter only when pressed.
 - Bluetooth (nearby devices) and foreground service: optional nearby mesh and position sharing in the background (one ongoing notification).
-- SMS (Android, optional): sends an SOS text message you queue, through your SIM; asked only then.
+- SMS: only in the version installed outside Google Play. The Google Play version does not request it.
 - Notifications: reminders for expiring supplies and agenda events, install and alert messages.
 - Internet: only for features the user turns on (model download, forecast, location channels, updates).
 
@@ -46,13 +49,14 @@ New: family circles (offline location sharing), Bluetooth mesh, assistant chats 
 **Descrição completa:**
 O Guia de Sobrevivência Offline guarda no celular ajuda passo a passo para quando não há sinal.
 
-- Mais de 590 guias e 130 cenários: primeiros socorros, água, abrigo, fogo, comida, orientação, clima, sinais, família e a mata. Todos os guias aparecem como "Rascunho" até serem revisados por um profissional.
+- Mais de 590 guias e 130 cenários: primeiros socorros, água, abrigo, fogo, comida, orientação, clima, sinais, família e a mata, com passo a passo, ilustrações e dicas. Informação geral, não substitui atendimento profissional nem serviços de emergência.
 - "Preciso de ajuda agora": caminho curto até o primeiro passo de emergência, mais números de emergência por país.
 - Ferramentas: lanterna, luz SOS e apito, bússola, nível, medidor de som, detector de metais, calculadora e conversores, notas com desenho, agenda, gravador, leitor de QR.
 - Círculos da família: compartilhe sua posição com quem você confia, sem internet e sem servidor. As posições são criptografadas e viajam de celular em celular (Bluetooth, link direto ou QR).
 - Mensagens próximas e canais de localização opcionais (desligados até você aceitar).
 - Assistente de IA opcional que roda no seu celular depois de baixar um modelo. Os passos de emergência nunca dependem dele.
-- Grátis em tudo que pode salvar uma vida. Sem anúncios, sem análise de uso, sem conta. Seus dados ficam no seu aparelho.
+- Mais de 40 jogos e passatempos offline: xadrez, damas, sudoku, paciência, dominó e mais, contra o celular (fácil, médio, difícil), no mesmo celular ou com um amigo em outro celular.
+- Grátis. Sem anúncios, sem análise de uso, sem conta. Seus dados ficam no seu aparelho.
 
 **Palavras-chave:** sobrevivência, offline, primeiros socorros, emergência, mata, trilha, camping, bússola, SOS, preparo
 **Observação de classificação:** traz informações de primeiros socorros e emergência; sem violência; mensagens públicas só nos recursos opcionais de mensagens próximas e canais de localização (sem moderação central).

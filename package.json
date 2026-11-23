@@ -25,7 +25,9 @@
     "plans": "tsx scripts/gen-plans-doc.ts",
     "android:sync": "npm run build && cap sync android",
     "android:debug": "cd android && ./gradlew assembleDebug",
-    "test:e2e:games": "node tests/e2e/games-link.mjs"
+    "test:e2e:games": "node tests/e2e/games-link.mjs",
+    "play:assets": "node scripts/play-assets.mjs",
+    "build:play": "STORE=play npm run build"
   },
   "dependencies": {
     "@capacitor/app": "^8.1.2",

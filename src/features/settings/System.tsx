@@ -11,10 +11,12 @@ import { listReports } from '../../lib/reports';
 import { reviewStats } from '../../lib/review';
 import { isNative, liveStatus, onLiveStatus, checkNow, applyNow, autoEnabled, setAuto } from '../../lib/liveNative';
 import { currentBuild } from '../../lib/liveUpdate';
+import { PLAY } from '../../lib/store';
 import { loadForecast, refreshForecast, codeKey, ageHours, type Forecast } from '../../lib/forecast';
 
 const APK_URL = 'https://github.com/md4401/Survival-Guide-offline-/releases/download/latest/survival-guide.apk';
 function UpdatesCard() {
+  if (PLAY) return <section class="card stack"><h2>{t('upd.title')}</h2><p class="muted" dir="ltr">{t('upd.version', { v: currentBuild().slice(0, 8) })}</p><p>{t('upd.play')}</p></section>;
   const [st, setSt] = useState(liveStatus()); const [auto, setAutoState] = useState(true);
   useEffect(() => { autoEnabled().then(setAutoState); return onLiveStatus(() => setSt({ ...liveStatus() })); }, []);
   const native = isNative(); const label = (() => { switch (st.phase) { case 'checking': return t('upd.phase.checking'); case 'downloading': return t('upd.phase.downloading', { p: Math.round((st.progress ?? 0) * 100) }); case 'ready': return t('upd.phase.ready'); case 'uptodate': return t('upd.phase.uptodate'); case 'needs-apk': return t('upd.phase.needsapk'); case 'error': return t('upd.phase.error', { e: st.error ?? '' }); case 'off': return t('upd.phase.off'); default: return ''; } })();

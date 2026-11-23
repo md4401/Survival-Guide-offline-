@@ -74,6 +74,9 @@
 - Inclinometer needs a real device (sensor permission on iOS); pulse/breath counters are informative only
 - Not built from the idea list: offline star map, tide tables (Premium data), barcode inventory, contraction counter (Premium), trip checklist generator, consumption log and crisis menu (extend the stock tool)
 
+## Google Play
+- Everything needed is prepared (see `store/PLAY.md`); still to do by the owner: developer account, upload key and GitHub secrets, privacy contact details in docs/PRIVACY.md and docs/TERMS.md, enabling GitHub Pages, console forms, professional review of vital guides, tests on real phones.
+
 ## Illustrations and detail
 - Only 50 guides have the longer sections (details, signs, tips, help) and 42 have a technique drawing; the other ~540 have steps only. Add more with `scripts/enrich/*.txt` + `python3 scripts/enrich-guides.py`
 - The drawings are schematic: a designer should redraw them (CPR, recovery position, choking, burn are the crudest) and add drawings for knots, tourniquet, signal mirror, compass declination, star maps
