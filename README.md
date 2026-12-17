@@ -1,78 +1,99 @@
-# Survival Guide (offline-first PWA)
+<div align="center">
 
-Offline survival guide: blackout, disasters, nature, plus an Almanac. **PWA** (Vite + Preact + TypeScript), **IndexedDB** (Dexie), **MiniSearch**, **Workbox** service worker, **Capacitor**-ready. English and Portuguese complete; architecture ready for 7 languages (en, pt, es, fr, ar, hi, zh) including RTL. No backend, no analytics, no ads: user data never leaves the device. Premium is prepared but **off**.
+<img src="docs/img/hero.png" alt="Survival Guide Offline" width="100%">
 
-## Quick start
+# 🏕️ Survival Guide Offline
+
+**The survival guide that works with no internet.** First aid, water, shelter, navigation, 133 scenarios, 591 guides, 40+ games and 15 tools. Free, no ads, no account, no tracking.
+
+[![Android APK](https://img.shields.io/badge/⬇_Download-Android_APK-b6e24b?style=for-the-badge&labelColor=0b130e)](https://github.com/md4401/Survival-Guide-offline-/releases/download/latest/survival-guide.apk)
+[![Web app](https://img.shields.io/badge/▶_Open-Web_app-1f6b3a?style=for-the-badge&labelColor=0b130e)](https://md4401.github.io/Survival-Guide-offline-/app/)
+
+[![CI](https://github.com/md4401/Survival-Guide-offline-/actions/workflows/ci.yml/badge.svg)](https://github.com/md4401/Survival-Guide-offline-/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/code-MIT-green)](LICENSE)
+[![Content: CC BY-SA 4.0](https://img.shields.io/badge/content-CC_BY--SA_4.0-blue)](CONTENT-LICENSE.md)
+![Offline](https://img.shields.io/badge/works-100%25_offline-b6e24b)
+![No tracking](https://img.shields.io/badge/ads_%26_tracking-none-brightgreen)
+
+🇬🇧 English · [🇧🇷 Português](README.pt-BR.md)
+
+</div>
+
+---
+
+## ⬇️ Get the app
+
+### 📱 On your phone
+
+| | |
+|---|---|
+| **Android** (best experience) | **[⬇ Download the APK](https://github.com/md4401/Survival-Guide-offline-/releases/download/latest/survival-guide.apk)** → open the file → allow *"install unknown apps"* once → install. Android 8+. Updates arrive by themselves inside the app, and your data is kept. |
+| **iPhone / iPad** | Open **[the web app](https://md4401.github.io/Survival-Guide-offline-/app/)** in **Safari** → *Share* → **Add to Home Screen**. |
+| **Any other phone** | Open **[the web app](https://md4401.github.io/Survival-Guide-offline-/app/)** in Chrome/Edge → menu → **Install app**. |
+
+### 💻 On your computer
+
+| | |
+|---|---|
+| **Windows / Mac / Linux / ChromeOS** | Open **[the web app](https://md4401.github.io/Survival-Guide-offline-/app/)** in Chrome or Edge → click the **install icon** in the address bar. Open it once online; afterwards it works offline, in its own window. |
+| **Want it on your phone?** | Scan a QR code below with the phone camera. |
+
+<div align="center">
+<table><tr>
+<td align="center"><img src="docs/img/qr-apk.svg" width="170" alt="QR: Android APK"><br><b>Android APK</b></td>
+<td align="center"><img src="docs/img/qr-web.svg" width="170" alt="QR: web app"><br><b>Web app (iPhone, PC)</b></td>
+</tr></table>
+</div>
+
+> 🔗 Direct links: APK `https://github.com/md4401/Survival-Guide-offline-/releases/download/latest/survival-guide.apk` · Web app `https://md4401.github.io/Survival-Guide-offline-/app/` · Website `https://md4401.github.io/Survival-Guide-offline-/`
+
+> ⚠️ **Important:** the guides are general information and have **not been professionally reviewed yet**. They never replace emergency services: call your local emergency number first. Help us review them (see [Contributing](#-contribute)).
+
+---
+
+## ✨ What is inside
+
+| | |
+|---|---|
+| 🆘 **Crisis mode** | One tap → ask what is happening → step-by-step instructions in plain language. Flashlight, strobe, SOS light, whistle, emergency numbers, your GPS coordinates. |
+| 📚 **591 guides · 133 scenarios** | First aid, water, food, shelter, fire, navigation, weather, disasters, family, mental health, myths. ≤ 12 words per step. |
+| 🧰 **15+ tools** | Compass, level, calculator, QR reader/generator, audio recorder, sound meter, metal detector, agenda, notes, converters, Morse, star map, contraction timer, trip checklist, supply log. |
+| 🎮 **41 games** | Sudoku, chess, checkers, FreeCell, Spider, Ludo, 2048, Wordle-style, darts, snake and more. Play **vs bot (easy/medium/hard)**, **with a friend on the same phone**, or **on another phone** (nearby with no internet, or online). |
+| 🎒 **Prepare** | 72-hour plan, family plan and circles, kits, stock and energy calculators, inventory with expiry reminders, encrypted document vault. |
+| 💬 **Offline messaging** | Signed, encrypted messages passed between phones (QR, text, WebRTC link), no server. |
+| 🤖 **Optional on-device AI** | Download a small model once; it answers from the guides on your phone. Always labelled, can be wrong. |
+| 🌍 **7 languages** | English and Portuguese complete; Spanish, French, Arabic (RTL), Hindi, Chinese partial. |
+| 🎨 **7 palettes** | Forest (default), Amber, Ocean, Orange, Sand (light), Violet, Night-red. |
+
+<div align="center">
+<img src="docs/screens/s-home.png" width="19%"> <img src="docs/screens/s-explore.png" width="19%"> <img src="docs/screens/s-prepare.png" width="19%"> <img src="docs/screens/games/win-confetti.png" width="19%"> <img src="docs/screens/s-tools-light.png" width="19%">
+</div>
+
+## 🔒 Private by design
+- No backend. **Your data never leaves the device**: no analytics, no ads, no account, no tracking.
+- Everything works in **airplane mode**. The internet is only used if *you* choose: model download, forecast, online game link, app updates.
+- Free and open source. **Everything is free**; vital content will never be locked.
+
+## 🤝 Contribute
+You do **not** need to code. The most valuable help:
+1. **Review safety content** if you are a first-aid instructor, paramedic, rescuer or civil-defense professional → [Content correction](https://github.com/md4401/Survival-Guide-offline-/issues/new?template=content-correction.yml).
+2. **Translate** Spanish, French, Arabic, Hindi, Chinese → edit `src/i18n/locales/<lang>.json` on GitHub.
+3. **Suggest** guides, tools, games → [Feature request](https://github.com/md4401/Survival-Guide-offline-/issues/new?template=feature.yml).
+4. **Code**: open in **[Codespaces](https://github.com/md4401/Survival-Guide-offline-/codespaces)** (everything preinstalled) or `git clone` + `npm install` + `npm run dev`. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## 🛠️ Build it yourself
 ```bash
+git clone https://github.com/md4401/Survival-Guide-offline-.git && cd Survival-Guide-offline-
 npm install
-npm run dev          # builds content packs, then Vite dev server
-npm run verify       # build + unit tests + size budget + offline E2E
+npm run dev        # web app at http://localhost:5173
+npm run verify     # validate + build + tests + offline E2E
 ```
+Android APK: built by GitHub Actions on every merge to `main`, or locally with `npx cap sync android && cd android && ./gradlew assembleDebug` (see [docs/ANDROID.md](docs/ANDROID.md)).
 
-| Command | What it does |
-|---|---|
-| `npm run validate` | Guide validator: required fields, broken `related` links, ≤12 words per step, source present, vital never premium, en/pt id parity |
-| `npm run check:i18n` | en/pt key parity, unknown `t()` keys, hard-coded JSX text |
-| `npm run check:css` | fails on physical `left/right` CSS (RTL safety) |
-| `npm test` | Vitest: clock, ISO week, day counter, sun/moon, seasons, calendar/holidays, content validation, search, morse/coords, units, kits, access rules, i18n |
-| `npm run build` | validate + i18n + css checks, content packs, typecheck, production build with service worker |
-| `npm run test:e2e:messages` | two isolated "devices" exchanging messages: bundle, private channel, WebRTC live link |
-| `npm run plans` | regenerates `docs/PREMIUM.md` from the plan matrix |
-| `npm run eval:ai` | offline evaluation of the assistant's guards and retrieval (60 questions en/pt) |
-| `npm run shots` | store screenshots (en/pt/ar) into `store/` |
-| `npm run size` | core size vs the 50 MB budget (currently ~0.3 MB) |
-| `npm run test:e2e` | Playwright in **airplane mode**: cold start offline, icon → first emergency step in 3 taps, all main screens, IndexedDB persistence, search, 48 px touch targets, RTL switch |
+**Stack:** TypeScript · Vite · Preact · Dexie (IndexedDB) · MiniSearch · Workbox · Capacitor 8.
 
-## Architecture
-```
-content/{en,pt}/…        Markdown + frontmatter guides (id, category, plan, vital, review{date,level,source}, materials, related, now[], mistakes[])
-scripts/                 validate-content, build-content (versioned packs + sha256 manifest), build-countries, check-*, size-report, gen-stubs
-src/i18n/                key-based strings (en, pt full; es/fr/ar/hi/zh stubs fall back to English); ar ⇒ dir=rtl
-src/content/             loader (lazy per-language pack), access rule (vital never gated), types
-src/db/                  Dexie (favorites, history, counters, checklists, notes, kv/settings): device only
-src/features/            home, triage, emergency (numbers, flashlight/strobe/SOS, whistle, GPS), guides, search, almanac, prepare, tools, settings
-src/lib/mesh/            offline messaging: crypto, protocol, gossip sync, bundles/QR, WebRTC pairing, hub
-src/lib/                 astro (sun/moon/seasons), clock, calendar, morse, coords, units: pure and unit-tested
-src/interfaces/          license (Ed25519, offline), voice reading, pack updater: implemented, behind flags (off)
-src/ai/                  optional assistant: model catalog, download manager, anchored-answer logic (guards, retrieval, verification)
-android/ ios/            Capacitor native projects (not built here)
-```
-- **Content** is data, not code. Drafts (`status: draft`) are hidden unless *Developer mode* is on (Settings). The 2 complete example guides (campsite, water filter) are published with a visible "Needs review" badge. The other 22 guides are drafts with conservative text from public guidance, flagged "needs review" and hidden unless Developer mode is on (DECISIONS #31).
-- **Offline**: service worker precaches the whole shell and both language packs; user data in IndexedDB.
-- **Accessibility/UX**: dark theme by default, high-contrast and night-red themes, adjustable font, 48 px targets, no heavy animation (none in battery mode), CSS logical properties.
-- **Android**: `android/` is a ready Capacitor project; the APK is built by GitHub Actions (`.github/workflows/android.yml`, see `docs/ANDROID.md`). `ios/` is generated but needs macOS/Xcode.
+## 📖 More docs
+[Development guide](docs/DEVELOPMENT.md) · [Android](docs/ANDROID.md) · [Google Play checklist](store/PLAY.md) · [Decisions](DECISIONS.md) · [What is pending](PENDING.md) · [Privacy](docs/PRIVACY.md) · [Terms](docs/TERMS.md)
 
-## Status (MVP)
-- [x] F1 base, i18n, content pipeline + validator
-- [x] F2 home, 1-tap triage, emergency numbers, flashlight/strobe/SOS Morse, whistle, GPS coordinates
-- [x] F3 guide renderer, MiniSearch (accent-insensitive, typo-tolerant, synonyms), favorites, history, settings, developer mode
-- [x] F4 Almanac: clock + manual offset + zones, day counter, sun/moon/seasons, calendar + BR holidays + alt calendars, 250 countries, climate sample, tables
-- [x] F5 kits + checklist + calculator, family plan, timer/stopwatch, converter, notes, onboarding/profile, Premium/AI/voice/update interfaces
-- [x] F6 offline E2E, size budget, RTL and touch-target checks
-- [x] F10 Premium plan (`docs/PREMIUM.md` + `src/data/plans.ts`), full privacy policy and terms (in-app + `docs/`), Köppen climate for 246 countries and 1125 cities with a real-data map, offline nearby messaging (signed, encrypted channels, QR/text bundles, WebRTC live link)
-- [x] F9 readiness score, scenario timelines (en/pt drafts), About/privacy page + legal drafts, CI workflow, store screenshots, AI offline evaluation (`npm run eval:ai`), 508/580 UI keys in es/fr/ar/hi/zh
-- [x] F8 Morse + phonetic alphabet, compass, climate zones + latitude-band map, world in numbers, encrypted backup/restore, offline error reports; 24 guides in all 7 languages (non-en/pt as drafts, hidden from users)
-- [x] F7 Crisis mode, water/chlorine calculators, rule-based suggestions, real population/time-zone/emergency data, partial es/fr/ar/hi/zh, PNG icons + update prompt, Android/iOS projects, offline license / voice / pack updater (flagged off), optional AI assistant
-
-- [x] G0–G6 gap closure (spec v1.1 + content map): Premium functions built and unlocked **only in Developer mode** (`src/lib/access.ts`, `PremiumGate`); visual signal, UTM, return trail, step/ruler/level, medical card, silent mode; stock and energy calculators, inventory with expiry reminders, document vault, family plan (QR, print), 72 h plan; learn hub (quiz, decision trees, knowledge map, crisis drills, weekly goal); library (myths, facts, real cases, DIY, glossary, 24-phrase phrasebook in 7 languages, find by situation/material/symptom, scales and calculators), highlights and notes; license, packs, optional consented forecast, review dashboard, assistant summary/report; toolbox with 15 offline tools (calculator, recorder, QR reader, agenda, sound meter, metal detector and more), 299 draft guides and 33 scenarios (shown with a not-reviewed notice), redesigned Guides and Scenarios pages
-
-- [x] Visual redesign: neon/black poster style from the moodboard (tokens, layout, Anton headings, new icon); contrast tested
-
-- [x] Self-updating app: fixed APK signing key (updates install over the old version), live updates of screens and guides for the Android app, automatic safe updates for the web app, public `latest` APK release
-
-## Optional AI assistant (separate download)
-Settings → *AI assistant* → **AI models**. The assistant is not part of the app or its 50 MB core: you choose a model (Tiny / Lite / Standard / Pro, or a custom Hugging Face repo), see its size, confirm, and it downloads to your device (Wi-Fi recommended; mobile data needs an extra tick). After that it works offline and can be deleted at any time. Answers are anchored to the reviewed guides (see DECISIONS #28): life-risk questions open the vital guide directly, doses/diagnoses/weapons are refused, every answer must cite a guide and cannot invent numbers, and the AI is off during Crisis mode. Without a model, the assistant lists matching guides. **Untested with a real model**: the build sandbox cannot reach Hugging Face (see PENDING).
-
-## Acceptance criteria
-| Criterion | Result |
-|---|---|
-| Works in airplane mode, start to finish | E2E passes with the network off after first load |
-| Icon → first emergency step ≤3 taps, ≤2 s | 3 taps; ~0.25 s, and ~0.65 s with the CPU throttled 6× (headless Chromium; **not yet on a real low-end phone**) |
-| PT and EN complete, no hard-coded text | `check:i18n` enforces parity and no literal JSX text |
-| Tests for clock, sun/moon, calendar, content validation | `tests/almanac.test.ts`, `tests/content-validation.test.ts` |
-| Core ≤ 50 MB | ~0.4 MB (the AI model/runtime are never part of it) |
-
-## Known limits
-See `PENDING.md` (what is left) and `DECISIONS.md` (every deviation and why). Highlights: guide content, climate, kit/water parameters, tables and holidays need professional review and official sources; emergency numbers outside the spec examples are unverified community data; moon phase timing is ±~1 day; translations other than en/pt are partial drafts; the AI, native builds and real-device behaviour are untested.
-
-Data: country data from npm `world-countries` (ODbL), attribution shown in the app.
+## 📄 License
+Code: [MIT](LICENSE). Guide text and translations: [CC BY-SA 4.0](CONTENT-LICENSE.md). Third-party data keeps its own licenses (About → Credits in the app).

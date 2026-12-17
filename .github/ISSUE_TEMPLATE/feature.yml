@@ -1,0 +1,12 @@
+name: Feature, guide or game request
+description: An idea for the app
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: kind
+    attributes: { label: Kind, options: [Guide or scenario, Tool, Game, Translation, Other] }
+    validations: { required: true }
+  - type: textarea
+    id: idea
+    attributes: { label: What do you want, and why is it useful? }
+    validations: { required: true }

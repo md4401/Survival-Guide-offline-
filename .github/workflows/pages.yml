@@ -1,10 +1,9 @@
-name: Privacy site (GitHub Pages)
-# Publishes the privacy policy and terms as web pages (Google Play needs a public privacy policy URL).
+name: Website and web app (GitHub Pages)
+# Publishes the landing page (download buttons + QR), the web app (installable PWA at /app/), and the privacy policy and terms (Google Play needs a public privacy policy URL).
 # One-time setup: repository Settings > Pages > Source: "GitHub Actions". The pages appear at https://md4401.github.io/Survival-Guide-offline-/privacy.html
 on:
   push:
     branches: [main]
-    paths: [docs/PRIVACY.md, docs/TERMS.md, scripts/build-site.mjs, .github/workflows/pages.yml]
   workflow_dispatch:
 permissions:
   contents: read
@@ -18,8 +17,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 22 }
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Build the web app (installable PWA, works from a sub-path)
+        env: { BUILD_ID: "${{ github.sha }}" }
+        run: npm run build
       - run: node scripts/build-site.mjs
+      - run: mkdir -p site/app && cp -r dist/. site/app/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: { path: site }
