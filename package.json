@@ -25,7 +25,9 @@
     "plans": "tsx scripts/gen-plans-doc.ts",
     "android:sync": "npm run build && cap sync android",
     "android:debug": "cd android && ./gradlew assembleDebug",
-    "test:e2e:games": "node tests/e2e/games-link.mjs"
+    "test:e2e:games": "node tests/e2e/games-link.mjs",
+    "play:assets": "node scripts/play-assets.mjs",
+    "build:play": "STORE=play npm run build"
   },
   "dependencies": {
     "@capacitor/app": "^8.1.2",
@@ -65,5 +67,25 @@
     "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.1.1",
     "world-countries": "^5.1.0"
-  }
+  },
+  "license": "MIT",
+  "description": "Free, open-source, offline-first survival guide: first aid, water, shelter, navigation, tools and 40+ games.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/md4401/Survival-Guide-offline-.git"
+  },
+  "homepage": "https://md4401.github.io/Survival-Guide-offline-/",
+  "bugs": {
+    "url": "https://github.com/md4401/Survival-Guide-offline-/issues"
+  },
+  "keywords": [
+    "survival",
+    "offline",
+    "pwa",
+    "first-aid",
+    "preact",
+    "capacitor",
+    "android",
+    "open-source"
+  ]
 }

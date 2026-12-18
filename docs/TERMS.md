@@ -16,7 +16,7 @@
 
 **6. Acceptable use of the app.** Respect local laws and rules (fire bans, protected areas, hunting and fishing, drones, private property). The app does not teach weapons, explosives or hazardous substances.
 
-**7. Free and Premium.** Content and functions that protect life are always free, there are no ads, and no upgrade prompts are shown during Emergency or Crisis mode. Premium is **not available yet**. When it is: it is sold through the platform's store (or an announced local payment method); a license is a signed token checked on your device; it lasts for the term you bought plus a 30-day grace period during which already downloaded Premium content remains readable; you can cancel at any time under the store's rules; refunds follow the store's policy and applicable consumer law; losing Premium never removes free or vital content. Prices are shown before purchase. [Lawyer: consumer-law terms, withdrawal rights, taxes, price changes.]
+**7. Free.** Everything in the app is free, there are no ads and no purchase or upgrade prompts. If a paid option is ever added, content that protects life will remain free and these terms will be updated first.
 
 **8. Your data.** Described in the Privacy Policy. Backups and passwords are your responsibility.
 
@@ -40,7 +40,7 @@
 
 **6. Uso aceitável do app.** Respeite leis e regras locais (proibição de fogo, áreas protegidas, caça e pesca, drones, propriedade privada). O app não ensina armas, explosivos nem substâncias perigosas.
 
-**7. Grátis e Premium.** O conteúdo e as funções que protegem a vida são sempre grátis, não há anúncios e nenhum aviso de upgrade aparece durante Emergência ou Modo Crise. O Premium **ainda não está disponível**. Quando estiver: será vendido pela loja da plataforma (ou meio de pagamento local anunciado); a licença é um token assinado verificado no seu aparelho; vale pelo prazo comprado mais 30 dias de carência em que o conteúdo Premium já baixado continua legível; você pode cancelar a qualquer momento pelas regras da loja; reembolsos seguem a política da loja e o direito do consumidor aplicável; perder o Premium nunca remove conteúdo grátis ou vital. Os preços aparecem antes da compra. [Advogado: termos de consumo, direito de arrependimento, tributos, mudança de preço.]
+**7. Grátis.** Tudo no app é grátis, não há anúncios nem avisos de compra ou upgrade. Se um dia houver uma opção paga, o conteúdo que protege a vida continuará grátis e estes termos serão atualizados antes.
 
 **8. Seus dados.** Descritos na Política de Privacidade. Backups e senhas são de sua responsabilidade.
 

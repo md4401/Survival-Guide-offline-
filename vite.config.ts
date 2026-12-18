@@ -4,7 +4,7 @@ import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig({
   base: './',
-  define: { __BUILD_ID__: JSON.stringify(process.env.BUILD_ID || 'dev') },
+  define: { __BUILD_ID__: JSON.stringify(process.env.BUILD_ID || 'dev'), __STORE__: JSON.stringify(process.env.STORE === 'play' ? 'play' : 'sideload') },
   plugins: [
     preact(),
     VitePWA({

@@ -1,0 +1,20 @@
+name: Content correction (safety)
+description: A guide step is wrong, unsafe, outdated or unclear
+labels: [content, safety]
+body:
+  - type: markdown
+    attributes: { value: "Thank you. A wrong step can hurt someone, so please give a **public source** (Red Cross, WHO, national civil defense, etc.)." }
+  - type: input
+    id: guide
+    attributes: { label: Guide or scenario (title or id) }
+    validations: { required: true }
+  - type: textarea
+    id: wrong
+    attributes: { label: What is wrong? }
+    validations: { required: true }
+  - type: textarea
+    id: fix
+    attributes: { label: Suggested fix and source (link) }
+  - type: input
+    id: who
+    attributes: { label: Your qualification (optional), description: "For example: first-aid instructor, paramedic, civil defense" }

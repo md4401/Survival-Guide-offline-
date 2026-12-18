@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
 import { t } from '../../i18n';
+import { PLAY } from '../../lib/store';
 import { getKV, setKV } from '../../db/dexie';
 import { href } from '../../router';
 
@@ -13,7 +14,8 @@ const SECTIONS0: Array<[string, Item[]]> = [
   ['tools.sec.measure', [['📐', 'level.title', ['tools', 'level'], 'level'], ['🔊', 'spl.title', ['tools', 'decibel'], 'decibel'], ['🧲', 'metal.title', ['tools', 'metal'], 'metal'], ['👣', 'dist.title', ['tools', 'distance'], 'distance'], ['⏱', 'timer.title', ['tools', 'timer'], 'timer'], ['🕒', 'world.clock', ['world', 'clock'], 'clock']]],
   ['tools.sec.write', [['🧮', 'calc.title', ['tools', 'calculator'], 'calc'], ['🔄', 'converter.title', ['tools', 'converter'], 'converter'], ['📝', 'notes.title', ['tools', 'notes'], 'notes'], ['🗓', 'agenda.title', ['tools', 'agenda'], 'agenda'], ['📅', 'world.calendar', ['world', 'calendar'], 'calendar'], ['🎙', 'rec.title', ['tools', 'recorder'], 'recorder'], ['📷', 'qrscan.title', ['tools', 'qrscan'], 'qrscan'], ['📡', 'morse.title', ['tools', 'morse'], 'morse']]],
 ];
-const SECTIONS = [...SECTIONS0.filter(([k]) => k === 'tools.sec.emergency'), ...SECTIONS0.filter(([k]) => k !== 'tools.sec.emergency')];
+const SECTIONS1 = SECTIONS0.map(([k, items]) => [k, items.filter((x) => !(PLAY && x[2][1] === 'sms'))] as [string, Item[]]); // the SMS SOS tool is left out of the Google Play build
+const SECTIONS = [...SECTIONS1.filter(([k]) => k === 'tools.sec.emergency'), ...SECTIONS1.filter(([k]) => k !== 'tools.sec.emergency')];
 const SEC_COLOR: Record<string, string> = { 'tools.sec.rescue': 'var(--danger)', 'tools.sec.emergency': 'var(--danger)', 'tools.sec.supplies': 'var(--teal)', 'tools.sec.health': 'var(--teal)', 'tools.sec.nav': 'var(--sky)', 'tools.sec.measure': 'var(--sky)', 'tools.sec.write': 'var(--neon)' };
 const norm = (x: string) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const rid = (r: string[]) => r.join('/');

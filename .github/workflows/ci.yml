@@ -15,3 +15,5 @@ jobs:
       - name: Install Playwright package for the E2E script
         run: npm i --no-save playwright
       - run: npm run verify
+      - name: The Google Play build still compiles
+        run: STORE=play npm run build

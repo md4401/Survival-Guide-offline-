@@ -7,7 +7,9 @@ import { App } from '@capacitor/app';
 import { getKV, setKV } from '../db/dexie';
 import { LIVE_BASE, currentBuild, decide, downloadBundle, fetchManifest, shouldCheck, Stopped, type LiveManifest } from './liveUpdate';
 
-export const isNative = () => Capacitor.isNativePlatform();
+import { PLAY } from './store';
+/** Live updates are off in the Play build: Google Play policy only allows updates through Play. */
+export const isNative = () => Capacitor.isNativePlatform() && !PLAY;
 export type LiveStatus = { phase: 'idle' | 'checking' | 'downloading' | 'ready' | 'uptodate' | 'needs-apk' | 'error' | 'off'; version?: string; progress?: number; error?: string; lastCheck?: number };
 let status: LiveStatus = { phase: 'idle' };
 const subs = new Set<() => void>();

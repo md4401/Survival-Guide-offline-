@@ -2055,5 +2055,6 @@
   "ai.generalnote": "Resposta geral de um modelo de IA pequeno, não vem dos guias. Pode estar errada: confira antes de confiar.",
   "ai.opt.general": "Responder perguntas gerais que nenhum guia cobre (menos confiável)",
   "guide.sources": "Fontes e revisão",
-  "guide.footnote": "Orientação geral, apenas informativa. Não substitui treinamento nem orientação profissional. Em emergência, ligue para o número de emergência local."
+  "guide.footnote": "Orientação geral, apenas informativa. Não substitui treinamento nem orientação profissional. Em emergência, ligue para o número de emergência local.",
+  "upd.play": "As atualizações chegam pelo Google Play. Ative as atualizações automáticas na Play Store para receber novos guias e recursos."
 }
