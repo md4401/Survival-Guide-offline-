@@ -13,7 +13,7 @@
 - Gemma may require accepting a license on Hugging Face
 
 ## Languages
-- es/fr/ar/hi/zh: about 1,050 of 1,420 UI keys are machine-translated drafts (home, explore, tools, circles, messages, calculator, agenda, notes, signals, trail, inventory, updates...) and need native-speaker review. About 370 keys (mostly plans/premium, assistant model screens, library, learn, climate, family plan, readiness) still fall back to English. Guides and scenarios exist there only as title and summary
+- es/fr/ar/hi/zh: ALL 2,058 UI keys are now translated (machine-assisted drafts, 1,008 added in the latest pass); they need native-speaker review. Earlier note: about 1,050 of 1,420 UI keys were machine-translated drafts (home, explore, tools, circles, messages, calculator, agenda, notes, signals, trail, inventory, updates...) and need native-speaker review. About 370 keys (mostly plans/premium, assistant model screens, library, learn, climate, family plan, readiness) still fall back to English. Guides and scenarios exist there only as title and summary
 - Arabic: the automated layout sweep (`npm run test:a11y`, en/pt/ar, 38 screens at 360 px) is clean; a visual pass on a real device is still needed
 
 ## Product / engineering
@@ -90,3 +90,7 @@
 - All features are free; licensing, billing and pack-server items above are no longer planned. Revisit only if a paid tier is decided.
 - Still NOT built (cannot be done honestly here): offline maps (no tile source), altimeter/barometer (no web sensor), official alerts (no verifiable API), account sync, tide tables and monthly climate normals (no data source), barcode inventory, semaphore alphabet table (content not verified), regional water rules, 30-day water plan, wild-plant ID by photo (deliberately excluded for safety).
 - Star map shows ~28 stars only, no planets or Moon; contraction timer, consumption defaults (3 L, 2,000 kcal) and trip lists are drafts that need professional review.
+
+## Translations (latest pass)
+- Interface: complete in all 7 languages, but machine-assisted: needs review by native speakers, especially safety wording (CPR, bleeding, burns, hydration, lightning, food safety) and the Arabic/Hindi/Chinese strings.
+- Guides and scenarios: es/fr/ar/hi/zh still only have title, summary and short steps; the long sections (details, signs, tips, help) fall back to English. Translating about 350 KB of safety text per language without a qualified reviewer was not done on purpose.
