@@ -62,7 +62,7 @@
 | 🎒 **Preparar** | Plano de 72 horas, plano e círculos da família, kits, calculadoras de estoque e energia, inventário com lembrete de validade, cofre de documentos criptografado. |
 | 💬 **Mensagens offline** | Mensagens assinadas e criptografadas passadas entre celulares (QR, texto, link WebRTC), sem servidor. |
 | 🤖 **IA opcional no aparelho** | Baixe um modelo pequeno uma vez; ele responde a partir dos guias no seu celular. Sempre identificada, pode errar. |
-| 🌍 **7 idiomas** | Inglês e português completos; espanhol, francês, árabe (RTL), hindi e chinês parciais. |
+| 🌍 **7 idiomas** | Interface inteira em inglês, português, espanhol, francês, árabe (RTL), hindi e chinês. Textos dos guias: inglês e português completos; os outros idiomas têm títulos e resumos e usam o inglês nas seções longas. |
 | 🎨 **7 paletas** | Floresta (padrão), Âmbar, Oceano, Laranja, Areia (claro), Violeta, Vermelho noturno. |
 
 <div align="center">

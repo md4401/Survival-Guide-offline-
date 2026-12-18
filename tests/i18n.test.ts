@@ -5,9 +5,12 @@ describe('i18n', () => {
   it('en and pt have identical keys', () => {
     expect(Object.keys(LOCALES.pt).sort()).toEqual(Object.keys(LOCALES.en).sort());
   });
-  it('falls back to English for stub locales, never to an empty string', () => {
-    expect(translate('ar', 'ai.eval.run')).toBe(LOCALES.en['ai.eval.run']);
-    expect(translate('ar', 'nav.home')).not.toBe(LOCALES.en['nav.home']);
+  it('es, fr, ar, hi and zh have every English key, translated and never empty', () => {
+    for (const l of ['es', 'fr', 'ar', 'hi', 'zh']) {
+      expect(Object.keys(LOCALES[l]).sort(), l).toEqual(Object.keys(LOCALES.en).sort());
+      expect(translate(l, 'nav.home'), l).not.toBe(LOCALES.en['nav.home']);
+      expect(translate(l, 'ai.eval.run'), l).not.toBe('');
+    }
   });
   it('interpolates params', () => {
     expect(translate('en', 'common.minutes', { n: 5 })).toBe('5 min');

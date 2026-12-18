@@ -62,7 +62,7 @@
 | 🎒 **Prepare** | 72-hour plan, family plan and circles, kits, stock and energy calculators, inventory with expiry reminders, encrypted document vault. |
 | 💬 **Offline messaging** | Signed, encrypted messages passed between phones (QR, text, WebRTC link), no server. |
 | 🤖 **Optional on-device AI** | Download a small model once; it answers from the guides on your phone. Always labelled, can be wrong. |
-| 🌍 **7 languages** | English and Portuguese complete; Spanish, French, Arabic (RTL), Hindi, Chinese partial. |
+| 🌍 **7 languages** | Whole interface in English, Portuguese, Spanish, French, Arabic (RTL), Hindi and Chinese. Guide texts: English and Portuguese in full; the other languages have titles and summaries and fall back to English for the long sections. |
 | 🎨 **7 palettes** | Forest (default), Amber, Ocean, Orange, Sand (light), Violet, Night-red. |
 
 <div align="center">
