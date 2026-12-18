@@ -11,7 +11,7 @@ type View = 'year' | 'month' | 'week' | 'day';
 const HOUR = 48; // px per hour in the time grid
 
 function Form({ day, ev, onDone }: { day: Date; ev?: EventRow; onDone: (changed: boolean) => void }) {
-  const base = ev ? new Date(ev.at) : new Date(day.getFullYear(), day.getMonth(), day.getDate(), new Date().getHours() + 1);
+  const base = ev ? new Date(ev.at) : new Date(day.getFullYear(), day.getMonth(), day.getDate(), Math.min(23, new Date().getHours() + 1));
   const [title, setTitle] = useState(ev?.title ?? ''); const [when, setWhen] = useState(toLocalInput(base.getTime())); const [dur, setDur] = useState(ev?.dur ?? 60); const [all, setAll] = useState(!!ev?.allDay); const [note, setNote] = useState(ev?.note ?? ''); const [rep, setRep] = useState<Repeat>(ev?.repeat ?? 'none');
   const save = async () => { let at = new Date(when).getTime(); if (!title.trim() || !Number.isFinite(at)) return; if (all) at = startOfDay(new Date(at)).getTime(); const row = { title: title.trim(), at, note: note.trim(), repeat: rep, dur, allDay: all }; if (ev?.id != null) await db.events.update(ev.id, row); else await db.events.add(row); onDone(true); };
   return (
