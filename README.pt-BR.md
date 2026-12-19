@@ -34,6 +34,9 @@
 
 ---
 
+> [!TIP]
+> ⭐ **Achou útil?** Uma estrela ajuda outras pessoas a encontrar o projeto, e não custa nada. Obrigado!
+
 <details open>
 <summary><b>📑 Índice</b></summary>
 
@@ -365,7 +368,7 @@ npm run verify     # valida + compila + testes + E2E offline
 | `npm run test:a11y` | Acessibilidade e layout (en · pt · ar) |
 | `npm run play:assets` | Imagens da loja |
 
-📖 [Development guide](docs/DEVELOPMENT.md) · [Android](docs/ANDROID.md) · [Google Play](store/PLAY.md) · [Decisions](DECISIONS.md) · [Pending](PENDING.md) · [Privacy](docs/PRIVACY.md) · [Terms](docs/TERMS.md)
+📖 [Development guide](docs/DEVELOPMENT.md) · [Android](docs/ANDROID.md) · [Google Play](store/PLAY.md) · [Decisions](DECISIONS.md) · [Pending](PENDING.md) · [Roadmap](ROADMAP.md) · [Launch kit](docs/PROMO.md) · [Privacy](docs/PRIVACY.md) · [Terms](docs/TERMS.md)
 
 ---
 
@@ -373,7 +376,7 @@ npm run verify     # valida + compila + testes + E2E offline
 
 **Feito para o dia em que o sinal acabar. 🏕️**
 
-[⬆ Voltar ao topo](#)
+⭐ [Dar uma estrela](https://github.com/md4401/Survival-Guide-offline-) · [⬆ Voltar ao topo](#)
 
 <sub>Código MIT · Textos dos guias CC BY-SA 4.0 · Dados de terceiros mantêm suas licenças</sub>
 
