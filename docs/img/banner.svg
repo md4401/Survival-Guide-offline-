@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" role="img" aria-label="Survival Guide Offline: works with no internet">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b130e"/><stop offset="1" stop-color="#102a1a"/></linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b6e24b"/><stop offset="1" stop-color="#4be3b0"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#b6e24b" stroke-opacity=".08"/></pattern>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="c"><rect width="1280" height="340" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1280" height="340" fill="url(#bg)"/>
+    <rect width="1280" height="340" fill="url(#grid)"/>
+    <circle cx="1060" cy="170" r="150" fill="none" stroke="#b6e24b" stroke-opacity=".25"/>
+    <circle cx="1060" cy="170" r="100" fill="none" stroke="#b6e24b" stroke-opacity=".25"/>
+    <circle cx="1060" cy="170" r="50" fill="none" stroke="#b6e24b" stroke-opacity=".25"/>
+    <g transform="translate(1060 170)"><path d="M0 0 L150 0 A150 150 0 0 0 106 -106 Z" fill="#b6e24b" fill-opacity=".18"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/></path></g>
+    <g transform="translate(1060 170)" filter="url(#glow)"><path d="M0 -62 L-38 38 L-14 38 L0 4 L14 38 L38 38 Z" fill="url(#neon)"/><circle cy="-80" r="6" fill="#b6e24b"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle></g>
+    <text x="70" y="78" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#b6e24b" fill-opacity=".85" letter-spacing="4">&gt; SYSTEM ONLINE · NO SIGNAL REQUIRED</text>
+    <text x="70" y="170" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="86" font-weight="800" fill="#eef5ee" filter="url(#glow)">SURVIVAL GUIDE</text>
+    <text x="70" y="250" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="86" font-weight="800" fill="url(#neon)" filter="url(#glow)">OFFLINE</text>
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#cfe3d2">
+      <text x="480" y="248" opacity="0">591 guides · 133 scenarios<animate attributeName="opacity" values="0;1;1;0;0;0;0;0" keyTimes="0;.05;.3;.35;.4;.7;.9;1" dur="12s" repeatCount="indefinite"/></text>
+      <text x="480" y="248" opacity="0">41 games · 15 tools<animate attributeName="opacity" values="0;0;0;1;1;0;0;0" keyTimes="0;.3;.34;.4;.62;.67;.9;1" dur="12s" repeatCount="indefinite"/></text>
+      <text x="480" y="248" opacity="0">7 languages · 7 palettes<animate attributeName="opacity" values="0;0;0;0;0;1;1;0" keyTimes="0;.3;.5;.6;.64;.7;.95;1" dur="12s" repeatCount="indefinite"/></text>
+      <rect x="480" y="226" width="12" height="26" fill="#b6e24b" opacity="0"><animate attributeName="opacity" values="0;1;0" dur=".9s" repeatCount="indefinite"/></rect>
+    </g>
+    <rect x="0" y="0" width="1280" height="3" fill="#b6e24b" opacity=".35"><animate attributeName="y" from="0" to="340" dur="5s" repeatCount="indefinite"/></rect>
+    <rect x="1.5" y="1.5" width="1277" height="337" rx="21" fill="none" stroke="#b6e24b" stroke-opacity=".5" stroke-width="3"/>
+  </g>
+</svg>
